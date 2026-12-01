@@ -2680,7 +2680,7 @@ const TEST_SHOP_BTN = {
   9012: {
     prices: { amazon: "$219.00", zzounds: "$219.00", gear4music: "£142.00", musicstore: "€168.00", andertons: "£149.00" },
     urls: {
-      amazon: "https://www.amazon.com/dp/B09J1W1TYN?tag=topmusicg-20",
+      amazon: "https://www.amazon.com/clp/B0HJDDFDH7?lv=shuf&channelId=500",
       zzounds: "https://www.zzounds.com/item--UADVOLT2G2?siid=394656",
       gear4music: "https://www.gear4music.com/Recording-and-Computers/Universal-Audio-Volt-2-Gen-2-Audio-Interface/8F8X",
       musicstore: "https://www.musicstore.com/en_OE/EUR/Universal-Audio-Volt-2-Gen-2/art-PCM0019051-000",
