@@ -14,6 +14,8 @@ var QF_ES_MAP = {
   'Active': 'Activo',
   'Adaptive digital mixer + interface': 'Mesa digital adaptativa + interfaz',
   'Adirondack spruce': 'Abeto Adirondack',
+  'Sitka spruce (VTS)': 'Abeto Sitka (VTS)',
+  'Sitka spruce': 'Abeto Sitka',
   'Alder': 'Aliso',
   'Alder (roasted pine select)': 'Aliso (pino tostado seleccionado)',
   'Algorithmic Reverb': 'Reverb algorítmica',
