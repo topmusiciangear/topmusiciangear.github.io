@@ -14,7 +14,7 @@ var GUIDE_SCORES = {
   "Martin D-28 Modern Deluxe": 9.7,
   "Martin OM-42": 9.6,
   "Taylor 914ce Builder's Edition": 9.5,
-  "Taylor PS14ce Presentation Series": 9.3,
+  "Taylor PS14ce Presentation Series": 9.4,
   "Gibson Custom Shop 1942 Banner J-45": 9.5,
   "Gibson SJ-200": 9.4
  },
