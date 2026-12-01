@@ -1366,6 +1366,26 @@ const TEST_SHOP_BTN = {
       "andertons"
     ]
   },
+  9011: {
+    prices: { amazon: "$219.00", zzounds: "$219.00", gear4music: "£189.00", musicstore: "€219.00", andertons: "£189.00" },
+    urls: {
+      amazon: "https://www.amazon.com/dp/B0BXP4P1QJ?tag=topmusicg-20",
+      zzounds: "https://www.zzounds.com/item--ADIID2?siid=399388",
+      gear4music: "https://www.gear4music.com/Recording-and-Computers/Audient-iD2-MK3-10-in-6-out-USB-Audio-Interface/8LHA",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/Audient-iD2/art-PCM0019062-000",
+      andertons: "https://www.andertons.co.uk/audient-id2-10in6out-high-performance-usb-audio-interface/"
+    }
+  },
+  9012: {
+    prices: { amazon: "$219.00", zzounds: "$219.00", gear4music: "£142.00", musicstore: "€168.00", andertons: "£149.00" },
+    urls: {
+      amazon: "https://www.amazon.com/dp/B09J1W1TYN?tag=topmusicg-20",
+      zzounds: "https://www.zzounds.com/item--UADVOLT2G2?siid=394656",
+      gear4music: "https://www.gear4music.com/Recording-and-Computers/Universal-Audio-Volt-2-Gen-2-Audio-Interface/8F8X",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/Universal-Audio-Volt-2-Gen-2/art-PCM0019051-000",
+      andertons: "https://www.andertons.co.uk/universal-audio-volt-2-gen-2-audio-interface/"
+    }
+  },
   180: {
     prices: {
       amazon: "$3,999.99",
@@ -5746,7 +5766,11 @@ function shopButtonsTest(p, lang) {
     andertons: () => 'https://www.andertons.co.uk/',
     musicstore: () => 'https://www.musicstore.com/en_OE/EUR'
   };
-  const rowUrl = k => { var u = (cfg.urls && cfg.urls[k]) ? cfg.urls[k] : (k === 'reverb' ? revUrl : stores[k]); if (!u && storeSearch[k]) u = storeSearch[k](); return wrapAffiliate(k, u); };
+  // Si la URL ya es un enlace de afiliado (viene envuelto desde getResolvedStores),
+  // no reenvelopar -> evitar doble-wrap que rompe el enlace. URLs directas de producto
+  // se envuelven una sola vez con wrapAffiliate.
+  const isAffWrapped = u => !!u && (u.indexOf('awin1.com') >= 0 || u.indexOf('anrdoezrs.net') >= 0 || u.indexOf('andertonsmusiccompany.pxf.io') >= 0);
+  const rowUrl = k => { var u = (cfg.urls && cfg.urls[k]) ? cfg.urls[k] : (k === 'reverb' ? revUrl : stores[k]); if (!u && storeSearch[k]) u = storeSearch[k](); return isAffWrapped(u) ? u : wrapAffiliate(k, u); };
   var isUsa = false;
   try { var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; isUsa = tz.indexOf('America/') === 0 && (tz.indexOf('New_York') > -1 || tz.indexOf('Chicago') > -1 || tz.indexOf('Denver') > -1 || tz.indexOf('Los_Angeles') > -1 || tz.indexOf('Anchorage') > -1 || tz.indexOf('Honolulu') > -1 || tz.indexOf('Phoenix') > -1 || tz.indexOf('Detroit') > -1 || tz.indexOf('Indiana') > -1); } catch(e) {}
   const hasAmazon = !isLogic && !isPlugins && !isHolly;
@@ -5777,7 +5801,7 @@ function shopButtonsTest(p, lang) {
   const zzoundsSearchUrl = 'https://www.zzounds.com/prodsearch?form=search&q=' + encodeURIComponent(searchTerm(p.title || p.name)).replace(/%20/g, '+');
   const amazonSearchUrl = 'https://www.amazon.com/s?k=' + encodeURIComponent(searchTerm(p.title || p.name)).replace(/%20/g, '+') + '&tag=topmusicg-20';
   var pUrlRaw = isLogic ? stores.official : isHolly ? (hollyPick ? hollyPick.u || '' : stores.hollyland || '') : isPlugins ? (stores.pluginboutique || stores.amazon || 'https://www.pluginboutique.com/search?q=' + encodeURIComponent(searchTerm(p.title)) + '&a_aid=6a01e859cbe1a') : isUsa ? (stores.zzounds || zzoundsSearchUrl) : (stores.amazon || amazonSearchUrl);
-  var pUrl = wrapAffiliate(primaryStoreKey, pUrlRaw);
+  var pUrl = isAffWrapped(pUrlRaw) ? pUrlRaw : wrapAffiliate(primaryStoreKey, pUrlRaw);
   if (!pUrl) return '';
   var hollyAttrs = '';
   if (isHolly) {
@@ -5801,6 +5825,7 @@ function shopButtonsTest(p, lang) {
     'box-shadow:0 4px 16px rgba(59,130,246,.35);transition:box-shadow .2s ease,filter .2s ease,transform .18s ease" ' +
     'onmouseover="this.style.filter=\'brightness(1.05)\'" onmouseout="this.style.filter=\'\'">' +
     '<span style="display:flex;align-items:center;gap:10px">' + cartSvg + '<span style="display:flex;align-items:center;gap:10px">' + (isLogic ? t('Tienda Oficial', 'Official Store') : t('Comprar en', 'Buy at')) + (isLogic ? '' : isHolly ? '<span style="' + SHOP_PRIMARY_FONT + '">' + SHOP_LOGO_TEXT.hollyland + '</span>' : dawHasAmazon ? '<span style=\'' + SHOP_PRIMARY_FONT + '\'>Amazon</span>' : isDaw ? '<span style="' + SHOP_PRIMARY_FONT + '">' + SHOP_LOGO_TEXT.gear4music + '</span>'     : isPlugins ? '<span style=\'' + SHOP_PRIMARY_FONT + '\'>PluginBoutique</span>' : (primaryStoreKey === 'zzounds' ? '<span style=' + SHOP_PRIMARY_FONT + '>zZounds</span>' : primaryStoreKey === 'gear4music' ? '<span style=' + SHOP_PRIMARY_FONT + '>' + SHOP_LOGO_TEXT.gear4music + '</span>' : primaryStoreKey === 'amazon' ? '<span style=' + SHOP_PRIMARY_FONT + '>Amazon</span>' : primaryStoreKey === 'pluginboutique' ? '<span style=' + SHOP_PRIMARY_FONT + '>PluginBoutique</span>' : primaryStoreKey === 'official' ? '<span style=' + SHOP_PRIMARY_FONT + '>Official Store</span>' : primaryStoreKey === 'hollyland' ? '<span style=' + SHOP_PRIMARY_FONT + '>Hollyland</span>' : '<span style="' + SHOP_PRIMARY_FONT + '">' + (SHOP_LOGO_TEXT[primaryStoreKey]||primaryStoreKey) + '</span>')) + (pPrice ? '<span>- ' + pPrice + '</span>' : '') + '</span></a>';
+  if(p.id===9011||p.id===9012){console.log("DBG",p.id,"order",order.join(","),"avail",avail.join(","),"primary",primaryStoreKey,"na",naList.join(","),"oos",oosList.join(","),"cfgUrls",cfg.urls?Object.keys(cfg.urls).join(","):"none","stores",Object.keys(stores).join(","));}
   const rowsTmp = order.filter(k => k !== primaryStoreKey).map(k => {
     const nm = SHOP_LOGO_TEXT[k] || storeNames[k] || k;
     const st = SHOP_ROW_FONT;
@@ -6391,7 +6416,11 @@ function shopButtonsTest(p, lang) {
     andertons: () => 'https://www.andertons.co.uk/',
     musicstore: () => 'https://www.musicstore.com/en_OE/EUR'
   };
-  const rowUrl = k => { var u = (cfg.urls && cfg.urls[k]) ? cfg.urls[k] : (k === 'reverb' ? revUrl : stores[k]); if (!u && storeSearch[k]) u = storeSearch[k](); return wrapAffiliate(k, u); };
+  // Si la URL ya es un enlace de afiliado (viene envuelto desde getResolvedStores),
+  // no reenvelopar -> evitar doble-wrap que rompe el enlace. URLs directas de producto
+  // se envuelven una sola vez con wrapAffiliate.
+  const isAffWrapped = u => !!u && (u.indexOf('awin1.com') >= 0 || u.indexOf('anrdoezrs.net') >= 0 || u.indexOf('andertonsmusiccompany.pxf.io') >= 0);
+  const rowUrl = k => { var u = (cfg.urls && cfg.urls[k]) ? cfg.urls[k] : (k === 'reverb' ? revUrl : stores[k]); if (!u && storeSearch[k]) u = storeSearch[k](); return isAffWrapped(u) ? u : wrapAffiliate(k, u); };
   var isUsa = false;
   try { var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; isUsa = tz.indexOf('America/') === 0 && (tz.indexOf('New_York') > -1 || tz.indexOf('Chicago') > -1 || tz.indexOf('Denver') > -1 || tz.indexOf('Los_Angeles') > -1 || tz.indexOf('Anchorage') > -1 || tz.indexOf('Honolulu') > -1 || tz.indexOf('Phoenix') > -1 || tz.indexOf('Detroit') > -1 || tz.indexOf('Indiana') > -1); } catch(e) {}
   const hasAmazon = !isLogic && !isPlugins && !isHolly;
@@ -6422,7 +6451,7 @@ function shopButtonsTest(p, lang) {
   const zzoundsSearchUrl = 'https://www.zzounds.com/prodsearch?form=search&q=' + encodeURIComponent(searchTerm(p.title || p.name)).replace(/%20/g, '+');
   const amazonSearchUrl = 'https://www.amazon.com/s?k=' + encodeURIComponent(searchTerm(p.title || p.name)).replace(/%20/g, '+') + '&tag=topmusicg-20';
   var pUrlRaw = isLogic ? stores.official : isHolly ? (hollyPick ? hollyPick.u || '' : stores.hollyland || '') : isPlugins ? (stores.pluginboutique || stores.amazon || 'https://www.pluginboutique.com/search?q=' + encodeURIComponent(searchTerm(p.title)) + '&a_aid=6a01e859cbe1a') : isUsa ? (stores.zzounds || zzoundsSearchUrl) : (stores.amazon || amazonSearchUrl);
-  var pUrl = wrapAffiliate(primaryStoreKey, pUrlRaw);
+  var pUrl = isAffWrapped(pUrlRaw) ? pUrlRaw : wrapAffiliate(primaryStoreKey, pUrlRaw);
   if (!pUrl) return '';
   var hollyAttrs = '';
   if (isHolly) {
@@ -6446,6 +6475,7 @@ function shopButtonsTest(p, lang) {
     'box-shadow:0 4px 16px rgba(59,130,246,.35);transition:box-shadow .2s ease,filter .2s ease,transform .18s ease" ' +
     'onmouseover="this.style.filter=\'brightness(1.05)\'" onmouseout="this.style.filter=\'\'">' +
     '<span style="display:flex;align-items:center;gap:10px">' + cartSvg + '<span style="display:flex;align-items:center;gap:10px">' + (isLogic ? t('Tienda Oficial', 'Official Store') : t('Comprar en', 'Buy at')) + (isLogic ? '' : isHolly ? '<span style="' + SHOP_PRIMARY_FONT + '">' + SHOP_LOGO_TEXT.hollyland + '</span>' : dawHasAmazon ? '<span style=\'' + SHOP_PRIMARY_FONT + '\'>Amazon</span>' : isDaw ? '<span style="' + SHOP_PRIMARY_FONT + '">' + SHOP_LOGO_TEXT.gear4music + '</span>'     : isPlugins ? '<span style=\'' + SHOP_PRIMARY_FONT + '\'>PluginBoutique</span>' : (primaryStoreKey === 'zzounds' ? '<span style=' + SHOP_PRIMARY_FONT + '>zZounds</span>' : primaryStoreKey === 'gear4music' ? '<span style=' + SHOP_PRIMARY_FONT + '>' + SHOP_LOGO_TEXT.gear4music + '</span>' : primaryStoreKey === 'amazon' ? '<span style=' + SHOP_PRIMARY_FONT + '>Amazon</span>' : primaryStoreKey === 'pluginboutique' ? '<span style=' + SHOP_PRIMARY_FONT + '>PluginBoutique</span>' : primaryStoreKey === 'official' ? '<span style=' + SHOP_PRIMARY_FONT + '>Official Store</span>' : primaryStoreKey === 'hollyland' ? '<span style=' + SHOP_PRIMARY_FONT + '>Hollyland</span>' : '<span style="' + SHOP_PRIMARY_FONT + '">' + (SHOP_LOGO_TEXT[primaryStoreKey]||primaryStoreKey) + '</span>')) + (pPrice ? '<span>- ' + pPrice + '</span>' : '') + '</span></a>';
+  if(p.id===9011||p.id===9012){console.log("DBG",p.id,"order",order.join(","),"avail",avail.join(","),"primary",primaryStoreKey,"na",naList.join(","),"oos",oosList.join(","),"cfgUrls",cfg.urls?Object.keys(cfg.urls).join(","):"none","stores",Object.keys(stores).join(","));}
   const rowsTmp = order.filter(k => k !== primaryStoreKey).map(k => {
     const nm = SHOP_LOGO_TEXT[k] || storeNames[k] || k;
     const st = SHOP_ROW_FONT;
