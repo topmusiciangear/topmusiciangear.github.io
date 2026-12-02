@@ -127,7 +127,7 @@ const translations = {
     storesTitle: "Compra con confianza",
     storesDesc: "Comparamos precios en las tiendas de equipo musical más confiables para que siempre consigas la mejor oferta.",
   footerCopyright: "© 2026 TopMusicianGear. Todos los derechos reservados.",
-    footerTagline: "Hecho por un músico, para músicos.",
+    footerTagline: "Creado por un músico, para músicos.",
     backToTop: '<i class="fa-solid fa-arrow-up"></i> Volver arriba',
     navGuides: "Guías",
     navSetup: "Mi Equipo",
