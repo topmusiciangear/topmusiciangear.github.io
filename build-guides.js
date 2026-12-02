@@ -7099,7 +7099,7 @@ function shopButtonsTest(p, lang) {
     ? fmtPrice(hollyPick ? hollyPick.p || '' : '', lang, true)
     : isAmRePrimary
       ? t('Ver precio', 'View Price')
-      : (_precio ? t('Ver precio', 'View Price') : t('Revisar stock', 'Check Stock'));
+      : (_precio ? t('Ver precio', 'View Price') : t('Ver disponibilidad', 'Check Stock'));
   const pPrice = hidePrimaryLabel ? '' : pPriceRaw;
   const zzoundsSearchUrl = 'https://www.zzounds.com/prodsearch?form=search&q=' + encodeURIComponent(searchTerm(p.title || p.name)).replace(/%20/g, '+');
   const amazonSearchUrl = 'https://www.amazon.com/s?k=' + encodeURIComponent(searchTerm(p.title || p.name)).replace(/%20/g, '+') + '&tag=topmusicg-20';
@@ -7137,14 +7137,14 @@ function shopButtonsTest(p, lang) {
     let isCheck = false;
     if (naList.indexOf(k) > -1 || (!(cfg.urls && cfg.urls[k]) && k !== 'reverb' && !stores[k])) {
       const naUrl = storeSearch[k] ? wrapAffiliate(k, storeSearch[k]()) : rowUrl(k);
-      const html = '<a' + ds + ' href="' + naUrl + '" target="_blank" rel="noopener noreferrer sponsored" style="width:100%;box-sizing:border-box;flex:none;min-height:40px;display:flex;align-items:center;gap:8px;padding:8px 16px;min-height:40px;height:auto;flex-wrap:wrap;row-gap:2px;border-radius:12px;background:#262626;color:#ffffff;font-size:15px;font-weight:800;text-decoration:none"><span style="white-space:nowrap;flex-shrink:0;' + st + '" class="shop-wm">' + (SHOP_FLAG[k] ? SHOP_FLAG[k]() : '') + nm + '</span>' + storeNote + '<span style="margin-left:auto;font-weight:700;color:#a8a8a8;white-space:nowrap">' + t('Revisar stock', 'Check Stock') + '</span>' + '</a>';
+      const html = '<a' + ds + ' href="' + naUrl + '" target="_blank" rel="noopener noreferrer sponsored" style="width:100%;box-sizing:border-box;flex:none;min-height:40px;display:flex;align-items:center;gap:8px;padding:8px 16px;min-height:40px;height:auto;flex-wrap:wrap;row-gap:2px;border-radius:12px;background:#262626;color:#ffffff;font-size:15px;font-weight:800;text-decoration:none"><span style="white-space:nowrap;flex-shrink:0;' + st + '" class="shop-wm">' + (SHOP_FLAG[k] ? SHOP_FLAG[k]() : '') + nm + '</span>' + storeNote + '<span style="margin-left:auto;font-weight:700;color:#a8a8a8;white-space:nowrap">' + t('Ver disponibilidad', 'Check Stock') + '</span>' + '</a>';
       return {html, isCheck: true};
     }
     if (oosList.indexOf(k) > -1) {
       // If a product URL is provided, always open it even if out of stock
       const hasCfgUrl = cfg.urls && cfg.urls[k];
       const oosUrl = hasCfgUrl ? rowUrl(k) : (storeSearch[k] ? wrapAffiliate(k, storeSearch[k]()) : rowUrl(k));
-      const html = '<a' + ds + ' href="' + oosUrl + '" target="_blank" rel="noopener noreferrer sponsored" style="width:100%;box-sizing:border-box;flex:none;min-height:40px;display:flex;align-items:center;gap:8px;padding:8px 16px;min-height:40px;height:auto;flex-wrap:wrap;row-gap:2px;border-radius:12px;background:#262626;color:#ffffff;font-size:15px;font-weight:800;text-decoration:none"><span style="white-space:nowrap;flex-shrink:0;' + st + '" class="shop-wm">' + (SHOP_FLAG[k] ? SHOP_FLAG[k]() : '') + nm + '</span>' + storeNote + '<span style="margin-left:auto;font-weight:700;color:#a8a8a8;white-space:nowrap">' + t('Revisar stock', 'Check Stock') + '</span>' + '</a>';
+      const html = '<a' + ds + ' href="' + oosUrl + '" target="_blank" rel="noopener noreferrer sponsored" style="width:100%;box-sizing:border-box;flex:none;min-height:40px;display:flex;align-items:center;gap:8px;padding:8px 16px;min-height:40px;height:auto;flex-wrap:wrap;row-gap:2px;border-radius:12px;background:#262626;color:#ffffff;font-size:15px;font-weight:800;text-decoration:none"><span style="white-space:nowrap;flex-shrink:0;' + st + '" class="shop-wm">' + (SHOP_FLAG[k] ? SHOP_FLAG[k]() : '') + nm + '</span>' + storeNote + '<span style="margin-left:auto;font-weight:700;color:#a8a8a8;white-space:nowrap">' + t('Ver disponibilidad', 'Check Stock') + '</span>' + '</a>';
       return {html, isCheck: true};
     }
     // Amazon no tiene precio propio en casi ningun producto (solo aporta el
@@ -7154,7 +7154,7 @@ function shopButtonsTest(p, lang) {
     // REGLA FIJA: Amazon y Reverb siempre muestran "Check price" / "Verificar precio"
     const isAmRe = k === 'amazon' || k === 'reverb';
     const hasPrice = !!(prices[k] && prices[k] !== '');
-    const showLabel = isAmRe ? t('Ver precio', 'View Price') : (hasPrice ? t('Ver precio', 'View Price') : t('Revisar stock', 'Check Stock'));
+    const showLabel = isAmRe ? t('Ver precio', 'View Price') : (hasPrice ? t('Ver precio', 'View Price') : t('Ver disponibilidad', 'Check Stock'));
     const rowBg = isAmRe || hasPrice ? '#333333' : '#262626';
     const labelColor = (isAmRe || hasPrice) ? '#fff' : '#a8a8a8';
     const rowHref = (!isAmRe && !hasPrice && storeSearch[k]) ? wrapAffiliate(k, storeSearch[k]()) : rowUrl(k);
@@ -7966,7 +7966,7 @@ const tocHtml = '';
   const authorBoxHtml = `<div class="guide-author-box">
     <div class="guide-author-box-body">
       <span class="guide-author-box-name">${isEs ? 'Por Daniel Carnago · ' + fmtMonthYear(guideDates(guide, idx).modified, true) : 'By Daniel Carnago · ' + fmtMonthYear(guideDates(guide, idx).modified, false)}</span>
-      <p class="guide-author-box-bio">${isEs ? 'Músico de directo y de sesión con más de 20 años sobre los escenarios de todo el mundo. Una gran cantidad de los equipos que recomiendo los he usado yo mismo, en giras, estudios profesionales o en mi propio estudio.' : 'Touring and session musician with 20+ years on stages around the world. A great deal of the gear I recommend here I have used myself, on tours, in professional studios, or in my own studio.'}</p>
+      <p class="guide-author-box-bio">${isEs ? 'Músico de directo y de sesión con más de 20 años sobre los escenarios de todo el mundo. Gran parte del equipo que recomiendo lo he probado yo mismo, en giras, estudios profesionales o en mi propio estudio.' : 'Touring and session musician with 20+ years on stages around the world. A great deal of the gear I recommend here I have used myself, on tours, in professional studios, or in my own studio.'}</p>
     </div>
   </div>`;
 
@@ -8265,7 +8265,7 @@ header{position:sticky!important;top:0!important;transform:none!important}
       })() : ''}
       <div class="guide-detail-sections">${sectionsHtml}</div>
       <div class="guide-product-card-currency-note note-collapsible">
-        <div class="note-header"><span class="note-icon">ℹ️</span><span>${isEs ? 'Bueno saber' : 'Good to Know'}</span></div>
+        <div class="note-header"><span class="note-icon">ℹ️</span><span>${isEs ? 'A tener en cuenta' : 'Good to Know'}</span></div>
         <div class="note-row note-lead"><span class="note-icon">💵</span><span>${isEs ? 'Como Asociado de Amazon, gano por las compras que califican. También gano comisiones por las otras tiendas que aparecen aquí, sin coste adicional para ti.' : 'As an Amazon Associate I earn from qualifying purchases. I also earn commissions from the other stores listed, at no extra cost to you.'}</span></div>
         <div class="note-more">
         <div class="note-row"><span class="note-icon">💲</span><span>${isEs ? 'Los precios pueden variar según tu geolocalización; el total final se confirma en tu moneda local al pagar.' : 'Prices may vary depending on your location; your final total is confirmed in your local currency at checkout.'}</span></div>
@@ -8322,7 +8322,7 @@ header{position:sticky!important;top:0!important;transform:none!important}
     <div style="background:var(--card-bg);border:1px solid var(--border);border-radius:12px;padding:32px;max-width:600px;width:100%;max-height:80vh;overflow-y:auto;position:relative;color:var(--text)">
       <button onclick="hideAffiliateDisclosure()" style="position:absolute;top:16px;right:16px;background:none;border:none;color:var(--text);font-size:24px;cursor:pointer;line-height:1;padding:4px 8px;opacity:.5">&times;</button>
       <h3 style="font-size:20px;font-weight:700;margin:0 0 16px;padding-right:30px">${isEs ? 'Divulgación de Afiliados' : 'Affiliate Disclosure'}</h3>
-      <p style="font-size:14px;line-height:1.7;color:var(--text-secondary)">${isEs ? 'TopMusicianGear participa en programas de marketing de afiliados diseñados para proporcionar un medio para que los sitios ganen tarifas publicitarias mediante publicidad y enlaces a minoristas asociados, incluidos Plugin Boutique, Gear4Music, Amazon, Reverb, Andertons, zZounds, y Music Store. Cuando haces clic en un enlace de producto en este sitio y realizas una compra, podemos ganar una pequeña comisión sin costo adicional para ti. Esto ayuda a mantener el sitio y nos permite seguir creando reseñas y recomendaciones honestas. Todas las opiniones expresadas en este sitio son nuestras. Solo recomendamos productos en los que creemos de verdad y que hemos usado personalmente o investigado a fondo.' : 'TopMusicianGear is a participant in affiliate marketing programs designed to provide a means for sites to earn advertising fees by advertising and linking to partner retailers including Plugin Boutique, Gear4Music, Amazon, Reverb, Andertons, zZounds, and Music Store. When you click on a product link on this site and make a purchase, we may earn a small commission at no additional cost to you. This helps support the site and allows us to continue creating honest reviews and recommendations. All opinions expressed on this site are our own. We only recommend products we genuinely believe in and have personally used or thoroughly researched.'}</p>
+      <p style="font-size:14px;line-height:1.7;color:var(--text-secondary)">${isEs ? 'TopMusicianGear participa en programas de marketing de afiliación pensados para que los sitios web obtengan ingresos por publicidad y por enlaces a minoristas asociados, entre ellos Plugin Boutique, Gear4Music, Amazon, Reverb, Andertons, zZounds y Music Store. Cuando haces clic en un enlace de producto de este sitio y realizas una compra, podemos ganar una pequeña comisión sin ningún coste adicional para ti. Esto ayuda a mantener el sitio y nos permite seguir publicando reseñas y recomendaciones honestas. Todas las opiniones de este sitio son nuestras. Solo recomendamos productos en los que creemos de verdad y que hemos probado personalmente o investigado a fondo.' : 'TopMusicianGear is a participant in affiliate marketing programs designed to provide a means for sites to earn advertising fees by advertising and linking to partner retailers including Plugin Boutique, Gear4Music, Amazon, Reverb, Andertons, zZounds, and Music Store. When you click on a product link on this site and make a purchase, we may earn a small commission at no additional cost to you. This helps support the site and allows us to continue creating honest reviews and recommendations. All opinions expressed on this site are our own. We only recommend products we genuinely believe in and have personally used or thoroughly researched.'}</p>
       <button onclick="hideAffiliateDisclosure()" style="margin-top:20px;padding:10px 28px;border:none;border-radius:8px;cursor:pointer;font-weight:600;font-size:14px;background:var(--accent);color:#fff">${isEs ? 'Entendido' : 'Got it'}</button>
     </div>
   </div>
@@ -8490,7 +8490,7 @@ window.hideAffiliateDisclosure=function(){var d=document.getElementById('affilia
     var zAffAttr=zAff?' data-aff="'+zAff+'"':'';
     var zPriceEl=zRow.querySelector('.shop-price');
     var zPlain=zPriceEl?zPriceEl.getAttribute('data-price'):'';
-    var zPriceHtml=(T==='amazon')?'<span style="margin-left:auto;font-weight:700;color:#fff;white-space:nowrap">'+tmgCheckLabel+'</span>':(zPlain?tmgPriceHtml(zPlain,true):'<span style="margin-left:auto;font-weight:700;color:#a8a8a8;white-space:nowrap">'+(tmgIsEsDoc()?'Revisar stock':'Check Stock')+'</span>');
+    var zPriceHtml=(T==='amazon')?'<span style="margin-left:auto;font-weight:700;color:#fff;white-space:nowrap">'+tmgCheckLabel+'</span>':(zPlain?tmgPriceHtml(zPlain,true):'<span style="margin-left:auto;font-weight:700;color:#a8a8a8;white-space:nowrap">'+(tmgIsEsDoc()?'Ver disponibilidad':'Check Stock')+'</span>');
     var aUrl=pb.getAttribute('href');var aAff=pb.getAttribute('data-aff');
     var aAffAttr=aAff?' data-aff="'+aAff+'"':'';
     var newPrimary='<a data-store="'+T+'" href="'+zUrl+'"'+zAffAttr+' target="_blank" rel="noopener noreferrer sponsored" class="shop-btn-primary" style="display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:0 16px;height:40px;border-radius:12px;background:#3b82f6;color:#fff;font-size:15px;font-weight:800;text-decoration:none;border:none;cursor:pointer;box-shadow:0 4px 16px rgba(59,130,246,.35);transition:box-shadow .2s ease,filter .2s ease,transform .18s ease" onmouseover="this.style.filter=\\'brightness(1.05)\\'" onmouseout="this.style.filter=\\'\\'"><span style="display:flex;align-items:center;gap:10px"><svg viewBox="0 0 576 512" width="1em" height="1em" fill="#fff" style="flex-shrink:0"><path d="M0 24C0 10.7 10.7 0 24 0L69.5 0c22 0 41.5 12.8 50.6 32l411 0c26.3 0 45.5 25 38.6 50.4l-41 152.3c-8.5 31.4-37 53.3-69.5 53.3l-288.5 0-5.4 21.7c-1.1 4.5-.6 9.2 1.4 13.3L482.3 320l24 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-88 0c-30.9 0-56-25.1-56-56c0-25.9 17.6-47.6 41.5-53.9L442 128l-305.6 0c-14 26-33.1 60.1-44.4 81.5c-11 20.6-36.6 28.4-57.2 17.4c-20.6-11-28.4-36.6-17.4-57.2C35.7 133 63 82.9 74.5 61.8C83.5 45.1 100.9 34 120.8 34L96 34C82.7 34 72 23.3 72 20L0 24zM128 464a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zm336-48a48 48 0 1 1 0 96 48 48 0 1 1 0-96z"/></svg><span style="display:flex;align-items:center;gap:10px">'+(tmgIsEsDoc()?'Comprar en':'Buy at')+'<span style="'+gPrimFont+'">'+(gText[T]||T)+'</span></span></span></a>';
@@ -8504,7 +8504,7 @@ window.hideAffiliateDisclosure=function(){var d=document.getElementById('affilia
       else{
       var dispEl=pb.querySelector('.shop-price');
       var dispPlain=dispEl?dispEl.getAttribute('data-price'):'';
-      var dispPriceSpan = curStore==='amazon' ? '<span style="margin-left:auto;font-weight:700;color:#fff;white-space:nowrap">'+tmgCheckLabel+'</span>' : (dispPlain ? '<span style="margin-left:auto;display:flex;align-items:baseline;gap:6px;white-space:nowrap;flex-shrink:0"><span style="font-weight:700;color:#fff">'+tmgPriceHtml(dispPlain)+'</span></span>' : '<span style="margin-left:auto;font-weight:700;color:#a8a8a8;white-space:nowrap">'+(tmgIsEsDoc()?'Revisar stock':'Check Stock')+'</span>');
+      var dispPriceSpan = curStore==='amazon' ? '<span style="margin-left:auto;font-weight:700;color:#fff;white-space:nowrap">'+tmgCheckLabel+'</span>' : (dispPlain ? '<span style="margin-left:auto;display:flex;align-items:baseline;gap:6px;white-space:nowrap;flex-shrink:0"><span style="font-weight:700;color:#fff">'+tmgPriceHtml(dispPlain)+'</span></span>' : '<span style="margin-left:auto;font-weight:700;color:#a8a8a8;white-space:nowrap">'+(tmgIsEsDoc()?'Ver disponibilidad':'Check Stock')+'</span>');
       var dispNotes={zzounds:['(Planes de pago f\u00e1ciles)','(Easy Payment Plans)'],reverb:['(Mercado nuevo y usado)','(New & Used Market)'],gear4music:['(Env\u00edos r\u00e1pidos UK)','(Fast UK Delivery)'],andertons:['(Soporte experto)','(Expert Support)'],musicstore:['(Garant\u00eda de 3 a\u00f1os)','(3-Year Warranty)'],amazon:['(Env\u00edo Prime)','(Prime Delivery)']};
       var isEs=tmgIsEsDoc();
       var dispNote='';
