@@ -74522,6 +74522,14 @@
           "val2_es": "119 dB SPL/mW"
         },
         {
+          "label": "Distortion (THD)",
+          "label_es": "Distorsión (THD)",
+          "val1": "0.02% @ 500 Hz and 1 kHz",
+          "val2": "Not published",
+          "val1_es": "0,02% @ 500 Hz y 1 kHz",
+          "val2_es": "No publicada"
+        },
+        {
           "label": "Frequency Response",
           "label_es": "Respuesta de frecuencia",
           "val1": "5 Hz - 40,000 Hz",
@@ -74541,24 +74549,24 @@
           "label": "Cable",
           "label_es": "Cable",
           "val1": "1.4 m over-ear, detachable MMCX",
-          "val2": "162 cm wireform, detachable Kevlar-reinforced MMCX",
+          "val2": "1.62 m wireform, detachable Kevlar-reinforced MMCX",
           "val1_es": "Over-ear de 1,4 m, MMCX desmontable",
-          "val2_es": "Wireform de 162 cm, MMCX desmontable reforzado con Kevlar"
+          "val2_es": "Wireform de 1,62 m, MMCX desmontable reforzado con Kevlar"
         },
         {
           "label": "Water/Dust Resistance",
           "label_es": "Resistencia al agua y polvo",
           "val1": "IP68",
-          "val2": "Not rated",
+          "val2": "Not IP-rated (sweat-resistant housing)",
           "val1_es": "IP68",
-          "val2_es": "Sin certificación"
+          "val2_es": "Sin certificación IP (carcasa resistente al sudor)"
         },
         {
           "label": "Weight",
           "label_es": "Peso",
-          "val1": "3 g per shell (without cable)",
+          "val1": "3 g per shell (~20 g with cable)",
           "val2": "30 g total (with cable)",
-          "val1_es": "3 g por cápsula (sin cable)",
+          "val1_es": "3 g por cápsula (~20 g con cable)",
           "val2_es": "30 g en total (con cable)"
         }
       ]
