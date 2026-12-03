@@ -7215,14 +7215,15 @@ function shopButtonsTest(p, lang) {
     // REGLA FIJA: Amazon y Reverb siempre muestran "Check price" / "Verificar precio"
     const isAmRe = k === 'amazon' || k === 'reverb';
     const hasPrice = !!(prices[k] && prices[k] !== '');
-    const showLabel = isAmRe ? t('Ver precio', 'View Price') : (hasPrice ? t('Ver precio', 'View Price') : t('Consultar stock', 'Check Stock'));
-    const rowBg = isAmRe || hasPrice ? '#333333' : '#262626';
+    const hasRealUrl = !!((cfg.urls && cfg.urls[k]) || (stores[k] && !/search/i.test(String(stores[k]))));
+    const showLabel = isAmRe || hasPrice || hasRealUrl ? t('Ver precio', 'View Price') : t('Consultar stock', 'Check Stock');
+    const rowBg = isAmRe || hasPrice || hasRealUrl ? '#333333' : '#262626';
     const labelColor = (isAmRe || hasPrice) ? '#fff' : '#a8a8a8';
     const rowHref = (!isAmRe && !hasPrice && !rowUrl(k) && storeSearch[k]) ? wrapAffiliate(k, storeSearch[k]()) : rowUrl(k);
     const html = '<a' + ds + ' href="' + rowHref + '" target="_blank" rel="noopener noreferrer sponsored" ' +
       'style="width:100%;box-sizing:border-box;flex:none;min-height:40px;display:flex;align-items:center;gap:8px;padding:8px 16px;min-height:40px;height:auto;flex-wrap:wrap;row-gap:2px;border-radius:12px;background:' + rowBg + ';transition:transform .18s ease,background .18s ease,box-shadow .18s ease;' +
       'color:#ffffff;text-decoration:none;font-size:15px;font-weight:800;border:none"><span style="white-space:nowrap;flex-shrink:0;' + st + '" class="shop-wm">' + (SHOP_FLAG[k] ? SHOP_FLAG[k]() : '') + nm + '</span>' + storeNote + '<span style="margin-left:auto;font-weight:700;color:' + labelColor + ';white-space:nowrap">' + showLabel + '</span></a>';
-    isCheck = !(isAmRe || hasPrice);
+    isCheck = !(isAmRe || hasPrice || hasRealUrl);
     return {html, isCheck};
   });
   const mixed = rowsTmp.some(r => r.isCheck) && rowsTmp.some(r => !r.isCheck);
