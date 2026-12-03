@@ -1011,9 +1011,9 @@ var GUIDE_SCORES = {
   "Yamaha HS8": 9.6,
   "KRK Rokit 7 G5": 9.2
  },
- "ie900-vs-se846": {
-  "Sennheiser IE 900": 9.7,
-  "Shure SE846 Gen 2": 9.7
+ "dt70-ie-vs-se535": {
+  "Beyerdynamic DT 70 IE": 9.8,
+  "Shure SE535": 9.6
  },
  "j48-vs-rndi": {
   "Caja Directa Activa Radial J48 MK2": 9.6,

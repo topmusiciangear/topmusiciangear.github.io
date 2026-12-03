@@ -12086,126 +12086,6 @@
     ]
   },
   {
-    "id": 268,
-    "title": "Sennheiser IE 900",
-    "title_es": "Sennheiser IE 900",
-    "brand": "Sennheiser",
-    "category": "headphones",
-    "price": 1299,
-    "rating": 4.6,
-    "reviews": 2100,
-    "badge": "premium",
-    "desc": "The Sennheiser IE 900 is a single-dynamic-driver audiophile earphone built around a 7mm TrueResponse transducer in a one-piece precision-milled aluminum housing. Its X3R triple-resonator system removes masking resonances for extended, refined treble, and the driver covers 5 Hz-48 kHz with 123 dB SPL, 16 ohm impedance and <0.05% THD. Three para-aramid reinforced MMCX cables (3.5mm unbalanced, 2.5mm and 4.4mm balanced) plus silicone and memory foam tips ship in the box.",
-    "desc_es": "El Sennheiser IE 900 es un auricular audiófilo de un solo driver dinámico construido alrededor de un transductor TrueResponse de 7mm en una carcasa de aluminio de una pieza fresada con precisión. Su sistema X3R de triple resonador elimina resonancias de enmascaramiento para unos agudos extendidos y refinados, y el driver cubre 5 Hz-48 kHz con 123 dB de SPL, impedancia de 16 ohmios y <0.05% de THD. Incluye tres cables MMCX reforzados con para-aramida (3.5mm no balanceado, 2.5mm y 4.4mm balanceados) más puntas de silicona y espuma.",
-    "img": "img/products/c3fa51c823.webp",
-    "stores": {
-      "amazon": "https://www.amazon.com/dp/B094DP3177",
-      "official": "https://us.sennheiser-hearing.com/products/ie-900"
-    },
-    "excludeStores": [
-      "gear4music",
-      "reverb",
-      "andertons",
-      "musicstore",
-      "zzounds"
-    ],
-    "score": 9.7,
-    "bestFor": {
-      "en": "Audiophile detail on the move",
-      "es": "Detalle audiófilo en movimiento"
-    },
-    "facts": [
-      {
-        "icon": "headphones",
-        "value": "Wired IEM (single dynamic)",
-        "label": {
-          "en": "Type",
-          "es": "Tipo"
-        },
-        "tone": "good"
-      },
-      {
-        "icon": "cone",
-        "value": "7 mm dynamic",
-        "label": {
-          "en": "Driver size",
-          "es": "Tamaño del driver"
-        },
-        "tone": "good"
-      },
-      {
-        "icon": "freq",
-        "value": "5 Hz – 48 kHz",
-        "label": {
-          "en": "Frequency response",
-          "es": "Respuesta de frecuencia"
-        },
-        "tone": "good"
-      }
-    ]
-  },
-  {
-    "id": 269,
-    "title": "Shure SE846 Gen 2",
-    "title_es": "Shure SE846 Gen 2",
-    "brand": "Shure",
-    "category": "headphones",
-    "price": 989,
-    "rating": 4.7,
-    "reviews": 480,
-    "badge": "premium",
-    "desc": "The Shure SE846 Gen 2 sound isolating earphones pack four custom-engineered balanced-armature drivers (two low, one mid, one high) in a three-way crossover design that reaches 15 Hz-20 kHz with up to 37 dB of passive isolation. A low-pass filter delivers subwoofer-class bass, and four swappable sound signatures (extended, balanced, warm, bright) let you tune the response. The detachable MMCX cable works with the True Wireless adapter, and a full fit kit with foam sleeves is included.",
-    "desc_es": "Los auriculares aislantes de sonido Shure SE846 Gen 2 integran cuatro drivers de armadura balanceada diseñados a medida (dos graves, un medio, un agudo) en un crossover de tres vías que llega a 15 Hz-20 kHz con hasta 37 dB de aislamiento pasivo. Un filtro pasa-bajos ofrece graves de clase subwoofer, y cuatro firmas de sonido intercambiables (extendida, balanceada, cálida, brillante) te permiten ajustar la respuesta. El cable MMCX desmontable funciona con el adaptador True Wireless, e incluye un kit de ajuste completo con puntas de espuma.",
-    "img": "img/products/06ba475a4d.webp",
-    "stores": {
-      "amazon": "https://www.amazon.com/dp/B0C5BSLJ7B",
-      "andertons": "https://www.andertons.co.uk/shure-se846-generation-2-professional-sound-isolating-earphones-clear/",
-      "musicstore": "https://www.musicstore.com/en_OE/EUR/Shure-SE846-Earphone-clear-2-Generation/art-PAH0023074-000",
-      "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FHome-Audio%2FShure-SE846-Sound-Isolating-Earphones-RMCE-UNI-Cable-Clear-Gen-2%2F55EB",
-      "zzounds": "https://www.zzounds.com/a--925521/item--SHUSE846G2"
-    },
-    "excludeStores": [
-      "official"
-    ],
-    "oos": [
-      "zzounds"
-    ],
-    "score": 9.8,
-    "bestFor": {
-      "en": "Reference IEM, stage and studio",
-      "es": "IEM de referencia, directo y estudio"
-    },
-    "facts": [
-      {
-        "icon": "headphones",
-        "value": "Wired reference IEM (quad-BA)",
-        "label": {
-          "en": "Type",
-          "es": "Tipo"
-        },
-        "tone": "good"
-      },
-      {
-        "icon": "cone",
-        "value": "4 balanced armature",
-        "label": {
-          "en": "Driver size",
-          "es": "Tamaño del driver"
-        },
-        "tone": "good"
-      },
-      {
-        "icon": "freq",
-        "value": "15 Hz – 20 kHz",
-        "label": {
-          "en": "Frequency response",
-          "es": "Respuesta de frecuencia"
-        },
-        "tone": "good"
-      }
-    ]
-  },
-  {
     "id": 270,
     "title": "Donner HUSH-I EVO2",
     "title_es": "Donner HUSH-I EVO2",
@@ -36524,6 +36404,117 @@
         "label": {
           "en": "Type",
           "es": "Tipo"
+        },
+        "tone": "good"
+      }
+    ]
+  },
+  {
+    "id": 9017,
+    "title": "Beyerdynamic DT 70 IE",
+    "title_es": "Beyerdynamic DT 70 IE",
+    "brand": "Beyerdynamic",
+    "category": "in_ear_monitors",
+    "price": 579.99,
+    "rating": 4.8,
+    "reviews": 25,
+    "badge": "topQuality",
+    "desc": "Professional in-ear monitors with the low-distortion TESLA.11 dynamic driver: linear Fletcher-Munson tuning for mixing and critical listening, 16-ohm drive from any source, 39 dBA isolation and IP68 durability. Handmade in Germany.",
+    "desc_es": "In-ear profesionales con el driver dinámico TESLA.11 de baja distorsión: afinación lineal tipo Fletcher-Munson para mezclar y escuchar con criterio, 16 ohmios desde cualquier fuente, 39 dBA de aislamiento y durabilidad IP68. Hecho a mano en Alemania.",
+    "img": "img/products/e5958209a1.webp",
+    "stores": {
+      "gear4music": "https://www.gear4music.com/PA-DJ-and-Lighting/Beyerdynamic-DT-70-IE-Mixing-and-Critical-Listening/6YYY",
+      "zzounds": "https://www.zzounds.com/item--BEYDT70IE",
+      "amazon": "https://www.amazon.com/dp/B0DWSY2K66",
+      "musicstore": "https://www.musicstore.com/en_OE/EUR/beyerdynamic-DT-70-IE/art-PAH0024060-000"
+    },
+    "oos": [
+      "amazon"
+    ],
+    "score": 9.8,
+    "bestFor": {
+      "en": "Mixing and critical listening",
+      "es": "Mezcla y escucha crítica"
+    },
+    "facts": [
+      {
+        "icon": "signal",
+        "value": "16 Ω",
+        "label": {
+          "en": "Impedance",
+          "es": "Impedancia"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "layers",
+        "value": "113 dB SPL",
+        "label": {
+          "en": "Sensitivity",
+          "es": "Sensibilidad"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "microphone",
+        "value": "IP68, -39 dBA",
+        "label": {
+          "en": "Durability & Isolation",
+          "es": "Durabilidad y aislamiento"
+        },
+        "tone": "good"
+      }
+    ]
+  },
+  {
+    "id": 9018,
+    "title": "Shure SE535",
+    "title_es": "Shure SE535",
+    "brand": "Shure",
+    "category": "in_ear_monitors",
+    "price": 499,
+    "badge": "recommended",
+    "desc": "Triple-driver Sound Isolating earphones: two woofers and a dedicated tweeter for spacious sound with rich bass, 119 dB sensitivity, 36-ohm impedance and a detachable Kevlar-reinforced MMCX cable. The tour standard with up to 37 dB of isolation.",
+    "desc_es": "Auriculares aislantes de triple driver: dos woofers y un tweeter dedicado para un sonido espacioso con graves ricos, 119 dB de sensibilidad, 36 ohmios de impedancia y cable MMCX desmontable reforzado con Kevlar. El estándar de gira con hasta 37 dB de aislamiento.",
+    "img": "img/products/edc4034d29.webp",
+    "stores": {
+      "gear4music": "https://www.gear4music.com/PA-DJ-and-Lighting/Shure-SE535-Sound-Isolating-Earphones-Clear/UG8",
+      "zzounds": "https://www.zzounds.com/item--SHUSE535",
+      "amazon": "https://www.amazon.com/dp/B003NSBKSW",
+      "andertons": "https://www.andertons.co.uk/shure-se535-sound-isolating-earphones-in-clear/",
+      "musicstore": "https://www.musicstore.com/en_OE/EUR/Shure-SE535/art-PAH0020298-000"
+    },
+    "oos": [],
+    "score": 9.6,
+    "bestFor": {
+      "en": "Stage monitoring with rich bass",
+      "es": "Monitoreo de escenario con graves ricos"
+    },
+    "facts": [
+      {
+        "icon": "layers",
+        "value": "Triple armature",
+        "label": {
+          "en": "Drivers",
+          "es": "Drivers"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "signal",
+        "value": "36 Ω",
+        "label": {
+          "en": "Impedance",
+          "es": "Impedancia"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "microphone",
+        "value": "Up to 37 dB",
+        "label": {
+          "en": "Isolation",
+          "es": "Aislamiento"
         },
         "tone": "good"
       }

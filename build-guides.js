@@ -5916,6 +5916,26 @@ const TEST_SHOP_BTN = {
     },
     oos: ["amazon"]
   },
+  9017: {
+    prices: { gear4music: "£503.00", musicstore: "€444.00" },
+    urls: {
+      gear4music: "https://www.gear4music.com/PA-DJ-and-Lighting/Beyerdynamic-DT-70-IE-Mixing-and-Critical-Listening/6YYY",
+      zzounds: "https://www.zzounds.com/item--BEYDT70IE",
+      amazon: "https://www.amazon.com/dp/B0DWSY2K66",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/beyerdynamic-DT-70-IE/art-PAH0024060-000"
+    },
+    oos: ["amazon"]
+  },
+  9018: {
+    prices: { gear4music: "£377.00", zzounds: "$419.00", andertons: "£407.00", musicstore: "€448.00" },
+    urls: {
+      gear4music: "https://www.gear4music.com/PA-DJ-and-Lighting/Shure-SE535-Sound-Isolating-Earphones-Clear/UG8",
+      zzounds: "https://www.zzounds.com/item--SHUSE535",
+      amazon: "https://www.amazon.com/dp/B003NSBKSW",
+      andertons: "https://www.andertons.co.uk/shure-se535-sound-isolating-earphones-in-clear/",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/Shure-SE535/art-PAH0020298-000"
+    }
+  },
   512: {
     prices: {
       amazon: "$1,995.00",
@@ -7198,7 +7218,7 @@ function shopButtonsTest(p, lang) {
     const showLabel = isAmRe ? t('Ver precio', 'View Price') : (hasPrice ? t('Ver precio', 'View Price') : t('Consultar stock', 'Check Stock'));
     const rowBg = isAmRe || hasPrice ? '#333333' : '#262626';
     const labelColor = (isAmRe || hasPrice) ? '#fff' : '#a8a8a8';
-    const rowHref = (!isAmRe && !hasPrice && storeSearch[k]) ? wrapAffiliate(k, storeSearch[k]()) : rowUrl(k);
+    const rowHref = (!isAmRe && !hasPrice && !rowUrl(k) && storeSearch[k]) ? wrapAffiliate(k, storeSearch[k]()) : rowUrl(k);
     const html = '<a' + ds + ' href="' + rowHref + '" target="_blank" rel="noopener noreferrer sponsored" ' +
       'style="width:100%;box-sizing:border-box;flex:none;min-height:40px;display:flex;align-items:center;gap:8px;padding:8px 16px;min-height:40px;height:auto;flex-wrap:wrap;row-gap:2px;border-radius:12px;background:' + rowBg + ';transition:transform .18s ease,background .18s ease,box-shadow .18s ease;' +
       'color:#ffffff;text-decoration:none;font-size:15px;font-weight:800;border:none"><span style="white-space:nowrap;flex-shrink:0;' + st + '" class="shop-wm">' + (SHOP_FLAG[k] ? SHOP_FLAG[k]() : '') + nm + '</span>' + storeNote + '<span style="margin-left:auto;font-weight:700;color:' + labelColor + ';white-space:nowrap">' + showLabel + '</span></a>';
