@@ -1174,14 +1174,13 @@ var GUIDE_SCORES = {
  },
  "portable-interfaces": {
   "RME Babyface Pro FS": 9.9,
-  "Focusrite Scarlett 2i2 4th Gen": 9.7,
-  "Arturia MiniFuse 2 OTG": 8.9,
-  "SSL 2+ MKII": 9.5,
-  "Universal Audio Volt 2": 9,
-  "Audient EVO 4": 8.7,
-  "Universal Audio Volt 276": 9.3,
-  "MOTU M2": 9.2,
-  "Audient iD14 MkII": 9.6
+  "Universal Audio Apollo Solo Heritage Edition": 9.8,
+  "Apogee Duet 3": 9.6,
+  "MOTU UltraLite mk5": 9.5,
+  "Audient iD14 MkII": 9.4,
+  "SSL 2+ MKII": 9.3,
+  "Universal Audio Volt 276": 9.2,
+  "Focusrite Scarlett 2i2 4th Gen": 9.1
  },
  "precision-vs-jazz": {
   "Fender Player II Jazz Bass": 9.5,

@@ -36299,5 +36299,176 @@
         "tone": "good"
       }
     ]
+  },
+  {
+    "id": 9013,
+    "title": "Universal Audio Apollo Solo Heritage Edition",
+    "title_es": "Universal Audio Apollo Solo Heritage Edition",
+    "brand": "Universal Audio",
+    "category": "interfaces",
+    "price": 599,
+    "rating": 4.2,
+    "reviews": 168,
+    "badge": "topQuality",
+    "desc": "The Apollo sound in a Windows-friendly backpack rig: two Unison preamps, 24-bit/192 kHz conversion, and UAD-2 SOLO Core DSP for tracking through Neve, API and 1176 emulations at near-zero latency. Heritage Edition adds 20+ classic plug-ins.",
+    "desc_es": "El sonido Apollo en formato mochila para Windows: dos previos Unison, conversión de 24 bits/192 kHz y DSP UAD-2 SOLO Core para grabar a través de emulaciones Neve, API y 1176 con latencia casi nula. La Heritage Edition incluye más de 20 plugins clásicos.",
+    "img": "img/products/5ac323acff.webp",
+    "stores": {
+      "gear4music": "https://www.gear4music.com/Recording-and-Computers/Universal-Audio-Apollo-Solo-USB-Heritage-Edition-Desktop-Win/3RU4",
+      "zzounds": "https://www.zzounds.com/item--UADAPOLLOSOLOUSB",
+      "amazon": "https://www.amazon.com/dp/B08NYL1J34",
+      "andertons": "https://www.andertons.co.uk/universal-audio-apollo-solo-heritage-edition-usb-audio-interface/",
+      "musicstore": "https://www.musicstore.com/en_OE/EUR/Universal-Audio-Apollo-Solo-USB-Heritage-Edition/art-PCM0016754-000",
+      "reverb": "https://reverb.com/p/universal-audio-apollo-solo-heritage-edition-usb-3-dot-0-audio-interface"
+    },
+    "oos": [],
+    "score": 9.8,
+    "bestFor": {
+      "en": "Pro tracking with UAD DSP",
+      "es": "Grabación profesional con DSP UAD"
+    },
+    "facts": [
+      {
+        "icon": "layers",
+        "value": "2-in / 4-out",
+        "label": {
+          "en": "Inputs / Outputs",
+          "es": "Entradas / Salidas"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "microphone",
+        "value": "2 Unison, +65 dB",
+        "label": {
+          "en": "Preamps",
+          "es": "Preamps"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "signal",
+        "value": "USB 3 Type-C (Windows)",
+        "label": {
+          "en": "Connectivity",
+          "es": "Conectividad"
+        },
+        "tone": "good"
+      }
+    ]
+  },
+  {
+    "id": 9014,
+    "title": "Apogee Duet 3",
+    "title_es": "Apogee Duet 3",
+    "brand": "Apogee",
+    "category": "interfaces",
+    "price": 699,
+    "rating": 5,
+    "reviews": 1,
+    "badge": "recommended",
+    "desc": "Apogee's flattest travel interface: 2-in/4-out with two +65 dB preamps, 125 dB D/A conversion, and onboard DSP for zero-latency tracking. The aluminum body slides into a laptop sleeve and runs bus-powered over USB-C.",
+    "desc_es": "La interfaz de viaje más plana de Apogee: 2 entradas y 4 salidas con dos previos de +65 dB, conversión D/A de 125 dB y DSP integrado para grabar a latencia cero. El cuerpo de aluminio cabe en una funda de portátil y se alimenta por bus USB-C.",
+    "img": "img/products/cecdec96f8.webp",
+    "stores": {
+      "gear4music": "https://www.gear4music.com/Recording-and-Computers/Apogee-Duet-3-DSP-Audio-Interface/3X95",
+      "zzounds": "https://www.zzounds.com/item--APODUET3",
+      "amazon": "https://www.amazon.com/dp/B0947MR358",
+      "musicstore": "https://www.musicstore.com/en_OE/EUR/Apogee-Duet-3-2X4-USB-C/art-PCM0016973-000",
+      "reverb": "https://reverb.com/p/apogee-duet-3-usb-c-audio-interface"
+    },
+    "oos": [
+      "gear4music"
+    ],
+    "score": 9.6,
+    "bestFor": {
+      "en": "Ultrathin Mac and iPad conversion",
+      "es": "Conversión ultrafina para Mac e iPad"
+    },
+    "facts": [
+      {
+        "icon": "layers",
+        "value": "2-in / 4-out",
+        "label": {
+          "en": "Inputs / Outputs",
+          "es": "Entradas / Salidas"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "microphone",
+        "value": "2, +65 dB",
+        "label": {
+          "en": "Preamps",
+          "es": "Preamps"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "signal",
+        "value": "Dual USB-C, bus powered",
+        "label": {
+          "en": "Connectivity",
+          "es": "Conectividad"
+        },
+        "tone": "good"
+      }
+    ]
+  },
+  {
+    "id": 9015,
+    "title": "MOTU UltraLite mk5",
+    "title_es": "MOTU UltraLite mk5",
+    "brand": "MOTU",
+    "category": "interfaces",
+    "price": 695,
+    "rating": 4.4,
+    "reviews": 99,
+    "badge": "topQuality",
+    "desc": "18 inputs and 22 outputs in a half-rack steel chassis: two +74 dB preamps, ESS Sabre32 conversion with 125 dB dynamic range, ADAT, S/PDIF, MIDI and CueMix 5 DSP mixing that runs standalone. The touring standard for synth rigs.",
+    "desc_es": "18 entradas y 22 salidas en un chasis de acero half-rack: dos previos de +74 dB, conversión ESS Sabre32 de 125 dB de rango dinámico, ADAT, S/PDIF, MIDI y mezcla DSP con CueMix 5 que funciona sin ordenador. El estándar de gira para rigs de sintes.",
+    "img": "img/products/477394a87f.webp",
+    "stores": {
+      "gear4music": "https://www.gear4music.com/Recording-and-Computers/MOTU-Ultralite-MK5-Audio-Interface/3WU9",
+      "amazon": "https://www.amazon.com/dp/B091V1VWNB",
+      "andertons": "https://www.andertons.co.uk/motu-ultralite-mk5-18x22-usb-audio-interface-with-dsp-mixing-and-effects/",
+      "musicstore": "https://www.musicstore.com/en_OE/EUR/MOTU-UltraLite-MK5/art-PCM0016919-000",
+      "reverb": "https://reverb.com/p/motu-ultralite-mk5-usb-c-audio-interface"
+    },
+    "oos": [],
+    "score": 9.5,
+    "bestFor": {
+      "en": "Live rigs, synths and multi-I/O",
+      "es": "Directos, sintes y muchas entradas/salidas"
+    },
+    "facts": [
+      {
+        "icon": "layers",
+        "value": "18-in / 22-out",
+        "label": {
+          "en": "Inputs / Outputs",
+          "es": "Entradas / Salidas"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "microphone",
+        "value": "2, +74 dB",
+        "label": {
+          "en": "Preamps",
+          "es": "Preamps"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "signal",
+        "value": "USB-C, MIDI, ADAT",
+        "label": {
+          "en": "Connectivity",
+          "es": "Conectividad"
+        },
+        "tone": "good"
+      }
+    ]
   }
 ]

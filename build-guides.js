@@ -2689,6 +2689,38 @@ const TEST_SHOP_BTN = {
       andertons: "https://www.andertons.co.uk/universal-audio-volt-2-gen-2-audio-interface/"
     }
   },
+  9013: {
+    prices: { gear4music: "£510.00", musicstore: "€599.00", zzounds: "$499.00", amazon: "$595.00", andertons: "£438.00", reverb: "$599.00" },
+    urls: {
+      gear4music: "https://www.gear4music.com/Recording-and-Computers/Universal-Audio-Apollo-Solo-USB-Heritage-Edition-Desktop-Win/3RU4",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/Universal-Audio-Apollo-Solo-USB-Heritage-Edition/art-PCM0016754-000",
+      zzounds: "https://www.zzounds.com/item--UADAPOLLOSOLOUSB",
+      amazon: "https://www.amazon.com/dp/B08NYL1J34",
+      andertons: "https://www.andertons.co.uk/universal-audio-apollo-solo-heritage-edition-usb-audio-interface/",
+      reverb: "https://reverb.com/p/universal-audio-apollo-solo-heritage-edition-usb-3-dot-0-audio-interface"
+    }
+  },
+  9014: {
+    prices: { gear4music: "£581.00", musicstore: "€549.00", zzounds: "$519.95", reverb: "$399.00" },
+    urls: {
+      gear4music: "https://www.gear4music.com/Recording-and-Computers/Apogee-Duet-3-DSP-Audio-Interface/3X95",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/Apogee-Duet-3-2X4-USB-C/art-PCM0016973-000",
+      zzounds: "https://www.zzounds.com/item--APODUET3",
+      amazon: "https://www.amazon.com/dp/B0947MR358",
+      reverb: "https://reverb.com/p/apogee-duet-3-usb-c-audio-interface"
+    },
+    oos: ["gear4music"]
+  },
+  9015: {
+    prices: { gear4music: "£685.00", musicstore: "€699.00", amazon: "$699.95", andertons: "£629.00", reverb: "$699.95" },
+    urls: {
+      gear4music: "https://www.gear4music.com/Recording-and-Computers/MOTU-Ultralite-MK5-Audio-Interface/3WU9",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/MOTU-UltraLite-MK5/art-PCM0016919-000",
+      amazon: "https://www.amazon.com/dp/B091V1VWNB",
+      andertons: "https://www.andertons.co.uk/motu-ultralite-mk5-18x22-usb-audio-interface-with-dsp-mixing-and-effects/",
+      reverb: "https://reverb.com/p/motu-ultralite-mk5-usb-c-audio-interface"
+    }
+  },
   180: {
     prices: {
       amazon: "$3,999.99",
