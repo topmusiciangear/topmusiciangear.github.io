@@ -36548,7 +36548,10 @@
     "facts": [
       {
         "icon": "layers",
-        "value": "4 salidas",
+        "value": {
+          "en": "4 outputs",
+          "es": "4 salidas"
+        },
         "label": {
           "en": "Channels",
           "es": "Canales"
@@ -36557,7 +36560,10 @@
       },
       {
         "icon": "signal",
-        "value": "Chasis de acero",
+        "value": {
+          "en": "Steel chassis",
+          "es": "Chasis de acero"
+        },
         "label": {
           "en": "Build",
           "es": "Construcción"
@@ -36566,7 +36572,10 @@
       },
       {
         "icon": "microphone",
-        "value": "Adaptador 12 V incluido",
+        "value": {
+          "en": "12 V adapter included",
+          "es": "Adaptador 12 V incluido"
+        },
         "label": {
           "en": "Power",
           "es": "Alimentación"
@@ -36604,7 +36613,10 @@
     "facts": [
       {
         "icon": "layers",
-        "value": "130 mW por canal",
+        "value": {
+          "en": "130 mW per channel",
+          "es": "130 mW por canal"
+        },
         "label": {
           "en": "Output power",
           "es": "Potencia de salida"
@@ -36622,7 +36634,10 @@
       },
       {
         "icon": "microphone",
-        "value": "Salidas de monitoreo balanceadas",
+        "value": {
+          "en": "Balanced monitor outputs",
+          "es": "Salidas de monitoreo balanceadas"
+        },
         "label": {
           "en": "Monitors",
           "es": "Monitores"
@@ -36662,7 +36677,10 @@
     "facts": [
       {
         "icon": "layers",
-        "value": "8 canales, 16 salidas",
+        "value": {
+          "en": "8 channels, 16 outputs",
+          "es": "8 canales, 16 salidas"
+        },
         "label": {
           "en": "Channels",
           "es": "Canales"
@@ -36671,7 +36689,10 @@
       },
       {
         "icon": "signal",
-        "value": "2 principales seleccionables",
+        "value": {
+          "en": "2 selectable mains",
+          "es": "2 principales seleccionables"
+        },
         "label": {
           "en": "Inputs",
           "es": "Entradas"
@@ -36718,7 +36739,10 @@
     "facts": [
       {
         "icon": "layers",
-        "value": "16 salidas de auriculares",
+        "value": {
+          "en": "16 headphone outputs",
+          "es": "16 salidas de auriculares"
+        },
         "label": {
           "en": "Outputs",
           "es": "Salidas"
@@ -36727,7 +36751,10 @@
       },
       {
         "icon": "signal",
-        "value": "8 aux + 2 principales",
+        "value": {
+          "en": "8 aux + 2 main",
+          "es": "8 aux + 2 principales"
+        },
         "label": {
           "en": "Inputs",
           "es": "Entradas"
@@ -36736,7 +36763,10 @@
       },
       {
         "icon": "microphone",
-        "value": "550 mW por canal",
+        "value": {
+          "en": "550 mW per channel",
+          "es": "550 mW por canal"
+        },
         "label": {
           "en": "Output power",
           "es": "Potencia de salida"
@@ -36774,7 +36804,10 @@
     "facts": [
       {
         "icon": "layers",
-        "value": "6 canales, 12 auriculares",
+        "value": {
+          "en": "6 channels, 12 headphones",
+          "es": "6 canales, 12 auriculares"
+        },
         "label": {
           "en": "Channels",
           "es": "Canales"
@@ -36783,7 +36816,10 @@
       },
       {
         "icon": "signal",
-        "value": "More Me + EQ de 2 bandas",
+        "value": {
+          "en": "More Me + 2-band EQ",
+          "es": "More Me + EQ de 2 bandas"
+        },
         "label": {
           "en": "Per-channel",
           "es": "Por canal"
@@ -36812,7 +36848,7 @@
     "reviews": 150,
     "badge": "premium",
     "desc": "Six-channel headphone mixing system with 150 mW per channel, two selectable main mixes (A and B), an external input per channel, and a balanced XLR talkback microphone input with footswitch connector — the complete hub for studios with a separate live room.",
-    "desc_es": "Sistema de mezcla de auriculares de seis canales con 150 mW por canal, dos mezclas principales seleccionables (A y B), entrada externa por canal y entrada XLR balanceada para micro de talkback con conector para pedal — el hub completo para estudios con cabina separada.",
+    "desc_es": "Sistema de mezcla de auriculares de seis canales con 150 mW por canal, dos mezclas principales seleccionables (A y B), entrada externa por canal y entrada XLR balanceada para micro de talkback con conector para pedal — el hub completo para estudios con sala de grabación.",
     "img": "img/products/eca781001a.webp",
     "stores": {
       "gear4music": "https://www.gear4music.com/Recording-and-Computers/PreSonus-HP60-6-Channel-Headphone-Amp/QY0",
@@ -36827,12 +36863,15 @@
     "score": 9.7,
     "bestFor": {
       "en": "Studios with a live room",
-      "es": "Estudios con cabina separada"
+      "es": "Estudios con sala de grabación"
     },
     "facts": [
       {
         "icon": "layers",
-        "value": "150 mW por canal",
+        "value": {
+          "en": "150 mW per channel",
+          "es": "150 mW por canal"
+        },
         "label": {
           "en": "Output power",
           "es": "Potencia de salida"
@@ -36841,7 +36880,10 @@
       },
       {
         "icon": "signal",
-        "value": "Mezclas principales A/B",
+        "value": {
+          "en": "A/B main mixes",
+          "es": "Mezclas principales A/B"
+        },
         "label": {
           "en": "Mixing",
           "es": "Mezcla"
@@ -36850,7 +36892,10 @@
       },
       {
         "icon": "microphone",
-        "value": "Micro XLR + pedal",
+        "value": {
+          "en": "XLR mic + pedal",
+          "es": "Micro XLR + pedal"
+        },
         "label": {
           "en": "Talkback",
           "es": "Talkback"
