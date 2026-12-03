@@ -1335,8 +1335,8 @@ var GUIDE_SCORES = {
  },
  "starter-studio": {
   "Rode NT1 Signature Series": 9.5,
-  "SSL 2+ MKII": 9.6,
-  "Focusrite Scarlett 2i2 4th Gen": 9.7,
+  "SSL 2+ MKII": 9.7,
+  "Focusrite Scarlett 2i2 4th Gen": 9.6,
   "PreSonus Eris Studio 5": 8.9,
   "KRK Rokit 7 G5": 9.3,
   "Yamaha HS8": 9.8,
@@ -1352,7 +1352,7 @@ var GUIDE_SCORES = {
   "Mogami Gold Studio XLR Cable": 9.3,
   "Rode NT1 5th Generation": 9.6,
   "Audio-Technica ATH-M50x": 9.5,
-  "Beyerdynamic DT 700 Pro X": 9.2,
+  "Beyerdynamic DT 700 Pro X": 9.6,
   "Sony MDR-7506": 9.4
  },
  "stream-controllers": {
