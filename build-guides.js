@@ -5936,6 +5936,67 @@ const TEST_SHOP_BTN = {
       musicstore: "https://www.musicstore.com/en_OE/EUR/Shure-SE535/art-PAH0020298-000"
     }
   },
+  9019: {
+    prices: { gear4music: "£38.05", zzounds: "$49.99", musicstore: "€35.00" },
+    urls: {
+      gear4music: "https://www.gear4music.com/Recording-and-Computers/Mackie-HM-4-Headphone-Amplifier/2B0T",
+      zzounds: "https://www.zzounds.com/item--MACHM4",
+      amazon: "https://www.amazon.com/dp/B079C8MLG8",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/Mackie-HM-4/art-REC0013664-000"
+    }
+  },
+  9020: {
+    prices: { gear4music: "£114.00", zzounds: "$149.99", musicstore: "€128.00", andertons: "£114.00" },
+    urls: {
+      gear4music: "https://www.gear4music.com/Recording-and-Computers/PreSonus-HP4-4-Channel-Distribution-Amplifier/S8Y",
+      zzounds: "https://www.zzounds.com/item--PRSHP4",
+      amazon: "https://www.amazon.com/dp/B0002D0QDQ",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/Presonus-HP4/art-REC0004609-000",
+      andertons: "https://www.andertons.co.uk/presonus-hp4-headphone-amp-preamp/"
+    }
+  },
+  9021: {
+    prices: { gear4music: "£108.75", musicstore: "€129.00", andertons: "£108.00" },
+    urls: {
+      gear4music: "https://www.gear4music.com/Recording-and-Computers/Behringer-HA8000-V2-8-Channel-Headphone-Amplifier/1WM5",
+      amazon: "https://www.amazon.com/dp/B06WRRB59R",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/Behringer-HA8000-V2-8-Channel-Headphone-Amplifier/art-PAH0018694-000",
+      andertons: "https://www.andertons.co.uk/behringer-ha8000-v2-rack-mount-headphone-amp/"
+    },
+    oos: ["zzounds"]
+  },
+  9022: {
+    prices: { gear4music: "£205.00", zzounds: "$249.99", musicstore: "€249.00", andertons: "£209.00" },
+    urls: {
+      gear4music: "https://www.gear4music.com/Recording-and-Computers/Mackie-HM-800-Headphone-Amp/2B0X",
+      zzounds: "https://www.zzounds.com/item--MACHM800",
+      amazon: "https://www.amazon.com/dp/B079C8XNLK",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/Mackie-HM-800/art-REC0013666-000",
+      andertons: "https://www.andertons.co.uk/mackie-hm-800-headphone-preamp/"
+    }
+  },
+  9023: {
+    prices: { gear4music: "£269.00", zzounds: "$229.99", musicstore: "€295.00", andertons: "£244.00" },
+    urls: {
+      gear4music: "https://www.gear4music.com/Recording-and-Computers/ART-HeadAmp-6-Pro-Six-Channel-Stereo-Headphone-Amplifier/VT1",
+      zzounds: "https://www.zzounds.com/item--ARTHEADAMP6PRO",
+      amazon: "https://www.amazon.com/dp/B0012NQAHQ",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/ART-HeadAmp6-PRO-6-Channel-Headphone-Amplifier/art-REC0005949-000",
+      andertons: "https://www.andertons.co.uk/art-headamp-6-pro/"
+    }
+  },
+  9024: {
+    prices: { gear4music: "£258.50", zzounds: "$349.99", musicstore: "€289.00", andertons: "£248.00" },
+    urls: {
+      gear4music: "https://www.gear4music.com/Recording-and-Computers/PreSonus-HP60-6-Channel-Headphone-Amp/QY0",
+      zzounds: "https://www.zzounds.com/item--PRSHP60",
+      amazon: "https://www.amazon.com/dp/B000V0EKXC",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/Presonus-HP60-6-Channel-Headphone-Amp/art-REC0005586-000",
+      andertons: "https://www.andertons.co.uk/presonus-hp60-headphone-amp/"
+    },
+    oos: ["andertons"]
+  },
+
   512: {
     prices: {
       amazon: "$1,995.00",

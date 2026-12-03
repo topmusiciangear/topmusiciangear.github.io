@@ -1333,6 +1333,14 @@ var GUIDE_SCORES = {
   "Shure BLX24R/SM58 Inalámbrico": 8.9,
   "Shure BLX24R/SM58 Wireless": 8.9
  },
+ "best-headphone-amps": {
+  "PreSonus HP60": 9.7,
+  "Mackie HM-800": 9.6,
+  "ART HeadAmp 6 Pro": 9.5,
+  "PreSonus HP4": 9.4,
+  "Behringer Powerplay HA8000 V2": 9.3,
+  "Mackie HM-4": 9.1
+ },
  "starter-studio": {
   "Rode NT1 Signature Series": 9.5,
   "SSL 2+ MKII": 9.7,
