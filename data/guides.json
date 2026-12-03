@@ -112411,10 +112411,10 @@
         "name": "PreSonus HP60",
         "name_es": "PreSonus HP60",
         "pros": [
-          "Seis canales a 150 mW por canal mueven cualquier auricular de estudio a todo volumen",
-          "Dos mezclas principales seleccionables (A/B) más una entrada externa por canal",
-          "Entrada XLR balanceada para micro de talkback con conector para pedal",
-          "Diseño de 1U para rack que sustituye un divisor y una caja de talkback"
+          "Six channels at 150 mW each drive any studio headphone to full volume",
+          "Two selectable main mixes (A/B) plus an external input on every channel",
+          "Balanced XLR talkback input with a footswitch connector",
+          "1U rack design that replaces both a headphone splitter and a talkback box"
         ],
         "pros_es": [
           "Seis canales a 150 mW por canal mueven cualquier auricular de estudio a todo volumen",
@@ -112423,10 +112423,10 @@
           "Diseño de 1U para rack que sustituye un divisor y una caja de talkback"
         ],
         "cons": [
-          "La unidad más cara de la guía con diferencia",
-          "Sin enrutamiento digital ni memorización de presets — las mezclas se ajustan a mano",
-          "Excesivo para una configuración de escritorio de dos personas",
-          "Seis canales de auriculares como máximo — sesiones más grandes necesitan una segunda unidad encadenada mediante las salidas de línea traseras"
+          "The most expensive unit in the guide by a wide margin",
+          "No digital routing or preset recall — mixes are set by hand",
+          "Overkill for a two-person desktop setup",
+          "Caps out at six headphone channels — bigger sessions need a second unit chained through the rear line outputs"
         ],
         "cons_es": [
           "La unidad más cara de la guía con diferencia",
@@ -112439,10 +112439,10 @@
         "name": "Mackie HM-800",
         "name_es": "Mackie HM-800",
         "pros": [
-          "Dieciséis salidas de auriculares en ocho canales alimentan a una banda completa desde una sola unidad",
-          "Ocho entradas auxiliares independientes más dos principales para un more-me real por músico",
-          "Hasta 550 mW por canal (a 47 ohmios) — más potente que cualquier otro amplificador de esta guía",
-          "El chasis de acero más pesado de la guía — Built-Like-A-Tank a escala de rack"
+          "Sixteen headphone outputs across eight channels feed a full band from one box",
+          "Eight independent aux inputs plus two mains give every player a real more-me mix",
+          "Up to 550 mW per channel at 47 ohms — the most power in this guide",
+          "The heaviest steel chassis here — Built-Like-A-Tank at rack scale"
         ],
         "pros_es": [
           "Dieciséis salidas de auriculares en ocho canales alimentan a una banda completa desde una sola unidad",
@@ -112451,10 +112451,10 @@
           "El chasis de acero más pesado de la guía — Built-Like-A-Tank a escala de rack"
         ],
         "cons": [
-          "Cuesta más que el HA8000 V2 con el mismo número de canales",
-          "Sin EQ ni mute por canal — el balance se controla solo por nivel",
-          "No tiene un potenciómetro dedicado de balance Main/Aux como el ART",
-          "Ocupa 1U de rack y lleva cable de alimentación fijo"
+          "Costs more than the HA8000 V2 for the same channel count",
+          "No per-channel EQ or mute — balance is level-only",
+          "No dedicated Main/Aux balance pot like the ART",
+          "Takes 1U of rack space and has a fixed power cable"
         ],
         "cons_es": [
           "Cuesta más que el HA8000 V2 con el mismo número de canales",
@@ -112467,10 +112467,10 @@
         "name": "ART HeadAmp 6 Pro",
         "name_es": "ART HeadAmp 6 Pro",
         "pros": [
-          "Independent aux input with Main/Aux balance per channel — every musician dials a more-me mix",
+          "Independent aux input with Main/Aux balance on every channel, so each player dials their own more-me",
           "2-band EQ per channel plus Mono L/R switches",
-          "Two outputs per channel feed up to twelve headphones",
-          "Entradas balanceadas XLR y 1/4\" con Thru y Direct In frontal, con medición LED en el bus principal (8 segmentos) y en cada canal (4 segmentos)"
+          "Two outputs per channel run up to twelve headphones",
+          "Balanced XLR and 1/4\" inputs with Thru and a front Direct In, metered on the main bus (8 segments) and per channel (4 segments)"
         ],
         "pros_es": [
           "Entrada auxiliar independiente con balance Main/Aux por canal — cada músico ajusta su more-me",
@@ -112480,9 +112480,9 @@
         ],
         "cons": [
           "Costs more per channel than the HA8000 V2",
-          "LED meters are functional but smaller than the Mackie displays",
-          "No talkback input for live-room communication",
-          "Su chasis de acero de 3,1 kg (6,8 lb) requiere montaje en rack — no incluye patas de goma para escritorio"
+          "The LED meters work fine, but they are smaller than Mackie's",
+          "No talkback input to reach the live room",
+          "Its 3.1 kg (6.8 lb) steel chassis needs rack mounting — no rubber feet for desktop use"
         ],
         "cons_es": [
           "Cuesta más por canal que el HA8000 V2",
@@ -112495,10 +112495,10 @@
         "name": "PreSonus HP4",
         "name_es": "PreSonus HP4",
         "pros": [
-          "130 mW per channel drives headphones across a 32-600 ohm working range",
+          "130 mW per channel drives headphones from 32 to 600 ohms",
           "Balanced monitor outputs with their own level control and mute",
-          "Botón Mono que permite comprobar mezclas dual-mono con precisión",
-          "Compact 1/3U steel chassis that survives desk life"
+          "Mono switch for checking dual-mono mixes accurately",
+          "Compact 1/3U steel chassis that survives desktop duty"
         ],
         "pros_es": [
           "130 mW por canal mueven auriculares en un rango de 32 a 600 ohmios",
@@ -112507,10 +112507,10 @@
           "Chasis de acero compacto de 1/3U que aguanta el ritmo del escritorio"
         ],
         "cons": [
-          "Four channels only — no expansion path to twelve listeners",
-          "No aux inputs or EQ per channel",
-          "Lower per-channel power than the HP60 and Mackie HM-800",
-          "Usa una fuente de alimentación externa tipo transformador de pared"
+          "Only four channels — no way to scale up to twelve listeners",
+          "No aux inputs and no per-channel EQ",
+          "Less power per channel than the HP60 and the Mackie HM-800",
+          "Runs off an external wall-wart power supply"
         ],
         "cons_es": [
           "Solo cuatro canales — sin posibilidad de ampliación hasta doce oyentes",
@@ -112523,10 +112523,10 @@
         "name": "Behringer Powerplay HA8000 V2",
         "name_es": "Behringer Powerplay HA8000 V2",
         "pros": [
-          "Ocho canales con hasta 16 pares de auriculares entre salidas frontales y traseras",
-          "Dos entradas principales seleccionables más una entrada directa por canal (que anula la mezcla principal en ese canal)",
-          "Medición LED de 8 segmentos y conmutador estéreo/mono por canal",
-          "El precio por canal más bajo de la guía"
+          "Eight channels and up to 16 headphone pairs across front and rear outputs",
+          "Two selectable main inputs plus a direct input per channel that overrides the main mix on that channel",
+          "8-segment LED metering and a stereo/mono switch on every channel",
+          "The lowest price per channel in the guide"
         ],
         "pros_es": [
           "Ocho canales con hasta 16 pares de auriculares entre salidas frontales y traseras",
@@ -112535,10 +112535,10 @@
           "El precio por canal más bajo de la guía"
         ],
         "cons": [
-          "Sin EQ, balance auxiliar ni talkback en toda la unidad",
-          "La entrada directa sustituye la mezcla principal en ese canal — sin balance More Me como ofrecen el ART o el Mackie HM-800",
-          "El conmutador estéreo/mono es por canal, no por oyente",
-          "Paneles laterales de plástico alrededor del marco de acero del rack"
+          "No EQ, aux balance or talkback anywhere on the unit",
+          "The direct input replaces the main mix on that channel — no More Me balance like the ART or the Mackie HM-800",
+          "The stereo/mono switch is per channel, not per listener",
+          "Plastic side panels around the steel rack frame"
         ],
         "cons_es": [
           "Sin EQ, balance auxiliar ni talkback en toda la unidad",
@@ -112551,10 +112551,10 @@
         "name": "Mackie HM-4",
         "name_es": "Mackie HM-4",
         "pros": [
-          "Cuatro salidas independientes, cada una con su propio mando de nivel",
-          "Chasis de acero Built-Like-A-Tank que aguanta el trote en cualquier mochila o maleta de directo",
-          "Circuito analógico limpio sin ruido de fondo",
-          "Funciona con el adaptador de 12 V incluido"
+          "Four independent outputs, each with its own level knob",
+          "Built-Like-A-Tank steel chassis that shrugs off a backpack or a gig bag",
+          "Clean analog circuit with no background noise",
+          "Runs from the included 12 V adapter"
         ],
         "pros_es": [
           "Cuatro salidas independientes, cada una con su propio mando de nivel",
@@ -112563,10 +112563,10 @@
           "Funciona con el adaptador de 12 V incluido"
         ],
         "cons": [
-          "Solo mezcla compartida — sin entradas auxiliares, EQ ni mute",
-          "Cuatro canales lo limitan a sesiones de cuarteto",
-          "Sin opción de montaje en rack",
-          "El adaptador de pared de 12 V añade un cable más al escritorio"
+          "One shared mix — no aux inputs, EQ or mute",
+          "Four channels limit it to quartet sessions",
+          "No rack-mount option",
+          "The 12 V wall adapter adds another cable to the desk"
         ],
         "cons_es": [
           "Solo mezcla compartida — sin entradas auxiliares, EQ ni mute",
