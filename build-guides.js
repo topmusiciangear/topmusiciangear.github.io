@@ -5917,7 +5917,7 @@ const TEST_SHOP_BTN = {
       gear4music: "https://www.gear4music.com/Recording-and-Computers/Neumann-MT48-Premium-Audio-Interface/5E3S",
       amazon: "https://www.amazon.com/dp/B0BTGVGCJN?tag=topmusicg-20",
       andertons: "https://andertonsmusiccompany.pxf.io/c/7292297/3326127/43829?u=https%3A%2F%2Fwww.andertons.co.uk%2FNeumann-MT-48-Audio-Interface-Universal-PSU-inc-USB-Connection%2F",
-      zzounds: "https://www.zzounds.com/item--NEMMT48",
+      zzounds: "https://www.zzounds.com/item--NEMMT48U?siid=373526",
       musicstore: "https://www.musicstore.com/en_OE/EUR/Neumann-Neumann-MT-48-U/art-PCM0017584-000"
     },
     oos: [
