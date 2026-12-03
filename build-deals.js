@@ -175,7 +175,11 @@ function wrapAndertons(url) {
   }
 
   const cjz = (u) => /zzounds\.com/.test(u) && u.indexOf('anrdoezrs.net') < 0 ? 'https://www.anrdoezrs.net/click-101857888-10439229?url=' + encodeURIComponent(u.replace('/a--925521', '')) : u;
-  const dealUrl = (d) => d.store === 'zzounds' ? 'https://www.anrdoezrs.net/click-101857888-10439229?url=' + encodeURIComponent(String(d.store_url || '').replace('/a--925521', '')) : affWrap(d.store, d.store_url);
+  // Reverb es un marketplace: sus ofertas enlazan a la busqueda del producto,
+  // nunca a una ficha /p/<slug> concreta.
+  const dealUrl = (d) => d.store === 'reverb'
+    ? affWrap('reverb', 'https://reverb.com/marketplace?query=' + encodeURIComponent(d.title || ''))
+    : d.store === 'zzounds' ? 'https://www.anrdoezrs.net/click-101857888-10439229?url=' + encodeURIComponent(String(d.store_url || '').replace('/a--925521', '')) : affWrap(d.store, d.store_url);
 
   const dealCard = (d, i) => {
     const badge = isEs ? (d.badge_es || '') : (d.badge_en || '');

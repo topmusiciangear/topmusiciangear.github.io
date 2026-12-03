@@ -683,6 +683,11 @@ function getResolvedStores(product) {
   const excluded = product.excludeStores || [];
   allStoreKeys.forEach(key => {
     if (excluded.includes(key)) return;
+    if (key === 'reverb') {
+      // Reverb es un marketplace (nuevo y usado): siempre busqueda, nunca ficha /p/<slug>
+      if (!isMacOnly) s[key] = searchUrls.reverb(shortTitle(product.title));
+      return;
+    }
     if (key === 'amazon' && product.category === 'plugins') return;
     if (key === 'pluginboutique' && product.category !== 'plugins' && product.category !== 'daw') return;
     const specificUrl = product.stores[key];

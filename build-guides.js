@@ -947,7 +947,8 @@ function tmgOffers(p, fallbackUrl) {
   } else {
     ['amazon', 'zzounds', 'gear4music', 'andertons', 'musicstore', 'reverb', 'pluginboutique'].forEach(function(k) {
       if (k === 'amazon' && p.category === 'plugins') return;
-      var u = (cfg.urls && cfg.urls[k]) || st[k] || '';
+      // Reverb es un marketplace: su Offer apunta a la busqueda, no a una ficha /p/
+      var u = k === 'reverb' ? (st[k] || '') : ((cfg.urls && cfg.urls[k]) || st[k] || '');
       if (!u) return;
       pushOffer(k, u, pr[k] || '');
     });
@@ -1198,6 +1199,12 @@ function getResolvedStores(product) {
   const excluded = product.excludeStores || [];
   allStoreKeys.forEach(key => {
     if (excluded.includes(key)) return;
+    if (key === 'reverb') {
+      // Reverb es un marketplace (nuevo y usado): la fila y el Offer del JSON-LD
+      // SIEMPRE apuntan a la busqueda del marketplace, nunca a una ficha /p/<slug>.
+      if (!isMacOnly) s.reverb = searchUrls.reverb(searchTerm(product.title));
+      return;
+    }
     if (key === 'amazon' && product.category === 'plugins') return;
     if (key === 'pluginboutique' && product.category !== 'plugins' && product.category !== 'daw') return;
     const specificUrl = product.stores[key];
@@ -7175,7 +7182,11 @@ function shopButtonsTest(p, lang) {
   const naList = cfg.na || [];
   const oosList = cfg.oos || [];
   const avail = order.filter(k => naList.indexOf(k) === -1 && ((cfg.urls && cfg.urls[k]) || k === 'reverb' || stores[k]));
-  const revUrl = stores.reverb || ('https://www.awin1.com/cread.php?awinmid=67144&awinaffid=2891111&ued=' + encodeURIComponent('https://reverb.com/marketplace?query=' + encodeURIComponent(searchTerm(p.title))));
+  // REGLA FIJA: Reverb es un marketplace (nuevo y usado), NO una tienda con ficha
+  // propia. La fila de Reverb SIEMPRE abre la busqueda del marketplace con el
+  // nombre del producto; nunca una pagina /p/<slug> aunque exista stores.reverb
+  // o cfg.urls.reverb. Asi el visitante ve todas las ofertas disponibles.
+  const revUrl = 'https://www.awin1.com/cread.php?awinmid=67144&awinaffid=2891111&ued=' + encodeURIComponent('https://reverb.com/marketplace?query=' + encodeURIComponent(searchTerm(p.title)));
   const storeSearch = {
     zzounds: () => 'https://www.zzounds.com/prodsearch?form=search&q=' + encodeURIComponent(searchTerm(p.title)).replace(/%20/g, '+'),
     amazon: () => 'https://www.amazon.com/s?k=' + encodeURIComponent(searchTerm(p.title)).replace(/%20/g, '+') + '&tag=topmusicg-20',
@@ -7197,7 +7208,7 @@ function shopButtonsTest(p, lang) {
   // no reenvelopar -> evitar doble-wrap que rompe el enlace. URLs directas de producto
   // se envuelven una sola vez con wrapAffiliate.
   const isAffWrapped = u => !!u && (u.indexOf('awin1.com') >= 0 || u.indexOf('anrdoezrs.net') >= 0 || u.indexOf('andertonsmusiccompany.pxf.io') >= 0);
-  const rowUrl = k => { var u = (cfg.urls && cfg.urls[k]) ? cfg.urls[k] : (k === 'reverb' ? revUrl : stores[k]); if (!u && storeSearch[k]) u = storeSearch[k](); return isAffWrapped(u) ? u : wrapAffiliate(k, u); };
+  const rowUrl = k => { if (k === 'reverb') return revUrl; var u = (cfg.urls && cfg.urls[k]) ? cfg.urls[k] : stores[k]; if (!u && storeSearch[k]) u = storeSearch[k](); return isAffWrapped(u) ? u : wrapAffiliate(k, u); };
   var isUsa = false;
   try { var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; isUsa = tz.indexOf('America/') === 0 && (tz.indexOf('New_York') > -1 || tz.indexOf('Chicago') > -1 || tz.indexOf('Denver') > -1 || tz.indexOf('Los_Angeles') > -1 || tz.indexOf('Anchorage') > -1 || tz.indexOf('Honolulu') > -1 || tz.indexOf('Phoenix') > -1 || tz.indexOf('Detroit') > -1 || tz.indexOf('Indiana') > -1); } catch(e) {}
   const hasAmazon = !isLogic && !isPlugins && !isHolly;
