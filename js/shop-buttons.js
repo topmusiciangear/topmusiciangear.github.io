@@ -4617,9 +4617,7 @@ const TEST_SHOP_BTN = {
       zzounds: "https://www.zzounds.com/item--NEMMT48U?siid=373526",
       musicstore: "https://www.musicstore.com/en_OE/EUR/Neumann-Neumann-MT-48-U/art-PCM0017584-000"
     },
-    oos: [
-      "zzounds"
-    ]
+    
   },
   513: {
     prices: {
