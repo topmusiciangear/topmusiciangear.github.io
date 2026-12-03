@@ -1174,12 +1174,12 @@ var GUIDE_SCORES = {
  },
  "portable-interfaces": {
   "RME Babyface Pro FS": 9.9,
-  "Universal Audio Apollo Solo Heritage Edition": 9.8,
+  "Neumann MT 48": 9.8,
+  "Universal Audio Apollo Solo Heritage Edition": 9.7,
   "Apogee Duet 3": 9.6,
   "MOTU UltraLite mk5": 9.5,
   "Audient iD14 MkII": 9.4,
   "SSL 2+ MKII": 9.3,
-  "Universal Audio Volt 276": 9.2,
   "Focusrite Scarlett 2i2 4th Gen": 9.1
  },
  "precision-vs-jazz": {
@@ -1187,8 +1187,9 @@ var GUIDE_SCORES = {
   "Fender Player II Precision Bass": 9.6
  },
  "premium-interfaces": {
-  "Neumann MT 48 (U) Interfaz Premium": 9.5,
-  "Neumann MT 48 (U) Premium Audio Interface": 9.5,
+  "Neumann MT 48": 9.5,
+  
+  
   "Audient ORIA Interfaz Inmersiva": 9.2,
   "Audient ORIA Immersive Audio Interface": 9.2,
   "Universal Audio Apollo x8p Gen 2": 9.7,
