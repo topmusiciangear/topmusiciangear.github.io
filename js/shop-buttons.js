@@ -4602,6 +4602,17 @@ const TEST_SHOP_BTN = {
       "musicstore"
     ]
   },
+  9016: {
+    prices: { gear4music: "£205.50", zzounds: "$249.99", andertons: "£205.00", musicstore: "€235.00" },
+    urls: {
+      gear4music: "https://www.gear4music.com/Recording-and-Computers/beyerdynamic-DT-700-Pro-X-Closed-Back-Headphones-48-Ohm/45KW",
+      zzounds: "https://www.zzounds.com/item--BEYDT700PROX",
+      amazon: "https://www.amazon.com/dp/B09G75RWN2",
+      andertons: "https://www.andertons.co.uk/beyerdynamic-dt700-pro-x-closed-back-studio-headphones-for-recording-monitoring-48-ohm/",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/beyerdynamic-DT-700-Pro-X/art-REC0015729-000"
+    },
+    oos: ["amazon"]
+  },
   512: {
     prices: {
       amazon: "$1,995.00",
@@ -5826,7 +5837,7 @@ function shopButtonsTest(p, lang) {
     ? fmtPrice(hollyPick ? hollyPick.p || '' : '', lang, true)
     : isAmRePrimary
       ? t('Ver precio', 'View Price')
-      : (_precio ? t('Ver precio', 'View Price') : t('Ver disponibilidad', 'Check Stock'));
+      : (_precio ? t('Ver precio', 'View Price') : t('Consultar stock', 'Check Stock'));
   const pPrice = hidePrimaryLabel ? '' : pPriceRaw;
   const zzoundsSearchUrl = 'https://www.zzounds.com/prodsearch?form=search&q=' + encodeURIComponent(searchTerm(p.title || p.name)).replace(/%20/g, '+');
   const amazonSearchUrl = 'https://www.amazon.com/s?k=' + encodeURIComponent(searchTerm(p.title || p.name)).replace(/%20/g, '+') + '&tag=topmusicg-20';
@@ -5864,14 +5875,14 @@ function shopButtonsTest(p, lang) {
     let isCheck = false;
     if (naList.indexOf(k) > -1 || (!(cfg.urls && cfg.urls[k]) && k !== 'reverb' && !stores[k])) {
       const naUrl = storeSearch[k] ? wrapAffiliate(k, storeSearch[k]()) : rowUrl(k);
-      const html = '<a' + ds + ' href="' + naUrl + '" target="_blank" rel="noopener noreferrer sponsored" style="width:100%;box-sizing:border-box;flex:none;min-height:40px;display:flex;align-items:center;gap:8px;padding:8px 16px;min-height:40px;height:auto;flex-wrap:wrap;row-gap:2px;border-radius:12px;background:#262626;color:#ffffff;font-size:15px;font-weight:800;text-decoration:none"><span style="white-space:nowrap;flex-shrink:0;' + st + '" class="shop-wm">' + (SHOP_FLAG[k] ? SHOP_FLAG[k]() : '') + nm + '</span>' + storeNote + '<span style="margin-left:auto;font-weight:700;color:#a8a8a8;white-space:nowrap">' + t('Ver disponibilidad', 'Check Stock') + '</span>' + '</a>';
+      const html = '<a' + ds + ' href="' + naUrl + '" target="_blank" rel="noopener noreferrer sponsored" style="width:100%;box-sizing:border-box;flex:none;min-height:40px;display:flex;align-items:center;gap:8px;padding:8px 16px;min-height:40px;height:auto;flex-wrap:wrap;row-gap:2px;border-radius:12px;background:#262626;color:#ffffff;font-size:15px;font-weight:800;text-decoration:none"><span style="white-space:nowrap;flex-shrink:0;' + st + '" class="shop-wm">' + (SHOP_FLAG[k] ? SHOP_FLAG[k]() : '') + nm + '</span>' + storeNote + '<span style="margin-left:auto;font-weight:700;color:#a8a8a8;white-space:nowrap">' + t('Consultar stock', 'Check Stock') + '</span>' + '</a>';
       return {html, isCheck: true};
     }
     if (oosList.indexOf(k) > -1) {
       // If a product URL is provided, always open it even if out of stock
       const hasCfgUrl = cfg.urls && cfg.urls[k];
       const oosUrl = hasCfgUrl ? rowUrl(k) : (storeSearch[k] ? wrapAffiliate(k, storeSearch[k]()) : rowUrl(k));
-      const html = '<a' + ds + ' href="' + oosUrl + '" target="_blank" rel="noopener noreferrer sponsored" style="width:100%;box-sizing:border-box;flex:none;min-height:40px;display:flex;align-items:center;gap:8px;padding:8px 16px;min-height:40px;height:auto;flex-wrap:wrap;row-gap:2px;border-radius:12px;background:#262626;color:#ffffff;font-size:15px;font-weight:800;text-decoration:none"><span style="white-space:nowrap;flex-shrink:0;' + st + '" class="shop-wm">' + (SHOP_FLAG[k] ? SHOP_FLAG[k]() : '') + nm + '</span>' + storeNote + '<span style="margin-left:auto;font-weight:700;color:#a8a8a8;white-space:nowrap">' + t('Ver disponibilidad', 'Check Stock') + '</span>' + '</a>';
+      const html = '<a' + ds + ' href="' + oosUrl + '" target="_blank" rel="noopener noreferrer sponsored" style="width:100%;box-sizing:border-box;flex:none;min-height:40px;display:flex;align-items:center;gap:8px;padding:8px 16px;min-height:40px;height:auto;flex-wrap:wrap;row-gap:2px;border-radius:12px;background:#262626;color:#ffffff;font-size:15px;font-weight:800;text-decoration:none"><span style="white-space:nowrap;flex-shrink:0;' + st + '" class="shop-wm">' + (SHOP_FLAG[k] ? SHOP_FLAG[k]() : '') + nm + '</span>' + storeNote + '<span style="margin-left:auto;font-weight:700;color:#a8a8a8;white-space:nowrap">' + t('Consultar stock', 'Check Stock') + '</span>' + '</a>';
       return {html, isCheck: true};
     }
     // Amazon no tiene precio propio en casi ningun producto (solo aporta el
@@ -5881,7 +5892,7 @@ function shopButtonsTest(p, lang) {
     // REGLA FIJA: Amazon y Reverb siempre muestran "Check price" / "Verificar precio"
     const isAmRe = k === 'amazon' || k === 'reverb';
     const hasPrice = !!(prices[k] && prices[k] !== '');
-    const showLabel = isAmRe ? t('Ver precio', 'View Price') : (hasPrice ? t('Ver precio', 'View Price') : t('Ver disponibilidad', 'Check Stock'));
+    const showLabel = isAmRe ? t('Ver precio', 'View Price') : (hasPrice ? t('Ver precio', 'View Price') : t('Consultar stock', 'Check Stock'));
     const rowBg = isAmRe || hasPrice ? '#333333' : '#262626';
     const labelColor = (isAmRe || hasPrice) ? '#fff' : '#a8a8a8';
     const rowHref = (!isAmRe && !hasPrice && storeSearch[k]) ? wrapAffiliate(k, storeSearch[k]()) : rowUrl(k);
@@ -6475,7 +6486,7 @@ function shopButtonsTest(p, lang) {
     ? fmtPrice(hollyPick ? hollyPick.p || '' : '', lang, true)
     : isAmRePrimary
       ? t('Ver precio', 'View Price')
-      : (_precio ? t('Ver precio', 'View Price') : t('Ver disponibilidad', 'Check Stock'));
+      : (_precio ? t('Ver precio', 'View Price') : t('Consultar stock', 'Check Stock'));
   const pPrice = hidePrimaryLabel ? '' : pPriceRaw;
   const zzoundsSearchUrl = 'https://www.zzounds.com/prodsearch?form=search&q=' + encodeURIComponent(searchTerm(p.title || p.name)).replace(/%20/g, '+');
   const amazonSearchUrl = 'https://www.amazon.com/s?k=' + encodeURIComponent(searchTerm(p.title || p.name)).replace(/%20/g, '+') + '&tag=topmusicg-20';
@@ -6513,14 +6524,14 @@ function shopButtonsTest(p, lang) {
     let isCheck = false;
     if (naList.indexOf(k) > -1 || (!(cfg.urls && cfg.urls[k]) && k !== 'reverb' && !stores[k])) {
       const naUrl = storeSearch[k] ? wrapAffiliate(k, storeSearch[k]()) : rowUrl(k);
-      const html = '<a' + ds + ' href="' + naUrl + '" target="_blank" rel="noopener noreferrer sponsored" style="width:100%;box-sizing:border-box;flex:none;min-height:40px;display:flex;align-items:center;gap:8px;padding:8px 16px;min-height:40px;height:auto;flex-wrap:wrap;row-gap:2px;border-radius:12px;background:#262626;color:#ffffff;font-size:15px;font-weight:800;text-decoration:none"><span style="white-space:nowrap;flex-shrink:0;' + st + '" class="shop-wm">' + (SHOP_FLAG[k] ? SHOP_FLAG[k]() : '') + nm + '</span>' + storeNote + '<span style="margin-left:auto;font-weight:700;color:#a8a8a8;white-space:nowrap">' + t('Ver disponibilidad', 'Check Stock') + '</span>' + '</a>';
+      const html = '<a' + ds + ' href="' + naUrl + '" target="_blank" rel="noopener noreferrer sponsored" style="width:100%;box-sizing:border-box;flex:none;min-height:40px;display:flex;align-items:center;gap:8px;padding:8px 16px;min-height:40px;height:auto;flex-wrap:wrap;row-gap:2px;border-radius:12px;background:#262626;color:#ffffff;font-size:15px;font-weight:800;text-decoration:none"><span style="white-space:nowrap;flex-shrink:0;' + st + '" class="shop-wm">' + (SHOP_FLAG[k] ? SHOP_FLAG[k]() : '') + nm + '</span>' + storeNote + '<span style="margin-left:auto;font-weight:700;color:#a8a8a8;white-space:nowrap">' + t('Consultar stock', 'Check Stock') + '</span>' + '</a>';
       return {html, isCheck: true};
     }
     if (oosList.indexOf(k) > -1) {
       // If a product URL is provided, always open it even if out of stock
       const hasCfgUrl = cfg.urls && cfg.urls[k];
       const oosUrl = hasCfgUrl ? rowUrl(k) : (storeSearch[k] ? wrapAffiliate(k, storeSearch[k]()) : rowUrl(k));
-      const html = '<a' + ds + ' href="' + oosUrl + '" target="_blank" rel="noopener noreferrer sponsored" style="width:100%;box-sizing:border-box;flex:none;min-height:40px;display:flex;align-items:center;gap:8px;padding:8px 16px;min-height:40px;height:auto;flex-wrap:wrap;row-gap:2px;border-radius:12px;background:#262626;color:#ffffff;font-size:15px;font-weight:800;text-decoration:none"><span style="white-space:nowrap;flex-shrink:0;' + st + '" class="shop-wm">' + (SHOP_FLAG[k] ? SHOP_FLAG[k]() : '') + nm + '</span>' + storeNote + '<span style="margin-left:auto;font-weight:700;color:#a8a8a8;white-space:nowrap">' + t('Ver disponibilidad', 'Check Stock') + '</span>' + '</a>';
+      const html = '<a' + ds + ' href="' + oosUrl + '" target="_blank" rel="noopener noreferrer sponsored" style="width:100%;box-sizing:border-box;flex:none;min-height:40px;display:flex;align-items:center;gap:8px;padding:8px 16px;min-height:40px;height:auto;flex-wrap:wrap;row-gap:2px;border-radius:12px;background:#262626;color:#ffffff;font-size:15px;font-weight:800;text-decoration:none"><span style="white-space:nowrap;flex-shrink:0;' + st + '" class="shop-wm">' + (SHOP_FLAG[k] ? SHOP_FLAG[k]() : '') + nm + '</span>' + storeNote + '<span style="margin-left:auto;font-weight:700;color:#a8a8a8;white-space:nowrap">' + t('Consultar stock', 'Check Stock') + '</span>' + '</a>';
       return {html, isCheck: true};
     }
     // Amazon no tiene precio propio en casi ningun producto (solo aporta el
@@ -6530,7 +6541,7 @@ function shopButtonsTest(p, lang) {
     // REGLA FIJA: Amazon y Reverb siempre muestran "Check price" / "Verificar precio"
     const isAmRe = k === 'amazon' || k === 'reverb';
     const hasPrice = !!(prices[k] && prices[k] !== '');
-    const showLabel = isAmRe ? t('Ver precio', 'View Price') : (hasPrice ? t('Ver precio', 'View Price') : t('Ver disponibilidad', 'Check Stock'));
+    const showLabel = isAmRe ? t('Ver precio', 'View Price') : (hasPrice ? t('Ver precio', 'View Price') : t('Consultar stock', 'Check Stock'));
     const rowBg = isAmRe || hasPrice ? '#333333' : '#262626';
     const labelColor = (isAmRe || hasPrice) ? '#fff' : '#a8a8a8';
     const rowHref = (!isAmRe && !hasPrice && storeSearch[k]) ? wrapAffiliate(k, storeSearch[k]()) : rowUrl(k);
@@ -6626,7 +6637,7 @@ window.tmgStoreButtons = function(p) {
       var zAffAttr = zAff ? ' data-aff="' + zAff + '"' : '';
       var zPriceEl = zRow.querySelector('.shop-price');
       var zPlain = zPriceEl ? zPriceEl.getAttribute('data-price') : '';
-      var zPriceHtml = (T === 'amazon' ? '<span style="margin-left:auto;font-weight:700;color:#fff;white-space:nowrap">' + tmgCheckLabel + '</span>' : (zPlain ? tmgPriceHtml(zPlain, true) : '<span style="margin-left:auto;font-weight:700;color:#a8a8a8;white-space:nowrap">' + (tmgIsEsDoc() ? 'Ver disponibilidad' : 'Check Stock') + '</span>'));
+      var zPriceHtml = (T === 'amazon' ? '<span style="margin-left:auto;font-weight:700;color:#fff;white-space:nowrap">' + tmgCheckLabel + '</span>' : (zPlain ? tmgPriceHtml(zPlain, true) : '<span style="margin-left:auto;font-weight:700;color:#a8a8a8;white-space:nowrap">' + (tmgIsEsDoc() ? 'Consultar stock' : 'Check Stock') + '</span>'));
       var aUrl = pb.getAttribute('href');
       var aAff = pb.getAttribute('data-aff');
       var aAffAttr = aAff ? ' data-aff="' + aAff + '"' : '';
@@ -6638,7 +6649,7 @@ window.tmgStoreButtons = function(p) {
       if (ml2) { var existing = ml2.querySelector('[data-store="' + curStore + '"]'); if (existing) existing.remove(); if (!ml2.querySelector('[data-store="' + curStore + '"]')) {
         var dispEl = pb.querySelector('.shop-price');
         var dispPlain = dispEl ? dispEl.getAttribute('data-price') : '';
-        var dispPriceSpan = curStore === 'amazon' ? '<span style="margin-left:auto;font-weight:700;color:#fff;white-space:nowrap">' + tmgCheckLabel + '</span>' : (dispPlain ? '<span style="margin-left:auto;display:flex;align-items:baseline;gap:6px;white-space:nowrap;flex-shrink:0"><span style="font-weight:700;color:#fff">' + tmgPriceHtml(dispPlain) + '</span></span>' : '<span style="margin-left:auto;font-weight:700;color:#a8a8a8;white-space:nowrap">' + (tmgIsEsDoc() ? 'Ver disponibilidad' : 'Check Stock') + '</span>');
+        var dispPriceSpan = curStore === 'amazon' ? '<span style="margin-left:auto;font-weight:700;color:#fff;white-space:nowrap">' + tmgCheckLabel + '</span>' : (dispPlain ? '<span style="margin-left:auto;display:flex;align-items:baseline;gap:6px;white-space:nowrap;flex-shrink:0"><span style="font-weight:700;color:#fff">' + tmgPriceHtml(dispPlain) + '</span></span>' : '<span style="margin-left:auto;font-weight:700;color:#a8a8a8;white-space:nowrap">' + (tmgIsEsDoc() ? 'Consultar stock' : 'Check Stock') + '</span>');
         var dispNotes = { zzounds: ['(Planes de pago fáciles)', '(Easy Payment Plans)'], reverb: ['(Mercado nuevo y usado)', '(New & Used Market)'], gear4music: ['(Envíos rápidos UK)', '(Fast UK Delivery)'], andertons: ['(Soporte experto)', '(Expert Support)'], musicstore: ['(Garantía de 3 años)', '(3-Year Warranty)'], amazon: ['(Envío Prime)', '(Prime Delivery)'] };
         var isEsPage = tmgIsEsDoc();
         var dispNm = SHOP_LOGO_TEXT[curStore] || curStore;

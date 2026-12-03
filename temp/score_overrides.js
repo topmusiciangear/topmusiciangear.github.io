@@ -373,8 +373,7 @@ var GUIDE_SCORES = {
   "Sony MDR-7506": 9.4,
   "Beyerdynamic DT 990 Pro": 9.4,
   "AKG K371": 9.4,
-  "Sennheiser HD 600": 9.5,
-  "Audio-Technica ATH-M20x": 9,
+  "Sennheiser HD 600": 9.5,
   "Samson SR850": 8.9,
   "Audio-Technica ATH-R70x": 9.2,
   "Audio-Technica ATH-R70xa": 9.2,
@@ -1353,7 +1352,7 @@ var GUIDE_SCORES = {
   "Mogami Gold Studio XLR Cable": 9.3,
   "Rode NT1 5th Generation": 9.6,
   "Audio-Technica ATH-M50x": 9.5,
-  "Audio-Technica ATH-M20x": 9,
+  "Beyerdynamic DT 700 Pro X": 9.2,
   "Sony MDR-7506": 9.4
  },
  "stream-controllers": {

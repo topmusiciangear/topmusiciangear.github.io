@@ -36470,5 +36470,63 @@
         "tone": "good"
       }
     ]
+  },
+  {
+    "id": 9016,
+    "title": "Beyerdynamic DT 700 Pro X",
+    "title_es": "Beyerdynamic DT 700 Pro X",
+    "brand": "Beyerdynamic",
+    "category": "headphones",
+    "price": 319.99,
+    "rating": 4.5,
+    "reviews": 1355,
+    "badge": "topQuality",
+    "desc": "Closed-back tracking headphones with the 48-ohm STELLAR.45 driver: full, detailed sound straight from a laptop or interface, 5 Hz-40 kHz response, velour pads and two detachable mini-XLR cables. Made in Germany.",
+    "desc_es": "Auriculares cerrados de grabación con el driver STELLAR.45 de 48 ohmios: sonido pleno y detallado directo desde un portátil o una interfaz, respuesta de 5 Hz a 40 kHz, almohadillas de terciopelo y dos cables mini-XLR desmontables. Hecho en Alemania.",
+    "img": "img/products/866bb782aa.webp",
+    "stores": {
+      "gear4music": "https://www.gear4music.com/Recording-and-Computers/beyerdynamic-DT-700-Pro-X-Closed-Back-Headphones-48-Ohm/45KW",
+      "zzounds": "https://www.zzounds.com/item--BEYDT700PROX",
+      "amazon": "https://www.amazon.com/dp/B09G75RWN2",
+      "andertons": "https://www.andertons.co.uk/beyerdynamic-dt700-pro-x-closed-back-studio-headphones-for-recording-monitoring-48-ohm/",
+      "musicstore": "https://www.musicstore.com/en_OE/EUR/beyerdynamic-DT-700-Pro-X/art-REC0015729-000"
+    },
+    "oos": [
+      "amazon"
+    ],
+    "score": 9.2,
+    "bestFor": {
+      "en": "Closed-back tracking in any room",
+      "es": "Grabación cerrada en cualquier habitación"
+    },
+    "facts": [
+      {
+        "icon": "layers",
+        "value": "45 mm STELLAR.45",
+        "label": {
+          "en": "Driver",
+          "es": "Driver"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "signal",
+        "value": "48 Ω",
+        "label": {
+          "en": "Impedance",
+          "es": "Impedancia"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "microphone",
+        "value": "Closed-back",
+        "label": {
+          "en": "Type",
+          "es": "Tipo"
+        },
+        "tone": "good"
+      }
+    ]
   }
 ]
