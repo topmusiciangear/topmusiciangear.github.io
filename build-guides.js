@@ -5938,6 +5938,7 @@ const TEST_SHOP_BTN = {
   },
   9019: {
     prices: { gear4music: "£38.05", zzounds: "$49.99", musicstore: "€35.00" },
+    oos: ["gear4music"],
     urls: {
       gear4music: "https://www.gear4music.com/Recording-and-Computers/Mackie-HM-4-Headphone-Amplifier/2B0T",
       zzounds: "https://www.zzounds.com/item--MACHM4",
@@ -5961,7 +5962,8 @@ const TEST_SHOP_BTN = {
       gear4music: "https://www.gear4music.com/Recording-and-Computers/Behringer-HA8000-V2-8-Channel-Headphone-Amplifier/1WM5",
       amazon: "https://www.amazon.com/dp/B06WRRB59R",
       musicstore: "https://www.musicstore.com/en_OE/EUR/Behringer-HA8000-V2-8-Channel-Headphone-Amplifier/art-PAH0018694-000",
-      andertons: "https://www.andertons.co.uk/behringer-ha8000-v2-rack-mount-headphone-amp/"
+      andertons: "https://www.andertons.co.uk/behringer-ha8000-v2-rack-mount-headphone-amp/",
+      zzounds: "https://www.zzounds.com/item--BEHHA8000V2"
     },
     oos: ["zzounds"]
   },
