@@ -7,6 +7,7 @@ const { icon } = require('./js/icons.js');
 // Claves = valores EXACTOS de data/products.json facts[].value. Lo que no está en el mapa se muestra tal cual.
 var QF_ES_MAP = {
   'ACB + FM + samples': 'ACB + FM + muestras',
+  'Not published': 'No publicado',
   'AI de-esser': 'De-esser con IA',
   'AI drum pattern generator': 'Generador de patrones de batería con IA',
   'AI voice isolation processor': 'Procesador de aislamiento de voz con IA',

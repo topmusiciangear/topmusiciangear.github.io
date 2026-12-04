@@ -50423,11 +50423,11 @@
     "description": "We tested top Ribbon Microphones for Studio Recording with hands-on reviews, specs and real prices to help you pick the right option for your setup.",
     "description_es": "Probamos los mejores micrófonos de cinta para estudio con análisis en mano, especificaciones y precios reales para ayudarte a elegir la opción.",
     "intro": "Ribbon microphones use a thin metal ribbon suspended in a magnetic field to capture sound with a natural, warm tone that condensers and dynamics cannot replicate. They sit behind decades of legendary recordings — from the Beatles to modern vinyl-pop productions.",
-    "intro_es": "Los micrófonos de cinta utilizan una fina tira de metal suspendida en un campo magnético para capturar sonido con un tono natural y cálido que ni los condensadores ni los dinámicos pueden replicar. Están detrás de décadas de grabaciones legendarias — desde los Beatles hasta las producciones pop actuales",
+    "intro_es": "Los micrófonos de cinta utilizan una fina tira de metal suspendida en un campo magnético para capturar sonido con un tono natural y cálido que ni los condensadores ni los dinámicos pueden replicar. Están detrás de décadas de grabaciones legendarias: desde los Beatles hasta las producciones pop actuales.",
     "sections": [
       {
-        "content": "<p><strong>A ribbon microphone is a transducer that uses an ultra-thin metal ribbon (usually aluminum) suspended between two magnets.</strong> When sound waves hit the ribbon, it vibrates within the magnetic field, generating an electrical signal. Unlike condenser mics, ribbon mics do not require phantom power to operate — in fact, <strong>applying 48V phantom power to a passive ribbon mic can destroy it instantly.</strong></p><p>Ribbon mics naturally produce a warm, smooth smooth high-frequency roll-off that flatters harsh sources like distorted guitars, brass, and cymbals. They use a figure-8 polar pattern by default, picking up sound from both front and rear while rejecting the sides.</p>",
-        "content_es": "<p><strong>Un micrófono ribbon es un transductor que utiliza una tira metálica ultrafina (generalmente de aluminio) suspendida entre dos imanes.</strong> Cuando las ondas sonoras golpean la cinta, esta vibra dentro del campo magnético, generando una señal eléctrica. A diferencia de los micrófonos de condensador, los ribbon no necesitan alimentación phantom para funcionar — en realidad, <strong>aplicar 48V phantom a un ribbon pasivo puede destruirlo instantáneamente.</strong></p><p>Los ribbon producen naturalmente un suave atenuamiento de agudos que favorece fuentes ásperas como guitarras distorsionadas, metales y platillos. Utilizan un patrón polar figura-8 por defecto, captando sonido tanto por delante como por detrás mientras rechazan los costados.</p>",
+        "content": "<p><strong>A ribbon microphone is a transducer that uses an ultra-thin metal ribbon (usually aluminum) suspended between two magnets.</strong> When sound waves hit the ribbon, it vibrates within the magnetic field, generating an electrical signal. Unlike condenser mics, ribbon mics do not require phantom power to operate — in fact, <strong>applying 48 V phantom power to a passive ribbon mic can destroy it instantly.</strong></p><p>Ribbon mics naturally produce a warm, smooth high-frequency roll-off that flatters harsh sources like distorted guitars, brass, and cymbals. They use a figure-8 polar pattern by default, picking up sound from both front and rear while rejecting the sides.</p>",
+        "content_es": "<p><strong>Un micrófono de cinta es un transductor que utiliza una tira metálica ultrafina (generalmente de aluminio) suspendida entre dos imanes.</strong> Cuando las ondas sonoras golpean la cinta, esta vibra dentro del campo magnético, generando una señal eléctrica. A diferencia de los micrófonos de condensador, los micrófonos de cinta no necesitan alimentación phantom para funcionar; de hecho, <strong>aplicar 48 V de phantom a una cinta pasiva puede destruirla instantáneamente.</strong></p><p>Las cintas producen naturalmente un suave atenuamiento de agudos que favorece fuentes ásperas como guitarras distorsionadas, metales y platillos. Utilizan un patrón polar figura-8 por defecto, captando sonido tanto por delante como por detrás mientras rechazan los costados.</p>",
         "products": [
           366,
           365,
@@ -50436,7 +50436,7 @@
           206
         ],
         "heading": "What is a Ribbon Microphone?",
-        "heading_es": "¿Qué es un micrófono ribbon?",
+        "heading_es": "¿Qué es un micrófono de cinta?",
         "skipMedia": true,
         "verdict": "",
         "verdict_es": "",
@@ -50448,9 +50448,9 @@
       },
       {
         "heading": "Passive vs Active Ribbon Mics",
-        "heading_es": "Micrófonos Ribbon pasivos vs activos",
-        "content": "<p><strong>Passive ribbon mics</strong> like the MXL R144, Coles 4038, and Royer R-121 generate their own signal from the ribbon element without requiring power. They produce a natural, warm tone but have very low output levels, meaning consider a preamp with plenty of clean gain (60 dB or more). Passive ribbons can handle very high SPLs without distortion.</p><p><strong>Active ribbon mics</strong> like the sE Voodoo VR2 require 48V phantom power to operate an internal preamp that boosts the ribbon signal to a usable level. This makes them easier to pair with standard preamps and audio interfaces. Active ribbons still retain the warm character of ribbon technology but with higher output and less noise in the signal chain.</p><p><strong>Important:</strong> Never apply phantom power to a passive ribbon mic unless the manufacturer specifically states it is safe. Doing so can destroy the delicate ribbon element instantly.</p>",
-        "content_es": "<p><strong>Los micrófonos de cinta pasivos</strong> como el MXL R144, Coles 4038 y Royer R-121 generan su propia señal del elemento de cinta sin necesitar alimentación. Producen un tono natural y cálido pero tienen niveles de salida muy bajos, lo que significa que necesitas un previo con mucha ganancia limpia (60 dB o más). Los ribbons pasivos pueden manejar SPLs muy altos sin distorsión.</p><p><strong>Los micrófonos de cinta activos</strong> como el sE Voodoo VR2 requieren alimentación phantom de 48V para operar un previo interno que amplifica la señal de la cinta a un nivel utilizable. Esto los hace más fáciles de combinar con previos e interfaces de audio estándar. Los ribbons activos conservan el carácter cálido de la tecnología ribbon pero con mayor salida y menos ruido en la cadena de señal.</p><p><strong>Importante:</strong> Nunca apliques alimentación phantom a un ribbon pasivo a menos que el fabricante indique específicamente que es seguro hacerlo. Hacerlo puede destruir el delicado elemento de cinta instantáneamente.</p>",
+        "heading_es": "Micrófonos de cinta pasivos frente a activos",
+        "content": "<p><strong>Passive ribbon mics</strong> like the MXL R144, Coles 4038, and Royer R-121 generate their own signal from the ribbon element without requiring power. They produce a natural, warm tone but have very low output levels, meaning you should consider a preamp with plenty of clean gain (60 dB or more). Passive ribbons can handle very high SPLs without distortion.</p><p><strong>Active ribbon mics</strong> like the sE Voodoo VR2 require 48 V phantom power to operate an internal preamp that boosts the ribbon signal to a usable level. This makes them easier to pair with standard preamps and audio interfaces. Active ribbons still retain the warm character of ribbon technology but with higher output and less noise in the signal chain.</p><p><strong>Important:</strong> Never apply phantom power to a passive ribbon mic unless the manufacturer specifically states it is safe. Doing so can destroy the delicate ribbon element instantly.</p>",
+        "content_es": "<p><strong>Los micrófonos de cinta pasivos</strong> como el MXL R144, Coles 4038 y Royer R-121 generan su propia señal del elemento de cinta sin necesitar alimentación. Producen un tono natural y cálido pero tienen niveles de salida muy bajos, lo que significa que necesitas un previo con mucha ganancia limpia (60 dB o más). Las cintas pasivas pueden soportar niveles SPL muy altos sin distorsión.</p><p><strong>Los micrófonos de cinta activos</strong> como el sE Voodoo VR2 requieren alimentación phantom de 48 V para operar un previo interno que amplifica la señal de la cinta a un nivel utilizable. Esto los hace más fáciles de combinar con previos e interfaces de audio estándar. Las cintas activas conservan el carácter cálido de la tecnología de cinta pero con mayor salida y menos ruido en la cadena de señal.</p><p><strong>Importante:</strong> Nunca apliques alimentación phantom a una cinta pasiva a menos que el fabricante indique específicamente que es seguro hacerlo. Hacerlo puede destruir el delicado elemento de cinta instantáneamente.</p>",
         "products": [
           366,
           365
@@ -50466,9 +50466,9 @@
       },
       {
         "heading": "Best Ribbon Mics for Guitar Amps",
-        "heading_es": "Mejores micrófonos Ribbon para amplificadores de guitarra",
-        "content": "<p><strong>The Royer R-121 is the mic engineers reach for when recording guitar amps with ribbons.</strong> Its figure-8 pattern and smooth top-end tames the harsh high frequencies of distorted amps while preserving the body and warmth of the tone. The R-121 handles high SPLs with ease and captures the natural character of tube amps beautifully.</p><p><strong>The Beyerdynamic M 160</strong> offers a unique alternative with its hypercardioid pattern, making it ideal for studios where bleed from other instruments needs to be minimized. Its double-ribbon design delivers a detailed, articulate midrange that sits perfectly in a mix.</p><p><strong>Tip:</strong> Place the ribbon mic 2-6 inches from the grille, angled slightly off-axis to avoid proximity effect bass buildup. Combine with a dynamic mic like the Shure SM57 for a blended tone that captures both the brightness and warmth of your amp.</p>",
-        "content_es": "<p><strong>La Royer R-121 es el micrófono que más usan los ingenieros para grabar amplificadores de guitarra con micrófonos de cinta.</strong> Su patrón figura-8 y su suavidad en agudos domina las frecuencias altas ásperas de los amplificadores distorsionados mientras preserva el cuerpo y la calidez del tono. La R-121 maneja SPLs altos con facilidad y captura el carácter natural de los amplificadores de tubos.</p><p><strong>La Beyerdynamic M 160</strong> ofrece una alternativa única con su patrón hipercardioide, ideal para estudios donde se necesita minimizar la filtración de otros instrumentos. Su diseño de doble cinta entrega un rango medio detallado y articulado que se asienta perfectamente en una mezcla.</p><p><strong>Consejo:</strong> Coloca el micrófono ribbon a 2-6 pulgadas de la rejilla, ligeramente fuera del eje para evitar el aumento de graves por efecto de proximidad. Combina con un micrófono dinámico como el Shure SM57 para un tono fusionado que captura tanto el brillo como la calidez de tu amplificador.</p>",
+        "heading_es": "Mejores micrófonos de cinta para amplificadores de guitarra",
+        "content": "<p><strong>The Royer R-121 is the mic engineers reach for when recording guitar amps with ribbons.</strong> Its figure-8 pattern and smooth top end tame the harsh high frequencies of distorted amps while preserving the body and warmth of the tone. The R-121 handles high SPLs with ease and captures the natural character of tube amps beautifully.</p><p><strong>The Beyerdynamic M 160</strong> offers a unique alternative with its hypercardioid pattern, making it ideal for studios where bleed from other instruments needs to be minimized. Its double-ribbon design delivers a detailed, articulate midrange that sits perfectly in a mix.</p><p><strong>Tip:</strong> Place the ribbon mic 2-6 inches from the grille, angled slightly off-axis to avoid proximity effect bass buildup. Combine with a dynamic mic like the Shure SM57 for a blended tone that captures both the brightness and warmth of your amp.</p>",
+        "content_es": "<p><strong>El Royer R-121 es el micrófono que más usan los ingenieros para grabar amplificadores de guitarra con micrófonos de cinta.</strong> Su patrón figura-8 y su agudo suave doman las frecuencias altas ásperas de los amplificadores distorsionados sin quitar cuerpo ni calidez al tono. El R-121 maneja niveles SPL altos con facilidad y captura el carácter natural de los amplificadores de válvulas.</p><p><strong>El Beyerdynamic M 160</strong> ofrece una alternativa única con su patrón hipercardioide, ideal para estudios donde se necesita minimizar la diafonía de otros instrumentos. Su diseño de doble cinta entrega un rango medio detallado y articulado que se asienta perfectamente en una mezcla.</p><p><strong>Consejo:</strong> Coloca el micrófono de cinta a 5-15 cm de la rejilla, ligeramente fuera del eje para evitar el aumento de graves por efecto de proximidad. Combina con un micrófono dinámico como el Shure SM57 para un tono fusionado que captura tanto el brillo como la calidez de tu amplificador.</p>",
         "products": [
           206,
           364
@@ -50484,9 +50484,9 @@
       },
       {
         "heading": "Best Ribbon Mics for Drum Overheads and Strings",
-        "heading_es": "Mejores micrófonos Ribbon para overheads de batería y cuerdas",
-        "content": "<p><strong>The Coles 4038</strong> is the well-regarded BBC broadcast ribbon microphone, prized for its warm, vintage character on drum overheads, brass sections, and string ensembles. Its figure-8 pattern captures a wide, natural stereo image when used in pairs, and its smooth smooth high-frequency roll-off flatters cymbals without the harshness that condenser overheads can produce.</p><p><strong>The sE Voodoo VR2</strong> is an excellent choice for acoustic instruments and piano recordings. As active ribbon mic, it delivers higher output than passive alternatives, making it easier to capture quiet sources without cranking preamp gain. Its detailed, open sound works beautifully on acoustic guitar, violin, and piano.</p><p><strong>Tip:</strong> For drum overheads, use a spaced pair of Coles 4038s at equal distance from the snare. The figure-8 rejection the sides helps isolate the kit from room reflections, producing a focused, warm overhead sound that mixes sit perfectly.</p>",
-        "content_es": "<p><strong>La Coles 4038</strong> es el legendario micrófono ribbon de broadcast de la BBC, apreciado por su carácter cálido y vintage en overheads de batería, secciones de metales y ensambles de cuerdas. Su patrón figura-8 captura una imagen estéreo amplia y natural cuando se usa en parejas, y su suave atenuación de agudos favorece los platillos sin la dureza que los condensadores de overheads pueden producir.</p><p><strong>La sE Voodoo VR2</strong> es una excelente opción para instrumentos acústicos y grabaciones de piano. Como micrófono ribbon activo, entrega mayor salida que las alternativas pasivas, facilitando la captura de fuentes silenciosas sin subir la ganancia del previo. Su sonido detallado y abierto funciona hermosamente en guitarra acústica, violín y piano.</p><p><strong>Consejo:</strong> Para overheads de batería, usa una pareja espaciada de Coles 4038 a igual distancia de la caja. La cancelación figura-8 en los costados ayuda aislar la batería de las reflexiones de la sala, produciendo un sonido de overhead cálido y enfocado que se mezcla perfectamente.</p>",
+        "heading_es": "Mejores micrófonos de cinta para aéreos de batería y cuerdas",
+        "content": "<p><strong>The Coles 4038</strong> is the well-regarded BBC broadcast ribbon microphone, prized for its warm, vintage character on drum overheads, brass sections, and string ensembles. Its figure-8 pattern captures a wide, natural stereo image when used in pairs, and its smooth high-frequency roll-off flatters cymbals without the harshness that condenser overheads can produce.</p><p><strong>The sE Voodoo VR2</strong> is an excellent choice for acoustic instruments and piano recordings. As an active ribbon mic, it delivers higher output than passive alternatives, making it easier to capture quiet sources without cranking preamp gain. Its detailed, open sound works beautifully on acoustic guitar, violin, and piano.</p><p><strong>Tip:</strong> For drum overheads, use a spaced pair of Coles 4038s at equal distance from the snare. The figure-8 rejection at the sides helps isolate the kit from room reflections, producing a focused, warm overhead sound that sits perfectly in a mix.</p>",
+        "content_es": "<p><strong>El Coles 4038</strong> es el legendario micrófono de cinta de broadcast de la BBC, apreciado por su carácter cálido y vintage en los aéreos de batería, secciones de metales y ensambles de cuerdas. Su patrón figura-8 captura una imagen estéreo amplia y natural cuando se usa en parejas, y su suave atenuación de agudos favorece los platillos sin la dureza que los condensadores usados como aéreos pueden producir.</p><p><strong>El sE Voodoo VR2</strong> es una excelente opción para instrumentos acústicos y grabaciones de piano. Como cinta activa, entrega mayor salida que las alternativas pasivas, facilitando la captura de fuentes silenciosas sin subir la ganancia del previo. Su sonido detallado y abierto funciona de maravilla en guitarra acústica, violín y piano.</p><p><strong>Consejo:</strong> Para los aéreos de batería, usa un par de Coles 4038 espaciados a la misma distancia de la caja. La cancelación figura-8 en los costados ayuda a aislar la batería de las reflexiones de la sala, produciendo un sonido aéreo cálido y enfocado que se mezcla perfectamente.</p>",
         "products": [
           207,
           365
@@ -50502,9 +50502,9 @@
       },
       {
         "heading": "Budget Ribbon Mic: MXL R144",
-        "heading_es": "Micrófono Ribbon económico: MXL R144",
+        "heading_es": "Micrófono de cinta económico: MXL R144",
         "content": "<p><strong>The MXL R144 is the most affordable way to experience real ribbon microphone technology.</strong> Its warm, vintage tone is perfect for rounding out harsh vocals, saxophones, and acoustic guitars. While it lacks the detail and output of more expensive ribbon mics, it delivers the characteristic ribbon warmth that makes sources sound smooth and natural.</p><p>At its price point, the R144 is an outstanding entry point for home studios wanting to add ribbon color to their mic locker. It works particularly well on distorted guitar cabs, where its natural smooth high-frequency roll-off tames harshness without killing detail. Just remember — you will need a preamp with plenty of clean gain (60+ dB) since passive ribbons have very low output.</p><p>For the money, the MXL R144 delivers more character and vibe than any condenser or dynamic mic in its price range. It is a go-to for adding warmth and dimension to recordings that feel too sterile or harsh.</p>",
-        "content_es": "<p><strong>La MXL R144 es la forma más económica de experimentar la tecnología real de micrófonos de cinta.</strong> Su tono cálido y vintage es perfecto para suavizar voces ásperas, saxofones y guitarras acústicas. Aunque carece del detalle y la salida de micrófonos de cinta más caros, entrega la calidez característica de los ribbon que hace que las fuentes suenen suaves y naturales.</p><p>Por su precio, la R144 es un punto de entrada excepcional para estudios caseros que quieren añadir el colorido de un ribbon a su colección de micrófonos. Funciona particularmente bien con cabinas de guitarra distorsionada, donde su atenuación natural de agudos domina la dureza sin matar el detalle. Solo recuerda — necesitarás un previo con mucha ganancia limpia (60+ dB) ya que los ribbons pasivos tienen salida muy baja.</p><p>Por su precio, la MXL R144 entrega más carácter y personalidad que cualquier condensador o dinámico en su rango de precio. Es la pieza ideal para añadir calidez y dimensión a grabaciones que suenan demasiado estériles o ásperas.</p>",
+        "content_es": "<p><strong>El MXL R144 es la forma más económica de experimentar la tecnología real de micrófonos de cinta.</strong> Su tono cálido y vintage es perfecto para suavizar voces ásperas, saxofones y guitarras acústicas. Aunque carece del detalle y la salida de micrófonos de cinta más caros, entrega la calidez característica de las cintas que hace que las fuentes suenen suaves y naturales.</p><p>Por su precio, la R144 es un punto de entrada excepcional para estudios caseros que quieren añadir el color de una cinta a su colección de micrófonos. Funciona particularmente bien con pantallas de guitarra distorsionada, donde su atenuación natural de agudos doma la dureza sin matar el detalle. Solo recuerda: necesitarás un previo con mucha ganancia limpia (60+ dB) ya que las cintas pasivas tienen salida muy baja.</p><p>Por su precio, la MXL R144 entrega más carácter y personalidad que cualquier condensador o dinámico en su rango de precio. Es la pieza ideal para añadir calidez y dimensión a grabaciones que suenan demasiado estériles o ásperas.</p>",
         "products": [
           366
         ],
@@ -50517,10 +50517,10 @@
         "specs": {}
       },
       {
-        "heading": "sE Voodoo VR2: An Active Ribbon That Needs 48V",
-        "heading_es": "sE Voodoo VR2: una cinta activa que necesita 48V",
-        "content": "<p><strong>Passive ribbons whisper where modern gain staging wants conversation, and the VR2 answers with built-in muscle.</strong> Requiring 48V phantom power, this active figure-8 ribbon carries an internal preamp that lifts output and sidesteps the low-level struggles of passive designs. The voicing aims for extended high-frequency response, producing a more open and contemporary ribbon character suited to acoustic instruments and piano. Coverage spans 20Hz–20kHz with headroom rated to 135 dB.</p><p>Engineers wanting ribbon smoothness without fighting weak signals or dark top ends adapt quickly. Ribbon traditionalists chasing vintage softness may find the openness lessdusky than classic passive designs. Heard as the modern-voiced bridge between ribbon texture and condenser practicality, the active topology earns its keep.</p>",
-        "content_es": "<p><strong>Los ribbon pasivos susurran donde las etapas de ganancia modernas piden más nivel, y el VR2 responde con músculo integrado.</strong> Con alimentación phantom de 48V, este ribbon activo en figura-8 lleva un previo interno que eleva la salida y evita los problemas de nivel de los diseños pasivos. La respuesta en agudos es más extendida, dibujando un carácter ribbon más abierto y contemporáneo para instrumentos acústicos y piano. La cobertura va 20Hz–20kHz con margen hasta 135 dB.</p><p>Los técnicos que buscan suavidad ribbon sin luchar con señales débiles o agudos apagados se adaptan rápido. Los tradicionalistas del ribbon que buscan dulzura vintage quizá encuentren la apertura menos cálida que los pasivos clásicos. Escuchado como puente moderno entre la textura de cinta y la comodidad de un condensador, la topología activa justifica su lugar.</p>",
+        "heading": "sE Voodoo VR2: An Active Ribbon That Needs 48 V",
+        "heading_es": "sE Voodoo VR2: una cinta activa que necesita 48 V",
+        "content": "<p><strong>Passive ribbons whisper where modern gain staging wants conversation, and the VR2 answers with built-in muscle.</strong> Requiring 48 V phantom power, this active figure-8 ribbon carries an internal preamp that lifts output and sidesteps the low-level struggles of passive designs. The voicing aims for extended high-frequency response, producing a more open and contemporary ribbon character suited to acoustic instruments and piano. Coverage spans 20 Hz–20 kHz with headroom rated to 135 dB.</p><p>Engineers wanting ribbon smoothness without fighting weak signals or dark top ends adapt quickly. Ribbon traditionalists chasing vintage softness may find the openness less dusky than classic passive designs. Heard as the modern-voiced bridge between ribbon texture and condenser practicality, the active topology earns its keep.</p>",
+        "content_es": "<p><strong>Las cintas pasivas susurran donde las etapas de ganancia modernas piden más nivel, y el VR2 responde con músculo integrado.</strong> Con alimentación phantom de 48 V, esta cinta activa en figura-8 lleva un previo interno que eleva la salida y evita los problemas de nivel de los diseños pasivos. La respuesta en agudos es más extendida, dibujando un carácter de cinta más abierto y contemporáneo para instrumentos acústicos y piano. La cobertura va de 20 Hz a 20 kHz con margen hasta 135 dB.</p><p>Los técnicos que buscan suavidad de cinta sin luchar con señales débiles o agudos apagados se adaptan rápido. Los tradicionalistas de la cinta que buscan dulzura vintage quizá encuentren la apertura menos cálida que los pasivos clásicos. Escuchado como puente moderno entre la textura de cinta y la comodidad de un condensador, la topología activa justifica su lugar.</p>",
         "products": [
           365
         ],
@@ -50535,8 +50535,8 @@
       {
         "heading": "Beyerdynamic M 160: A Ribbon With a Direction",
         "heading_es": "Beyerdynamic M 160: una cinta con dirección",
-        "content": "<p><strong>Figure-8 creaminess usually floods the track with room sound, but the M 160 rewrites that expectation.</strong> Its double-ribbon capsule uses a hypercardioid pattern that rejects rear arrivals, a genuine oddity among ribbons that suits studios without full acoustic treatment. Strings, guitar cabinets and brass sit inside the stated sweet zone, where focused capture matters more than ambient bloom. Response covers 40Hz–18kHz with a 125 dB ceiling.</p><p>Recordists in modest rooms chasing ribbon tone without rebuilding walls gain an honest ally. Purists wanting the spacious rear lobe of a classic figure-8 will miss that lumen Dato. Framed as the directional problem-solver of this ribbon roundup, the design trades spaciousness for control and means it.</p>",
-        "content_es": "<p><strong>La cremosidad del figura-8 suele inundar la pista con sonido de sala, pero el M 160 reescribe esa expectativa.</strong> Su cápsula de doble cinta emplea un patrón hipercardioide que rechaza las llegadas traseras, rareza genuina entre ribbons que sienta bien a estudios sin tratamiento acústico completo. Cuerdas, cabinas de guitarra y metales habitan su zona declarada, donde la captura enfocada importa más que el ambiente de sala. La respuesta cubre 40Hz–18kHz con techo de 125 dB.</p><p>Los técnicos en salas modestas que buscan tono ribbon sin tratamiento acústico ganan un aliado honesto. Los puristas que buscan el lóbulo trasero espacioso del figura-8 clásico echarán de menos esa amplitud. Enmarcado como solución direccional de esta selección ribbon, el diseño cambia amplitud por control con plena intención.</p>",
+        "content": "<p><strong>Figure-8 creaminess usually floods the track with room sound, but the M 160 rewrites that expectation.</strong> Its double-ribbon capsule uses a hypercardioid pattern that rejects rear arrivals, a genuine oddity among ribbons that suits studios without full acoustic treatment. Strings, guitar cabinets and brass sit inside the stated sweet zone, where focused capture matters more than ambient bloom. Response covers 40 Hz–18 kHz; beyerdynamic does not publish an official max SPL.</p><p>Recordists in modest rooms chasing ribbon tone without rebuilding walls gain an honest ally. Purists wanting the spacious rear lobe of a classic figure-8 will miss that extra spaciousness. Framed as the directional problem-solver of this ribbon roundup, the design trades spaciousness for control and means it.</p>",
+        "content_es": "<p><strong>La cremosidad del figura-8 suele inundar la pista con sonido de sala, pero el M 160 reescribe esa expectativa.</strong> Su cápsula de doble cinta emplea un patrón hipercardioide que rechaza las llegadas traseras, rareza genuina entre cintas que sienta bien a estudios sin tratamiento acústico completo. Cuerdas, pantallas de guitarra y metales habitan su zona declarada, donde la captura enfocada importa más que el ambiente de sala. La respuesta cubre 40 Hz–18 kHz; beyerdynamic no publica un SPL máximo oficial.</p><p>Los técnicos en salas modestas que buscan tono de cinta sin tratamiento acústico ganan un aliado honesto. Los puristas que buscan el lóbulo trasero espacioso del figura-8 clásico echarán de menos esa amplitud. Enmarcado como solución direccional de esta selección de cintas, el diseño cambia amplitud por control con plena intención.</p>",
         "products": [
           364
         ],
@@ -50551,8 +50551,8 @@
       {
         "heading": "Coles 4038: Seventy Years of BBC Warmth",
         "heading_es": "Coles 4038: setenta años de calidez de la BBC",
-        "content": "<p><strong>BBC corridors still echo through this microphone more than seventy years on.</strong> The 4038 carries the British broadcast heritage into drum overheads, brass, strings and vocal sessions where a warm vintage character flatters the source. Its passive figure-8 ribbon topology asks for generous clean gain and rewards careful placement, responding with a rounded top end and weighty midrange. Bandwidth spans 30Hz–15kHz with tolerance to 125 dB alongside a pad.</p><p>Producers chasing period-correct warmth on overheads and horns will feel at home immediately. Owners of modest preamps or bright untreated rooms face the practical hurdle, since the design exposes weak gain and harsh reflections. Treasured as the heritage voice of this guide, the legend rests on tone rather than convenience.</p>",
-        "content_es": "<p><strong>Los pasillos de la BBC todavía resuenan en este micrófono más de setenta años después.</strong> El 4038 traslada la herencia británica de radiodifusión a overheads de batería, metales, cuerdas y voces donde un carácter cálido vintage favorece la fuente. Su topología pasiva en figura-8 pide ganancia limpia generosa y premia la colocación cuidadosa, respondiendo con agudos redondeados y medios con peso. El ancho cubre 30Hz–15kHz con tolerancia hasta 125 dB junto a atenuador.</p><p>Productores tras calidez de época en overheads y vientos se sentirán en casa de inmediato. Dueños de previos modestos o salas brillantes sin tratar topan con el obstáculo práctico, porque el diseño delata la ganancia escasa y los reflejos duros. Atesorado como voz patrimonial de esta guía, la leyenda descansa en el tono y no en la comodidad.</p>",
+        "content": "<p><strong>BBC corridors still echo through this microphone more than seventy years on.</strong> The 4038 carries the British broadcast heritage into drum overheads, brass, strings and vocal sessions where a warm vintage character flatters the source. Its passive figure-8 ribbon topology asks for generous clean gain and rewards careful placement, responding with a rounded top end and weighty midrange. Bandwidth spans 30 Hz–15 kHz with tolerance to 125 dB alongside a pad.</p><p>Producers chasing period-correct warmth on overheads and horns will feel at home immediately. Owners of modest preamps or bright untreated rooms face the practical hurdle, since the design exposes weak gain and harsh reflections. Treasured as the heritage voice of this guide, the legend rests on tone rather than convenience.</p>",
+        "content_es": "<p><strong>Los pasillos de la BBC todavía resuenan en este micrófono más de setenta años después.</strong> El 4038 traslada la herencia británica de radiodifusión a los aéreos de batería, metales, cuerdas y voces donde un carácter cálido vintage favorece la fuente. Su topología pasiva en figura-8 pide ganancia limpia generosa y premia la colocación cuidadosa, respondiendo con agudos redondeados y medios con peso. El ancho de banda cubre 30 Hz–15 kHz con tolerancia hasta 125 dB y pad integrado.</p><p>Productores tras calidez de época en aéreos y metales se sentirán en casa de inmediato. Dueños de previos modestos o salas brillantes sin tratar topan con el obstáculo práctico, porque el diseño delata la ganancia escasa y los reflejos duros. Atesorado como voz patrimonial de esta guía, la leyenda descansa en el tono y no en la comodidad.</p>",
         "products": [
           207
         ],
@@ -50566,9 +50566,9 @@
       },
       {
         "heading": "Royer R-121: Built for Guitar Cabs, Forgiving on Placement",
-        "heading_es": "Royer R-121: pensada para cajas de guitarra, indulgente al colocarla",
-        "content": "<p><strong>Guitar cabinets separate microphone reputations from marketing claims within seconds.</strong> The R-121 brings a passive figure-8 ribbon built by hand in Burbank, California, pairing a smooth and open top end with a rich low register across amps, horns and drums. Placement stays forgiving while the capsule absorbs high SPL to 135 dB, and the 30Hz–15kHz bandwidth keeps harshness rounded rather than shaved. Session logic explains the loyalty: dial position, commit, move on.</p><p>Rock and brass engineers needing reliable amp and horn capture form the devoted core. Budget studios and those requiring phantom-powered convenience or ultra-extended highs must look sideways. Evaluated as the trusted core of this ribbon collection, the enduring session presence speaks through results rather than slogans.</p>",
-        "content_es": "<p><strong>Las cabinas de guitarra separan reputaciones de micrófonos y promesas de marketing en segundos.</strong> El R-121 aporta un ribbon pasivo en figura-8 fabricado a mano en Burbank, California, uniendo suave y abierta con registro grave rico en amplis, vientos y baterías. La colocación perdona mientras la cápsula absorbe nivel alto hasta 135 dB, y el ancho de 30Hz–15kHz redondea la aspereza sin afeitarla. La lógica de sesión explica la lealtad: colocar, fijar, seguir.</p><p>Técnicos de rock y metales tras captura fiable de amplis y vientos forman el núcleo devoto. Estudios ajustados y quienes requieran comodidad con phantom o agudos ultraextendidos mirarán hacia otro lado. Valorado como el clásico fiable de esta colección ribbon, la presencia duradera en sesiones habla con resultados y no con eslóganes.</p>",
+        "heading_es": "Royer R-121: pensado para pantallas de guitarra, indulgente al colocarlo",
+        "content": "<p><strong>Guitar cabinets separate microphone reputations from marketing claims within seconds.</strong> The R-121 brings a passive figure-8 ribbon built by hand in Burbank, California, pairing a smooth and open top end with a rich low register across amps, horns and drums. Placement stays forgiving while the capsule absorbs high SPL to 135 dB, and the 30 Hz–15 kHz bandwidth keeps harshness rounded rather than shaved. Session logic explains the loyalty: dial position, commit, move on.</p><p>Rock and brass engineers needing reliable amp and horn capture form the devoted core. Budget studios and those requiring phantom-powered convenience or ultra-extended highs must look sideways. Evaluated as the trusted core of this ribbon collection, the enduring session presence speaks through results rather than slogans.</p>",
+        "content_es": "<p><strong>Las pantallas de guitarra separan la reputación de un micro de las promesas de marketing en segundos.</strong> El R-121 aporta una cinta pasiva en figura-8 fabricada a mano en Burbank, California, uniendo una zona alta suave y abierta con un registro grave rico en amplis, metales y batería. La colocación perdona mientras la cápsula absorbe nivel alto hasta 135 dB, y el ancho de 30 Hz–15 kHz redondea la aspereza sin afeitarla. La lógica de sesión explica la lealtad: colocar, fijar, seguir.</p><p>Técnicos de rock y metales tras captura fiable de amplis y metales forman el núcleo devoto. Estudios ajustados y quienes requieran comodidad con phantom o agudos ultraextendidos mirarán hacia otro lado. Valorado como el clásico fiable de esta colección de cintas, la presencia duradera en sesiones habla con resultados y no con eslóganes.</p>",
         "products": [
           206
         ],
@@ -50613,23 +50613,23 @@
           "values": [
             {
               "value": "Budget home studio — vocals, sax, acoustic guitar",
-              "value_es": "estudio casero económico — voces, saxofón, guitarra acústica"
+              "value_es": "Estudio casero económico: voces, saxofón y guitarra acústica"
             },
             {
               "value": "Modern ribbon sound — acoustic instruments, piano",
-              "value_es": "Sonido ribbon moderno — instrumentos acústicos, piano"
+              "value_es": "Sonido de cinta moderno: instrumentos acústicos y piano"
             },
             {
               "value": "Treated studios — strings, guitar cabs, brass",
-              "value_es": "Estudios tratados — cuerdas, cabinas de guitarra, metales"
+              "value_es": "Estudios tratados: cuerdas, pantallas de guitarra y metales"
             },
             {
               "value": "Drum overheads — vintage BBC sound",
-              "value_es": "Overheads de batería — sonido vintage BBC"
+              "value_es": "Aéreos de batería: sonido BBC vintage"
             },
             {
               "value": "Pro guitar amp recording — the ribbon mic engineers trust most",
-              "value_es": "Grabación profesional de amplificadores — el ribbon que más usan los ingenieros"
+              "value_es": "Grabación profesional de amplificadores: la cinta en la que más confían los ingenieros"
             }
           ]
         },
@@ -50639,23 +50639,23 @@
           "values": [
             {
               "value": "Passive ribbon",
-              "value_es": "Ribbon pasivo"
+              "value_es": "Cinta pasiva"
             },
             {
-              "value": "Active ribbon (48V required)",
-              "value_es": "Ribbon activo (requiere 48V)"
+              "value": "Active ribbon (48 V required)",
+              "value_es": "Cinta activa (requiere 48 V)"
             },
             {
               "value": "Passive ribbon (double ribbon)",
-              "value_es": "Ribbon pasivo (doble cinta)"
+              "value_es": "Cinta pasiva (doble cinta)"
             },
             {
               "value": "Passive ribbon",
-              "value_es": "Ribbon pasivo"
+              "value_es": "Cinta pasiva"
             },
             {
               "value": "Passive ribbon",
-              "value_es": "Ribbon pasivo"
+              "value_es": "Cinta pasiva"
             }
           ]
         },
@@ -50724,8 +50724,8 @@
               "value_es": "135 dB"
             },
             {
-              "value": "125 dB",
-              "value_es": "125 dB"
+              "value": "Not published",
+              "value_es": "No publicado oficialmente"
             },
             {
               "value": "125 dB (with pad)",
@@ -50741,20 +50741,20 @@
     },
     "faq_q1": "What is a ribbon microphone?",
     "faq_a1": "A ribbon microphone uses a thin metal ribbon (usually aluminum) suspended in a magnetic field. When sound waves hit the ribbon, it vibrates and generates an electrical signal. Ribbon mics produce a warm, natural tone with a smooth high-end roll-off, making them ideal for vocals, guitar amps, brass, and drum overheads.",
-    "faq_q1_es": "¿Qué es un micrófono ribbon?",
-    "faq_a1_es": "Un micrófono ribbon utiliza una fina tira metálica (generalmente de aluminio) suspendida en un campo magnético. Cuando las ondas sonoras golpean la cinta, vibra y genera una señal eléctrica. Los ribbon producen un tono cálido y natural con un suave atenuamiento de agudos, lo que los hace ideales para voces, amplificadores de guitarra, metales y overheads de batería.",
+    "faq_q1_es": "¿Qué es un micrófono de cinta?",
+    "faq_a1_es": "Un micrófono de cinta utiliza una fina tira metálica (generalmente de aluminio) suspendida en un campo magnético. Cuando las ondas sonoras golpean la cinta, vibra y genera una señal eléctrica. Las cintas producen un tono cálido y natural con un suave atenuamiento de agudos, lo que los hace ideales para voces, amplificadores de guitarra, metales y los aéreos de batería.",
     "faq_q2": "Can I use phantom power with a ribbon microphone?",
-    "faq_a2": "Most passive ribbon mics should NEVER receive 48V phantom power — it can destroy the ribbon element instantly. The exception is active ribbon mics (like the sE Electronics Voodoo VR2) which require phantom power to operate their built-in preamp. Always check your mic's manual before connecting it to a channel with phantom power enabled.",
-    "faq_q2_es": "¿Puedo usar alimentación phantom con un micrófono ribbon?",
-    "faq_a2_es": "La mayoría de los ribbon pasivos NUNCA deben recibir alimentación phantom de 48V — puede destruir el elemento de cinta instantáneamente. La excepción son los ribbon activos (como el sE Electronics Voodoo VR2) que necesitan phantom power para operar su previo integrado. Siempre revisa el manual de tu micrófono antes de conectarlo a un canal con phantom power activado.",
+    "faq_a2": "Most passive ribbon mics should NEVER receive 48 V phantom power — it can destroy the ribbon element instantly. The exception is active ribbon mics (like the sE Electronics Voodoo VR2) which require phantom power to operate their built-in preamp. Always check your mic's manual before connecting it to a channel with phantom power enabled.",
+    "faq_q2_es": "¿Puedo usar alimentación phantom con un micrófono de cinta?",
+    "faq_a2_es": "La mayoría de las cintas pasivas NUNCA deben recibir alimentación phantom de 48 V — puede destruir el elemento de cinta instantáneamente. La excepción son las cintas activas (como el sE Electronics Voodoo VR2) que necesitan alimentación phantom para operar su previo integrado. Siempre revisa el manual de tu micrófono antes de conectarlo a un canal con phantom activado.",
     "faq_q3": "What is the best budget ribbon microphone?",
     "faq_a3": "The MXL R144 at around $149 is the best entry point into ribbon microphone technology. It delivers a warm, vintage tone that works beautifully on vocals, saxophones, and acoustic guitars. While it does not match the detail of the Royer R-121, it gives you 90% of the ribbon character at 10% of the price.",
-    "faq_q3_es": "¿Cuál es el mejor micrófono ribbon económico?",
-    "faq_a3_es": "El MXL R144 a aproximadamente $149 es el mejor punto de entrada a la tecnología de micrófonos de cinta. Ofrece un tono cálido y vintage que funciona de maravilla en voces, saxofones y guitarras acústicas. Aunque no iguala el detalle del Royer R-121, te ofrece el 90% del carácter ribbon al 10% del precio.",
+    "faq_q3_es": "¿Cuál es el mejor micrófono de cinta económico?",
+    "faq_a3_es": "El MXL R144 a aproximadamente $149 es el mejor punto de entrada a la tecnología de micrófonos de cinta. Ofrece un tono cálido y vintage que funciona de maravilla en voces, saxofones y guitarras acústicas. Aunque no iguala el detalle del Royer R-121, te ofrece el 90% del carácter de cinta al 10% del precio.",
     "faq_q4": "Which ribbon mic is best for guitar amps?",
     "faq_a4": "The Royer R-121 is the undisputed king for recording guitar amplifiers. It handles extremely high SPL without distortion, and its smooth midrange tames the harshness of distorted amps. For a budget alternative, the MXL R144 also works well on clean and edge-of-breakup amp tones.",
-    "faq_q4_es": "¿Qué micrófono ribbon es mejor para amplificadores de guitarra?",
-    "faq_a4_es": "El Royer R-121 es el rey indiscutible para grabar amplificadores de guitarra. Maneja SPL extremadamente alto sin distorsión, y sus medios suavizan la estridencia de los amps distorsionados. Como alternativa económica, el MXL R144 también funciona bien en tonos limpios y al borde de la saturación.",
+    "faq_q4_es": "¿Qué micrófono de cinta es mejor para amplificadores de guitarra?",
+    "faq_a4_es": "El Royer R-121 es el rey indiscutible para grabar amplificadores de guitarra. Maneja SPL extremadamente alto sin distorsión, y sus medios suavizan la estridencia de los amplificadores distorsionados. Como alternativa económica, el MXL R144 también funciona bien en tonos limpios y al borde de la saturación.",
     "featuredProducts": [
       206,
       207,
@@ -50763,8 +50763,8 @@
       366
     ],
     "image": "img/products/05f1f3c554.webp",
-    "verdict": "<p><strong>The reference in this category is <span class=\"product-name\">Royer R-121</span>.</strong> The industry-standard figure-8 ribbon microphone for guitar amps, horns, and drums. Hand-crafted in Burbank, California, its smooth, open top end and rich low end make it the most recorded ribbon mic in history.</p><p><strong><span class=\"product-name\">Coles 4038</span></strong> — The legendary British broadcast ribbon microphone, a favorite for drum overheads, brass, strings, and vocalists seeking a warm, vintage character with BBC heritage.</p><p><strong><span class=\"product-name\">Beyerdynamic M 160</span></strong> — A unique double-ribbon microphone with a hypercardioid polar pattern.</p><p><strong><span class=\"product-name\">sE Electronics Voodoo VR2</span></strong> — An active ribbon microphone that requires 48V phantom power. Its built-in preamp boosts the output signal, solving the low-level output problem of passive ribbons.</p><p><strong><span class=\"product-name\">MXL R144</span></strong> — The most affordable way to experience real ribbon microphone technology.</p>",
-    "verdict_es": "<p><strong>La referencia de la categoría es <span class=\"product-name\">Royer R-121</span>.</strong> El micrófono de cinta figura-8 de referencia para amplificadores de guitarra, vientos y baterías.</p><p><strong><span class=\"product-name\">MXL R144</span></strong> — La forma más económica de experimentar la tecnología real de micrófonos de cinta.</p><p><strong><span class=\"product-name\">sE Electronics Voodoo VR2</span></strong> — Un micrófono de cinta activo que requiere alimentación phantom de 48V.</p><p><strong><span class=\"product-name\">Beyerdynamic M 160</span></strong> — Un micrófono de cinta doble con patrón polar hipercardioide único.</p><p><strong><span class=\"product-name\">Coles 4038</span></strong> — El legendario micrófono de cinta británico de radiodifusión, un favorito para overheads de batería, metales.</p>",
+    "verdict": "<p><strong>The reference in this category is <span class=\"product-name\">Royer R-121</span>.</strong> The industry-standard figure-8 ribbon microphone for guitar amps, horns, and drums. Hand-crafted in Burbank, California, its smooth, open top end and rich low end make it the most recorded ribbon mic in history.</p><p><strong><span class=\"product-name\">Coles 4038</span></strong> — The legendary British broadcast ribbon microphone, a favorite for drum overheads, brass, strings, and vocalists seeking a warm, vintage character with BBC heritage.</p><p><strong><span class=\"product-name\">Beyerdynamic M 160</span></strong> — A unique double-ribbon microphone with a hypercardioid polar pattern.</p><p><strong><span class=\"product-name\">sE Electronics Voodoo VR2</span></strong> — An active ribbon microphone that requires 48 V phantom power. Its built-in preamp boosts the output signal, solving the low-level output problem of passive ribbons.</p><p><strong><span class=\"product-name\">MXL R144</span></strong> — The most affordable way to experience real ribbon microphone technology.</p>",
+    "verdict_es": "<p><strong>La referencia de la categoría es <span class=\"product-name\">Royer R-121</span>.</strong> El micrófono de cinta figura-8 de referencia para amplificadores de guitarra, metales y batería. Hecho a mano en Burbank, California, su zona alta suave y abierta y sus graves ricos lo convierten en el micrófono de cinta más grabado de la historia.</p><p><strong><span class=\"product-name\">MXL R144</span></strong> — La forma más económica de experimentar la tecnología real de micrófonos de cinta.</p><p><strong><span class=\"product-name\">sE Electronics Voodoo VR2</span></strong> — Un micrófono de cinta activo que requiere alimentación phantom de 48 V.</p><p><strong><span class=\"product-name\">Beyerdynamic M 160</span></strong> — Un micrófono de cinta doble con patrón polar hipercardioide único.</p><p><strong><span class=\"product-name\">Coles 4038</span></strong> — El legendario micrófono de cinta británico de radiodifusión, un favorito para los aéreos de batería, metales y cuerdas.</p>",
     "verdictProsCons": [
       {
         "name": "Royer R-121",
@@ -50779,7 +50779,7 @@
         "pros_es": [
           "El ribbon que más se usa para amplificadores y metales",
           "Extremo agudo suave y abierto que favorece fuentes ásperas",
-          "Maneja SPLs muy altos sin distorsión",
+          "Maneja niveles SPL muy altos sin distorsión",
           "Fabricado a mano en Burbank, California",
           "Patrón figura-8 proporciona rechazo natural de sala"
         ],
@@ -50791,11 +50791,11 @@
           "Not ideal for live sound without a high-quality preamp"
         ],
         "cons_es": [
-          "Muy cara — la opción premium en este grupo",
+          "Muy caro — la opción premium de este grupo",
           "Requiere previo de alta ganancia (60+ dB) por su baja salida",
-          "Pesada a 244 g — necesita un soporte robusto",
-          "Diseño pasivo requiere gestión cuidadosa de alimentación phantom",
-          "No ideal para sonido en vivo sin un previo de alta calidad"
+          "Pesado a 244 g — necesita un soporte robusto",
+          "El diseño pasivo requiere una gestión cuidadosa de alimentación phantom",
+          "No es ideal para directo sin un previo de alta calidad"
         ]
       },
       {
@@ -50809,11 +50809,11 @@
           "Built like a tank with timeless British construction"
         ],
         "pros_es": [
-          "Cinta en 8 con agudos suaves para overheads y metales",
-          "Carácter cálido y vintage perfecto para overheads y metales",
+          "Cinta en figura-8 con agudos suaves para aéreos y metales",
+          "Carácter cálido y vintage perfecto para metales, cuerdas y voces",
           "Cancelación figura-8 aísla la batería de reflexiones de sala",
-          "Funciona hermosamente en parejas para grabación estéreo de overheads",
-          "Construida como un tanque con construcción británica atemporal"
+          "Funciona de maravilla en pareja para grabación estéreo de aéreos",
+          "Construido como un tanque, con una construcción británica atemporal"
         ],
         "cons": [
           "Requires very high preamp gain — 65+ dB recommended",
@@ -50824,10 +50824,10 @@
         ],
         "cons_es": [
           "Requiere mucha ganancia del previo — se recomienda 65+ dB",
-          "Pesada y frágil — el elemento de cinta es delicado",
+          "Pesado y frágil — el elemento de cinta es delicado",
           "Sin filtro paso alto para combatir el zumbido de graves",
           "Respuesta de frecuencia alta limitada puede sonar oscura en algunas fuentes",
-          "Cara y difícil de encontrar nueva — muchos buscan unidades vintage"
+          "Caro y difícil de encontrar nuevo — muchos buscan unidades vintage"
         ]
       },
       {
@@ -50840,8 +50840,8 @@
           "Figure-8 pattern for natural stereo recording"
         ],
         "pros_es": [
-          "Suavidad ribbon pasiva para pantallas de guitarra y overheads al precio más bajo",
-          "Tono cálido y vintage excelente para cabinas y voces",
+          "Suavidad de cinta pasiva para pantallas de guitarra y aéreos al precio más bajo",
+          "Tono cálido y vintage excelente para pantallas y voces",
           "Más carácter que cualquier condensador a este precio",
           "Patrón figura-8 para grabación estéreo natural"
         ],
@@ -50854,9 +50854,9 @@
         ],
         "cons_es": [
           "Salida baja requiere 60+ dB de ganancia del previo",
-          "Calidad de construcción de nivel económico — manipula con cuidado",
+          "Construcción de nivel económico — manipúlalo con cuidado",
           "Menos detalle y claridad que micrófonos de cinta premium",
-          "Sin shock mount incluido en la caja",
+          "Sin suspensión antichoque incluida en la caja",
           "Diseño pasivo — evita la alimentación phantom a toda costa"
         ]
       },
@@ -50873,7 +50873,7 @@
           "Patrón hipercardioide único — el único ribbon que no es figura-8",
           "Diseño de doble cinta entrega rango medio detallado y articulado",
           "Rechaza sonido desde la parte trasera — ideal para aislamiento",
-          "Compacto y ligero comparado con otros ribbons"
+          "Compacto y ligero comparado con otras cintas"
         ],
         "cons": [
           "Narrower pickup pattern means less room sound",
@@ -50886,8 +50886,8 @@
           "Patrón de captura más estrecho significa menos sonido de sala",
           "Precio más alto que micrófonos de cinta económicos",
           "No es figura-8 — menos flexibilidad para técnicas de grabación estéreo",
-          "Requiere previo de alta ganancia como todos los ribbons pasivos",
-          "La respuesta de frecuencia atenua antes que algunos competidores"
+          "Requiere previo de alta ganancia como todas las cintas pasivas",
+          "La respuesta de frecuencia se atenúa antes que la de algunos competidores"
         ]
       },
       {
@@ -50897,34 +50897,34 @@
           "Active design — no need for a high-gain preamp",
           "Higher output than passive ribbons for easier recording",
           "Detailed, open sound ideal for acoustic instruments and piano",
-          "48V phantom power boosts internal preamp",
+          "48 V phantom power boosts internal preamp",
           "Modern ribbon tone with vintage warmth"
         ],
         "pros_es": [
           "Diseño activo — no necesita previo de alta ganancia",
-          "Mayor salida que ribbons pasivos para grabación más fácil",
+          "Mayor salida que las cintas pasivas para grabación más fácil",
           "Sonido detallado y abierto ideal para instrumentos acústicos y piano",
-          "Alimentación phantom de 48V activa el previo interno",
-          "Tono ribbon moderno con calidez vintage"
+          "La alimentación phantom de 48 V activa el previo interno",
+          "Tono de cinta moderno con calidez vintage"
         ],
         "cons": [
-          "Requires 48V phantom power to operate",
+          "Requires 48 V phantom power to operate",
           "Active electronics can introduce slight coloration",
           "More expensive than budget passive ribbons",
           "Less raw character than classic passive ribbon mics",
           "Newer design with less proven track record than Coles or Royer"
         ],
         "cons_es": [
-          "Requiere alimentación phantom de 48V para funcionar",
+          "Requiere alimentación phantom de 48 V para funcionar",
           "La electrónica activa puede introducir ligera coloración",
-          "Más cara que ribbons pasivos económicos",
+          "Más caro que las cintas pasivas económicas",
           "Menos carácter crudo que micrófonos de cinta pasivos clásicos",
           "Diseño más nuevo con menos historial comprobado que Coles o Royer"
         ]
       }
     ],
     "conclusion": "<p>I would recommend it without a second thought: <span class=\"product-name\">Royer R-121</span>. Hand-crafted in Burbank, California, its smooth, open top end and rich low end make it the most recorded ribbon mic in history.</p>",
-    "conclusion_es": "<p>La recomendaría sin pensarlo dos veces: <span class=\"product-name\">Royer R-121</span>. Fabricado a mano en Burbank, California, su suave y abierta y su rica lo convierten en el micrófono de cinta más grabado de la historia.</p>",
+    "conclusion_es": "<p>La recomendaría sin pensarlo dos veces: <span class=\"product-name\">Royer R-121</span>. Fabricado a mano en Burbank, California, su zona alta suave y abierta y sus graves ricos lo convierten en el micrófono de cinta más grabado de la historia.</p>",
     "datePublished": "2025-08-29",
     "relatedGuides": [
       "best-condenser-mics",
