@@ -8733,6 +8733,7 @@ window.hideAffiliateDisclosure=function(){var d=document.getElementById('affilia
   }
 })();
 </script>
+<script type="text/javascript" src="https://s.skimresources.com/js/314246X1803021.skimlinks.js"></script>
 </body>
 </html>`;
 }
