@@ -4139,8 +4139,8 @@
       {
         "heading": "The P120: Switches That Earn Their Place",
         "heading_es": "El P120: interruptores que marcan la diferencia",
-        "content": "<p><strong>The P120 gives you two controls the AT2020 lacks: a −20 dB pad and a 300 Hz bass cut.</strong> Close-miking a guitar cab, a snare or a loud singer is where the pad earns its place; AKG rates the mic at 130 dB SPL, or 150 dB with the pad engaged. The bass cut is blunt at 300 Hz, but it removes floor rumble and chest boom with one switch instead of a plugin.</p><p>The capsule is a 2/3-inch back electret, smaller than the 1-inch designs usually sold as large-diaphragm. It sounds warmer than the AT2020 and softer at the top, which flatters bright voices and takes the edge off cymbals. On a dark voice it can feel covered, and the 300 Hz cut is too high for some male voices. Self-noise is 19 dB-A. At 453 g it is heavier than the AT2020, and the box contains only a stand adapter — budget for a shock mount and a pouch.</p>",
-        "content_es": "<p><strong>El P120 te da dos controles que el AT2020 no tiene: un atenuador (pad) de −20 dB y un corte de graves a 300 Hz.</strong> Microfonear de cerca un ampli de guitarra, una caja o un cantante con mucha proyección es donde el pad tiene sentido; AKG declara 130 dB SPL, o 150 dB con el pad activado. El corte a 300 Hz es contundente, pero quita el retumbe del suelo y el exceso de cuerpo con un interruptor en vez de con un plugin.</p><p>La cápsula es una back electret de 2/3 de pulgada, más pequeña que los diseños de 1 pulgada que suelen venderse como gran diafragma. Suena más cálida que el AT2020 y más suave arriba, lo que favorece a voces brillantes y rebaja la dureza de los platos. En una voz oscura puede quedar tapada, y el corte a 300 Hz se queda alto para según qué voces masculinas. El ruido propio es de 19 dB-A. Con 453 g pesa más que el AT2020, y en la caja solo hay un adaptador de soporte: tendrás que comprar aparte una suspensión y una funda.</p>",
+        "content": "<p><strong>The P120 gives you two controls the AT2020 lacks: a −20 dB pad and a 300 Hz bass cut.</strong> Close-miking a guitar cab, a snare or a loud singer is where the pad earns its place; AKG rates the mic at 130 dB SPL, or 150 dB with the pad engaged. The bass cut is blunt at 300 Hz, but it removes floor rumble and chest boom with one switch instead of a plugin.</p><p>The capsule is a 2/3-inch back electret, smaller than the 1-inch designs usually sold as large-diaphragm. It sounds warmer than the AT2020 and softer at the top, which flatters bright voices and takes the edge off cymbals. On a dark voice it can feel covered, and the 300 Hz cut is too high for some male voices. Self-noise is 19 dBA. At 453 g it is heavier than the AT2020, and the box contains only a stand adapter — budget for a shock mount and a pouch.</p>",
+        "content_es": "<p><strong>El P120 te da dos controles que el AT2020 no tiene: un atenuador (pad) de −20 dB y un corte de graves a 300 Hz.</strong> Microfonear de cerca un ampli de guitarra, una caja o un cantante con mucha proyección es donde el pad tiene sentido; AKG declara 130 dB SPL, o 150 dB con el pad activado. El corte a 300 Hz es contundente, pero quita el retumbe del suelo y el exceso de cuerpo con un interruptor en vez de con un plugin.</p><p>La cápsula es una back electret de 2/3 de pulgada, más pequeña que los diseños de 1 pulgada que suelen venderse como gran diafragma. Suena más cálida que el AT2020 y más suave arriba, lo que favorece a voces brillantes y rebaja la dureza de los platos. En una voz oscura puede quedar tapada, y el corte a 300 Hz se queda alto para según qué voces masculinas. El ruido propio es de 19 dBA. Con 453 g pesa más que el AT2020, y en la caja solo hay un adaptador de soporte: tendrás que comprar aparte una suspensión y una funda.</p>",
         "products": [
           434
         ]
@@ -4311,18 +4311,18 @@
         {
           "label": "Self-noise",
           "label_es": "Ruido propio",
-          "val1": "20 dB SPL",
-          "val2": "19 dB-A",
-          "val1_es": "20 dB SPL",
-          "val2_es": "19 dB-A"
+          "val1": "20 dBA",
+          "val2": "19 dBA",
+          "val1_es": "20 dBA",
+          "val2_es": "19 dBA"
         },
         {
           "label": "Signal-to-noise ratio",
           "label_es": "Relación señal-ruido",
           "val1": "74 dB",
-          "val2": "75 dB-A",
+          "val2": "75 dBA",
           "val1_es": "74 dB",
-          "val2_es": "75 dB-A"
+          "val2_es": "75 dBA"
         },
         {
           "label": "Pad",
@@ -37498,7 +37498,7 @@
       {
         "heading": "Is the Shure SM57 the Best Microphone for Recording Guitar Amps?",
         "heading_es": "¿Es el Shure SM57 el mejor micrófono para grabar amplificadores de guitarra?",
-        "content": "<p><strong>The Shure SM57 costs and is the most widely used microphone for recording guitar amps in the history of recorded music.</strong> It's not the most expensive or the most technically sophisticated, but its frequency response is purpose-built for this job: it tightens the low end, adds a midrange push around 5 kHz, and tames harsh highs. The result is a guitar that sits in the mix without fighting the bass or the vocals.</p><p>Mic placement matters more than the mic itself. The common approach is to place the SM57 right against the grille, aimed at the edge of the cone where it meets the dust cap, at roughly a 30-degree angle. From there, small movements change the tone: toward the center gives more attack and bite; toward the edge gives more body and warmth. It's worth spending time moving the mic and listening to how the sound changes.</p><p>The SM57 also handles drums, brass instruments, and many other sources well. If you can only buy one mic for recording amps, the SM57 is the most practical choice. For the differences between the SM57 and its vocal sibling, see <a href=\"/guides/sm57-vs-sm58.html\" class=\"guide-link-btn\">SM57 vsM58 comparison</a></p>",
+        "content": "<p><strong>The Shure SM57 costs and is the most widely used microphone for recording guitar amps in the history of recorded music.</strong> It's not the most expensive or the most technically sophisticated, but its frequency response is purpose-built for this job: it tightens the low end, adds a midrange push around 5 kHz, and tames harsh highs. The result is a guitar that sits in the mix without fighting the bass or the vocals.</p><p>Mic placement matters more than the mic itself. The common approach is to place the SM57 right against the grille, aimed at the edge of the cone where it meets the dust cap, at roughly a 30-degree angle. From there, small movements change the tone: toward the center gives more attack and bite; toward the edge gives more body and warmth. It's worth spending time moving the mic and listening to how the sound changes.</p><p>The SM57 also handles drums, brass instruments, and many other sources well. If you can only buy one mic for recording amps, the SM57 is the most practical choice. For the differences between the SM57 and its vocal sibling, see <a href=\"/guides/sm57-vs-sm58.html\" class=\"guide-link-btn\">SM57 vs SM58 comparison</a></p>",
         "content_es": "<p><strong>El Shure SM57 es el micrófono más usado para grabar amplificadores de guitarra.</strong> Su respuesta en frecuencia está diseñada para este trabajo: recorta los graves, añade empuje en medios alrededor de 5 kHz y suaviza los agudos excesivos.</p><p>La posición del micrófono importa más que el micrófono mismo. Colócalo sobre la rejilla, apuntando al borde del cono, con un ángulo de unos 30 grados. Hacia el centro da más ataque; hacia el borde da más cuerpo.</p><p>Si solo puedes comprar un micrófono para amplificadores, el SM57 es la opción más práctica. Para las diferencias con su hermano vocal, consulta nuestra <a href=\"/guides/sm57-vs-sm58_es.html\" class=\"guide-link-btn\">SM57 vs SM58: ¿cuál para voz y amplis? (prueba real)</a></p>",
         "products": [
           5
@@ -39911,7 +39911,7 @@
       {
         "heading": "Dynamic Microphones: Dependable and Rugged",
         "heading_es": "Micrófonos dinámicos: los clásicos de escenario",
-        "content": "<p><strong>Dynamic mics are the most versatile microphones you can own.</strong> They use a moving-coil diaphragm that requires no power, handles extreme SPL without distortion, and survives drops, feedback, and years of touring. If you record guitar amps, snare drums, brass, or live vocals, a dynamic mic is your first purchase.</p><p>If you're looking for a mic for streaming or gaming instead, see <a class=\"guide-link-btn\" href=\"/guides/mics-for-creators.html\">Best microphones for streamers and creators guide</a>.</p><p><strong>What to look for:</strong> Frequency response shaped for the source (presence boost for vocals, flat for instruments), cardioid pattern for off-axis rejection, and build quality. The Shure SM57 is the go-to choice — every studio and stage owns dozens. For broadcast and podcasting, the <strong>Shure SM7dB</strong> delivers the same warm SM7B voice with an extra +18 or +28 dB of clean gain built right in, so you can skip the Cloudlifter.</p><p>Jump to <a class=\"guide-link-btn\" href=\"/guides/sm57-vs-sm58.html\">SM57 vsM58 comparison</a></p>",
+        "content": "<p><strong>Dynamic mics are the most versatile microphones you can own.</strong> They use a moving-coil diaphragm that requires no power, handles extreme SPL without distortion, and survives drops, feedback, and years of touring. If you record guitar amps, snare drums, brass, or live vocals, a dynamic mic is your first purchase.</p><p>If you're looking for a mic for streaming or gaming instead, see <a class=\"guide-link-btn\" href=\"/guides/mics-for-creators.html\">Best microphones for streamers and creators guide</a>.</p><p><strong>What to look for:</strong> Frequency response shaped for the source (presence boost for vocals, flat for instruments), cardioid pattern for off-axis rejection, and build quality. The Shure SM57 is the go-to choice — every studio and stage owns dozens. For broadcast and podcasting, the <strong>Shure SM7dB</strong> delivers the same warm SM7B voice with an extra +18 or +28 dB of clean gain built right in, so you can skip the Cloudlifter.</p><p>Jump to <a class=\"guide-link-btn\" href=\"/guides/sm57-vs-sm58.html\">SM57 vs SM58 comparison</a></p>",
         "content_es": "<p><strong>Los micrófonos dinámicos son los más versátiles que puedes poseer.</strong> Utilizan un diafragma de bobina móvil que no necesita alimentación, aguantan SPL extremo sin distorsión y sobreviven caídas, acoples y años de gira. Si grabas amplificadores, cajas de batería, metales o voces en vivo, un dinámico es tu primera compra.</p><p><strong>Qué buscar:</strong> Respuesta de frecuencia adaptada a la fuente (realce de presencia para voces, plana para instrumentos), patrón cardioide para rechazo fuera de eje, y calidad de construcción. El Shure SM57 es el estándar de la industria — cada estudio y escenario tiene docenas. Para broadcast y podcasting, el <strong>Shure SM7dB</strong> ofrece la misma voz cálida del SM7B con +18 o +28 dB de ganancia limpia incorporados, así que puedes ahorrarte el Cloudlifter.</p><p>Lee nuestra <a class=\"guide-link-btn\" href=\"/guides/sm57-vs-sm58_es.html\">comparativa SM57 vs SM58: ¿cuál para voz y amplis? (prueba real)</a></p>",
         "products": [
           1,
@@ -39931,8 +39931,8 @@
       {
         "heading": "Condenser Microphones: Studio Detail and Clarity",
         "heading_es": "Micrófonos de condensador: detalle y claridad de estudio",
-        "content": "<p><strong>Condenser mics capture the detail that dynamics miss.</strong> They use an electrified diaphragm that responds to the subtlest nuances — breath, string squeak, room ambience. They need 48V phantom from your interface and are more fragile than dynamics, but the sound quality is hard to beat for studio vocals, acoustic instruments, and drum overheads.</p><p><strong>What to look for:</strong> Diaphragm size (large for vocals, small for instruments), self-noise (lower is better), maximum SPL, and polar pattern versatility. Budget condensers like the AT2020 and Rode NT1 offer impressive quality for under $200. The <strong>AKG C414 XLII</strong> is the professional standard — nine polar patterns, detailed transient response, and a lifetime investment that grows with your skills.</p><p>See <a class=\"guide-link-btn\" href=\"/guides/best-instrument-mics.html\">Best instrument microphones guide</a> or <a class=\"guide-link-btn\" href=\"/guides/budget-mics.html\">Budget microphones guide</a> for affordable options.</p>",
-        "content_es": "<p><strong>Los condensadores capturan el detalle que los dinámicos pierden.</strong> Utilizan un diafragma electrificado que responde a los matices más sutiles — aliento, roce de cuerdas, ambiente de sala. Necesitan phantom de 48V de la interfaz y son más frágiles que los dinámicos, pero su calidad de sonido es inigualable para voces de estudio, instrumentos acústicos y platos de batería.</p><p><strong>Qué buscar:</strong> Tamaño del diafragma (grande para voces, pequeño para instrumentos), ruido propio (menor es mejor), SPL máximo y versatilidad de patrón polar. Los condensadores económicos como el AT2020 y Rode NT1 ofrecen calidad destacada por menos de $200. El <strong>AKG C414 XLII</strong> es el estándar profesional — nueve patrones polares, detalle impecable y una inversión de por vida que crece con tus habilidades.</p><p>Consulta nuestra <a class=\"guide-link-btn\" href=\"/guides/best-instrument-mics_es.html\">guía de mejores micrófonos de instrumento</a> o nuestra <a class=\"guide-link-btn\" href=\"/guides/budget-mics_es.html\">Guía de micrófonos económicos</a> para opciones asequibles.</p>",
+        "content": "<p><strong>Condenser mics capture the detail that dynamics miss.</strong> They use an electrified diaphragm that responds to the subtlest nuances — breath, string squeak, room ambience. They need 48 V phantom from your interface and are more fragile than dynamics, but the sound quality is hard to beat for studio vocals, acoustic instruments, and drum overheads.</p><p><strong>What to look for:</strong> Diaphragm size (large for vocals, small for instruments), self-noise (lower is better), maximum SPL, and polar pattern versatility. Budget condensers like the AT2020 and Rode NT1 offer impressive quality for under $200. The <strong>AKG C414 XLII</strong> is the professional standard — nine polar patterns, detailed transient response, and a lifetime investment that grows with your skills.</p><p>See <a class=\"guide-link-btn\" href=\"/guides/best-instrument-mics.html\">Best instrument microphones guide</a> or <a class=\"guide-link-btn\" href=\"/guides/budget-mics.html\">Budget microphones guide</a> for affordable options.</p>",
+        "content_es": "<p><strong>Los condensadores capturan el detalle que los dinámicos pierden.</strong> Utilizan un diafragma electrificado que responde a los matices más sutiles — aliento, roce de cuerdas, ambiente de sala. Necesitan phantom de 48 V de la interfaz y son más frágiles que los dinámicos, pero su calidad de sonido es inigualable para voces de estudio, instrumentos acústicos y platos de batería.</p><p><strong>Qué buscar:</strong> Tamaño del diafragma (grande para voces, pequeño para instrumentos), ruido propio (menor es mejor), SPL máximo y versatilidad de patrón polar. Los condensadores económicos como el AT2020 y Rode NT1 ofrecen calidad destacada por menos de $200. El <strong>AKG C414 XLII</strong> es el estándar profesional — nueve patrones polares, detalle impecable y una inversión de por vida que crece con tus habilidades.</p><p>Consulta nuestra <a class=\"guide-link-btn\" href=\"/guides/best-instrument-mics_es.html\">guía de mejores micrófonos de instrumento</a> o nuestra <a class=\"guide-link-btn\" href=\"/guides/budget-mics_es.html\">Guía de micrófonos económicos</a> para opciones asequibles.</p>",
         "products": [
           4,
           3,
@@ -39952,13 +39952,13 @@
         "specs": {}
       },
       {
-        "content": "<p><strong>Ribbon mics deliver the warm, vintage tone that condensers and dynamics cannot replicate.</strong> They use a thin aluminum ribbon suspended in a magnetic field to capture sound with a natural smooth high-frequency roll-off that flatters harsh sources like distorted guitars, brass, and cymbals.</p><p><strong>Critical warning:</strong> Most passive ribbon mics should NEVER receive 48V phantom power — it can destroy the ribbon element instantly. Always check if your mic is passive or active before connecting it.</p><p><strong>What to look for:</strong> For home studios, the sE X1 R at ~$249 gives you genuine ribbon smoothness for harsh voices at a fraction of the boutique price. If you need a ribbon for untreated rooms, the Beyerdynamic M 160's hypercardioid pattern rejects room noise better than any figure-8 ribbon.</p><p>See <a class=\"guide-link-btn\" href=\"/guides/best-ribbon-mics.html\">Best ribbon microphones guide</a> for the full comparison and detailed reviews.</p>",
-        "content_es": "<p><strong>Los ribbon entregan el tono cálido y vintage que ni los condensadores ni los dinámicos pueden replicar.</strong> Utilizan una fina tira de aluminio suspendida en un campo magnético para capturar sonido con un suave atenuamiento de agudos que favorece fuentes ásperas como guitarras distorsionadas, metales y platillos.</p><p><strong>Advertencia crítica:</strong> La mayoría de los ribbon pasivos NUNCA deben recibir alimentación phantom de 48V — puede destruir el elemento de cinta instantáneamente. Siempre verifica si el micrófono es pasivo o activo antes de conectarlo.</p><p><strong>Qué buscar:</strong> Para estudios caseros, el sE X1 R por ~$249 te da suavidad de cinta real para voces ásperas a una fracción del precio boutique. Si necesitas un ribbon para cuartos sin tratamiento, el patrón hipercardioide del Beyerdynamic M 160 rechaza el ruido de la sala mejor que cualquier ribbon de figura-8.</p><p>Consulta nuestra <a class=\"guide-link-btn\" href=\"/guides/best-ribbon-mics_es.html\">guía de mejores micrófonos ribbon</a> para la comparativa completa y reseñas detalladas.</p>",
+        "content": "<p><strong>Ribbon mics deliver the warm, vintage tone that condensers and dynamics cannot replicate.</strong> They use a thin aluminum ribbon suspended in a magnetic field to capture sound with a natural smooth high-frequency roll-off that flatters harsh sources like distorted guitars, brass, and cymbals.</p><p><strong>Critical warning:</strong> Most passive ribbon mics should NEVER receive 48 V phantom power — it can destroy the ribbon element instantly. Always check if your mic is passive or active before connecting it.</p><p><strong>What to look for:</strong> For home studios, the sE X1 R at ~$249 gives you genuine ribbon smoothness for harsh voices at a fraction of the boutique price. If you need a ribbon for untreated rooms, the Beyerdynamic M 160's hypercardioid pattern rejects room noise better than any figure-8 ribbon.</p><p>See <a class=\"guide-link-btn\" href=\"/guides/best-ribbon-mics.html\">Best ribbon microphones guide</a> for the full comparison and detailed reviews.</p>",
+        "content_es": "<p><strong>Las cintas entregan el tono cálido y vintage que ni los condensadores ni los dinámicos pueden replicar.</strong> Utilizan una fina tira de aluminio suspendida en un campo magnético para capturar sonido con un suave atenuamiento de agudos que favorece fuentes ásperas como guitarras distorsionadas, metales y platillos.</p><p><strong>Advertencia crítica:</strong> La mayoría de las cintas pasivas NUNCA deben recibir alimentación phantom de 48 V — puede destruir el elemento de cinta instantáneamente. Siempre verifica si el micrófono es pasivo o activo antes de conectarlo.</p><p><strong>Qué buscar:</strong> Para estudios caseros, el sE X1 R por ~$249 te da suavidad de cinta real para voces ásperas a una fracción del precio boutique. Si necesitas una cinta para salas sin tratamiento, el patrón hipercardioide del Beyerdynamic M 160 rechaza el ruido de la sala mejor que cualquier cinta de figura-8.</p><p>Consulta nuestra <a class=\"guide-link-btn\" href=\"/guides/best-ribbon-mics_es.html\">guía de mejores micrófonos de cinta</a> para la comparativa completa y reseñas detalladas.</p>",
         "products": [
           675
         ],
         "heading": "Ribbon Microphones: Vintage Warmth for the Modern Studio",
-        "heading_es": "Micrófonos ribbon: calidez vintage para el estudio moderno",
+        "heading_es": "Micrófonos de cinta: calidez vintage para el estudio moderno",
         "skipMedia": true,
         "verdict": "",
         "verdict_es": "",
@@ -39986,9 +39986,9 @@
       },
       {
         "heading": "Rode NT1 5th Generation: Silence Plus 32-Bit Float That Never Clips",
-        "heading_es": "Rode NT1 5th Generation: silencio más 32 bits flotantes que nunca saturan",
-        "content": "<strong>Silence makes compression behave.</strong> The NT1 5th Generation offers a cardioid condenser path with self-noise rated at 4dBA, Dual Connect XLR plus USB-C output, and 32-bit float capture across 20 Hz to 20 kHz. The warm and smooth voicing keeps sung phrases polished, while the included shock mount and pop filter settle the mic into treated rooms quickly. Low-mass engineering preserves transient honesty. The microphone suits treated studios recording sung vocals, narration, and acoustic instruments where clean gain reveals everything. Untreated reflective rooms and loud stage bleed expose the condenser compromise, since the sensitive capsule captures ambience alongside the source, so noisy shared flats blunt its finest advantage.",
-        "content_es": "<strong>El silencio hace que la compresión responda bien.</strong> El NT1 de quinta generación es un condensador cardioide con ruido propio de 4dBA, salida Dual Connect XLR más USB-C y captura en coma flotante de 32 bits entre 20 Hz y 20 kHz. La voz sale cálida y suave, con las frases cantadas siempre pulidas, y la suspensión y el filtro incluidos dejan el micro listo en salas tratadas sin esperas. Su construcción ligera conserva unos transitorios honestos. Es el micro para estudios tratados que graban voz cantada, narración e instrumentos acústicos, donde la ganancia limpia lo muestra todo. Las salas reflectantes sin tratar y lo que se cuela del escenario muestran el compromiso del condensador: la cápsula sensible recoge ambiente junto a la fuente, así que en un piso ruidoso compartido pierde su mejor virtud.",
+        "heading_es": "Rode NT1 5th Generation: silencio más coma flotante de 32 bits que nunca satura",
+        "content": "<strong>Silence makes compression behave.</strong> The NT1 5th Generation offers a cardioid condenser path with self-noise rated at 4 dBA, Dual Connect XLR plus USB-C output, and 32-bit float capture across 20 Hz to 20 kHz. The warm and smooth voicing keeps sung phrases polished, while the included shock mount and pop filter settle the mic into treated rooms quickly. Low-mass engineering preserves transient honesty. The microphone suits treated studios recording sung vocals, narration, and acoustic instruments where clean gain reveals everything. Untreated reflective rooms and loud stage bleed expose the condenser compromise, since the sensitive capsule captures ambience alongside the source, so noisy shared flats blunt its finest advantage.",
+        "content_es": "<strong>El silencio hace que la compresión responda bien.</strong> El NT1 de quinta generación es un condensador cardioide con ruido propio de 4 dBA, salida Dual Connect XLR más USB-C y captura en coma flotante de 32 bits entre 20 Hz y 20 kHz. La voz sale cálida y suave, con las frases cantadas siempre pulidas, y la suspensión y el filtro incluidos dejan el micro listo en salas tratadas sin esperas. Su construcción ligera conserva unos transitorios honestos. Es el micro para estudios tratados que graban voz cantada, narración e instrumentos acústicos, donde la ganancia limpia lo muestra todo. Las salas reflectantes sin tratar y lo que se cuela del escenario muestran el compromiso del condensador: la cápsula sensible recoge ambiente junto a la fuente, así que en un piso ruidoso compartido pierde su mejor virtud.",
         "products": [
           3
         ],
@@ -40020,7 +40020,7 @@
         "heading": "AKG C414 XLII: One Locker Mic Instead of Three Specialists",
         "heading_es": "AKG C414 XLII: un solo micrófono en vez de tres especialistas",
         "content": "<strong>One locker mic that adapts across sessions saves more money than three narrow specialists.</strong> The C414 XLII takes that role with a large-diaphragm condenser platform offering nine polar patterns, stretching from intimate vocals to grand piano with fine detail. Pattern switching reshapes room balance, ensemble width, and rejection without swapping stands. Build and tolerances reflect a flagship meant for daily professional rotation. The microphone suits project rooms and professional lockers needing a single detailed condenser for voices, strings, and keys. Complexity and a revealing nature punish careless placement and poor rooms, so beginners without treatment or pattern experience extract a fraction of the value while veterans exploit every switch.",
-        "content_es": "<strong>Un solo micro de armario que se adapta entre sesiones ahorra más que tres especialistas limitados.</strong> El C414 XLII asume ese papel con su condensador de diafragma grande y nueve patrones polares, desde voces íntimas hasta piano de cola con todo detalle. Cambiar de patrón ajusta el balance de sala, la anchura del conjunto y el rechazo sin mover un pie. Construcción y tolerancias pensado para rotación profesional diaria. Es el micro para salas de proyecto y armarios profesionales que necesitan un único condensador detallado para voces, cuerdas y teclas. Su complejidad y su carácter revelador castigan la colocación descuidada y las malas salas: sin tratamiento o experiencia con patrones solo aprovechas una fracción de su valor, mientras los veteranos le sacan partido a cada interruptor.",
+        "content_es": "<strong>Un solo micro de armario que se adapta entre sesiones ahorra más que tres especialistas limitados.</strong> El C414 XLII asume ese papel con su condensador de diafragma grande y nueve patrones polares, desde voces íntimas hasta piano de cola con todo detalle. Cambiar de patrón ajusta el balance de sala, la anchura del conjunto y el rechazo sin mover un pie. Construcción y tolerancias pensadas para rotación profesional diaria. Es el micro para salas de proyecto y armarios profesionales que necesitan un único condensador detallado para voces, cuerdas y teclas. Su complejidad y su carácter revelador castigan la colocación descuidada y las malas salas: sin tratamiento o experiencia con patrones solo aprovechas una fracción de su valor, mientras los veteranos le sacan partido a cada interruptor.",
         "products": [
           4
         ],
@@ -40051,8 +40051,8 @@
       {
         "heading": "Shure SM7dB: The SM7B With the Preamp Already Inside",
         "heading_es": "Shure SM7dB: el SM7B con el previo ya dentro",
-        "content": "<p><strong>The SM7B for interfaces that ran out of gain.</strong> Identical warm broadcast capsule and voicing switches, with a built-in preamp adding clean +18 or +28 dB before the signal leaves the mic. No Cloudlifter, no FetHead, no extra box and cable in the chain.</p><p>It costs more than the classic and the preamp needs no thought — set it once and forget it. For owners of modest interfaces and portable recorders, it removes the single biggest SM7B headache at the source.</p><p><strong>SM7B or SM7dB?</strong> Same sound, different math: the classic SM7B at ~$439 needs around 60 dB of clean gain, so with a standard desktop interface you add a ~$150 inline booster and a second cable — roughly $589 total. The SM7dB at ~$549 builds +18/+28 dB into the mic and runs on any interface with 48V phantom, saving about $40 and the extra box. Keep the classic only if you already own a high-gain interface or a booster.</p>",
-        "content_es": "<p><strong>El SM7B para interfaces que se quedaron sin ganancia.</strong> La misma cápsula cálida broadcast e interruptores de ecualización, con un previo integrado que suma +18 o +28 dB limpios antes de que la señal salga del micro. Sin Cloudlifter, sin FetHead, sin caja ni cable extra en la cadena.</p><p>Cuesta más que el clásico y el previo no necesita atención: se ajusta una vez y se olvida. Para dueños de interfaces modestas y grabadoras portátiles, elimina de raíz el mayor dolor de cabeza del SM7B.</p><p><strong>¿SM7B o SM7dB?</strong> Mismo sonido, distintas cuentas: el SM7B clásico por ~$439 pide unos 60 dB de ganancia limpia, así que con una interfaz estándar de escritorio sumas un booster de ~$150 y un segundo cable — unos $589 en total. El SM7dB por ~$549 integra +18/+28 dB en el micro y funciona con el phantom 48V de cualquier interfaz, ahorrando unos $40 y la caja extra. Quédate el clásico solo si ya tienes una interfaz de previos potentes o un booster.</p>",
+        "content": "<p><strong>The SM7B for interfaces that ran out of gain.</strong> Identical warm broadcast capsule and voicing switches, with a built-in preamp adding clean +18 or +28 dB before the signal leaves the mic. No Cloudlifter, no FetHead, no extra box and cable in the chain.</p><p>It costs more than the classic and the preamp needs no thought — set it once and forget it. For owners of modest interfaces and portable recorders, it removes the single biggest SM7B headache at the source.</p><p><strong>SM7B or SM7dB?</strong> Same sound, different math: the classic SM7B at ~$439 needs around 60 dB of clean gain, so with a standard desktop interface you add a ~$150 inline booster and a second cable — roughly $589 total. The SM7dB at ~$549 builds +18/+28 dB into the mic and runs on any interface with 48 V phantom, saving about $40 and the extra box. Keep the classic only if you already own a high-gain interface or a booster.</p>",
+        "content_es": "<p><strong>El SM7B para interfaces que se quedaron sin ganancia.</strong> La misma cápsula cálida broadcast e interruptores de ecualización, con un previo integrado que suma +18 o +28 dB limpios antes de que la señal salga del micro. Sin Cloudlifter, sin FetHead, sin caja ni cable extra en la cadena.</p><p>Cuesta más que el clásico y el previo no necesita atención: se ajusta una vez y se olvida. Para dueños de interfaces modestas y grabadoras portátiles, elimina de raíz el mayor dolor de cabeza del SM7B.</p><p><strong>¿SM7B o SM7dB?</strong> Mismo sonido, distintas cuentas: el SM7B clásico por ~$439 pide unos 60 dB de ganancia limpia, así que con una interfaz estándar de escritorio sumas un booster de ~$150 y un segundo cable — unos $589 en total. El SM7dB por ~$549 integra +18/+28 dB en el micro y funciona con el phantom de 48 V de cualquier interfaz, ahorrando unos $40 y la caja extra. Quédate el clásico solo si ya tienes una interfaz de previos potentes o un booster.</p>",
         "products": [
           321
         ],
@@ -40086,8 +40086,8 @@
         "products": [
           672
         ],
-        "content": "<p><strong>The LCT 240 PRO is the modern budget condenser done right: crisp, detailed brightness that needs little EQ.</strong> Its 17 mm capsule covers 20 Hz to 20 kHz with 16.7 mV/Pa sensitivity, 19 dBA self-noise and 142 dB SPL handling, so it moves from vocals to acoustic guitars to drums without complaint. Mount, windscreen and bag come in the box; it needs 48V phantom like any condenser.</p><p><strong>Know the limits.</strong> The hyped top end that makes vocals cut can bite on some voices, there is no pad or low-cut for loud sources, and the basic clip mount means budgeting a shockmount separately. One pattern, one job — done well for around $149.</p>",
-        "content_es": "<p><strong>El LCT 240 PRO es el condensador económico moderno bien hecho: brillo nítido y detallado que pide poco EQ.</strong> Su cápsula de 17 mm cubre 20 Hz a 20 kHz con 16,7 mV/Pa, 19 dBA de ruido propio y 142 dB SPL, así que pasa de voces a acústicas y batería sin rechistar. Soporte, antipop y funda vienen en la caja; pide phantom 48V como cualquier condensador.</p><p><strong>Conoce sus límites:</strong> los agudos realzados que hacen destacar voces pueden resultar agresivos en algunas, no hay pad ni atenuador para fuentes fuertes, y la pinza básica avisa de que necesitarás un soporte aparte. Un patrón, un trabajo, bien hecho por unos $149.</p>",
+        "content": "<p><strong>The LCT 240 PRO is the modern budget condenser done right: crisp, detailed brightness that needs little EQ.</strong> Its 17 mm capsule covers 20 Hz to 20 kHz with 16.7 mV/Pa sensitivity, 19 dBA self-noise and 142 dB SPL handling, so it moves from vocals to acoustic guitars to drums without complaint. Mount, windscreen and bag come in the box; it needs 48 V phantom like any condenser.</p><p><strong>Know the limits.</strong> The hyped top end that makes vocals cut can bite on some voices, there is no pad or low-cut for loud sources, and the basic clip mount means budgeting a shockmount separately. One pattern, one job — done well for around $149.</p>",
+        "content_es": "<p><strong>El LCT 240 PRO es el condensador económico moderno bien hecho: brillo nítido y detallado que pide poco EQ.</strong> Su cápsula de 17 mm cubre 20 Hz a 20 kHz con 16,7 mV/Pa, 19 dBA de ruido propio y 142 dB SPL, así que pasa de voces a acústicas y batería sin rechistar. Soporte, antipop y funda vienen en la caja; pide phantom de 48 V como cualquier condensador.</p><p><strong>Conoce sus límites:</strong> los agudos realzados que hacen destacar voces pueden resultar agresivos en algunas, no hay pad ni atenuador para fuentes fuertes, y la pinza básica avisa de que necesitarás un soporte aparte. Un patrón, un trabajo, bien hecho por unos $149.</p>",
         "verdict": "",
         "verdict_es": "",
         "pros": [],
@@ -40102,8 +40102,8 @@
         "products": [
           652
         ],
-        "content": "<p><strong>The LCT 440 PURE is the mic that kills upgrades: a 1-inch true condenser with 7 dBA self-noise, 140 dB SPL and 27.4 mV/Pa over a flat 20 Hz to 20 kHz response.</strong> Shockmount, magnetic pop filter and windscreen ship in the box, so it records cleanly from minute one. No pad, no filters, no gimmicks — pure simplicity aimed at vocals and instruments that must sit in a mix fast.</p><p><strong>Know the limits.</strong> Cardioid only, 48V required with no USB path, and a fixed character that a multi-pattern mic would vary. But nothing under $300 embarrasses flagships like this.</p>",
-        "content_es": "<p><strong>El LCT 440 PURE es el micro que te hace olvidar la siguiente compra: condensador real de 1 pulgada con 7 dBA, 140 dB SPL y 27,4 mV/Pa sobre respuesta plana 20 Hz a 20 kHz.</strong> Soporte, antipop magnético y paravientos vienen en la caja, así que graba limpio desde el minuto uno. Sin pad, sin filtros, sin trucos: simplicidad pura para voces e instrumentos que tienen que sentarse rápido en la mezcla.</p><p><strong>Conoce sus límites:</strong> solo cardioide, phantom obligatorio y sin vía USB, y un carácter fijo donde un multipatrón te daría opciones. Pero nada por menos de $300 pone en aprietos a los como este.</p>",
+        "content": "<p><strong>The LCT 440 PURE is the mic that kills upgrades: a 1-inch true condenser with 7 dBA self-noise, 140 dB SPL and 27.4 mV/Pa over a flat 20 Hz to 20 kHz response.</strong> Shockmount, magnetic pop filter and windscreen ship in the box, so it records cleanly from minute one. No pad, no filters, no gimmicks — pure simplicity aimed at vocals and instruments that must sit in a mix fast.</p><p><strong>Know the limits.</strong> Cardioid only, 48 V required with no USB path, and a fixed character that a multi-pattern mic would vary. But nothing under $300 embarrasses flagships like this.</p>",
+        "content_es": "<p><strong>El LCT 440 PURE es el micro que te hace olvidar la siguiente compra: condensador real de 1 pulgada con 7 dBA, 140 dB SPL y 27,4 mV/Pa sobre respuesta plana 20 Hz a 20 kHz.</strong> Soporte, antipop magnético y paravientos vienen en la caja, así que graba limpio desde el minuto uno. Sin pad, sin filtros, sin trucos: simplicidad pura para voces e instrumentos que tienen que sentarse rápido en la mezcla.</p><p><strong>Conoce sus límites:</strong> solo cardioide, phantom obligatorio y sin vía USB, y un carácter fijo donde un multipatrón te daría opciones. Pero nada por menos de $300 pone en aprietos a los buques insignia como este.</p>",
         "verdict": "",
         "verdict_es": "",
         "pros": [],
@@ -40118,8 +40118,8 @@
         "products": [
           673
         ],
-        "content": "<p><strong>The Origin is British high-fidelity engineering you can drop: a hand-selected 1-inch capsule with transformerless circuitry covering 20 Hz to 20 kHz with 127 dB SPL handling.</strong> The wave-form steel mesh head shrugs off knocks and carries a built-in metal pop filter that beats traditional hoops, while -10 dB pad and bass roll-off switches handle loud sources and rumble. Direct-to-stand mounting included; 48V phantom required.</p><p><strong>Know the limits.</strong> Cardioid only, and the SwiftShield shockmount costs extra. Its high sensitivity flatters treated rooms and exposes untreated ones — placement and distance do the rest for around $269.</p>",
-        "content_es": "<p><strong>El Origin es alta fidelidad británica que puedes dejar caer: cápsula seleccionada de 1 pulgada con circuito sin transformador cubriendo 20 Hz a 20 kHz con 127 dB SPL.</strong> El cabezal wave-form de acero aguanta golpes y lleva un antipop metálico integrado que supera a los aros tradicionales, mientras el pad de -10 dB y el corte de graves doman fuentes fuertes y retumbes. Montaje directo a pie incluido, con phantom 48V obligatorio. Conoce sus límites: solo cardioide, y el soporte SwiftShield se vende aparte. Su alta sensibilidad pide salas tratadas y deja en evidencia a las demás: la colocación y la distancia hacen el resto por unos $269.</p>",
+        "content": "<p><strong>The Origin is British high-fidelity engineering you can drop: a hand-selected 1-inch capsule with transformerless circuitry covering 20 Hz to 20 kHz with 127 dB SPL handling.</strong> The wave-form steel mesh head shrugs off knocks and carries a built-in metal pop filter that beats traditional hoops, while -10 dB pad and bass roll-off switches handle loud sources and rumble. Direct-to-stand mounting included; 48 V phantom required.</p><p><strong>Know the limits.</strong> Cardioid only, and the SwiftShield shockmount costs extra. Its high sensitivity flatters treated rooms and exposes untreated ones — placement and distance do the rest for around $269.</p>",
+        "content_es": "<p><strong>El Origin es alta fidelidad británica que puedes dejar caer: cápsula seleccionada de 1 pulgada con circuito sin transformador cubriendo 20 Hz a 20 kHz con 127 dB SPL.</strong> El cabezal wave-form de acero aguanta golpes y lleva un antipop metálico integrado que supera a los aros tradicionales, mientras el pad de -10 dB y el corte de graves doman fuentes fuertes y retumbo. Montaje directo a pie incluido, con phantom de 48 V obligatorio. Conoce sus límites: solo cardioide, y el soporte SwiftShield se vende aparte. Su alta sensibilidad pide salas tratadas y deja en evidencia a las demás: la colocación y la distancia hacen el resto por unos $269.</p>",
         "verdict": "",
         "verdict_es": "",
         "pros": [],
@@ -40134,8 +40134,8 @@
         "products": [
           674
         ],
-        "content": "<p><strong>The TLM 102 is the real Neumann passport: a genuine large-diaphragm capsule with 12 dBA self-noise, 144 dB SPL handling and 132 dB of dynamic range.</strong> The transformerless circuit stays linear through the midrange with a gentle lift around 10 kHz for silky highs, and the integrated pop screen tames plosives without extra hardware. Compact body, cardioid only, 48V phantom.</p><p><strong>Know the limits.</strong> No pad or roll-off switches onboard, the 11 mV/Pa output wants a decent preamp, and the basic SG2 mount means the shockmount only comes in the pricier Studio Set. Around $699, it is the elite commercial-studio sound in reach of home budgets.</p>",
-        "content_es": "<p><strong>El TLM 102 es la puerta de entrada real a Neumann: cápsula auténtica de diafragma grande con 12 dBA, 144 dB SPL y 132 dB de rango dinámico.</strong> El circuito sin transformador se mantiene lineal en medios, con un realce suave hacia 10 kHz para unos agudos sedosos, y el antipop integrado doma plosivos sin hardware extra. Cuerpo compacto, solo cardioide, phantom 48V.</p><p><strong>Conoce sus límites:</strong> sin pad ni corte a bordo, sus 11 mV/Pa piden un buen previo, y el montaje SG2 básico obliga a comprar el soporte del Studio Set más caro. Por unos $699, es el sonido al alcance de un estudio casero.</p>",
+        "content": "<p><strong>The TLM 102 is the real Neumann passport: a genuine large-diaphragm capsule with 12 dBA self-noise, 144 dB SPL handling and 132 dB of dynamic range.</strong> The transformerless circuit stays linear through the midrange with a gentle lift around 10 kHz for silky highs, and the integrated pop screen tames plosives without extra hardware. Compact body, cardioid only, 48 V phantom.</p><p><strong>Know the limits.</strong> No pad or roll-off switches onboard, the 11 mV/Pa output wants a decent preamp, and the basic SG2 mount means the shockmount only comes in the pricier Studio Set. Around $699, it is the elite commercial-studio sound in reach of home budgets.</p>",
+        "content_es": "<p><strong>El TLM 102 es la puerta de entrada real a Neumann: cápsula auténtica de diafragma grande con 12 dBA, 144 dB SPL y 132 dB de rango dinámico.</strong> El circuito sin transformador se mantiene lineal en medios, con un realce suave hacia 10 kHz para unos agudos sedosos, y el antipop integrado doma plosivos sin hardware extra. Cuerpo compacto, solo cardioide, phantom de 48 V.</p><p><strong>Conoce sus límites:</strong> sin pad ni corte a bordo, sus 11 mV/Pa piden un buen previo, y el montaje SG2 básico obliga a comprar el soporte del Studio Set más caro. Por unos $699, es el sonido al alcance de un estudio casero.</p>",
         "verdict": "",
         "verdict_es": "",
         "pros": [],
@@ -40147,8 +40147,8 @@
     ],
     "conclusion": "<p>For vocals and home recording, my top pick is the <span class=\"product-name\">Shure SM7B</span>, prized for its warm midrange and great off-axis rejection in untreated rooms (consider the <span class=\"product-name\">Shure SM7dB</span> if you need built-in gain).</p><p>For maximum detail and air in treated spaces, the <span class=\"product-name\">Rode NT1 5th Generation</span> offers ultra-low noise, the <span class=\"product-name\">Neumann TLM 102</span> adds commercial-studio polish, and the <span class=\"product-name\">Audio-Technica AT2020</span> leads budget options under $100.</p>",
     "conclusion_es": "<p>Para voces y grabación en casa, mi primera elección es el <span class=\"product-name\">Shure SM7B</span>, valorado por sus medios cálidos y su gran rechazo fuera de eje en salas sin tratar (considera el <span class=\"product-name\">Shure SM7dB</span> si necesitas ganancia integrada).</p><p>Para máximo detalle y aire en espacios tratados, el <span class=\"product-name\">Rode NT1 5th Generation</span> ofrece un ruido ultrabajo, el <span class=\"product-name\">Neumann TLM 102</span> aporta el pulido de un estudio comercial, y el <span class=\"product-name\">Audio-Technica AT2020</span> lidera las opciones económicas por menos de $100.</p>",
-    "verdict": "<p><strong>The reference in this category is <span class=\"product-name\">Shure SM7B</span>.</strong> The industry-standard dynamic microphone for broadcast, podcasting, and vocal recording. Warm, smooth sound with excellent rejection.</p><p><strong><span class=\"product-name\">AKG C414 XLII</span></strong> — Versatile large-diaphragm condenser with 9 polar patterns. From vocals to piano, the C414 handles it all with breathtaking detail.</p><p><strong><span class=\"product-name\">Rode NT1 5th Generation</span></strong> — The world's quietest studio condenser microphone, now with Dual Connect XLR/USB output.</p><p><strong><span class=\"product-name\">Neumann TLM 102</span></strong> — Neumann most affordable large-diaphragm condenser: cardioid, 20Hz-20kHz, 11 mV/Pa sensitivity, 12 dBA self-noise, 144dB max SPL and 132dB dynamic range.</p><p><strong><span class=\"product-name\">Rode NT1 Signature Series</span></strong> — The classic NT1 studio condenser with the extras stripped out — just a 1-inch HF6 capsule, a cardioid pattern and 4 dBA of self-noise.</p><p><strong><span class=\"product-name\">Shure SM7dB</span></strong> — The broadcast icon with a built-in preamp.</p><p><strong><span class=\"product-name\">Audio-Technica AT2020</span></strong> — The entry-level condenser that professionals recommend.</p><p><strong><span class=\"product-name\">Lewitt LCT 440 PURE</span></strong> — 1-inch true-condenser cardioid mic with 27.4 mV/Pa sensitivity, 7 dBA self-noise and 140 dB max SPL.</p><p><strong><span class=\"product-name\">Aston Microphones Origin</span></strong> — British large-diaphragm cardioid condenser with hand-selected 1-inch capsule, transformerless circuitry, 20Hz-20kHz response, 127dB max SPL, -10dB pad and bass roll-off.</p><p><strong><span class=\"product-name\">Lewitt LCT 240 PRO</span></strong> — Cardioid XLR condenser for home recording with 17mm capsule, 20Hz-20kHz response, 16.7 mV/Pa sensitivity, 19 dBA self-noise and 142dB max SPL.</p><p><strong><span class=\"product-name\">sE Electronics X1 R</span></strong> — Passive figure-8 ribbon mic with hand-crafted 2.5µm aluminum element, 20Hz-16kHz response and 135dB SPL handling.</p>",
-    "verdict_es": "<p><strong>La referencia de la categoría es <span class=\"product-name\">Shure SM7B</span>.</strong> El micrófono dinámico estándar de la industria para radio, podcasting y grabación de voz. Sonido cálido y suave con excelente rechazo.</p><p><strong><span class=\"product-name\">Rode NT1 5th Generation</span></strong> — El micrófono de condensador de estudio más silencioso del mundo, ahora con salida Dual Connect XLR/USB.</p><p><strong><span class=\"product-name\">Audio-Technica AT2020</span></strong> — El condensador de que recomiendan los profesionales.</p><p><strong><span class=\"product-name\">Shure SM7dB</span></strong> — El ícono de broadcast con previo integrado.</p><p><strong><span class=\"product-name\">AKG C414 XLII</span></strong> — Condensador versátil de diafragma grande con 9 patrones polares. Desde voces hasta piano, el C414 puede con todo con un detalle impresionante.</p><p><strong><span class=\"product-name\">Rode NT1 Signature Series</span></strong> — El clásico NT1 de estudio sin accesorios de más — solo una cápsula HF6 de 1 pulgada, patrón cardioide y 4 dBA de ruido propio — uno de los condensadores de diafragma.</p><p><strong><span class=\"product-name\">Lewitt LCT 240 PRO</span></strong> — Condensador XLR cardioide para grabar en casa con cápsula de 17 mm, respuesta 20Hz-20kHz, 16,7 mV/Pa, 19 dBA de ruido propio y 142dB SPL máximo.</p><p><strong><span class=\"product-name\">Lewitt LCT 440 PURE</span></strong> — Condensador de diafragma grande de 1 pulgada y patrón cardioide, con 27,4 mV/Pa, 7 dBA de ruido propio y 140 dB SPL máximo.</p><p><strong><span class=\"product-name\">Aston Microphones Origin</span></strong> — Condensador británico de diafragma grande, cardioide, con cápsula seleccionada de 1 pulgada, circuito sin transformador, respuesta 20Hz-20kHz, 127dB SPL máximo.</p><p><strong><span class=\"product-name\">Neumann TLM 102</span></strong> — El condensador de diafragma grande más asequible de Neumann: cardioide, 20Hz-20kHz, 11 mV/Pa, 12 dBA de ruido propio, 144dB SPL máximo y 132dB de rango dinámico.</p><p><strong><span class=\"product-name\">sE Electronics X1 R</span></strong> — Micrófono de cinta pasivo en figura-8 con elemento de aluminio de 2,5 µm, respuesta 20Hz-16kHz y 135dB SPL.</p>",
+    "verdict": "<p><strong>The reference in this category is <span class=\"product-name\">Shure SM7B</span>.</strong> The industry-standard dynamic microphone for broadcast, podcasting, and vocal recording. Warm, smooth sound with excellent rejection.</p><p><strong><span class=\"product-name\">AKG C414 XLII</span></strong> — Versatile large-diaphragm condenser with 9 polar patterns. From vocals to piano, the C414 handles it all with breathtaking detail.</p><p><strong><span class=\"product-name\">Rode NT1 5th Generation</span></strong> — The world's quietest studio condenser microphone, now with Dual Connect XLR/USB output.</p><p><strong><span class=\"product-name\">Neumann TLM 102</span></strong> — Neumann’s most affordable large-diaphragm condenser: cardioid, 20 Hz–20 kHz, 11 mV/Pa sensitivity, 12 dBA self-noise, 144 dB max SPL and 132 dB dynamic range.</p><p><strong><span class=\"product-name\">Rode NT1 Signature Series</span></strong> — The classic NT1 studio condenser with the extras stripped out — just a 1-inch HF6 capsule, a cardioid pattern and 4 dBA of self-noise.</p><p><strong><span class=\"product-name\">Shure SM7dB</span></strong> — The broadcast icon with a built-in preamp.</p><p><strong><span class=\"product-name\">Audio-Technica AT2020</span></strong> — The entry-level condenser that professionals recommend.</p><p><strong><span class=\"product-name\">Lewitt LCT 440 PURE</span></strong> — 1-inch true-condenser cardioid mic with 27.4 mV/Pa sensitivity, 7 dBA self-noise and 140 dB max SPL.</p><p><strong><span class=\"product-name\">Aston Microphones Origin</span></strong> — British large-diaphragm cardioid condenser with hand-selected 1-inch capsule, transformerless circuitry, 20 Hz–20 kHz response, 127 dB max SPL, -10 dB pad and bass roll-off.</p><p><strong><span class=\"product-name\">Lewitt LCT 240 PRO</span></strong> — Cardioid XLR condenser for home recording with 17 mm capsule, 20 Hz–20 kHz response, 16.7 mV/Pa sensitivity, 19 dBA self-noise and 142dB max SPL.</p><p><strong><span class=\"product-name\">sE Electronics X1 R</span></strong> — Passive figure-8 ribbon mic with hand-crafted 2.5 µm aluminum element, 20 Hz–16 kHz response and 135 dB SPL handling.</p>",
+    "verdict_es": "<p><strong>La referencia de la categoría es <span class=\"product-name\">Shure SM7B</span>.</strong> El micrófono dinámico estándar de la industria para radio, podcasting y grabación de voz. Sonido cálido y suave con excelente rechazo.</p><p><strong><span class=\"product-name\">Rode NT1 5th Generation</span></strong> — El micrófono de condensador de estudio más silencioso del mundo, ahora con salida Dual Connect XLR/USB.</p><p><strong><span class=\"product-name\">Audio-Technica AT2020</span></strong> — El condensador de entrada que recomiendan los profesionales.</p><p><strong><span class=\"product-name\">Shure SM7dB</span></strong> — El icono de broadcast con previo integrado.</p><p><strong><span class=\"product-name\">AKG C414 XLII</span></strong> — Condensador versátil de diafragma grande con 9 patrones polares. Desde voces hasta piano, el C414 puede con todo con un detalle impresionante.</p><p><strong><span class=\"product-name\">Rode NT1 Signature Series</span></strong> — El clásico NT1 de estudio sin accesorios de más — solo una cápsula HF6 de 1 pulgada, patrón cardioide y 4 dBA de ruido propio — uno de los condensadores de diafragma grande más silenciosos del mercado.</p><p><strong><span class=\"product-name\">Lewitt LCT 240 PRO</span></strong> — Condensador XLR cardioide para grabar en casa con cápsula de 17 mm, respuesta 20 Hz–20 kHz, 16,7 mV/Pa, 19 dBA de ruido propio y 142 dB SPL máximo.</p><p><strong><span class=\"product-name\">Lewitt LCT 440 PURE</span></strong> — Condensador de diafragma grande de 1 pulgada y patrón cardioide, con 27,4 mV/Pa, 7 dBA de ruido propio y 140 dB SPL máximo.</p><p><strong><span class=\"product-name\">Aston Microphones Origin</span></strong> — Condensador británico de diafragma grande, cardioide, con cápsula seleccionada de 1 pulgada, circuito sin transformador, respuesta 20 Hz–20 kHz, 127 dB SPL máximo.</p><p><strong><span class=\"product-name\">Neumann TLM 102</span></strong> — El condensador de diafragma grande más asequible de Neumann: cardioide, 20 Hz–20 kHz, 11 mV/Pa, 12 dBA de ruido propio, 144 dB SPL máximo y 132 dB de rango dinámico.</p><p><strong><span class=\"product-name\">sE Electronics X1 R</span></strong> — Micrófono de cinta pasivo en figura-8 con elemento de aluminio de 2,5 µm, respuesta 20 Hz–16 kHz y 135 dB SPL.</p>",
     "featuredProducts": [
       1,
       4,
@@ -40181,8 +40181,8 @@
     ],
     "description": "Shure SM7B is my top pick. Best microphone guide 2026. Compare categories and find the perfect match. Read the full verdict & prices before you buy.",
     "featuredSnippet": {
-      "title_en": "Best Microphone for Musicians: Vocals & Home Recording ",
-      "text_en": "Choosing the right microphone depends on what you record and how you work. Dynamic mics are for live vocals, amps, and drums. Condenser mics capture studio detail for vocals and acoustic instruments. USB mics skip the interface for simple podcasting and streaming...",
+      "title_en": "Best Microphone for Musicians: Vocals & Home Recording",
+      "text_en": "Choosing the right microphone depends on what you record and how you work. Dynamic mics are for live vocals, amps, and drums. Condenser mics capture studio detail for vocals and acoustic instruments. USB mics skip the interface for simple podcasting and streaming.",
       "name1_en": "",
       "name2_en": "",
       "price1": "",
@@ -40197,8 +40197,8 @@
       "brand2": "",
       "rating1": 0,
       "rating2": 0,
-      "title_es": "Mejor micrófono para Músicos: voces y grabación casera ",
-      "text_es": "Elegir el micrófono correcto depende de lo que grabes y cómo trabajes. Los dinámicos son para voces en vivo, amplificadores y batería. Los condensadores capturan el detalle de estudio para voces e instrumentos acústicos. Los USB eliminan la interfaz para podcasts y streaming simples...",
+      "title_es": "Mejor micrófono para músicos: voces y grabación casera",
+      "text_es": "Elegir el micrófono correcto depende de lo que grabes y cómo trabajes. Los dinámicos son para voces en vivo, amplificadores y batería. Los condensadores capturan el detalle de estudio para voces e instrumentos acústicos. Los USB eliminan la interfaz para podcasts y streaming sencillos.",
       "name1_es": "",
       "name2_es": "",
       "best1_es": "",
@@ -40208,20 +40208,20 @@
       "faq_q1_en": "What type of microphone should I buy first?",
       "faq_a1_en": "For most home studios, start with a dynamic mic like the Shure SM57 — it records guitar amps, snare drums, brass, and even vocals. It's indestructible and versatile. If you record mostly vocals and need more detail, a condenser like the Rode NT1 or AT2020 is the better first purchase.",
       "faq_q2_en": "Do I need a condenser microphone for home recording?",
-      "faq_a2_en": "Not necessarily. Dynamic mics like the SM57 handles most home recording tasks and reject room noise better. Condensers capture more detail and nuance, making them ideal for vocals and acoustic instruments in a treated room. If your room is untreated, start with a dynamic.",
+      "faq_a2_en": "Not necessarily. Dynamic mics like the SM57 handle most home recording tasks and reject room noise better. Condensers capture more detail and nuance, making them ideal for vocals and acoustic instruments in a treated room. If your room is untreated, start with a dynamic.",
       "faq_q1_es": "¿Qué tipo de micrófono debería comprar primero?",
-      "faq_a1_es": "Para la mayoría de los estudios caseros, empieza con un dinámico como el Shure SM57 — graba amplificadores, cajas, metales e incluso voces. Es indestructible y versátil. Si grabas principalmente voces y necesitas más detalle, un condensador como el Rode NT1 o AT2020 es la mejor opción primera compra.",
+      "faq_a1_es": "Para la mayoría de los estudios caseros, empieza con un dinámico como el Shure SM57: graba amplificadores, cajas, metales e incluso voces. Es indestructible y versátil. Si grabas principalmente voces y necesitas más detalle, un condensador como el Rode NT1 o AT2020 es la mejor primera compra.",
       "faq_q2_es": "¿Necesito un micrófono de condensador para grabación casera?",
       "faq_a2_es": "No necesariamente. Los dinámicos como el SM57 manejan la mayoría de tareas de grabación casera y rechazan el ruido de sala mejor. Los condensadores capturan más detalle y matices, ideales para voces e instrumentos acústicos en una sala tratada. Si tu sala no está tratada, empieza con un dinámico.",
       "specs": [],
       "faq_q3_en": "What is the difference between USB and XLR microphones?",
       "faq_a3_en": "USB mics have a built-in digital converter — plug directly into your computer with no interface needed. XLR mics require an audio interface with phantom power (for condensers). XLR offers better sound quality, upgradeability, and professional features. USB is simpler and more affordable for beginners.",
       "faq_q3_es": "¿Cuál es la diferencia entre micrófonos USB y XLR?",
-      "faq_a3_es": "Los USB tienen un convertidor digital integrado — te conectas directo a tu ordenador sin necesidad de interfaz. Los XLR requieren una interfaz de audio con phantom (para condensadores). XLR ofrece mejor calidad de sonido, escalabilidad y funciones profesionales. USB es más simple y asequible para principiantes.",
+      "faq_a3_es": "Los USB tienen un convertidor digital integrado: te conectas directo a tu ordenador sin necesidad de interfaz. Los XLR requieren una interfaz de audio con phantom (para condensadores). XLR ofrece mejor calidad de sonido, escalabilidad y funciones profesionales. USB es más sencillo y asequible para principiantes.",
       "faq_q4_en": "Does the Shure SM7dB need a Cloudlifter?",
-      "faq_a4_en": "No. The SM7dB has +18 or +28 dB of clean gain built in and switchable, so it plugs straight into any 48V interface without a separate booster. It is XLR-only, so you still need an interface or mixer — but you can skip the Cloudlifter.",
+      "faq_a4_en": "No. The SM7dB has +18 or +28 dB of clean gain built in and switchable, so it plugs straight into any 48 V interface without a separate booster. It is XLR-only, so you still need an interface or mixer — but you can skip the Cloudlifter.",
       "faq_q4_es": "¿Necesita el Shure SM7dB un Cloudlifter?",
-      "faq_a4_es": "No. El SM7dB lleva integrados +18 o +28 dB de ganancia limpia (seleccionables), así que se conecta directo a cualquier interfaz con alimentación fantasma de 48V sin necesidad de un booster aparte. Es solo XLR, así que aún necesitas una interfaz o mesa — pero puedes saltarte el Cloudlifter."
+      "faq_a4_es": "No. El SM7dB lleva integrados +18 o +28 dB de ganancia limpia (seleccionables), así que se conecta directo a cualquier interfaz con alimentación fantasma de 48 V sin necesidad de un booster aparte. Es solo XLR, así que aún necesitas una interfaz o mesa — pero puedes saltarte el Cloudlifter."
     },
     "description_es": "Mi elección: Shure SM7B. Elegir el micrófono correcto depende de lo que grabes y cómo trabajes.",
     "author": {
@@ -40326,7 +40326,7 @@
             },
             {
               "value": "British all-rounder with built-in pop filter",
-              "value_es": "Todoterano británico con antipop integrado"
+              "value_es": "Todoterreno británico con antipop integrado"
             },
             {
               "value": "Mix-ready clarity, giant-killer",
@@ -40406,43 +40406,43 @@
           "values": [
             {
               "value": "Figure-8",
-              "value_es": "Figura-8"
+              "value_es": "figura-8"
             },
             {
               "value": "Cardioid",
-              "value_es": "Cardioide"
+              "value_es": "cardioide"
             },
             {
               "value": "Cardioid",
-              "value_es": "Cardioide"
+              "value_es": "cardioide"
             },
             {
               "value": "Cardioid",
-              "value_es": "Cardioide"
+              "value_es": "cardioide"
             },
             {
               "value": "Cardioid",
-              "value_es": "Cardioide"
+              "value_es": "cardioide"
             },
             {
               "value": "Cardioid",
-              "value_es": "Cardioide"
+              "value_es": "cardioide"
             },
             {
               "value": "Cardioid",
-              "value_es": "Cardioide"
+              "value_es": "cardioide"
             },
             {
               "value": "Cardioid",
-              "value_es": "Cardioide"
+              "value_es": "cardioide"
             },
             {
               "value": "Cardioid",
-              "value_es": "Cardioide"
+              "value_es": "cardioide"
             },
             {
               "value": "Cardioid",
-              "value_es": "Cardioide"
+              "value_es": "cardioide"
             },
             {
               "value": "9 patterns",
@@ -40556,11 +40556,11 @@
           "values": [
             {
               "value": "23 dB",
-              "value_es": "23 dB"
+              "value_es": "23 dBA"
             },
             {
               "value": "20 dB",
-              "value_es": "20 dB"
+              "value_es": "20 dBA"
             },
             {
               "value": "19 dBA",
@@ -40584,7 +40584,7 @@
             },
             {
               "value": "N/A (passive)",
-              "value_es": "N/A (pasivo)"
+              "value_es": "N/D (pasivo)"
             },
             {
               "value": "Not published",
@@ -40606,15 +40606,15 @@
           "values": [
             {
               "value": "1.8 mV/Pa",
-              "value_es": "1.8 mV/Pa"
+              "value_es": "1,8 mV/Pa"
             },
             {
               "value": "14.1 mV/Pa",
-              "value_es": "14.1 mV/Pa"
+              "value_es": "14,1 mV/Pa"
             },
             {
               "value": "16.7 mV/Pa",
-              "value_es": "16.7 mV/Pa"
+              "value_es": "16,7 mV/Pa"
             },
             {
               "value": "25 mV/Pa",
@@ -40630,15 +40630,15 @@
             },
             {
               "value": "27.4 mV/Pa",
-              "value_es": "27.4 mV/Pa"
+              "value_es": "27,4 mV/Pa"
             },
             {
               "value": "1.1 mV/Pa",
-              "value_es": "1.1 mV/Pa"
+              "value_es": "1,1 mV/Pa"
             },
             {
               "value": "1.1 mV/Pa + preamp",
-              "value_es": "1.1 mV/Pa + preamp"
+              "value_es": "1,1 mV/Pa con previo integrado"
             },
             {
               "value": "11 mV/Pa",
@@ -40710,7 +40710,7 @@
           "Naturally smooths harsh highs and sibilance — no EQ fight",
           "Figure-8 proximity effect adds deep body and intimate warmth to thin voices",
           "HF-extension tech keeps air and detail instead of muddy old-ribbon sound",
-          "135dB SPL handling with phantom-protected all-metal build"
+          "135 dB SPL handling with phantom-protected all-metal build"
         ],
         "cons": [
           "Low 1.8 mV/Pa output wants a clean high-gain preamp or inline booster",
@@ -40722,7 +40722,7 @@
           "Suaviza agudos ásperos y sibilancia al natural, sin pelear con el EQ",
           "El efecto de proximidad en ocho da cuerpo profundo y calidez íntima a voces delgadas",
           "La extensión de agudos mantiene aire y detalle en vez del sonido lodoso de cintas viejas",
-          "135dB SPL con chasis metálico protegido contra phantom"
+          "135 dB SPL con chasis metálico protegido contra phantom"
         ],
         "cons_es": [
           "Sus 1,8 mV/Pa piden un previo limpio con ganancia o un booster en línea",
@@ -40737,7 +40737,7 @@
         "pros": [
           "The entry-level condenser professionals recommend",
           "Clean, detailed vocals and acoustics with a smooth, uncoloured response",
-          "16mm low-mass diaphragm punches above its price",
+          "16 mm low-mass diaphragm punches above its price",
           "Cardioid pattern keeps room noise down"
         ],
         "cons": [
@@ -40749,7 +40749,7 @@
         "pros_es": [
           "El condensador de entrada que recomiendan los profesionales",
           "Voces y acústicas limpias y detalladas con una respuesta suave y sin coloración",
-          "El diafragma de baja masa de 16mm rinde por encima de su precio",
+          "El diafragma de baja masa de 16 mm rinde por encima de su precio",
           "El patrón cardioide mantiene bajo el ruido de sala"
         ],
         "cons_es": [
@@ -40764,7 +40764,7 @@
         "name_es": "Lewitt LCT 240 PRO",
         "pros": [
           "Crisp modern brightness that needs little EQ",
-          "17mm capsule, 20Hz-20kHz, 142dB SPL handling",
+          "17 mm capsule, 20 Hz–20 kHz, 142 dB SPL handling",
           "Mount, windscreen and bag included",
           "Versatile all-rounder for vocals, instruments and drums"
         ],
@@ -40776,9 +40776,9 @@
         ],
         "pros_es": [
           "Brillo moderno y nítido que pide poco EQ",
-          "Cápsula de 17 mm, 20Hz-20kHz, 142dB SPL",
+          "Cápsula de 17 mm, 20 Hz–20 kHz, 142 dB SPL",
           "Soporte, antipop y funda incluidos",
-          "Todoterano versátil para voces, instrumentos y batería"
+          "Todoterreno versátil para voces, instrumentos y batería"
         ],
         "cons_es": [
           "19 dBA de ruido propio, más que el LCT 440 PURE",
@@ -40792,9 +40792,9 @@
         "name_es": "Rode NT1 Signature Series",
         "pros": [
           "4 dBA self-noise — among the quietest mics at any price",
-          "Smooth neutral tone with gentle 10kHz lift",
+          "Smooth neutral tone with gentle 10 kHz lift",
           "SM6 shockmount, pop filter and XLR cable in the box",
-          "Needs only 48V phantom and an interface to start"
+          "Needs only 48 V phantom and an interface to start"
         ],
         "cons": [
           "Cardioid only — no multi-pattern option",
@@ -40804,9 +40804,9 @@
         ],
         "pros_es": [
           "4 dBA de ruido propio, de lo más silencioso a cualquier precio",
-          "Tono neutro y suave con realce gentil a 10kHz",
+          "Tono neutro y suave con realce gentil a 10 kHz",
           "Soporte SM6, antipop y cable XLR en la caja",
-          "Solo pide phantom 48V e interfaz para empezar"
+          "Solo pide phantom de 48 V e interfaz para empezar"
         ],
         "cons_es": [
           "Solo cardioide, sin opción multipatrón",
@@ -40817,9 +40817,9 @@
       },
       {
         "name": "Rode NT1 5th Generation",
-        "name_es": "Rode NT1 5ta Generación",
+        "name_es": "Rode NT1 5.ª Generación",
         "pros": [
-          "One of the quietest studio condensers — only 4dBA self-noise",
+          "One of the quietest studio condensers — only 4 dBA self-noise",
           "Dual Connect XLR/USB output to grow from simple to studio",
           "32-bit float and clean audio with a warm, smooth character",
           "Comes with shock mount and pop filter"
@@ -40831,13 +40831,13 @@
           "No onboard controls for pad or low-cut"
         ],
         "pros_es": [
-          "Uno de los condensadores de estudio más silenciosos — solo 4dBA de ruido propio",
+          "Uno de los condensadores de estudio más silenciosos — solo 4 dBA de ruido propio",
           "Salida Dual Connect XLR/USB para crecer de lo simple al estudio",
-          "Float de 32 bits y audio impecable con un carácter cálido y suave",
+          "Coma flotante de 32 bits y audio impecable con un carácter cálido y suave",
           "Incluye soporte antigolpes y filtro antipop"
         ],
         "cons_es": [
-          "Al ser condensador, en la mayoría de setups necesita alimentación fantasma por XLR",
+          "Al ser condensador, en la mayoría de montajes necesita alimentación fantasma por XLR",
           "Más sensible, así que perdona menos las salas sin tratar",
           "Más caro que un dinámico básico",
           "Sin controles a bordo para pad o corte de graves"
@@ -40849,24 +40849,24 @@
         "pros": [
           "Hand-selected 1-inch capsule with transformerless circuit",
           "Steel-mesh pop filter and wave-form head built in",
-          "-10dB pad and bass roll-off switches onboard",
+          "-10 dB pad and bass roll-off switches onboard",
           "Direct-to-stand mounting, virtually indestructible"
         ],
         "cons": [
           "Cardioid only — no omni or figure-8 option",
-          "Needs 48V phantom power to work",
+          "Needs 48 V phantom power to work",
           "Shockmount costs extra (SwiftShield)",
           "High sensitivity exposes untreated rooms"
         ],
         "pros_es": [
           "Cápsula seleccionada de 1 pulgada con circuito sin transformador",
           "Antipop de malla de acero y cabezal wave-form integrados",
-          "Pad de -10dB y corte de graves a bordo",
+          "Pad de -10 dB y corte de graves a bordo",
           "Montaje directo a pie, virtualmente indestructible"
         ],
         "cons_es": [
           "Solo cardioide, sin opción omni ni figura-8",
-          "Necesita phantom 48V para funcionar",
+          "Necesita phantom de 48 V para funcionar",
           "El soporte cuesta aparte (SwiftShield)",
           "La alta sensibilidad expone salas sin tratar"
         ]
@@ -40875,27 +40875,27 @@
         "name": "Lewitt LCT 440 PURE",
         "name_es": "Lewitt LCT 440 PURE",
         "pros": [
-          "1-inch true condenser, 7 dBA self-noise, 140dB SPL",
-          "27.4 mV/Pa sensitivity with flat 20Hz-20kHz response",
+          "1-inch true condenser, 7 dBA self-noise, 140 dB SPL",
+          "27.4 mV/Pa sensitivity with flat 20 Hz–20 kHz response",
           "Shockmount, magnetic pop filter and windscreen included",
           "Giant-killer clarity at a mid-tier price"
         ],
         "cons": [
           "Cardioid only — no multi-pattern option",
           "No pad or onboard filters",
-          "Needs a 48V interface, no USB path",
+          "Needs a 48 V interface, no USB path",
           "Fixed character — less versatile than multi-pattern mics"
         ],
         "pros_es": [
-          "Condensador real de 1 pulgada, 7 dBA, 140dB SPL",
-          "27,4 mV/Pa con respuesta plana 20Hz-20kHz",
+          "Condensador real de 1 pulgada, 7 dBA, 140 dB SPL",
+          "27,4 mV/Pa con respuesta plana 20 Hz–20 kHz",
           "Soporte, antipop magnético y paravientos incluidos",
           "Claridad matagigantes a precio medio"
         ],
         "cons_es": [
           "Solo cardioide, sin opción multipatrón",
           "Sin pad ni filtros a bordo",
-          "Necesita interfaz 48V, sin vía USB",
+          "Necesita interfaz de 48 V, sin vía USB",
           "Carácter fijo, menos versátil que multipatrones"
         ]
       },
@@ -40915,7 +40915,7 @@
           "Internal switches need windscreen removal to reach"
         ],
         "pros_es": [
-          "El micrófono dinámico más usado en transmisión, podcasting y grabación vocal",
+          "El micrófono dinámico más usado en broadcast, podcasting y grabación vocal",
           "Sonido cálido y suave con excelente rechazo fuera de eje",
           "Filtro antipop integrado y construcción robusta que aguanta un uso intenso",
           "Paravientos desmontable más suspensión interna para voces listas para broadcast desde el primer día"
@@ -40932,7 +40932,7 @@
         "name_es": "Shure SM7dB",
         "pros": [
           "Same warm, smooth SM7B broadcast voice with +18 or +28 dB of clean gain built in",
-          "No Cloudlifter needed — any 48V interface drives it",
+          "No Cloudlifter needed — any 48 V interface drives it",
           "Cardioid with bass roll-off, presence boost, internal shock mount and windscreen",
           "The everyday broadcast workflow without extra gear"
         ],
@@ -40940,19 +40940,19 @@
           "Costs more than the plain SM7B — you pay for the built-in preamp",
           "XLR only, so it still needs an interface or mixer",
           "Heavier and bulkier than smaller dynamics",
-          "Built-in preamp needs 48V even for live use"
+          "Built-in preamp needs 48 V even for live use"
         ],
         "pros_es": [
           "La misma voz cálida y suave de broadcast del SM7B con +18 o +28 dB de ganancia limpia integrada",
-          "Sin necesidad de Cloudlifter — cualquier interfaz con 48V lo impulsa",
-          "Cardioide con corte de graves, realce de presencia, suspensión antigolpes interna y viento",
+          "Sin necesidad de Cloudlifter — cualquier interfaz con 48 V lo impulsa",
+          "Cardioide con corte de graves, realce de presencia, suspensión antigolpes interna y paravientos",
           "El flujo de trabajo de broadcast de todos los días sin hardware extra"
         ],
         "cons_es": [
           "Cuesta más que el SM7B normal — pagas por el previo integrado",
           "Solo XLR, así que aún necesita una interfaz o mesa",
           "Más pesado y voluminoso que los dinámicos más pequeños",
-          "El previo integrado exige 48V incluso en directo"
+          "El previo integrado exige 48 V incluso en directo"
         ]
       },
       {
@@ -40960,9 +40960,9 @@
         "name_es": "Neumann TLM 102",
         "pros": [
           "Genuine Neumann large-diaphragm capsule",
-          "12 dBA self-noise, 144dB SPL, 132dB dynamic range",
+          "12 dBA self-noise, 144 dB SPL, 132 dB dynamic range",
           "Integrated pop screen and transformerless circuit",
-          "Compact body with gentle 10kHz presence lift"
+          "Compact body with gentle 10 kHz presence lift"
         ],
         "cons": [
           "No pad or roll-off switches onboard",
@@ -40972,9 +40972,9 @@
         ],
         "pros_es": [
           "Cápsula Neumann auténtica de diafragma grande",
-          "12 dBA, 144dB SPL y 132dB de rango dinámico",
+          "12 dBA, 144 dB SPL y 132 dB de rango dinámico",
           "Antipop integrado y circuito sin transformador",
-          "Cuerpo compacto con realce gentil a 10kHz"
+          "Cuerpo compacto con realce gentil a 10 kHz"
         ],
         "cons_es": [
           "Sin pad ni corte a bordo",
@@ -41005,8 +41005,8 @@
           "Cambiar de patrón reequilibra la sala sin mover pies"
         ],
         "cons_es": [
-          "Precio insignia ~$1.299",
-          "Menús que dominar para los nueve patrones",
+          "Precio de gama alta (~$1,299)",
+          "Menús que hay que dominar para cambiar de patrón",
           "Revela salas y cadenas malas sin piedad",
           "Exceso si solo grabas una fuente"
         ]
@@ -46611,7 +46611,7 @@
     "conclusion": "<p>For me, the choice is clear: <span class=\"product-name\">PRS SE P20e Tonare Parlor</span>.</p>",
     "conclusion_es": "<p>Para mí, la elección está clara: <span class=\"product-name\">PRS SE P20e Tonare Parlor</span>.</p>",
     "verdict": "<p><strong>Of all of them, <span class=\"product-name\">PRS SE P20e Tonare Parlor</span> is the best choice.</strong> All-mahogany parlor with ebony board, bird inlays and Fishman Presys VT electronics - boutique build quality at SE prices.</p><p><strong><span class=\"product-name\">Yamaha CSF1M Parlor Acoustic-Electric</span></strong> — Compact thinline parlor with solid Sitka spruce top, scalloped bracing, Zero Impact piezo pickup and a gig bag included.</p><p><strong><span class=\"product-name\">Gretsch G9500 Jim Dandy Flat Top</span></strong> — The modern parlor revival icon: 24-inch scale, X-braced agathis body and that vintage 1930s voice perfect for fingerstyle blues.</p><p><strong><span class=\"product-name\">Fender Highway Series Parlor All-Mahogany Acoustic-Electric</span></strong> — A 2.25-inch chambered thinline parlor with a solid mahogany body, tapered floating X bracing and the all-analog Fishman Fluence Acoustic magnetic pickup with Volume and.</p><p><strong><span class=\"product-name\">Gretsch G5021E Rancher Penguin Parlor</span></strong> — White penguin-styled parlor with gold hardware, Fishman Presys III pickup with tuner and a punchy arched-maple voice.</p><p><strong><span class=\"product-name\">Epiphone L-00 Studio Parlor Acoustic-Electric</span></strong> — The 1930s \"blues box\" reborn: solid spruce top over mahogany with Fishman Sonitone soundhole preamp for instant stage readiness.</p><p><strong><span class=\"product-name\">Fender CP-60S Parlor Acoustic</span></strong> — Solid spruce-top parlor with scalloped X-bracing and easy-playing walnut board - the cheapest credible entry into real parlor tone.</p>",
-    "verdict_es": "<p><strong>Entre todos, <span class=\"product-name\">PRS SE P20e Tonare Parlor</span> es la mejor opción.</strong> Parlor de caoba total con diapasón de ébano, incrustaciones de pájaro y electrónica Fishman Presys VT: calidad de construcción boutique a precios SE.</p><p><strong><span class=\"product-name\">Gretsch G9500 Jim Dandy Flat Top</span></strong> — El ícono del renacimiento parlor moderno: escala de 24 pulgadas, cuerpo de agathis con bracing X y esa voz vintage años 30 perfecta para blues fingerstyle.</p><p><strong><span class=\"product-name\">Yamaha CSF1M</span></strong> — Parlor thinline compacta con tapa maciza de picea Sitka, bracing escalonado, pastilla piezo Zero Impact y funda de viaje incluida.</p><p><strong><span class=\"product-name\">Epiphone L-00 Studio</span></strong> — La \"blues box\" de los años 30 renacida: tapa maciza de picea sobre caoba con previo Fishman Sonitone en la boca, lista para el escenario al instante.</p><p><strong><span class=\"product-name\">Fender CP-60S Parlor</span></strong> — Parlor con tapa maciza de picea, bracing X escalonado y diapasón de nogal fácil de tocar: la entrada más barata al tono parlor auténtico.</p><p><strong><span class=\"product-name\">Fender Highway Series Parlor All-Mahogany</span></strong> — Parlor thinline abombada de 2,25 pulgadas con cuerpo de caoba maciza, bracing flotante en X cónico y la pastilla magnética Fishman Fluence Acoustic totalmente analógica.</p><p><strong><span class=\"product-name\">Gretsch G5021E Rancher Penguin Parlor</span></strong> — Parlor estilo pingüino blanco con herrajes dorados, pastilla Fishman Presys III con afinador y una voz arqueada de maple contundente.</p>",
+    "verdict_es": "<p><strong>Entre todos, <span class=\"product-name\">PRS SE P20e Tonare Parlor</span> es la mejor opción.</strong> Parlor de caoba total con diapasón de ébano, incrustaciones de pájaro y electrónica Fishman Presys VT: calidad de construcción boutique a precios SE.</p><p><strong><span class=\"product-name\">Gretsch G9500 Jim Dandy Flat Top</span></strong> — El icono del renacimiento parlor moderno: escala de 24 pulgadas, cuerpo de agathis con bracing X y esa voz vintage años 30 perfecta para blues fingerstyle.</p><p><strong><span class=\"product-name\">Yamaha CSF1M</span></strong> — Parlor thinline compacta con tapa maciza de picea Sitka, bracing escalonado, pastilla piezo Zero Impact y funda de viaje incluida.</p><p><strong><span class=\"product-name\">Epiphone L-00 Studio</span></strong> — La \"blues box\" de los años 30 renacida: tapa maciza de picea sobre caoba con previo Fishman Sonitone en la boca, lista para el escenario al instante.</p><p><strong><span class=\"product-name\">Fender CP-60S Parlor</span></strong> — Parlor con tapa maciza de picea, bracing X escalonado y diapasón de nogal fácil de tocar: la entrada más barata al tono parlor auténtico.</p><p><strong><span class=\"product-name\">Fender Highway Series Parlor All-Mahogany</span></strong> — Parlor thinline abombada de 2,25 pulgadas con cuerpo de caoba maciza, bracing flotante en X cónico y la pastilla magnética Fishman Fluence Acoustic totalmente analógica.</p><p><strong><span class=\"product-name\">Gretsch G5021E Rancher Penguin Parlor</span></strong> — Parlor estilo pingüino blanco con herrajes dorados, pastilla Fishman Presys III con afinador y una voz arqueada de maple contundente.</p>",
     "featuredProducts": [
       354,
       353,
@@ -66334,8 +66334,8 @@
       {
         "heading": "Best Active DI Box: Radial J48 vs Rupert Neve RNDI",
         "heading_es": "Mejor DI activa: Radial J48 vs Rupert Neve RNDI",
-        "content": "<p><strong>The Radial J48 is the reliable everyday tool; the Rupert Neve RNDI is the luxury sedan — both get you there, but the ride is very different.</strong> The J48 uses a switching power supply that squeezes maximum headroom from 48V phantom power, giving you a -15dB pad, polarity reverse, merge function, and an 80Hz high-pass filter in a 1.35 lbs (612 g) steel box. It handles 9V peak input (+10dBu) without breaking a sweat, and the frequency response runs from 20Hz to 20kHz (staying linear up to 40kHz). It's the DI you'll find in most professional riders because it does everything well and nothing badly.</p><p><strong>The RNDI is in a different league.</strong> Custom Rupert Neve transformers and Class-A discrete FET amplifiers deliver a sound that's described as powerful, vibrant, and harmonically rich — because the transformers add subtle even-order harmonic coloration that flatters every source. It handles instruments up to +20.5 dBu and speaker-level signals up to +41 dBu (1000W amplifier), which means you can run a guitar amp's speaker output through it without a load box. The instrument/speaker mode switch changes the input impedance to match, and the output impedance is under 40 ohms, so it drives long cable runs without signal loss. The LED current meter tells you at a glance if you have enough phantom power. It costs more, but if you want the absolute best DI sound money can buy, this is it.</p><p><strong>Verdict:</strong> The J48 is the smart choice for most players — it's more affordable, lighter, and has more switching options. The RNDI is for tone obsessives who want transformer character and speaker-level capability.</p>",
-        "content_es": "<p><strong>La Radial J48 es la herramienta fiable del día a día; la Rupert Neve RNDI es el sedán de lujo — ambas te llevan al destino, pero el viaje es muy diferente.</strong> La J48 usa una fuente de alimentación conmutada que exprime el máximo margen de la alimentación phantom 48V, dándote un pad de -15dB, inversión de polaridad, función de mezcla y un filtro high-pass de 80 Hz en una caja de acero de 612 g (1,35 lb). Maneja entrada de 9 V pico (+10 dBu) sin sudar, y la respuesta de frecuencia va de 20 Hz a 20 kHz (manteniéndose lineal hasta 40 kHz). Es la DI que encontrarás en la mayoría de los riders profesionales porque hace todo bien y nada mal.</p><p><strong>La RNDI está en una liga diferente.</strong> Transformadores personalizados Rupert Neve y amplificadores FET discretos Clase A ofrecen un sonido descrito como poderoso, vibrante y armónicamente rico — porque los transformadores añaden una coloración armónica par que favorece cada fuente. Maneja instrumentos de hasta +20,5 dBu y señales de altavoz de hasta +41 dBu (amplificador de 1.000 W), lo que significa que puedes pasar la salida del altavoz de un amplificador de guitarra sin caja de carga. El interruptor de modo instrumento/altavoz cambia la impedancia de entrada, y la impedancia de salida es menor de 40 ohmios, así que maneja recorridos de cable largos sin pérdida de señal. El medidor de corriente LED te dice de un vistazo si tienes suficiente phantom. Cuesta más, pero si quieres el mejor sonido DI que el dinero puede comprar, este es.</p><p><strong>Veredicto:</strong> La J48 es la opción más sensata para la mayoría — es más asequible, más ligera y tiene más opciones de conmutación. La RNDI es para obsesivos del tono que quieren carácter de transformador y capacidad de nivel de altavoz.</p>",
+        "content": "<p><strong>The Radial J48 is the reliable everyday tool; the Rupert Neve RNDI is the luxury sedan — both get you there, but the ride is very different.</strong> The J48 uses a switching power supply that squeezes maximum headroom from 48V phantom power, giving you a -15 dB pad, polarity reverse, merge function, and an 80Hz high-pass filter in a 1.35 lbs (612 g) steel box. It handles 9V peak input (+10dBu) without breaking a sweat, and the frequency response runs from 20Hz to 20kHz (staying linear up to 40kHz). It's the DI you'll find in most professional riders because it does everything well and nothing badly.</p><p><strong>The RNDI is in a different league.</strong> Custom Rupert Neve transformers and Class-A discrete FET amplifiers deliver a sound that's described as powerful, vibrant, and harmonically rich — because the transformers add subtle even-order harmonic coloration that flatters every source. It handles instruments up to +20.5 dBu and speaker-level signals up to +41 dBu (1000W amplifier), which means you can run a guitar amp's speaker output through it without a load box. The instrument/speaker mode switch changes the input impedance to match, and the output impedance is under 40 ohms, so it drives long cable runs without signal loss. The LED current meter tells you at a glance if you have enough phantom power. It costs more, but if you want the absolute best DI sound money can buy, this is it.</p><p><strong>Verdict:</strong> The J48 is the smart choice for most players — it's more affordable, lighter, and has more switching options. The RNDI is for tone obsessives who want transformer character and speaker-level capability.</p>",
+        "content_es": "<p><strong>La Radial J48 es la herramienta fiable del día a día; la Rupert Neve RNDI es el sedán de lujo — ambas te llevan al destino, pero el viaje es muy diferente.</strong> La J48 usa una fuente de alimentación conmutada que exprime el máximo margen de la alimentación phantom 48V, dándote un pad de -15 dB, inversión de polaridad, función de mezcla y un filtro high-pass de 80 Hz en una caja de acero de 612 g (1,35 lb). Maneja entrada de 9 V pico (+10 dBu) sin sudar, y la respuesta de frecuencia va de 20 Hz a 20 kHz (manteniéndose lineal hasta 40 kHz). Es la DI que encontrarás en la mayoría de los riders profesionales porque hace todo bien y nada mal.</p><p><strong>La RNDI está en una liga diferente.</strong> Transformadores personalizados Rupert Neve y amplificadores FET discretos Clase A ofrecen un sonido descrito como poderoso, vibrante y armónicamente rico — porque los transformadores añaden una coloración armónica par que favorece cada fuente. Maneja instrumentos de hasta +20,5 dBu y señales de altavoz de hasta +41 dBu (amplificador de 1.000 W), lo que significa que puedes pasar la salida del altavoz de un amplificador de guitarra sin caja de carga. El interruptor de modo instrumento/altavoz cambia la impedancia de entrada, y la impedancia de salida es menor de 40 ohmios, así que maneja recorridos de cable largos sin pérdida de señal. El medidor de corriente LED te dice de un vistazo si tienes suficiente phantom. Cuesta más, pero si quieres el mejor sonido DI que el dinero puede comprar, este es.</p><p><strong>Veredicto:</strong> La J48 es la opción más sensata para la mayoría — es más asequible, más ligera y tiene más opciones de conmutación. La RNDI es para obsesivos del tono que quieren carácter de transformador y capacidad de nivel de altavoz.</p>",
         "products": [
           445,
           446
@@ -66367,7 +66367,7 @@
       {
         "heading": "Best Stereo DI: Radial ProD2",
         "heading_es": "Mejor DI estéreo: Radial ProD2",
-        "content": "<p><strong>The Radial ProD2 is the stereo DI that solved the problem of converting a full keyboard rig or DJ setup to balanced XLR in one box.</strong> Two independent channels, each with its own 1/4\" input, XLR output, and 1/4\" thru. The custom Eclipse ET-DB2 transformers deliver a flat 20Hz–18.5kHz response (±0.2dB) — that's transparent enough for digital pianos and synths that demand clean signal paths. Each channel has a -15dB pad for hot signals, and the ground lift disconnects pin-1 to kill hum without affecting the audio.</p><p><strong>The build quality is typical Radial — 14-gauge steel chassis, baked enamel finish, Neutrik connectors.</strong> It weighs just 0.54kg but feels like it could survive being run over by a truck. The 3-year transferable warranty means Radial stands behind it. It is the stereo DI that professionals trust for critical keyboard and DJ sources with reliable isolation. with their most critical stereo sources.</p><p><strong>Use it for:</strong> keyboards, digital pianos, synthesizers, drum machines, DJ controllers, laptop rigs, or any stereo source that needs clean, isolated conversion to balanced XLR.</p>",
+        "content": "<p><strong>The Radial ProD2 is the stereo DI that solved the problem of converting a full keyboard rig or DJ setup to balanced XLR in one box.</strong> Two independent channels, each with its own 1/4\" input, XLR output, and 1/4\" thru. The custom Eclipse ET-DB2 transformers deliver a flat 20 Hz–18.5 kHz response (±0.2dB) — that's transparent enough for digital pianos and synths that demand clean signal paths. Each channel has a -15 dB pad for hot signals, and the ground lift disconnects pin-1 to kill hum without affecting the audio.</p><p><strong>The build quality is typical Radial — 14-gauge steel chassis, baked enamel finish, Neutrik connectors.</strong> It weighs just 0.54kg but feels like it could survive being run over by a truck. The 3-year transferable warranty means Radial stands behind it. It is the stereo DI that professionals trust for critical keyboard and DJ sources with reliable isolation. with their most critical stereo sources.</p><p><strong>Use it for:</strong> keyboards, digital pianos, synthesizers, drum machines, DJ controllers, laptop rigs, or any stereo source that needs clean, isolated conversion to balanced XLR.</p>",
         "content_es": "<p><strong>La Radial ProD2 es la DI estéreo que resolvió el problema de convertir un equipo completo de teclados o DJ a XLR balanceado en una sola caja.</strong> Dos canales independientes, cada uno con su propia entrada de 1/4\", salida XLR y thru de 1/4\". Los transformadores Eclipse ET-DB2 personalizados ofrecen una respuesta plana de 20 Hz–18,5 kHz (±0,2 dB), lo suficientemente transparente para pianos digitales y sintetizadores que exigen rutas de señal impecables. Cada canal tiene un pad de -15 dB para señales fuertes, y la elevación de tierra desconecta el pin-1 para eliminar el zumbido sin afectar el audio.</p><p><strong>La calidad de construcción es típica de Radial — chasis de acero calibre 14, acabado de esmalte horneado, conectores Neutrik.</strong> Pesa solo 0,54 kg pero se siente como si pudiera sobrevivir a ser atropellado por un camión. La garantía transferible de 3 años significa que Radial respalda su producto. A $210 no es la DI estéreo más barata, pero es la que los profesionales eligen para sus fuentes estéreo más críticas.</p><p><strong>Úsala para:</strong> teclados, pianos digitales, sintetizadores, cajas de ritmos, controladores DJ, setups de portátil, o cualquier fuente estéreo que necesite conversión limpia y aislada a XLR balanceado.</p>",
         "products": [
           448
@@ -66383,7 +66383,7 @@
       {
         "heading": "Budget and Specialty DI Boxes",
         "heading_es": "Cajas DI económicas y especializadas",
-        "content": "<p><strong>Not every DI needs boutique transformers; check ground-lift, thru and pad for your stage rig. The Whirlwind IMP 2 at $79 is the industry-standard budget passive DI — the one you see bolted under every stage in every venue.</strong> It uses Whirlwind's TRHL transformer riveted directly to the steel chassis, converting unbalanced signals to low-impedance balanced mic-level with a 10:1 ratio. The frequency response is 20Hz-20kHz ±1dB, which is honest and flat. It weighs 250g, fits in a pocket, and the ground lift switch handles the hum. At this price, there's no pad, no polarity reverse, no frills — just a solid, reliable DI that does its job and disappears. Buy two and you have a stereo setup for dual keyboards with independent thru outputs.</p><p><strong>The Walrus Audio Canvas Mono ($150) is the modern passive DI for pedalboard users.</strong> It's a pedal-sized enclosure with custom Sapphire transformers, switchable DI/LI modes, a -15dB pad, ground lift, and a sum switch for stereo-to-mono summing. The flat 20Hz-20kHz response means it doesn't color your tone — it just converts it cleanly. The DI mode has 10k input impedance (great for instruments) while the LI mode drops to 600 ohms (perfect for line-level sources). At 370g it's light enough to mount on a pedalboard with velcro.</p><p><strong>The LR Baggs Para Acoustic DI ($229) is the complete toolkit for acoustic musicians.</strong> It's an active DI and preamp with a 5-band parametric EQ, a tunable notch filter (to kill feedback), variable gain for passive or active pickups, phase inversion, and an effects loop. It runs on 9V battery or 48V phantom. The 10 megohm input impedance means it won't load down any acoustic pickup, and the 600-ohm output drives long cable runs. If you play acoustic guitar, violin, or any acoustic instrument through a DI, this is the one to get.</p>",
+        "content": "<p><strong>Not every DI needs boutique transformers; check ground-lift, thru and pad for your stage rig. The Whirlwind IMP 2 at $79 is the industry-standard budget passive DI — the one you see bolted under every stage in every venue.</strong> It uses Whirlwind's TRHL transformer riveted directly to the steel chassis, converting unbalanced signals to low-impedance balanced mic-level with a 10:1 ratio. The frequency response is 20 Hz–20 kHz ±1 dB, which is honest and flat. It weighs 250 g, fits in a pocket, and the ground lift switch handles the hum. At this price, there's no pad, no polarity reverse, no frills — just a solid, reliable DI that does its job and disappears. Buy two and you have a stereo setup for dual keyboards with independent thru outputs.</p><p><strong>The Walrus Audio Canvas Mono ($150) is the modern passive DI for pedalboard users.</strong> It's a pedal-sized enclosure with custom Sapphire transformers, switchable DI/LI modes, a -15 dB pad, ground lift, and a sum switch for stereo-to-mono summing. The flat 20 Hz–20 kHz response means it doesn't color your tone — it just converts it cleanly. The DI mode has 10k input impedance (great for instruments) while the LI mode drops to 600 ohms (perfect for line-level sources). At 370g it's light enough to mount on a pedalboard with velcro.</p><p><strong>The LR Baggs Para Acoustic DI ($229) is the complete toolkit for acoustic musicians.</strong> It's an active DI and preamp with a 5-band parametric EQ, a tunable notch filter (to kill feedback), variable gain for passive or active pickups, phase inversion, and an effects loop. It runs on 9V battery or 48V phantom. The 10 megohm input impedance means it won't load down any acoustic pickup, and the 600-ohm output drives long cable runs. If you play acoustic guitar, violin, or any acoustic instrument through a DI, this is the one to get.</p>",
         "content_es": "<p><strong>No todas las DI necesitan costar $200+. La Whirlwind IMP 2 a $79 es la DI pasiva económica de la industria — la que ves atornillada debajo de cada escenario en cada recinto.</strong> Usa el transformador TRHL de Whirlwind remachado directamente al chasis de acero, convirtiendo señales asimétricas en señales balanceadas de nivel de micrófono de baja impedancia con una relación de 10:1. La respuesta de frecuencia es 20 Hz-20 kHz ±1 dB, que es fiel y plana. Pesa 250 g, cabe en un bolsillo, y el interruptor de elevación de tierra maneja el zumbido. A este precio, no hay pad, ni inversión de polaridad, ni lujos — solo una DI sólida y confiable que hace su trabajo y desaparece. Compra dos y tienes un equipo estéreo por $158.</p><p><strong>La Walrus Audio Canvas Mono ($150) es la DI pasiva moderna para usuarios de pedalboard.</strong> Es una carcasa tamaño pedal con transformadores Sapphire personalizados, modos DI/LI intercambiables, pad de -15 dB, elevación de tierra e interruptor de suma para conversión estéreo a mono. La respuesta plana de 20 Hz-20 kHz significa que no colorea tu tono — sólo lo convierte limpiamente. El modo DI tiene 10k de impedancia de entrada (genial para instrumentos) mientras que el modo LI baja a 600 ohms (perfecto para fuentes de nivel de línea). Con 370 g es lo suficientemente ligera para montar en un pedalboard con velcro.</p><p><strong>La LR Baggs Para Acoustic DI ($229) lo resuelve todo para músicos acústicos.</strong> Es una DI activa y previo con EQ paramétrica de 5 bandas, filtro notch sintonizable (para eliminar acoples), ganancia variable para pastillas pasivas o activas, inversión de fase y bucle de efectos. Funciona con batería de 9V o fantasma 48V. La impedancia de entrada de 10 megaohms significa que no cargará ninguna pastilla acústica, y la salida de 600 ohms maneja recorridos de cable largos. Si tocas guitarra acústica, violín o cualquier instrumento acústico a través de una DI, esta es la que debes conseguir.</p>",
         "products": [
           450,
@@ -66401,8 +66401,8 @@
       {
         "heading": "Whirlwind IMP 2: The Transformer-Built Tour Box",
         "heading_es": "Whirlwind IMP 2: la caja de gira construida con transformador",
-        "content": "<p><strong>Stages destroy fragile hardware on contact, which explains why this steel rectangle never left riders.</strong> The IMP 2 converts unbalanced signals into low-impedance balanced mic-level feeds through a Whirlwind TRHL transformer riveted to the chassis, with a 10:1 ratio and ground lift for killing loops. Response holds 20Hz–20kHz within a decibel, connectivity stays at 1/4-inch in plus thru with XLR out, and the 250 g enclosure survives floors, cases and boots.</p><p>Budget live rigs and passive sources form the heartland, wherever reliability beats feature lists. Active-pickup shaping, stereo feeds and tone-sculpting EQ all sit beyond the brief. Weighed as the industry-standard passive problem-solver of this guide, the toughness-per-dollar equation still persuades.</p>",
-        "content_es": "<p><strong>Los escenarios destruyen el hardware frágil al contacto, lo que explica por qué este rectángulo de acero nunca salió de los riders.</strong> El IMP 2 convierte señales asimétricas en flujos balanceados de nivel micrófono y baja impedancia mediante un transformador TRHL de Whirlwind remachado al chasis, con relación 10:1 y elevación de tierra para matar bucles. La respuesta sostiene 20Hz–20kHz dentro de un decibelio, la conectividad queda en entrada 1/4 de pulgada con thru y salida XLR, y la carcasa de 250 g sobrevive a suelos, cajas y botas.</p><p>Montajes en vivo económicos y fuentes pasivas forman el territorio central, donde la fiabilidad pesa más que las listas de funciones. El moldeado de pastillas activas, los flujos estéreo y la EQ tímbrica quedan fuera del programa. Pesado como soluciónador pasivo estándar de esta guía, la ecuación dureza-por-dinero todavía persuade.</p>",
+        "content": "<p><strong>Stages destroy fragile hardware on contact, which explains why this steel rectangle never left riders.</strong> The IMP 2 converts unbalanced signals into low-impedance balanced mic-level feeds through a Whirlwind TRHL transformer riveted to the chassis, with a 10:1 ratio and ground lift for killing loops. Response holds 20 Hz–20 kHz within a decibel, connectivity stays at 1/4-inch in plus thru with XLR out, and the 250 g enclosure survives floors, cases and boots.</p><p>Budget live rigs and passive sources form the heartland, wherever reliability beats feature lists. Active-pickup shaping, stereo feeds and tone-sculpting EQ all sit beyond the brief. Weighed as the industry-standard passive problem-solver of this guide, the toughness-per-dollar equation still persuades.</p>",
+        "content_es": "<p><strong>Los escenarios destruyen el hardware frágil al contacto, lo que explica por qué este rectángulo de acero nunca salió de los riders.</strong> El IMP 2 convierte señales asimétricas en flujos balanceados de nivel micrófono y baja impedancia mediante un transformador TRHL de Whirlwind remachado al chasis, con relación 10:1 y elevación de tierra para matar bucles. La respuesta sostiene 20 Hz–20 kHz dentro de un decibelio, la conectividad queda en entrada 1/4 de pulgada con thru y salida XLR, y la carcasa de 250 g sobrevive a suelos, cajas y botas.</p><p>Montajes en vivo económicos y fuentes pasivas forman el territorio central, donde la fiabilidad pesa más que las listas de funciones. El moldeado de pastillas activas, los flujos estéreo y la EQ tímbrica quedan fuera del programa. Pesado como soluciónador pasivo estándar de esta guía, la ecuación dureza-por-dinero todavía persuade.</p>",
         "products": [
           450
         ],
@@ -66417,8 +66417,8 @@
       {
         "heading": "Walrus Canvas Mono: A DI That Fits on the Board",
         "heading_es": "Walrus Canvas Mono: una DI que cabe en la pedalera",
-        "content": "<p><strong>Pedalboards abhor dead space, so a DI living in stompbox format earns attention fast.</strong> The Canvas Mono pairs custom Sapphire transformers with switchable DI and line-isolator modes, plus a stereo sum switch that folds stereo sources into the single XLR out from a 1/4-inch TRS input. A -15dB pad and ground lift handle hot signals and hum, while the flat 20Hz–20kHz response keeps the passing tone transparent. All of it fits a 370 g pedal-sized enclosure.</p><p>Board-based players needing a transparent passive DI without leaving the pedal row gain the most. Acoustic sculpting with deep EQ and notch surgery belongs to dedicated preamp DIs instead. Slotted into this guide as the pedalboard-native isolator, the format-to-function match feels exact.</p>",
-        "content_es": "<p><strong>Las pedaleras aborrecen el espacio muerto, así que una DI en formato pedal gana atención rápido.</strong> La Canvas Mono une transformadores Sapphire personalizados con modos intercambiables DI y aislador de línea, además de suma estéreo que pliega fuentes estéreo a la única salida XLR desde una entrada 1/4 de pulgada TRS. El pad de -15dB y la elevación de tierra resuelven señales calientes y zumbidos, mientras la respuesta plana 20Hz–20kHz mantiene transparente el tono de paso. Todo cabe en una carcasa tamaño pedal de 370 g.</p><p>Músicos de pedalera tras una DI pasiva transparente sin salir de la fila de pedales obtienen lo mejor. El moldeado acústico con EQ profunda y cirugía notch pertenece a DIs con previo dedicado. Situada en esta guía como aislador nativo de pedalera, la correspondencia formato-función se siente exacta.</p>",
+        "content": "<p><strong>Pedalboards abhor dead space, so a DI living in stompbox format earns attention fast.</strong> The Canvas Mono pairs custom Sapphire transformers with switchable DI and line-isolator modes, plus a stereo sum switch that folds stereo sources into the single XLR out from a 1/4-inch TRS input. A -15 dB pad and ground lift handle hot signals and hum, while the flat 20 Hz–20 kHz response keeps the passing tone transparent. All of it fits a 370 g pedal-sized enclosure.</p><p>Board-based players needing a transparent passive DI without leaving the pedal row gain the most. Acoustic sculpting with deep EQ and notch surgery belongs to dedicated preamp DIs instead. Slotted into this guide as the pedalboard-native isolator, the format-to-function match feels exact.</p>",
+        "content_es": "<p><strong>Las pedaleras aborrecen el espacio muerto, así que una DI en formato pedal gana atención rápido.</strong> La Canvas Mono une transformadores Sapphire personalizados con modos intercambiables DI y aislador de línea, además de suma estéreo que pliega fuentes estéreo a la única salida XLR desde una entrada 1/4 de pulgada TRS. El pad de -15 dB y la elevación de tierra resuelven señales calientes y zumbidos, mientras la respuesta plana 20 Hz–20 kHz mantiene transparente el tono de paso. Todo cabe en una carcasa tamaño pedal de 370 g.</p><p>Músicos de pedalera tras una DI pasiva transparente sin salir de la fila de pedales obtienen lo mejor. El moldeado acústico con EQ profunda y cirugía notch pertenece a DIs con previo dedicado. Situada en esta guía como aislador nativo de pedalera, la correspondencia formato-función se siente exacta.</p>",
         "products": [
           449
         ],
@@ -66431,8 +66431,8 @@
         "specs": {}
       }
     ],
-    "verdict": "<p><strong><span class=\"product-name\">Rupert Neve Designs RNDI Active Direct Interface</span></strong> — Premium active DI with custom Rupert Neve transformers and Class-A FET amplifiers.</p><p><strong>I would go with <span class=\"product-name\">Radial J48 MK2 Active Direct Box</span>.</strong> Professional active DI box with 48V phantom power and switching power supply for maximum headroom. Handles up to 9V transients without distortion, delivering exceptional clarity and natural tone.</p><p><strong><span class=\"product-name\">Tech 21 SansAmp Bass Driver DI v2</span></strong> — Active bass preamp/DI pedal with tube amp emulation, 3-band active EQ with switchable frequencies, and three outputs.</p><p><strong><span class=\"product-name\">Radial ProD2 Stereo Passive Direct Box</span></strong> — Passive stereo DI with custom Eclipse ET-DB2 transformers.</p><p><strong><span class=\"product-name\">LR Baggs Para Acoustic DI</span></strong> — Studio-quality active acoustic DI and preamp with 5-band parametric EQ, tunable notch filter, and variable gain for passive or active pickups.</p><p><strong><span class=\"product-name\">Walrus Audio Canvas Mono Line Isolator / DI</span></strong> — Passive DI box and line isolator with custom Sapphire transformers. Switchable DI/LI modes, -15dB pad, ground lift, and stereo sum switch.</p><p><strong><span class=\"product-name\">Whirlwind IMP 2 Passive Direct Box</span></strong> — Industry-standard passive DI with Whirlwind TRHL transformer riveted to the chassis. Converts unbalanced signals to low-impedance balanced mic-level signals.</p>",
-    "verdict_es": "<p><strong>Me quedo con <span class=\"product-name\">Radial J48 MK2</span>.</strong> Caja directa activa profesional con alimentación fantasma 48V y fuente de alimentación conmutada para máximo margen dinámico. Maneja transitorios de hasta 9V sin distorsión, ofreciendo claridad excepcional y tono natural.</p><p><strong><span class=\"product-name\">Rupert Neve Designs RNDI</span></strong> — DI activa premium con transformadores personalizados Rupert Neve y amplificadores FET Clase A.</p><p><strong><span class=\"product-name\">Tech 21 SansAmp Bass Driver DI v2</span></strong> — Preamplificador/DI activo para bajo con emulación de amplificador de válvulas, EQ activo de 3 bandas con frecuencias seleccionables y tres salidas.</p><p><strong><span class=\"product-name\">Radial ProD2 Caja Directa Pasiva Estéreo</span></strong> — DI pasiva estéreo con transformadores Eclipse ET-DB2 personalizados.</p><p><strong><span class=\"product-name\">Whirlwind IMP 2 Caja DI Pasiva</span></strong> — DI pasiva estándar de la industria con transformador TRHL de Whirlwind remachado al chasis.</p><p><strong><span class=\"product-name\">Walrus Audio Canvas Mono Aislador de Línea / DI</span></strong> — DI pasiva y aislador de línea con transformadores Sapphire personalizados. Modos DI/LI intercambiables, pad de -15dB, elevación de tierra y interruptor de suma estéreo.</p><p><strong><span class=\"product-name\">LR Baggs Para DI Acústico</span></strong> — DI acústico activo y preamplificador de calidad de estudio con EQ paramétrica de 5 bandas, filtro notch sintonizable y ganancia variable para pastillas pasivas o activas.</p>",
+    "verdict": "<p><strong><span class=\"product-name\">Rupert Neve Designs RNDI Active Direct Interface</span></strong> — Premium active DI with custom Rupert Neve transformers and Class-A FET amplifiers.</p><p><strong>I would go with <span class=\"product-name\">Radial J48 MK2 Active Direct Box</span>.</strong> Professional active DI box with 48V phantom power and switching power supply for maximum headroom. Handles up to 9V transients without distortion, delivering exceptional clarity and natural tone.</p><p><strong><span class=\"product-name\">Tech 21 SansAmp Bass Driver DI v2</span></strong> — Active bass preamp/DI pedal with tube amp emulation, 3-band active EQ with switchable frequencies, and three outputs.</p><p><strong><span class=\"product-name\">Radial ProD2 Stereo Passive Direct Box</span></strong> — Passive stereo DI with custom Eclipse ET-DB2 transformers.</p><p><strong><span class=\"product-name\">LR Baggs Para Acoustic DI</span></strong> — Studio-quality active acoustic DI and preamp with 5-band parametric EQ, tunable notch filter, and variable gain for passive or active pickups.</p><p><strong><span class=\"product-name\">Walrus Audio Canvas Mono Line Isolator / DI</span></strong> — Passive DI box and line isolator with custom Sapphire transformers. Switchable DI/LI modes, -15 dB pad, ground lift, and stereo sum switch.</p><p><strong><span class=\"product-name\">Whirlwind IMP 2 Passive Direct Box</span></strong> — Industry-standard passive DI with Whirlwind TRHL transformer riveted to the chassis. Converts unbalanced signals to low-impedance balanced mic-level signals.</p>",
+    "verdict_es": "<p><strong>Me quedo con <span class=\"product-name\">Radial J48 MK2</span>.</strong> Caja directa activa profesional con alimentación fantasma 48V y fuente de alimentación conmutada para máximo margen dinámico. Maneja transitorios de hasta 9V sin distorsión, ofreciendo claridad excepcional y tono natural.</p><p><strong><span class=\"product-name\">Rupert Neve Designs RNDI</span></strong> — DI activa premium con transformadores personalizados Rupert Neve y amplificadores FET Clase A.</p><p><strong><span class=\"product-name\">Tech 21 SansAmp Bass Driver DI v2</span></strong> — Preamplificador/DI activo para bajo con emulación de amplificador de válvulas, EQ activo de 3 bandas con frecuencias seleccionables y tres salidas.</p><p><strong><span class=\"product-name\">Radial ProD2 Caja Directa Pasiva Estéreo</span></strong> — DI pasiva estéreo con transformadores Eclipse ET-DB2 personalizados.</p><p><strong><span class=\"product-name\">Whirlwind IMP 2 Caja DI Pasiva</span></strong> — DI pasiva estándar de la industria con transformador TRHL de Whirlwind remachado al chasis.</p><p><strong><span class=\"product-name\">Walrus Audio Canvas Mono Aislador de Línea / DI</span></strong> — DI pasiva y aislador de línea con transformadores Sapphire personalizados. Modos DI/LI intercambiables, pad de -15 dB, elevación de tierra y interruptor de suma estéreo.</p><p><strong><span class=\"product-name\">LR Baggs Para DI Acústico</span></strong> — DI acústico activo y preamplificador de calidad de estudio con EQ paramétrica de 5 bandas, filtro notch sintonizable y ganancia variable para pastillas pasivas o activas.</p>",
     "conclusion": "<p>There is not much more to think about: <span class=\"product-name\">Radial J48 MK2 Active Direct Box</span>. Handles up to 9V transients without distortion, delivering exceptional clarity and natural tone.</p>",
     "conclusion_es": "<p>No hay mucho más que pensar: <span class=\"product-name\">Radial J48 MK2</span>. Maneja transitorios de hasta 9V sin distorsión, ofreciendo claridad excepcional y tono natural.</p>",
     "productTable": {
@@ -66576,8 +66576,8 @@
           "label_es": "Respuesta de frecuencia",
           "values": [
             {
-              "value": "20Hz–20kHz (linear to 40kHz)",
-              "value_es": "20Hz–20kHz (Lineal hasta 40kHz)"
+              "value": "20 Hz–20 kHz (linear to 40kHz)",
+              "value_es": "20 Hz–20 kHz (Lineal hasta 40kHz)"
             },
             {
               "value": "Flat extension for instrument & speaker levels",
@@ -66588,16 +66588,16 @@
               "value_es": "Ajustada al tono de ampli (Moldeable por EQ)"
             },
             {
-              "value": "20Hz–18.5kHz (± 0.2dB)",
-              "value_es": "20Hz–18,5kHz (± 0,2dB)"
+              "value": "20 Hz–18.5 kHz (± 0.2 dB)",
+              "value_es": "20 Hz–18,5 kHz (± 0,2 dB)"
             },
             {
-              "value": "20Hz–20kHz ±1dB",
-              "value_es": "20Hz–20kHz ±1dB"
+              "value": "20 Hz–20 kHz ±1 dB",
+              "value_es": "20 Hz–20 kHz ±1 dB"
             },
             {
-              "value": "Flat 20Hz–20kHz",
-              "value_es": "Plana 20Hz–20kHz"
+              "value": "Flat 20 Hz–20 kHz",
+              "value_es": "Plana 20 Hz–20 kHz"
             },
             {
               "value": "Optimized for acoustic pickups (10MΩ input)",
@@ -66610,8 +66610,8 @@
           "label_es": "Características clave",
           "values": [
             {
-              "value": "-15dB pad, polarity reverse, merge, 80Hz high-pass",
-              "value_es": "Pad -15dB, inversión de polaridad, fusión (Merge), high-pass de 80Hz"
+              "value": "-15 dB pad, polarity reverse, merge, 80Hz high-pass",
+              "value_es": "Pad -15 dB, inversión de polaridad, fusión (Merge), high-pass de 80Hz"
             },
             {
               "value": "Rupert Neve transformers, +20.5dBu instrument / +41dBu speaker, Phantom LED",
@@ -66622,16 +66622,16 @@
               "value_es": "EQ de 3 bandas, knob Drive, frecuencia media variable (500/1000Hz), simulación de caja"
             },
             {
-              "value": "Two channels, -15dB pads, Eclipse ET-DB2 transformers, ground lift",
-              "value_es": "Dos canales, pads -15dB, transformadores Eclipse ET-DB2, elevación de tierra"
+              "value": "Two channels, -15 dB pads, Eclipse ET-DB2 transformers, ground lift",
+              "value_es": "Dos canales, pads -15 dB, transformadores Eclipse ET-DB2, elevación de tierra"
             },
             {
               "value": "Ground lift, steel chassis, 10:1 transformer ratio",
               "value_es": "Elevación de tierra, chasis de acero, relación de transformador 10:1"
             },
             {
-              "value": "DI/LI switch (Isolator/DI), -15dB pad, ground lift, stereo-to-mono sum",
-              "value_es": "Conmutador DI/LI (Aislador/DI), pad -15dB, elevación de tierra, suma estéreo a mono"
+              "value": "DI/LI switch (Isolator/DI), -15 dB pad, ground lift, stereo-to-mono sum",
+              "value_es": "Conmutador DI/LI (Aislador/DI), pad -15 dB, elevación de tierra, suma estéreo a mono"
             },
             {
               "value": "5-band EQ (semi-parametric mids), tunable notch, phase invert, effects loop",
@@ -66723,7 +66723,7 @@
         ],
         "pros_es": [
           "Máximo margen del phantom gracias a su fuente conmutada",
-          "Pad de -15dB, inversión de polaridad, modo merge y high-pass de 80Hz integrados",
+          "Pad de -15 dB, inversión de polaridad, modo merge y high-pass de 80Hz integrados",
           "Sonido transparente y sin coloración que favorece cualquier fuente",
           "Chasis de acero y construcción nivel Neutrik que aguanta años de directos"
         ],
@@ -66801,14 +66801,14 @@
         "name_es": "Radial ProD2 Caja Directa Pasiva Estéreo",
         "pros": [
           "Two independent channels for keyboards, synths and DJ rigs in one box",
-          "Custom Eclipse ET-DB2 transformers with a flat 20Hz–18.5kHz response (±0.2dB)",
-          "Per-channel -15dB pad and ground lift",
+          "Custom Eclipse ET-DB2 transformers with a flat 20 Hz–18.5 kHz response (±0.2dB)",
+          "Per-channel -15 dB pad and ground lift",
           "14-gauge steel chassis with a 3-year transferable warranty"
         ],
         "pros_es": [
           "Dos canales independientes para teclados, sintetizadores y equipos DJ en una sola caja",
-          "Transformadores Eclipse ET-DB2 con respuesta plana de 20Hz–18.5kHz (±0.2dB)",
-          "Pad de -15dB y elevación de tierra por canal",
+          "Transformadores Eclipse ET-DB2 con respuesta plana de 20 Hz–18.5 kHz (±0.2dB)",
+          "Pad de -15 dB y elevación de tierra por canal",
           "Chasis de acero calibre 14 con garantía transferible de 3 años"
         ],
         "cons": [
@@ -66830,14 +66830,14 @@
         "pros": [
           "The industry-standard budget DI — $79 and bolted under stages everywhere",
           "TRHL transformer riveted to the steel chassis for reliable isolation",
-          "Honest 20Hz–20kHz ±1dB response and a ground lift switch",
-          "Weighs 250g and fits in a pocket"
+          "Honest 20 Hz–20 kHz ±1 dB response and a ground lift switch",
+          "Weighs 250 g and fits in a pocket"
         ],
         "pros_es": [
           "La DI económica más usada por los músicos, atornillada bajo los escenarios por su construcción fiable de todo el mundo",
           "Transformador TRHL remachado al chasis de acero para un aislamiento fiable",
-          "Respuesta honesta de 20Hz–20kHz ±1dB e interruptor de elevación de tierra",
-          "Pesa 250g y cabe en un bolsillo"
+          "Respuesta honesta de 20 Hz–20 kHz ±1 dB e interruptor de elevación de tierra",
+          "Pesa 250 g y cabe en un bolsillo"
         ],
         "cons": [
           "No pad, polarity or other frills — just the basics",
@@ -66857,13 +66857,13 @@
         "name_es": "Walrus Audio Canvas Mono Aislador de Línea / DI",
         "pros": [
           "Pedal-sized enclosure that fits right on your board",
-          "Switchable DI/LI modes with a -15dB pad, ground lift and stereo-to-mono sum",
+          "Switchable DI/LI modes with a -15 dB pad, ground lift and stereo-to-mono sum",
           "Custom Sapphire transformers keep the tone flat and transparent",
           "370g is light enough to mount with velcro"
         ],
         "pros_es": [
           "Carcasa tamaño pedal que cabe directo en tu board",
-          "Modos DI/LI conmutable con pad -15dB, elevación de tierra y suma estéreo a mono",
+          "Modos DI/LI conmutable con pad -15 dB, elevación de tierra y suma estéreo a mono",
           "Los transformadores Sapphire mantienen el tono plano y transparente",
           "370g, ligera para montar con velcro"
         ],
@@ -98876,8 +98876,8 @@
     ],
     "conclusion": "<p>You don't need a commercial room to cut release-ready records — you just need a chain without weak links. Tier 1 gets you tracking with real active monitors and studio-standard headphones from day one, Tier 2 hits the sweet spot with SSL preamps, 32-bit float safety, and 7-inch monitors, and Tier 3 pairs a Neumann capsule with Unison DSP and German-built reference gear you won't outgrow. Choose the tier that matches your room, and focus on the music.</p>",
     "conclusion_es": "<p>No necesitas una sala comercial para grabar discos listos para lanzar — solo una cadena sin eslabones débiles. El Nivel 1 te da grabación con monitores activos reales y auriculares de estándar de estudio desde el primer día, el Nivel 2 da en el punto justo con previos SSL, la seguridad de los 32 bits en coma flotante y monitores de 7 pulgadas, y el Nivel 3 combina una cápsula Neumann con DSP Unison y equipo de referencia alemán que no se te va a quedar pequeño. Elige el nivel que encaje con tu habitación y céntrate en la música.</p>",
-    "verdict": "<p><strong>Within this budget, <span class=\"product-name\">Universal Audio Apollo Twin X Gen 2</span> gives you the most.</strong> Elite-class 10x6 Thunderbolt 3 interface for Mac and Windows. UAD-2 DUO Core DSP, two Unison preamps with Auto-Gain, 24-bit/192kHz conversion, and the Essentials+ plugin bundle for near-zero-latency tracking.</p><p><strong><span class=\"product-name\">Yamaha HS8</span></strong> — The industry standard for mixing. 8-inch cone woofer, 1-inch dome tweeter, and room control for accurate monitoring.</p><p><strong><span class=\"product-name\">Neumann TLM 102</span></strong> — Neumann most affordable large-diaphragm condenser: cardioid, 20Hz-20kHz, 11 mV/Pa sensitivity, 12 dBA self-noise, 144dB max SPL and 132dB dynamic range.</p><p><strong><span class=\"product-name\">SSL 2+ MKII</span></strong> — Solid State Logic in an interface. Legendary SSL 4K preamps, Legacy 4K analogue channel strip, and professional monitoring features.</p><p><strong><span class=\"product-name\">Focusrite Scarlett 2i2 4th Gen</span></strong> — The world's best-selling audio interface just got better. 120dB dynamic range, Air mode, and Loopback for streaming. Studio-quality conversion.</p><p><strong><span class=\"product-name\">K&M 210/2 Mic Stand</span></strong> — German-engineered mic stand with zinc die-cast base. Telescopic boom arm extends smoothly and locks firmly. Built to last decades in studio and on stage.</p><p><strong><span class=\"product-name\">Rode NT1 5th Generation</span></strong> — The world's quietest studio condenser microphone, now with Dual Connect XLR/USB output.</p><p><strong><span class=\"product-name\">Beyerdynamic DT 700 Pro X</span></strong> — The 48-ohm STELLAR.45 driver runs full studio sound from any source, closed-back isolation for takes, and a 5 Hz-40 kHz response you can mix through. Built in Germany with replaceable everything.</p><p><strong><span class=\"product-name\">Rode NT1 Signature Series</span></strong> — The classic NT1 studio condenser with the extras stripped out — just a 1-inch HF6 capsule, a cardioid pattern and 4 dBA of self-noise.</p><p><strong><span class=\"product-name\">Audio-Technica ATH-M50x</span></strong> — The most popular studio headphones in the world. Critically acclaimed clarity, deep bass, and collapsible design for portability.</p><p><strong><span class=\"product-name\">G4M Acoustics Squarewave Acoustic Treatment Panels (4-Pack)</span></strong> — Professional acoustic foam panels that absorb mid and high frequencies, reducing flutter echo and standing waves.</p><p><strong><span class=\"product-name\">Sony MDR-7506</span></strong> — The broadcast standard since 1991. Closed-back, collapsible, and incredibly reliable. Trusted by professionals worldwide.</p><p><strong><span class=\"product-name\">KRK Rokit 7 G5</span></strong> — Professional bi-amped studio monitors with Kevlar drivers, DSP-driven EQ, and a front-firing bass port. G5 features 32-bit processing and enhanced room correction.</p><p><strong><span class=\"product-name\">Mogami Gold Studio XLR Cable</span></strong> — Reference-grade Neglex quad microphone cable with gold-plated XLR connectors. Superior clarity and freedom from noise/RF interference.</p><p><strong><span class=\"product-name\">Aston Microphones Shield GN Pop Filter</span></strong> — Premium stainless steel pop filter with HexTech filter holes for ultimate plosive reduction. Deluxe gooseneck, ultra-fast mounting system.</p><p><strong><span class=\"product-name\">PreSonus Eris Studio 5</span></strong> — 5.25-inch woven composite woofer and 1-inch ultra-low-mass silk dome on 80W of Class AB bi-amplification.</p>",
-    "verdict_es": "<p><strong>Dentro de este presupuesto, <span class=\"product-name\">Universal Audio Apollo Twin X Gen 2</span> es el que más ofrece.</strong> Interfaz 10x6 Thunderbolt 3 para Mac y Windows. Procesamiento UAD-2 DUO Core, dos preamplificadores Unison con Auto-Gain, conversión de 24-bit/192kHz y el paquete de plugins Essentials+ para grabar con latencia casi nula.</p><p><strong><span class=\"product-name\">Yamaha HS8</span></strong> — El estándar de la industria para mezcla. Woofer de cono de 8 pulgadas, tweeter de domo de 1 pulgada y control de sala para monitoreo preciso.</p><p><strong><span class=\"product-name\">Neumann TLM 102</span></strong> — El condensador de diafragma grande más asequible de Neumann: cardioide, 20Hz-20kHz, 11 mV/Pa, 12 dBA de ruido propio, 144dB SPL máximo y 132dB de rango dinámico.</p><p><strong><span class=\"product-name\">SSL 2+ MKII</span></strong> — Solid State Logic en una interfaz. Legendarios preamplificadores SSL 4K, channel strip analógico Legacy 4K y funciones profesionales de monitoreo.</p><p><strong><span class=\"product-name\">Focusrite Scarlett 2i2 4th Gen</span></strong> — La interfaz de audio más vendida del mundo acaba de mejorar. 120dB de rango dinámico, modo Air y Loopback para streaming. Conversión con calidad de estudio.</p><p><strong><span class=\"product-name\">K&M 210/2</span></strong> — Soporte de micrófono con ingeniería alemana y base de zinc fundido a presión. El brazo telescópico se extiende suavemente y se bloquea firmemente.</p><p><strong><span class=\"product-name\">Rode NT1 5th Generation</span></strong> — El micrófono de condensador de estudio más silencioso del mundo, ahora con salida Dual Connect XLR/USB.</p><p><strong><span class=\"product-name\">Beyerdynamic DT 700 Pro X</span></strong> — El driver STELLAR.45 de 48 ohmios da sonido de estudio pleno desde cualquier fuente, aislamiento cerrado para las tomas y una respuesta de 5 Hz a 40 kHz para mezclar. Construido en Alemania con todo reemplazable.</p><p><strong><span class=\"product-name\">Rode NT1 Signature Series</span></strong> — El clásico NT1 de estudio sin accesorios de más — solo una cápsula HF6 de 1 pulgada, patrón cardioide y 4 dBA de ruido propio — uno de los condensadores de diafragma.</p><p><strong><span class=\"product-name\">Audio-Technica ATH-M50x</span></strong> — Los auriculares de estudio más populares del mundo. Claridad aclamada por la crítica, graves profundos y diseño plegable para portabilidad.</p><p><strong><span class=\"product-name\">Paneles de Tratamiento Acústico G4M Acoustics Squarewave (4-Unidades)</span></strong> — Paneles de espuma acústica profesional que absorben frecuencias medias y altas, reduciendo el eco de aleteo y las ondas estacionarias.</p><p><strong><span class=\"product-name\">Sony MDR-7506</span></strong> — El estándar del broadcast desde 1991. Cerrados, plegables e increíblemente confiables. Usados por profesionales en todo el mundo.</p><p><strong><span class=\"product-name\">KRK Rokit 7 G5</span></strong> — Monitores de estudio bi-amplificados profesionales con drivers de Kevlar, ecualizador DSP y puerto de graves frontal.</p><p><strong><span class=\"product-name\">Mogami Gold Studio XLR</span></strong> — Cable de micrófono quad Neglex de referencia con conectores XLR chapados en oro. Claridad superior y ausencia de ruido e interferencias RF.</p><p><strong><span class=\"product-name\">Filtro Antipop Aston Microphones Shield GN</span></strong> — Filtro antipop de acero inoxidable premium con orificios HexTech para reducir al máximo los estallidos de las oclusivas.</p><p><strong><span class=\"product-name\">PreSonus Eris Studio 5</span></strong> — Woofer de 5.25 pulgadas de compuesto trenzado y cúpula de seda ultraligera de 1 pulgada, con 80 W en Clase AB bi-amplificados.</p>",
+    "verdict": "<p><strong>Within this budget, <span class=\"product-name\">Universal Audio Apollo Twin X Gen 2</span> gives you the most.</strong> Elite-class 10x6 Thunderbolt 3 interface for Mac and Windows. UAD-2 DUO Core DSP, two Unison preamps with Auto-Gain, 24-bit/192kHz conversion, and the Essentials+ plugin bundle for near-zero-latency tracking.</p><p><strong><span class=\"product-name\">Yamaha HS8</span></strong> — The industry standard for mixing. 8-inch cone woofer, 1-inch dome tweeter, and room control for accurate monitoring.</p><p><strong><span class=\"product-name\">Neumann TLM 102</span></strong> — Neumann’s most affordable large-diaphragm condenser: cardioid, 20 Hz–20 kHz, 11 mV/Pa sensitivity, 12 dBA self-noise, 144 dB max SPL and 132 dB dynamic range.</p><p><strong><span class=\"product-name\">SSL 2+ MKII</span></strong> — Solid State Logic in an interface. Legendary SSL 4K preamps, Legacy 4K analogue channel strip, and professional monitoring features.</p><p><strong><span class=\"product-name\">Focusrite Scarlett 2i2 4th Gen</span></strong> — The world's best-selling audio interface just got better. 120dB dynamic range, Air mode, and Loopback for streaming. Studio-quality conversion.</p><p><strong><span class=\"product-name\">K&M 210/2 Mic Stand</span></strong> — German-engineered mic stand with zinc die-cast base. Telescopic boom arm extends smoothly and locks firmly. Built to last decades in studio and on stage.</p><p><strong><span class=\"product-name\">Rode NT1 5th Generation</span></strong> — The world's quietest studio condenser microphone, now with Dual Connect XLR/USB output.</p><p><strong><span class=\"product-name\">Beyerdynamic DT 700 Pro X</span></strong> — The 48-ohm STELLAR.45 driver runs full studio sound from any source, closed-back isolation for takes, and a 5 Hz-40 kHz response you can mix through. Built in Germany with replaceable everything.</p><p><strong><span class=\"product-name\">Rode NT1 Signature Series</span></strong> — The classic NT1 studio condenser with the extras stripped out — just a 1-inch HF6 capsule, a cardioid pattern and 4 dBA of self-noise.</p><p><strong><span class=\"product-name\">Audio-Technica ATH-M50x</span></strong> — The most popular studio headphones in the world. Critically acclaimed clarity, deep bass, and collapsible design for portability.</p><p><strong><span class=\"product-name\">G4M Acoustics Squarewave Acoustic Treatment Panels (4-Pack)</span></strong> — Professional acoustic foam panels that absorb mid and high frequencies, reducing flutter echo and standing waves.</p><p><strong><span class=\"product-name\">Sony MDR-7506</span></strong> — The broadcast standard since 1991. Closed-back, collapsible, and incredibly reliable. Trusted by professionals worldwide.</p><p><strong><span class=\"product-name\">KRK Rokit 7 G5</span></strong> — Professional bi-amped studio monitors with Kevlar drivers, DSP-driven EQ, and a front-firing bass port. G5 features 32-bit processing and enhanced room correction.</p><p><strong><span class=\"product-name\">Mogami Gold Studio XLR Cable</span></strong> — Reference-grade Neglex quad microphone cable with gold-plated XLR connectors. Superior clarity and freedom from noise/RF interference.</p><p><strong><span class=\"product-name\">Aston Microphones Shield GN Pop Filter</span></strong> — Premium stainless steel pop filter with HexTech filter holes for ultimate plosive reduction. Deluxe gooseneck, ultra-fast mounting system.</p><p><strong><span class=\"product-name\">PreSonus Eris Studio 5</span></strong> — 5.25-inch woven composite woofer and 1-inch ultra-low-mass silk dome on 80W of Class AB bi-amplification.</p>",
+    "verdict_es": "<p><strong>Dentro de este presupuesto, <span class=\"product-name\">Universal Audio Apollo Twin X Gen 2</span> es el que más ofrece.</strong> Interfaz 10x6 Thunderbolt 3 para Mac y Windows. Procesamiento UAD-2 DUO Core, dos preamplificadores Unison con Auto-Gain, conversión de 24-bit/192kHz y el paquete de plugins Essentials+ para grabar con latencia casi nula.</p><p><strong><span class=\"product-name\">Yamaha HS8</span></strong> — El estándar de la industria para mezcla. Woofer de cono de 8 pulgadas, tweeter de domo de 1 pulgada y control de sala para monitoreo preciso.</p><p><strong><span class=\"product-name\">Neumann TLM 102</span></strong> — El condensador de diafragma grande más asequible de Neumann: cardioide, 20 Hz–20 kHz, 11 mV/Pa, 12 dBA de ruido propio, 144 dB SPL máximo y 132 dB de rango dinámico.</p><p><strong><span class=\"product-name\">SSL 2+ MKII</span></strong> — Solid State Logic en una interfaz. Legendarios preamplificadores SSL 4K, channel strip analógico Legacy 4K y funciones profesionales de monitoreo.</p><p><strong><span class=\"product-name\">Focusrite Scarlett 2i2 4th Gen</span></strong> — La interfaz de audio más vendida del mundo acaba de mejorar. 120dB de rango dinámico, modo Air y Loopback para streaming. Conversión con calidad de estudio.</p><p><strong><span class=\"product-name\">K&M 210/2</span></strong> — Soporte de micrófono con ingeniería alemana y base de zinc fundido a presión. El brazo telescópico se extiende suavemente y se bloquea firmemente.</p><p><strong><span class=\"product-name\">Rode NT1 5th Generation</span></strong> — El micrófono de condensador de estudio más silencioso del mundo, ahora con salida Dual Connect XLR/USB.</p><p><strong><span class=\"product-name\">Beyerdynamic DT 700 Pro X</span></strong> — El driver STELLAR.45 de 48 ohmios da sonido de estudio pleno desde cualquier fuente, aislamiento cerrado para las tomas y una respuesta de 5 Hz a 40 kHz para mezclar. Construido en Alemania con todo reemplazable.</p><p><strong><span class=\"product-name\">Rode NT1 Signature Series</span></strong> — El clásico NT1 de estudio sin accesorios de más — solo una cápsula HF6 de 1 pulgada, patrón cardioide y 4 dBA de ruido propio — uno de los condensadores de diafragma.</p><p><strong><span class=\"product-name\">Audio-Technica ATH-M50x</span></strong> — Los auriculares de estudio más populares del mundo. Claridad aclamada por la crítica, graves profundos y diseño plegable para portabilidad.</p><p><strong><span class=\"product-name\">Paneles de Tratamiento Acústico G4M Acoustics Squarewave (4-Unidades)</span></strong> — Paneles de espuma acústica profesional que absorben frecuencias medias y altas, reduciendo el eco de aleteo y las ondas estacionarias.</p><p><strong><span class=\"product-name\">Sony MDR-7506</span></strong> — El estándar del broadcast desde 1991. Cerrados, plegables e increíblemente confiables. Usados por profesionales en todo el mundo.</p><p><strong><span class=\"product-name\">KRK Rokit 7 G5</span></strong> — Monitores de estudio bi-amplificados profesionales con drivers de Kevlar, ecualizador DSP y puerto de graves frontal.</p><p><strong><span class=\"product-name\">Mogami Gold Studio XLR</span></strong> — Cable de micrófono quad Neglex de referencia con conectores XLR chapados en oro. Claridad superior y ausencia de ruido e interferencias RF.</p><p><strong><span class=\"product-name\">Filtro Antipop Aston Microphones Shield GN</span></strong> — Filtro antipop de acero inoxidable premium con orificios HexTech para reducir al máximo los estallidos de las oclusivas.</p><p><strong><span class=\"product-name\">PreSonus Eris Studio 5</span></strong> — Woofer de 5.25 pulgadas de compuesto trenzado y cúpula de seda ultraligera de 1 pulgada, con 80 W en Clase AB bi-amplificados.</p>",
     "featuredProducts": [
       16,
       19,

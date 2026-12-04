@@ -106,7 +106,7 @@
       },
       {
         "icon": "volumeHigh",
-        "value": "12 dB-A",
+        "value": "12 dBA",
         "label": {
           "en": "Self-noise",
           "es": "Ruido propio"
@@ -125,8 +125,8 @@
     "rating": 4.8,
     "reviews": 2345,
     "badge": "legend",
-    "desc": "The world's quietest studio condenser microphone, now with Dual Connect XLR/USB output. Ultra-low 4dBA self-noise, 32-bit float, and pristine audio quality with a warm, smooth character. Includes shock mount and pop filter. The 32-bit float benefit applies to the USB path, not XLR.",
-    "desc_es": "El micrófono de condensador de estudio más silencioso del mundo, ahora con salida Dual Connect XLR/USB. Ruido propio ultrabajo de 4dBA, punto flotante de 32 bits y calidad de audio impecable con un carácter cálido y suave. Incluye soporte antigolpes y filtro antipop.",
+    "desc": "The world's quietest studio condenser microphone, now with Dual Connect XLR/USB output. Ultra-low 4 dBA self-noise, 32-bit float, and pristine audio quality with a warm, smooth character. Includes shock mount and pop filter. The 32-bit float benefit applies to the USB path, not XLR.",
+    "desc_es": "El micrófono de condensador de estudio más silencioso del mundo, ahora con salida Dual Connect XLR/USB. Ruido propio ultrabajo de 4 dBA, coma flotante de 32 bits y calidad de audio impecable con un carácter cálido y suave. Incluye soporte antigolpes y filtro antipop.",
     "img": "img/products/1166136CC3.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FRecording-and-Computers%2FRode-NT1-5th-Gen-XLR-and-USB-C-Studio-Microphone-Silver%2F5CEM",
@@ -164,7 +164,7 @@
       },
       {
         "icon": "volumeHigh",
-        "value": "4 dB-A",
+        "value": "4 dBA",
         "label": {
           "en": "Self-noise",
           "es": "Ruido propio"
@@ -222,7 +222,7 @@
       },
       {
         "icon": "volumeHigh",
-        "value": "6 dB-A",
+        "value": "6 dBA",
         "label": {
           "en": "Self-noise",
           "es": "Ruido propio"
@@ -8073,7 +8073,7 @@
       },
       {
         "icon": "volumeHigh",
-        "value": "10 dB-A",
+        "value": "10 dBA",
         "label": {
           "en": "Self-noise",
           "es": "Ruido propio"
@@ -8479,7 +8479,7 @@
       },
       {
         "icon": "volumeHigh",
-        "value": "20 dB-A",
+        "value": "20 dBA",
         "label": {
           "en": "Self-noise",
           "es": "Ruido propio"
@@ -9191,7 +9191,7 @@
       },
       {
         "icon": "volumeHigh",
-        "value": "13 dB-A",
+        "value": "13 dBA",
         "label": {
           "en": "Self-noise",
           "es": "Ruido propio"
@@ -9249,7 +9249,7 @@
       },
       {
         "icon": "volumeHigh",
-        "value": "9 dB-A",
+        "value": "9 dBA",
         "label": {
           "en": "Self-noise",
           "es": "Ruido propio"
@@ -9595,7 +9595,7 @@
       },
       {
         "icon": "volumeHigh",
-        "value": "23 dB-A",
+        "value": "23 dBA",
         "label": {
           "en": "Self-noise",
           "es": "Ruido propio"
@@ -13503,7 +13503,7 @@
       },
       {
         "icon": "volumeHigh",
-        "value": "4 dB-A",
+        "value": "4 dBA",
         "label": {
           "en": "Self-noise",
           "es": "Ruido propio"
@@ -13559,7 +13559,7 @@
       },
       {
         "icon": "volumeHigh",
-        "value": "12 dB-A",
+        "value": "12 dBA",
         "label": {
           "en": "Self-noise",
           "es": "Ruido propio"
@@ -14847,8 +14847,8 @@
     "rating": 4.8,
     "reviews": 4100,
     "badge": "legend",
-    "desc": "The broadcast icon with a built-in preamp. Same warm, smooth SM7B sound, but with +18 or +28 dB of clean onboard gain — enough for any interface, so you can skip the Cloudlifter. Cardioid dynamic with bass roll-off, presence boost, internal shock mount and windscreen included.",
-    "desc_es": "El ícono de broadcast con previo integrado. El mismo sonido cálido y suave del SM7B, pero con +18 o +28 dB de ganancia limpia incorporada — suficiente para cualquier interfaz, así que puedes saltarte el Cloudlifter. Dinámico cardioide con corte de graves, realce de presencia, suspensión antigolpes interna y viento incluidos.",
+    "desc": "The broadcast icon with a built-in preamp. Same warm, smooth SM7B sound with +18 or +28 dB of clean gain: enough for any interface without a Cloudlifter. Cardioid dynamic with bass roll-off and presence boost, with internal shock mount and windscreen included.",
+    "desc_es": "El icono de broadcast con previo integrado. El mismo sonido cálido y suave del SM7B con +18 o +28 dB de ganancia limpia: suficiente para cualquier interfaz sin Cloudlifter. Dinámico cardioide con corte de graves y realce de presencia, con suspensión interna y paravientos incluidos.",
     "img": "img/products/a5254a6750.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FRecording-and-Computers%2FShure-SM7dB-Active-Dynamic-Microphone%2F5W2X",
@@ -16395,7 +16395,7 @@
     "reviews": 16,
     "badge": "value",
     "desc": "The modern parlor revival icon: 24-inch scale, X-braced agathis body and that vintage 1930s voice perfect for fingerstyle blues. The short scale keeps string tension friendly and the attack woody and immediate, which suits fingerpicking and slide work on porch-style blues.",
-    "desc_es": "El ícono del renacimiento parlor moderno: escala de 24 pulgadas, cuerpo de agathis con bracing X y esa voz vintage años 30 perfecta para blues fingerstyle. La escala corta mantiene una tensión amable y un ataque de madera inmediato, ideal para fingerpicking y slide.",
+    "desc_es": "El icono del renacimiento parlor moderno: escala de 24 pulgadas, cuerpo de agathis con bracing X y esa voz vintage años 30 perfecta para blues fingerstyle. La escala corta mantiene una tensión amable y un ataque de madera inmediato, ideal para fingerpicking y slide.",
     "img": "img/products/ba1ad57025.webp",
     "stores": {
       "amazon": "https://www.amazon.com/dp/B0CN1JGYKQ",
@@ -21022,7 +21022,7 @@
     "title_es": "Walrus Audio Canvas Mono Aislador de Línea / DI",
     "brand": "Walrus Audio",
     "category": "accessories",
-    "desc": "Passive DI box and line isolator with custom Sapphire transformers. Switchable DI/LI modes, -15dB pad, ground lift, and stereo sum switch. Flat 20Hz-20kHz response in a pedal-sized enclosure. At 370 g it keeps a passive DI on the pedalboard without occupying much space.",
+    "desc": "Passive DI box and line isolator with custom Sapphire transformers. Switchable DI/LI modes, -15 dB pad, ground lift, and stereo sum switch. Flat 20 Hz–20 kHz response in a pedal-sized enclosure. At 370 g it keeps a passive DI on the pedalboard without occupying much space.",
     "desc_es": "DI pasiva y aislador de línea con transformadores Sapphire personalizados. Modos DI/LI intercambiables, pad de -15dB, elevación de tierra y interruptor de suma estéreo. Respuesta plana 20Hz-20kHz en carcasa tamaño pedal. Con 370 g mantiene una DI pasiva en la pedalera sin ocupar mucho.",
     "img": "img/products/0cb9acb116.webp",
     "price": 150,
@@ -30539,7 +30539,7 @@
       },
       {
         "icon": "volumeHigh",
-        "value": "7 dB-A",
+        "value": "7 dBA",
         "label": {
           "en": "Self-noise",
           "es": "Ruido propio"
@@ -30592,7 +30592,7 @@
       },
       {
         "icon": "volumeHigh",
-        "value": "7 dB-A",
+        "value": "7 dBA",
         "label": {
           "en": "Self-noise",
           "es": "Ruido propio"
@@ -30645,7 +30645,7 @@
       },
       {
         "icon": "volumeHigh",
-        "value": "15 dB-A",
+        "value": "15 dBA",
         "label": {
           "en": "Self-noise",
           "es": "Ruido propio"
@@ -30753,7 +30753,7 @@
       },
       {
         "icon": "volumeHigh",
-        "value": "8 dB-A",
+        "value": "8 dBA",
         "label": {
           "en": "Self-noise",
           "es": "Ruido propio"
@@ -31264,8 +31264,8 @@
     "price": 149,
     "rating": 4.6,
     "reviews": 604,
-    "desc": "Cardioid XLR condenser for home recording with 17mm capsule, 20Hz-20kHz response, 16.7 mV/Pa sensitivity, 19 dBA self-noise and 142dB max SPL. Mount, windscreen and bag included; needs 48V phantom power. Crisp brightness needs little EQ, though there is no pad or low-cut.",
-    "desc_es": "Condensador XLR cardioide para grabar en casa con cápsula de 17 mm, respuesta 20Hz-20kHz, 16,7 mV/Pa, 19 dBA de ruido propio y 142dB SPL máximo. Soporte, antipop y funda incluidos; necesita phantom 48V. Su brillo nítido pide poco EQ, aunque no hay pad ni low-cut.",
+    "desc": "Cardioid XLR condenser for home recording with 17 mm capsule, 20 Hz–20 kHz response, 16.7 mV/Pa sensitivity, 19 dBA self-noise and 142 dB max SPL. Mount, windscreen and bag included; needs 48 V phantom power. Crisp brightness needs little EQ, though there is no pad or low-cut.",
+    "desc_es": "Condensador XLR cardioide para grabar en casa con cápsula de 17 mm, respuesta de 20 Hz–20 kHz, 16,7 mV/Pa, 19 dBA de ruido propio y 142 dB SPL máximo. Soporte, antipop y funda incluidos; necesita phantom de 48 V. Su brillo nítido pide poco EQ, aunque no hay pad ni low-cut.",
     "img": "img/products/f2d9e5f2d0.webp",
     "stores": {
       "amazon": "https://www.amazon.com/dp/B072F5J32C",
@@ -31303,7 +31303,7 @@
       },
       {
         "icon": "volumeHigh",
-        "value": "19 dB-A",
+        "value": "19 dBA",
         "label": {
           "en": "Self-noise",
           "es": "Ruido propio"
@@ -31321,8 +31321,8 @@
     "price": 269,
     "rating": 4.6,
     "reviews": 337,
-    "desc": "British large-diaphragm cardioid condenser with hand-selected 1-inch capsule, transformerless circuitry, 20Hz-20kHz response, 127dB max SPL, -10dB pad and bass roll-off. Wave-form mesh head with built-in pop filter; needs 48V phantom power. Direct-to-stand mounting is included, although the SwiftShield shockmount is sold separately.",
-    "desc_es": "Condensador británico de diafragma grande, cardioide, con cápsula seleccionada de 1 pulgada, circuito sin transformador, respuesta 20Hz-20kHz, 127dB SPL máximo, pad de -10dB y corte de graves. Cabezal wave-form con antipop integrado; necesita phantom 48V. El montaje al pie va incluido; el SwiftShield no.",
+    "desc": "British large-diaphragm cardioid condenser with hand-selected 1-inch capsule, transformerless circuitry, 20 Hz–20 kHz response, 127 dB max SPL, -10 dB pad and bass roll-off. Wave-form mesh head with built-in pop filter; needs 48 V phantom power. Direct-to-stand mounting is included, although the SwiftShield shockmount is sold separately.",
+    "desc_es": "Condensador británico de diafragma grande, cardioide, con cápsula seleccionada de 1 pulgada, circuito sin transformador, respuesta de 20 Hz–20 kHz, 127 dB SPL máximo, pad de -10 dB y corte de graves. Cabezal wave-form con antipop integrado; necesita phantom de 48 V. El montaje al pie va incluido; el SwiftShield no.",
     "img": "img/products/990221d37a.webp",
     "stores": {
       "gear4music": "https://www.gear4music.com/Recording-and-Computers/Aston-Microphones-Origin-Cardioid-Condenser-Microphone/1F3F",
@@ -31362,7 +31362,7 @@
       },
       {
         "icon": "volumeHigh",
-        "value": "18 dB-A",
+        "value": "18 dBA",
         "label": {
           "en": "Self-noise",
           "es": "Ruido propio"
@@ -31378,8 +31378,8 @@
     "brand": "Neumann",
     "category": "microphones",
     "price": 699,
-    "desc": "Neumann most affordable large-diaphragm condenser: cardioid, 20Hz-20kHz, 11 mV/Pa sensitivity, 12 dBA self-noise, 144dB max SPL and 132dB dynamic range. Transformerless circuit with gentle 10kHz lift and integrated pop screen; needs 48V phantom power. A shockmount comes only with the separate Studio Set.",
-    "desc_es": "El condensador de diafragma grande más asequible de Neumann: cardioide, 20Hz-20kHz, 11 mV/Pa, 12 dBA de ruido propio, 144dB SPL máximo y 132dB de rango dinámico. Circuito sin transformador con realce suave a 10kHz y antipop integrado; necesita phantom 48V.",
+    "desc": "Neumann’s most affordable large-diaphragm condenser: cardioid, 20 Hz–20 kHz, 11 mV/Pa sensitivity, 12 dBA self-noise, 144 dB max SPL and 132 dB dynamic range. Transformerless circuit with gentle 10 kHz lift and integrated pop screen; needs 48 V phantom power. A shockmount comes only with the separate Studio Set.",
+    "desc_es": "El condensador de diafragma grande más asequible de Neumann: cardioide, 20 Hz–20 kHz, 11 mV/Pa, 12 dBA de ruido propio, 144 dB SPL máximo y 132 dB de rango dinámico. Circuito sin transformador con realce suave a 10 kHz y antipop integrado; necesita phantom de 48 V.",
     "img": "img/products/0dfbe67e29.webp",
     "stores": {
       "gear4music": "https://www.gear4music.com/Recording-and-Computers/Neumann-TLM-102-Condenser-Microphone-Black/C56",
@@ -31418,7 +31418,7 @@
       },
       {
         "icon": "volumeHigh",
-        "value": "12 dB-A",
+        "value": "12 dBA",
         "label": {
           "en": "Self-noise",
           "es": "Ruido propio"
@@ -31435,8 +31435,8 @@
     "category": "microphones",
     "price": 249,
     "badge": "budget",
-    "desc": "Passive figure-8 ribbon mic with hand-crafted 2.5µm aluminum element, 20Hz-16kHz response and 135dB SPL handling. HF-extension tech keeps vocals airy while ribbon smoothness tames harsh, sibilant voices without EQ fights. Phantom-protected all-metal build; swivel clip included. The aluminum ribbon rolls off harsh highs naturally.",
-    "desc_es": "Micrófono de cinta pasivo en figura-8 con elemento de aluminio de 2,5 µm, respuesta 20Hz-16kHz y 135dB SPL. Su extensión de agudos mantiene la voz con aire mientras la cinta doma voces ásperas y sibilantes sin pelear con el EQ. Chasis metálico protegido contra phantom; pinza incluida.",
+    "desc": "Passive figure-8 ribbon mic with hand-crafted 2.5 µm aluminum element, 20 Hz–16 kHz response and 135 dB SPL handling. HF-extension tech keeps vocals airy while ribbon smoothness tames harsh, sibilant voices without EQ fights. Phantom-protected all-metal build; swivel clip included. The aluminum ribbon rolls off harsh highs naturally.",
+    "desc_es": "Micrófono de cinta pasivo en figura-8 con elemento de aluminio de 2,5 µm, respuesta de 20 Hz–16 kHz y 135 dB SPL. Su extensión de agudos mantiene la voz con aire mientras la cinta doma voces ásperas y sibilantes sin pelear con el EQ. Chasis metálico protegido contra phantom; pinza incluida.",
     "img": "img/products/2ae1c84e5a.webp",
     "image": "img/products/2ae1c84e5a.webp",
     "stores": {
@@ -31474,7 +31474,7 @@
       },
       {
         "icon": "volumeHigh",
-        "value": "23 dB-A",
+        "value": "23 dBA",
         "label": {
           "en": "Self-noise",
           "es": "Ruido propio"
@@ -34412,7 +34412,7 @@
       },
       {
         "icon": "volumeHigh",
-        "value": "16 dB-A",
+        "value": "16 dBA",
         "label": {
           "en": "Self-noise",
           "es": "Ruido propio"
