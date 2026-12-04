@@ -1364,7 +1364,7 @@ function euFlag() {
     pts.push(sp.trim());
   }
   var cid = 'flgc' + (++FLAG_UID);
-  return '<svg viewBox="0 0 24 16" width="22" height="18" style="display:inline-block;vertical-align:-2.5px;flex-shrink:0;margin-right:5px">' +
+  return '<svg viewBox="0 0 24 16" width="21" height="17" style="display:inline-block;vertical-align:-2.5px;flex-shrink:0;margin-right:5px">' +
     '<defs><clipPath id="' + cid + '"><rect width="24" height="16" rx="3.2"/></clipPath></defs>' +
     '<g clip-path="url(#' + cid + ')">' +
     '<rect width="24" height="16" fill="#003399"/>' +
@@ -8584,7 +8584,7 @@ window.hideAffiliateDisclosure=function(){var d=document.getElementById('affilia
       var scx=12,scy=8,sr=5.5,ssr=1.35,pts=[],i,a,cx,cy,j,ao,ai,sp;
       for(i=0;i<12;i++){a=(i*30-90)*Math.PI/180;cx=scx+sr*Math.cos(a);cy=scy+sr*Math.sin(a);sp='';for(j=0;j<5;j++){ao=((j*72-90)*Math.PI/180);ai=(((j*72+36)-90)*Math.PI/180);sp+=(cx+ssr*Math.cos(ao)).toFixed(2)+','+(cy+ssr*Math.sin(ao)).toFixed(2)+' ';sp+=(cx+ssr*0.38*Math.cos(ai)).toFixed(2)+','+(cy+ssr*0.38*Math.sin(ai)).toFixed(2)+' ';}pts.push(sp.trim());}
       var msCid='mscGeo'+(++gFlagUid);
-      return '<svg viewBox="0 0 24 16" width="22" height="18" style="display:inline-block;vertical-align:-2.5px;flex-shrink:0;margin-right:5px"><defs><clipPath id="'+msCid+'"><rect width="24" height="16" rx="3.2"/></clipPath></defs><g clip-path="url(#'+msCid+')"><rect width="24" height="16" fill="#003399"/>'+pts.map(function(p){return '<polygon points="'+p+'" fill="#FFCC00"/>';}).join('')+'</g><rect x=".5" y=".5" width="23" height="15" rx="2.7" fill="none" stroke="#ffffff" stroke-opacity=".35"/></svg>';
+      return '<svg viewBox="0 0 24 16" width="21" height="17" style="display:inline-block;vertical-align:-2.5px;flex-shrink:0;margin-right:5px"><defs><clipPath id="'+msCid+'"><rect width="24" height="16" rx="3.2"/></clipPath></defs><g clip-path="url(#'+msCid+')"><rect width="24" height="16" fill="#003399"/>'+pts.map(function(p){return '<polygon points="'+p+'" fill="#FFCC00"/>';}).join('')+'</g><rect x=".5" y=".5" width="23" height="15" rx="2.7" fill="none" stroke="#ffffff" stroke-opacity=".35"/></svg>';
     }
     var gid='glgGeo'+(++gFlagUid), gcid='glcGeo'+(++gFlagUid);
     return '<svg viewBox="0 0 20 20" width="19" height="19" style="display:inline-block;vertical-align:-5px;flex-shrink:0;margin-right:5px"><defs><linearGradient id="'+gid+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#67c6f8"/><stop offset="1" stop-color="#2563eb"/></linearGradient><clipPath id="'+gcid+'"><circle cx="10" cy="10" r="8.75"/></clipPath></defs><circle cx="10" cy="10" r="8.75" fill="url(#'+gid+')"/><g clip-path="url(#'+gcid+')"><path d="M2.6,6.4 Q4.4,4.2 6.6,5 Q8.5,5.7 8.2,7.5 Q7.8,9.4 5.7,9.4 Q2.9,9.3 2.6,6.4 Z" fill="#34d399"/><path d="M11.6,3.2 Q13.8,2.6 14.9,4.4 Q15.8,6 13.9,6.9 Q12,7.7 11.2,5.9 Q10.5,4.3 11.6,3.2 Z" fill="#34d399"/><path d="M11.9,11.7 Q14,10.9 15.2,12.5 Q16.3,14.2 14.6,15.5 Q12.8,16.8 11.4,15.1 Q10.2,13.5 11.9,11.7 Z" fill="#22c55e"/><path d="M4.2,12.3 Q5.8,11.7 6.6,13 Q7.3,14.3 6,15.3 Q4.5,16.3 3.5,15 Q2.6,13.5 4.2,12.3 Z" fill="#22c55e"/><ellipse cx="10" cy="10" rx="4.4" ry="8.75" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width=".7"/><path d="M1.25,10 H18.75" stroke="#ffffff" stroke-opacity=".35" stroke-width=".7"/></g><circle cx="10" cy="10" r="8.75" fill="none" stroke="#ffffff" stroke-opacity=".4"/><ellipse cx="7.2" cy="6.2" rx="3.2" ry="1.8" fill="#ffffff" opacity=".25"/></svg>';
