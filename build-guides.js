@@ -1324,7 +1324,7 @@ function storeChips(p, lang) {
 const SHOP_LOGO_STYLE = {
   gear4music: "font-family:'Quicksand','Segoe UI',sans-serif;font-weight:700;color:#fff;letter-spacing:-.3px;font-size:15px", andertons: "font-family:'Yellowtail',cursive;font-weight:400;color:#fff;font-size:19px", musicstore: "font-family:'Open Sans Condensed','Arial Narrow',Arial,sans-serif;font-weight:700;color:#fff;font-size:18px;letter-spacing:.5px", zzounds: "font-family:'Poppins',Arial,sans-serif;font-weight:800;font-style:italic;color:#fff;letter-spacing:-.5px;font-size:15px", reverb: "font-family:'Kaushan Script',cursive;font-weight:400;color:#fff;font-size:17px", hollyland: "font-family:'Poppins',Arial,sans-serif;font-weight:800;color:#fff;letter-spacing:-.3px;font-size:15px"
 };
-const SHOP_LOGO_TEXT = { gear4music: 'Gear4music', andertons: 'Andertons', musicstore: "Music Store", zzounds: 'zZounds', reverb: "Reverb", amazon: "Amazon", hollyland: 'Hollyland' };
+const SHOP_LOGO_TEXT = { gear4music: 'Gear4music', andertons: 'Andertons', musicstore: "Music Store", zzounds: 'zZounds', reverb: "Reverb", amazon: "Amazon", hollyland: 'Hollyland', thomann: 'Thomann' };
 const SHOP_PRIMARY_FONT = "font-weight:800;color:#FFC107";
 const SHOP_ROW_FONT = "font-weight:800";
 let FLAG_UID = 0;
@@ -1392,7 +1392,7 @@ function globeIcon() {
     '<ellipse cx="7.2" cy="6.2" rx="3.2" ry="1.8" fill="#ffffff" opacity=".25"/>' +
     '</svg>';
 }
-const SHOP_FLAG = { zzounds: usaFlag, reverb: globeIcon, gear4music: ukFlag, musicstore: euFlag, andertons: ukFlag, amazon: globeIcon };
+const SHOP_FLAG = { zzounds: usaFlag, reverb: globeIcon, gear4music: ukFlag, musicstore: euFlag, andertons: ukFlag, amazon: globeIcon, thomann: euFlag };
 const TEST_SHOP_BTN = {
   103: { prices: { gear4music: "£289.00", musicstore: "€349.00", zzounds: "$379,519.99", amazon: "$349.00", andertons: "£289.00" }, urls: { gear4music: "https://www.gear4music.com/Guitar-and-Bass/Yamaha-Pacifica-112V-Natural-Satin/3SL4", musicstore: "https://www.musicstore.com/en_OE/EUR/Yamaha-Pacifica-112V-RL-Black/art-GIT0056349-000", amazon: "https://www.amazon.com/dp/B0010X7LF8", andertons: "https://www.andertons.co.uk/yamaha-pacifica-112v-mx-in-yellow-natural-satin-with-remote-lesson/", zzounds: "https://www.zzounds.com/a--925521/item--YAMPAC112V" } },
   459: { prices: { gear4music: "£129.00", andertons: "£129.00", musicstore: "€129.00", zzounds: "$239.99", amazon: "$149.99" }, urls: { gear4music: "https://www.gear4music.com/Guitar-and-Bass/Yamaha-C40-III-Classical-Guitar/A20", andertons: "https://www.andertons.co.uk/yamaha-c40ii-nylon-classical-guitar/", musicstore: "https://www.musicstore.com/en_OE/EUR/Yamaha-C40-Classical-Guitar-/art-GIT0000636-000", zzounds: "https://www.zzounds.com/item--YAMC40PK" } },
@@ -1675,6 +1675,9 @@ const TEST_SHOP_BTN = {
       gear4music: "£175.00",
       andertons: "£175.00",
       musicstore: "€255.01"
+    },
+    urls: {
+      thomann: "https://www.thomann.de/intl/audient_id14_mkii.htm"
     }
   },
   54: {
@@ -7301,6 +7304,12 @@ function shopButtonsTest(p, lang) {
     isCheck = !(isAmRe || hasPrice || hasRealUrl);
     return {html, isCheck};
   });
+  // Fila extra Thomann (prueba): solo aparece en productos con urls.thomann en
+  // TEST_SHOP_BTN. Enlace directo sin afiliado (Thomann no esta en wrapAffiliate).
+  if (cfg.urls && cfg.urls.thomann) {
+    const thFlag = SHOP_FLAG.thomann ? SHOP_FLAG.thomann() : '';
+    rowsTmp.push({ isCheck: false, html: '<a data-store="thomann" href="' + cfg.urls.thomann + '" target="_blank" rel="noopener noreferrer sponsored" style="width:100%;box-sizing:border-box;flex:none;min-height:40px;display:flex;align-items:center;gap:8px;padding:8px 16px;height:auto;flex-wrap:wrap;row-gap:2px;border-radius:12px;background:#333333;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;color:#ffffff;text-decoration:none;font-size:15px;font-weight:800;border:none"><span style="white-space:nowrap;flex-shrink:0;' + SHOP_ROW_FONT + '" class="shop-wm">' + thFlag + (SHOP_LOGO_TEXT.thomann || 'Thomann') + '</span><span style="margin-left:auto;font-weight:700;color:#fff;white-space:nowrap">' + t('Ver precio', 'View Price') + '</span></a>' });
+  }
   const mixed = rowsTmp.some(r => r.isCheck) && rowsTmp.some(r => !r.isCheck);
   if (mixed) rowsTmp.sort((a,b) => a.isCheck - b.isCheck);
   const rows = rowsTmp.map(r => r.html).join('');

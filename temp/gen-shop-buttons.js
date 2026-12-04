@@ -173,7 +173,7 @@ ${fontBlock}
 
 ${rowFontBlock}
 
-const SHOP_FLAG = { zzounds: usaFlag, reverb: globeIcon, gear4music: ukFlag, musicstore: euFlag, andertons: ukFlag, amazon: globeIcon };
+const SHOP_FLAG = { zzounds: usaFlag, reverb: globeIcon, gear4music: ukFlag, musicstore: euFlag, andertons: ukFlag, amazon: globeIcon, thomann: euFlag };
 
 ${btnBlock}
 
