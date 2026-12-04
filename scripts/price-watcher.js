@@ -1,6 +1,6 @@
 /**
  * price-watcher.js
- * Chequea precios de Music Store, Andertons, zZounds y Gear4Music cada 5 d├¡as
+ * Chequea precios de Music Store, Andertons, zZounds y Gear4Music cada 5 días
  * Umbral de cambio: 2% absoluto
  */
 const fs = require('fs');
@@ -141,10 +141,10 @@ async function run() {
       if (!newPrice) continue;
       const diff = Math.abs(newPrice - currentNum) / currentNum;
       if (diff >= THRESHOLD) {
-        // sanity check ratio vs cat├ílogo
+        // sanity check ratio vs catálogo
         const cat = parseFloat(String(p.price || 0).replace(/[^0-9.]/g,''));
         if (cat && newPrice / cat < 0.55 || newPrice / cat > 1.5) {
-          console.log(`Producto ${id} ${store} fuera de rango, requiere revisi├│n`);
+          console.log(`Producto ${id} ${store} fuera de rango, requiere revisión`);
           continue;
         }
         console.log(`Producto ${id} ${store}: ${current} -> ${newPrice}`);
