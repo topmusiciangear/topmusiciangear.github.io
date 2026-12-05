@@ -99,7 +99,7 @@ let FLAG_UID = 0;
 
 function flagBadge(inner) {
   const cid = 'flgc' + (++FLAG_UID);
-  return '<svg viewBox="0 0 24 16" width="19" height="13" style="display:inline-block;vertical-align:-2px;flex-shrink:0;margin-right:5px">' +
+  return '<svg viewBox="0 0 24 16" width="20" height="14" style="display:inline-block;vertical-align:-2px;flex-shrink:0;margin-right:5px">' +
     '<defs><clipPath id="' + cid + '"><rect width="24" height="16" rx="3.2"/></clipPath></defs>' +
     '<g clip-path="url(#' + cid + ')">' + inner + '</g>' +
     '<rect x=".5" y=".5" width="23" height="15" rx="2.7" fill="none" stroke="#ffffff" stroke-opacity=".35"/>' +
@@ -138,7 +138,7 @@ function euFlag() {
     pts.push(sp.trim());
   }
   var cid = 'flgc' + (++FLAG_UID);
-  return '<svg viewBox="0 0 24 16" width="21" height="17" style="display:inline-block;vertical-align:-2.5px;flex-shrink:0;margin-right:5px">' +
+  return '<svg viewBox="0 0 24 16" width="22" height="18" style="display:inline-block;vertical-align:-2.5px;flex-shrink:0;margin-right:5px">' +
     '<defs><clipPath id="' + cid + '"><rect width="24" height="16" rx="3.2"/></clipPath></defs>' +
     '<g clip-path="url(#' + cid + ')">' +
     '<rect width="24" height="16" fill="#003399"/>' +
