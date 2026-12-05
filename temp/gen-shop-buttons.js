@@ -151,7 +151,7 @@ function euFlag() {
 function globeIcon() {
   const gid = 'gln' + (++FLAG_UID);
   const gcid = 'glo' + (++FLAG_UID);
-  return '<svg viewBox="0 0 20 20" width="19" height="19" style="display:inline-block;vertical-align:-5px;flex-shrink:0;margin-right:5px">' +
+  return '<svg viewBox="0 0 20 20" width="21" height="19" style="display:inline-block;vertical-align:-5px;flex-shrink:0;margin-right:5px">' +
     '<defs><linearGradient id="' + gid + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#67c6f8"/><stop offset="1" stop-color="#2563eb"/></linearGradient>' +
     '<clipPath id="' + gcid + '"><circle cx="10" cy="10" r="8.75"/></clipPath></defs>' +
     '<circle cx="10" cy="10" r="8.75" fill="url(#' + gid + ')"/>' +
