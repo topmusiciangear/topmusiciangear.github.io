@@ -7,7 +7,7 @@ function flagBadge(inner) {
   return '<svg viewBox="0 0 24 16" width="20" height="14" style="display:inline-block;vertical-align:-2px;flex-shrink:0;margin-right:5px">' +
     '<defs><clipPath id="' + cid + '"><rect width="24" height="16" rx="3.2"/></clipPath></defs>' +
     '<g clip-path="url(#' + cid + ')">' + inner + '</g>' +
-    '<rect x=".5" y=".5" width="23" height="15" rx="2.7" fill="none" stroke="#ffffff" stroke-width="1.5"/>' +
+    '<rect x=".5" y=".5" width="23" height="15" rx="2.7" fill="none" stroke="#ffffff" stroke-opacity=".35"/>' +
     '</svg>';
 };
 
@@ -49,7 +49,7 @@ function euFlag() {
     '<rect width="24" height="16" fill="#003399"/>' +
     pts.map(function(p) { return '<polygon points="' + p + '" fill="#FFCC00"/>'; }).join('') +
     '</g>' +
-    '<rect x=".5" y=".5" width="23" height="15" rx="2.7" fill="none" stroke="#ffffff" stroke-width="1.5"/>' +
+    '<rect x=".5" y=".5" width="23" height="15" rx="2.7" fill="none" stroke="#ffffff" stroke-opacity=".35"/>' +
     '</svg>';
 };
 
@@ -67,7 +67,7 @@ function globeIcon() {
     '<path d="M4.2,12.3 Q5.8,11.7 6.6,13 Q7.3,14.3 6,15.3 Q4.5,16.3 3.5,15 Q2.6,13.5 4.2,12.3 Z" fill="#22c55e"/>' +
     '<ellipse cx="10" cy="10" rx="4.4" ry="8.75" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".7"/>' +
     '<path d="M1.25,10 H18.75" stroke="#fff" stroke-opacity=".35" stroke-width=".7"/>' +
-    '</g><circle cx="10" cy="10" r="9.1" fill="none" stroke="#fff" stroke-width="1.5"/></svg>';
+    '</g><circle cx="10" cy="10" r="8.75" fill="none" stroke="#fff" stroke-opacity=".4"/></svg>';
 };
 
 const SHOP_LOGO_TEXT = { gear4music: 'Gear4music', andertons: 'Andertons', musicstore: "Music Store", zzounds: 'zZounds', reverb: "Reverb", amazon: "Amazon", hollyland: 'Hollyland', thomann: 'Thomann' };;
