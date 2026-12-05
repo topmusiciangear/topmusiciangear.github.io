@@ -215,7 +215,7 @@ function wrapAndertons(url) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="linkapprove-verification" content="14582b50-fbf9-4c22-a4a8-ca4923fc8060">
+  
   <title>${title}</title>
   <meta name="description" content="${metaDesc}">
   <meta name="robots" content="index, follow, max-image-preview:large">
