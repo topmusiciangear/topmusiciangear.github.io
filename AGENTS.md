@@ -1018,3 +1018,5 @@ Nunca editar guides/.html a mano, se regeneran. Los cambios van en build-guides.
 - **Bandera EU 21x17 (04/12/2026, deploy 423507231f)**: ajuste fino del usuario, de 22x18 a 21x17 en las 3 copias (euFlag build-guides, mscGeo del geo-swap inline, euFlag hardcoded en gen-shop-buttons). Cero residuos de 22x18 ni 19x16 en guias y SPA.
 
 - **TAMANOS DE BANDERAS (05/12/2026, deploy 3e048a6089)**: el usuario nivelo tamanos. USA/UK (flagBadge en build-guides + flagRect del geo-swap inline + hardcoded del gen) 19x13 -> 20x14. EU (euFlag + mscGeo + hardcoded gen) 21x17 -> 22x18. Globo de Amazon/Reverb SIN tocar (19x19, el mas alto de todos). Estado final: USA/UK 20x14, EU 22x18, globo 19x19. 0 residuos de 19x13/21x17 en guias y SPA.
+
+- **Globo Amazon/Reverb (05/12/2026, deploy c6e44439d6)**: un poco mas ancho, mismo alto: 19x19 -> 21x19 (el usuario pidio agrandar solo de ancho). Copias tocadas: globeIcon build-guides + copia geo-swap inline + hardcoded gen-shop-buttons. Estado final de iconos: USA/UK 20x14, EU 22x18, globo 21x19. 0 residuos de 19x19 en guias y SPA.
