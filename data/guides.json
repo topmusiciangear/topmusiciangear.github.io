@@ -63750,8 +63750,8 @@
       ],
       "title_es": "AKG C414 XLII vs Neumann U87 Ai: ¿cuál deberías elegir?",
       "text_es": "El Neumann U87 Ai es el mejor micrófono de condensador para sonido clásico de estudio, con el carácter musical que define las grabaciones profesionales. El AKG C414 XLII es el mejor micrófono de condensador para versatilidad con nueve patrones polares y sonido limpio.",
-      "name1_es": "Neumann U87 Ai",
-      "name2_es": "AKG C414 XLII",
+      "name1_es": "AKG C414 XLII",
+      "name2_es": "Neumann U 87 Ai",
       "best1_es": "Sonido clásico de estudio",
       "best2_es": "Versatilidad de patrones polares",
       "key1_es": "El Estándar de estudio desde 1967",
@@ -63778,18 +63778,18 @@
         {
           "label": "Best For",
           "label_es": "Ideal para",
-          "val1": "Professional studio recording",
-          "val2": "Versatile studio recording",
-          "val1_es": "Grabación profesional de estudio",
-          "val2_es": "Grabación versátil en estudio"
+          "val1": "Versatile studio recording",
+          "val2": "Professional studio recording",
+          "val1_es": "Grabación versátil en estudio",
+          "val2_es": "Grabación profesional de estudio"
         },
         {
           "label": "Year",
           "label_es": "Año",
-          "val1": "1986",
-          "val2": "2004",
-          "val1_es": "1986",
-          "val2_es": "2004"
+          "val1": "2004",
+          "val2": "1986",
+          "val1_es": "2004",
+          "val2_es": "1986"
         },
         {
           "label": "Type",
@@ -63802,10 +63802,10 @@
         {
           "label": "Polar Patterns",
           "label_es": "Patrones Polares",
-          "val1": "Omni / Cardioid / Figure-8",
-          "val2": "9 selectable (incl. cardioid, fig-8, omni)",
-          "val1_es": "Omni / Cardioide / Figura-8",
-          "val2_es": "9 seleccionables (incl. cardioide, fig-8, omni)"
+          "val1": "9 selectable (incl. cardioid, fig-8, omni)",
+          "val2": "Omni / Cardioid / Figure-8",
+          "val1_es": "9 seleccionables (incl. cardioide, fig-8, omni)",
+          "val2_es": "Omni / Cardioide / Figura-8"
         },
         {
           "label": "Frequency Response",
@@ -63818,42 +63818,42 @@
         {
           "label": "Sensitivity",
           "label_es": "Sensibilidad",
-          "val1": "20/28/22 mV/Pa",
-          "val2": "23 mV/Pa (-33 dBV)",
-          "val1_es": "20/28/22 mV/Pa",
-          "val2_es": "23 mV/Pa (-33 dBV)"
+          "val1": "23 mV/Pa (-33 dBV)",
+          "val2": "20/28/22 mV/Pa",
+          "val1_es": "23 mV/Pa (-33 dBV)",
+          "val2_es": "20/28/22 mV/Pa"
         },
         {
           "label": "Equivalent Noise",
           "label_es": "Ruido Equivalente",
-          "val1": "12 dBA (cardioid)",
-          "val2": "6 dBA",
-          "val1_es": "12 dBA (cardioide)",
-          "val2_es": "6 dBA"
+          "val1": "6 dBA",
+          "val2": "12 dBA (cardioid)",
+          "val1_es": "6 dBA",
+          "val2_es": "12 dBA (cardioide)"
         },
         {
           "label": "Max SPL",
           "label_es": "SPL máximo",
-          "val1": "117 dB (127 dB w/ pad)",
-          "val2": "140 dB (0.5% THD)",
-          "val1_es": "117 dB (127 dB con pad)",
-          "val2_es": "140 dB (0,5% THD)"
+          "val1": "140 dB (0.5% THD)",
+          "val2": "117 dB (127 dB w/ pad)",
+          "val1_es": "140 dB (0,5% THD)",
+          "val2_es": "117 dB (127 dB con pad)"
         },
         {
           "label": "Pads / Filters",
           "label_es": "Pads / Filtros",
-          "val1": "-10 dB pad + low cut",
-          "val2": "-6/-12/-18 dB pads + bass cut",
-          "val1_es": "pad de -10 dB + filtro de graves",
-          "val2_es": "Pads -6/-12/-18 dB + corte de graves"
+          "val1": "-6/-12/-18 dB pads + bass cut",
+          "val2": "-10 dB pad + low cut",
+          "val1_es": "Pads -6/-12/-18 dB + corte de graves",
+          "val2_es": "pad de -10 dB + filtro de graves"
         },
         {
           "label": "Output Impedance",
           "label_es": "Impedancia de salida",
-          "val1": "200 Ω",
-          "val2": "≤200 Ω",
-          "val1_es": "200 Ω",
-          "val2_es": "≤200 Ω"
+          "val1": "≤200 Ω",
+          "val2": "200 Ω",
+          "val1_es": "≤200 Ω",
+          "val2_es": "200 Ω"
         },
         {
           "label": "Phantom",
@@ -63866,10 +63866,10 @@
         {
           "label": "Weight",
           "label_es": "Peso",
-          "val1": "1.1 lbs / 500 g",
-          "val2": "10.6 oz / 300 g",
-          "val1_es": "1.1 lbs / 500 g",
-          "val2_es": "10.6 oz / 300 g"
+          "val1": "10.6 oz / 300 g",
+          "val2": "1.1 lbs / 500 g",
+          "val1_es": "10.6 oz / 300 g",
+          "val2_es": "1.1 lbs / 500 g"
         }
       ]
     },
