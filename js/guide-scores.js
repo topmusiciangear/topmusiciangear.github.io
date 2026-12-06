@@ -1274,7 +1274,7 @@ var GUIDE_SCORES = {
   "Sennheiser MD 421 Kompakt": 9.2
  },
  "sm57-vs-sm58": {
-  "Shure SM57": 9.7,
+  "Shure SM57": 9.8,
   "Shure SM58": 9.7
  },
  "sm7b-vs-nt1": {
