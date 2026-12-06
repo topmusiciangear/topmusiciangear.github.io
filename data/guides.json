@@ -95199,21 +95199,21 @@
         ],
         "pros_es": [
           "La rejilla plana permite colocar la cápsula directamente contra el altavoz para máximo aislamiento y efecto de proximidad, crítico para microfonear pantallas de guitarra y cajas sin diafonía",
-          "Soporta niveles SPL extremos, por encima de 160 dB, sin distorsión, permitiendo microfonear un amplificador valvular al máximo volumen o un bombo a quemarropa sin preocuparse por recorte",
+          "Soporta niveles SPL extremos, por encima de 160 dB, sin distorsión, permitiendo microfonear un amplificador valvular al máximo volumen o un bombo a quemarropa sin riesgo de saturación",
           "Medios neutros con un realce de presencia enfocado en 3-6 kHz ayudan a que los instrumentos destaquen en mezclas densas de forma natural sin necesidad de esculpir con EQ",
           "Consistencia excepcional entre unidades, puedes comprar varios SM57 y esperar una respuesta de frecuencia virtualmente idéntica, importante para microfonía estéreo o configuraciones multi-mic",
           "El diseño dinámico pasivo no requiere alimentación phantom ni pilas: funciona al instante con cualquier entrada XLR, incluso en mezcladores básicos o interfaces con funciones limitadas"
         ],
         "cons": [
           "Frequency response caps at 15kHz — lacks the air, detail, and high-frequency shimmer that even a budget condenser microphone can provide on acoustic or delicate sources",
-          "Low sensitivity of -56dBV/Pa forces you to crank your preamp gain near maximum, which can introduce audible floor noise on entry-level audio interfaces and mixers",
+          "Low sensitivity of -56 dBV/Pa forces you to crank your preamp gain near maximum, which can introduce audible floor noise on entry-level audio interfaces and mixers",
           "No built-in pop protection — plosive consonants like p and b are prominent on vocals without an external pop filter or windscreen accessory",
           "XLR-only connection with no built-in pad or low-cut filter — any tone shaping requires external processing or EQ at the mix stage, adding complexity for live use"
         ],
         "cons_es": [
           "Respuesta en frecuencia limitada a 15 kHz: carece del aire, detalle y brillo de alta frecuencia que incluso un condensador económico puede ofrecer en fuentes acústicas o delicadas",
-          "Baja sensibilidad de -56dBV/Pa obliga a subir la ganancia del previo cerca del máximo, lo que puede introducir ruido de piso audible en interfaces y mezcladores de entrada",
-          "Sin protección antipop integrada: las consonantes explosivas como p y b se notan en las voces sin un filtro antipop externo",
+          "Baja sensibilidad de -56 dBV/Pa obliga a subir la ganancia del previo cerca del máximo, lo que puede introducir ruido de fondo audible en interfaces y mezcladores de entrada",
+          "Sin protección antipop integrada: las consonantes oclusivas como la p y la b se notan en las voces sin un filtro antipop externo",
           "Conexión exclusivamente XLR sin pad atenuador ni filtro de graves incorporado: cualquier ajuste de tono requiere procesamiento externo o EQ en la mezcla"
         ]
       },
@@ -95228,23 +95228,23 @@
           "Same legendary die-cast body durability as the SM57 — survives drops from stage height, extreme heat, and years of heavy touring without any degradation in performance"
         ],
         "pros_es": [
-          "Rejilla esférica de acero con filtro pop interno de espuma elimina la necesidad de protección antipop externa: puedes cantar directamente sin preocuparte por explosivas ni ruido de viento",
+          "Rejilla esférica de acero con filtro antipop interno de espuma elimina la necesidad de protección antipop externa: puedes cantar directamente sin preocuparte por explosivas ni ruido de viento",
           "La suspensión neumática interna aísla la cápsula del ruido de manejo y vibraciones del soporte, dando un sonido vocal limpio incluso en escenarios con mucho movimiento y pisadas",
-          "Respuesta en frecuencia pre-adaptada para voces con realce de presencia donde la voz lo necesita y un filtro de graves controlado que reduce naturalmente el barro y la acumulación de proximidad",
+          "Respuesta en frecuencia optimizada para voces con realce de presencia donde la voz lo necesita y un filtro de graves controlado que reduce naturalmente el barro y la acumulación de proximidad",
           "Rechazo fuera de eje consistente significa que el micrófono capta menos diafonía del escenario y sonido ambiente, crítico para monitoreo en vivo con múltiples fuentes sonando",
-          "Misma durabilidad legendaria del SM57: cuerpo de aleación fundida que sobrevive caídas desde el escenario, calor extremo y años de gira intensiva sin degradación en el rendimiento"
+          "Misma durabilidad legendaria del SM57: cuerpo de metal fundido que sobrevive caídas desde el escenario, calor extremo y años de gira intensiva sin degradación en el rendimiento"
         ],
         "cons": [
           "Bulbous ball grille prevents close-miking instruments — you cannot get the capsule flush against a speaker grille or drum rim, which reduces isolation and proximity effect substantially",
           "The vocal-tailored bass roll-off means kick drums, bass cabinets and floor toms lack weight without external EQ compensation",
           "High-frequency extension stops at 15kHz — cannot capture sibilance detail and air that a large-diaphragm condenser offers in the studio for vocals and acoustic instruments",
-          "Requires 55-60dB of clean preamp gain — budget interfaces and basic mixers may introduce audible noise at those gain levels, especially with quieter vocalists"
+          "Requires 55-60 dB of clean preamp gain — budget interfaces and basic mixers may introduce audible noise at those gain levels, especially with quieter vocalists"
         ],
         "cons_es": [
           "La rejilla esférica abultada impide microfonear instrumentos de cerca: no puedes colocar la cápsula al ras del altavoz o aro del tambor, reduciendo el aislamiento y el efecto de proximidad",
           "Su caída de graves adaptada a la voz deja bombos, bajos y timbales sin peso ni cuerpo sin EQ externa",
           "La extensión de agudos termina en 15 kHz: no puede capturar el detalle de sibilancia y aire que un condensador de diafragma grande ofrece en estudio",
-          "Requiere 55-60dB de ganancia limpia del previo: las interfaces económicas y mezcladores básicos pueden introducir ruido audible a esos niveles de ganancia"
+          "Requiere 55-60 dB de ganancia limpia del previo: las interfaces económicas y mezcladores básicos pueden introducir ruido audible a esos niveles de ganancia"
         ]
       }
     ],
