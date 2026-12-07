@@ -213,6 +213,7 @@ function wrapAndertons(url) {
   return `<!DOCTYPE html>
 <html lang="${langOpts}">
 <head>
+  <meta name="linkapprove-verification" content="14582b50-fbf9-4c22-a4a8-ca4923fc8060">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
