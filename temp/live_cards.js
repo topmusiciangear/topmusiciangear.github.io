@@ -1,26 +1,35 @@
-// Captura cards de una pagina EN VIVO (sin bloquear externos). Uso: node temp/live_cards.js <url> <prefix> [n]
-const { chromium } = require('playwright');
-
-(async () => {
-  const [url, prefix, n] = process.argv.slice(2);
-  const browser = await chromium.launch();
-  const page = await browser.newPage({ viewport: { width: 1400, height: 1100 }, deviceScaleFactor: 1 });
-  await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 45000 });
-  await page.evaluate(() => document.querySelectorAll('img').forEach(i => { i.loading = 'eager'; }));
-  await page.addStyleTag({ content: 'iframe,[id*="float"],[class*="float"]{display:none!important}' });
-  await page.waitForTimeout(4000);
-  const cards = await page.$$('.guide-product-card');
-  console.log('cards: ' + cards.length);
-  for (let i = 0; i < Math.min(parseInt(n || '4', 10), cards.length); i++) {
-    await cards[i].evaluate(el => el.scrollIntoView({ block: 'center', behavior: 'instant' }));
-    await page.waitForTimeout(400);
-    const b = await cards[i].boundingBox();
-    const y = Math.max(0, b.y);
-    await page.screenshot({
-      path: prefix + i + '.png',
-      clip: { x: Math.max(0, b.x), y, width: b.width, height: Math.min(b.height, 1100 - y) },
-    });
+﻿const https=require('https');
+function get(u){ return new Promise((res,rej)=>{ https.get(u,r=>{ const c=[]; r.on('data',d=>c.push(d)); r.on('end',()=>res(Buffer.concat(c).toString('utf8'))); }).on('error',rej); }); }
+function sleep(ms){ return new Promise(r=>setTimeout(r,ms)); }
+(async()=>{
+  for(let a=0;a<24;a++){
+    const es=await get('https://topmusiciangear.com/guides/best-guitar-home-office_es.html');
+    if(es.includes('montaje de marco sin herramientas y avisos de batería baja')){
+      const checks=[
+        'La segunda generación de la HUSH-I EVO2 añade un afinador cromático integrado',
+        'montaje de marco sin herramientas y avisos de batería baja',
+        'escala completa de 634 mm (25") en un marco plegable que se toca con auriculares',
+        'mezcla entre micrófono y pastilla',
+        'salida de línea de 6,35 mm',
+        'Escala completa de 650 mm (25 9/16")',
+        'diapasón de palisandro',
+        'Pesa unas 2 kg',
+        'tapa maciza de koa y cuerpo de koa laminado',
+        'resiste los cambios de humedad en una oficina',
+        'escala de 628 mm (24,75") en un cuerpo de arce neck-through',
+        '22 trastes medium',
+        'salida estándar de 6,35 mm',
+        'chip de audio SHARC de 32 bits',
+        'alma ajustable, trastes nivelados por Plek',
+        'Cuerpo monocasco de carbono Super AirSonic resiste la intemperie',
+        'Es la electroacústica todo-en-uno más avanzada que puedes comprar'
+      ];
+      let bad=0;
+      for(const s of checks){ const ok=es.includes(s); if(!ok) bad++; console.log((ok?'OK  ':'FAIL')+' '+s.slice(0,60)); }
+      console.log(bad===0?'LIVE ALL OK':'LIVE issues');
+      return;
+    }
+    await sleep(15000);
   }
-  console.log('ok');
-  await browser.close();
+  console.log('timeout');
 })();
