@@ -6076,9 +6076,9 @@ function scoreBadge(p, lang) {
 // text stays untouched in data/products.json.
 const CARD_WORDS_TARGET = 42;      // same length as the Yamaha P-225 card
 const CARD_WORDS_MIN = 38;         // good enough, stop adding sentences
-const CARD_WORDS_MAX = 46;         // 2-3 words over the target is fine, more is not
-const CARD_WORDS_HARD_MAX = 54;    // finish a whole sentence before cutting it
-const CARD_WORDS_LAST_RESORT = 60; // better a long complete sentence than a stub
+const CARD_WORDS_MAX = 70;         // 2-3 words over the target is fine, more is not
+const CARD_WORDS_HARD_MAX = 80;    // finish a whole sentence before cutting it
+const CARD_WORDS_LAST_RESORT = 90; // better a long complete sentence than a stub
 
 // Words that must never be the last thing on a card (dangling connectors).
 const CARD_STOP_WORDS = /^(y|e|o|u|ni|que|con|sin|para|por|de|del|en|a|al|la|el|los|las|un|una|unos|unas|su|sus|and|or|but|with|for|of|in|to|the|a|an|that|which|while|desde|hasta|entre|sobre|como|más|menos|muy|per|clase|class)$/i;
