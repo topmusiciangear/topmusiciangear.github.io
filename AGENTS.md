@@ -1133,3 +1133,6 @@ En espanol, los ajustes/ediciones/caracteristicas NO 'viven' en sitios ('los aju
 
 
 - **Best-guitar-home-office título+featuredProducts (09/12/2026, deploy 348038bc50)**: título ES 'Mejores guitarras silenciosas y compactas para practicar' (56 chars, añade 'y compactas'). Enya Nova Go Sonic #295 AÑADIDA a featuredProducts (estaba ausente, ahora 8 productos en cards como en vpc). La guía tiene 8 productos (no 9): Donner HUSH-I EVO2, Yamaha SLG200S, Yamaha SLG200N, Traveler Steel, Traveler Nylon, Enya Nova Go Sonic, Lava ME 4, Taylor GS Mini-e Koa - vpc=8, tabla=8, featuredProducts=8.
+
+
+- **Best-guitar-home-office 9th card fix (08/12/2026, deploy 729b343fc0)**: S6 tenia products:[270,295,271] - el #271 Taylor GS Mini normal NO es un producto de esta guia (la guia tiene GS Mini-e Koa #401, no GS Mini #271). Quitado de S6.products (quedo [270,295]). Titulo actualizado: 'Guitarras silenciosas y compactas para practicar y viajar' (57 chars, sin 'Mejores' para caber). TRAMPA: el veredicto menciona 'Taylor GS Mini' en el texto (correcto, es parte de la comparativa) pero NO es una card - el conteo de cards es 16 = 8 productos x 2 (seccion+resumen).
