@@ -337,17 +337,17 @@ var GUIDE_SCORES = {
   "Fender American Professional II Telecaster": 9.6
  },
  "best-guitar-home-office": {
-  "Donner HUSH-I EVO2": 9.8,
-  "Yamaha SLG200S": 9.5,
-  "Yamaha SLG200N": 9.2,
-  "Traveler Guitar Ultra-Light Steel": 9,
-  "Traveler Guitar Ultra-Light Nylon": 8.9,
-  "Guitarra Eléctrica Inteligente Enya Nova Go Sonic": 9.2,
-  "Enya Nova Go Sonic Smart Electric Guitar": 9.2,
-  "Guitarra Inteligente Lava Music Lava ME 4": 8.9,
-  "Lava Music Lava ME 4 Smart Guitar": 8.9,
-  "Taylor GS Mini": 9.4,
-  "Taylor GS Mini-e Koa": 9.1
+  "Donner HUSH-I EVO2": 9.6,
+  "Yamaha SLG200S": 9.8,
+  "Yamaha SLG200N": 9.4,
+  "Traveler Guitar Ultra-Light Steel": 9.3,
+  "Traveler Guitar Ultra-Light Nylon": 9.2,
+  "Guitarra Eléctrica Inteligente Enya Nova Go Sonic": 9.1,
+  "Enya Nova Go Sonic Smart Electric Guitar": 9.1,
+  "Guitarra Inteligente Lava Music Lava ME 4": 9,
+  "Lava Music Lava ME 4 Smart Guitar": 9,
+  "Taylor GS Mini-e Koa": 9,
+  "Taylor GS Mini": 9
  },
  "best-guitar-plugins": {
   "IK Multimedia AmpliTube 5": 9.8,
