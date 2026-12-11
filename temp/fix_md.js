@@ -1,27 +1,21 @@
-const fs = require('fs');
-const F = 'C:/Users/Daniel/projects/topmusiciangear/data/guides.json';
-const g = JSON.parse(fs.readFileSync(F, 'utf8'));
-const gg = g.find(x => x.id === 'martin-d28-vs-taylor-314');
-let S = JSON.stringify(gg);
-let n = 0; const fallos = [];
-function swap(de, a) {
-  if (!S.includes(de)) { fallos.push(de.slice(0, 70)); return; }
-  n += S.split(de).length - 1;
-  S = S.split(de).join(a);
-}
-swap('son las dos guitarras acústicas más icónicas del mundo',
-  'son las dos guitarras acústicas más icónicas del mundo.');
-swap('La Martin D-28 es un cañón dreadnought con proyección potente y graves autoritarios, mientras que la Taylor 314ce Next Generation es más refinada, equilibrada y cómoda para sesiones largas. La Martin D-28 es un cañón. Su cuerpo dreadnought ofrece una proyección potente y graves autoritarios que llena habitaciones sin amplificación.',
-  'La Martin D-28 es un cañón: su cuerpo dreadnought ofrece una proyección potente y graves autoritarios que llena habitaciones sin amplificación, mientras que la Taylor 314ce Next Generation es más refinada, equilibrada y cómoda para sesiones largas.');
-swap('Compara la D-28 y la 314ce Next Generation con otras acústicas top en nuestra guía de la mejor guitarra eléctrica guía de la mejor guitarra para principiantes',
-  'Compara la D-28 y la 314ce Next Generation con otras acústicas top en nuestra guía de las mejores guitarras acústicas y la guía de acústicas para principiantes');
-swap('>guía de la mejor guitarra eléctrica</a>', '>Mejores guitarras acústicas: Martin, Taylor y Gibson</a>');
-swap('>guía de la mejor guitarra para principiantes</a>', '>Mejores guitarras acústicas para principiantes: qué comprar</a>');
-swap('>Mejores Guitarras Acústicas</a>', '>Mejores guitarras acústicas: Martin, Taylor y Gibson</a>');
-swap('>Mejor Guitarra Eléctrica para Grabación Casera</a>', '>Mejor guitarra eléctrica para cada guitarrista</a>');
-swap('>Player Strat vs Pacifica</a>', '>Player Strat vs Yamaha Pacifica 112V: comparativa</a>');
-g[g.indexOf(gg)] = JSON.parse(S);
-fs.writeFileSync(F, JSON.stringify(g, null, 2) + '\n', 'utf8');
-console.log('\naplicados: ' + n + '  fallos: ' + fallos.length);
-fallos.forEach(f => console.log('  FALLA: ' + f));
-console.log('mojibake: ' + (fs.readFileSync(F, 'utf8').match(/â‚¬|Â£|Â°/g) || []).length);
+﻿const fs=require('fs');
+const g=JSON.parse(fs.readFileSync('data/guides.json','utf8'));
+const x=g.find(y=>y.id==='martin-d28-vs-taylor-314');
+// comparison ES
+const R=x.comparison.rows;
+R[3].val1_es='Fondo y aros s\u00f3lidos de palo rosa de la India';
+R[6].val1_es='1,75"'; R[6].val2_es='1,75"';
+R[9].val1_es='25,4"'; R[9].val2_es='25,5"';
+// nombre ES alineado
+x.featuredSnippet.name1_es='Martin D-28 Dreadnought';
+// genero veredicto
+x.verdict_es=x.verdict_es.split('Comparados punto por punto, <span').join('Comparados punto por punto, la <span');
+// picea/abeto + palo santo->palo rosa (todo el JSON de la guia)
+function deep(o){ if(typeof o==='string') return o.split('abeto Sitka').join('Picea Sitka').split('palo santo de India').join('palo rosa de la India').split('del palo santo de la D-28').join('del palo rosa de la D-28'); if(Array.isArray(o)) return o.map(deep); if(o&&typeof o==='object'){ Object.keys(o).forEach(k=>o[k]=deep(o[k])); } return o; }
+const fixed=deep(x);
+Object.assign(x,fixed);
+// conclusion EN+ES
+x.conclusion_es='<p>El resultado no deja muchas dudas: la <span class="product-name">Martin D-28 Dreadnought</span> es la referencia. Tapa s\u00f3lida de Picea Sitka, fondo y aros de palo rosa de la India y el patr\u00f3n de refuerzo X adelantado que ha definido el sonido bluegrass y de estudio durante d\u00e9cadas: una inversi\u00f3n que se revaloriza con los a\u00f1os.</p><p>Si tu prioridad es fingerstyle, composici\u00f3n y tocar amplificada, la <span class="product-name">Taylor 314ce Next Generation</span> es la alternativa m\u00e1s c\u00f3moda y vers\u00e1til: cuerpo Grand Auditorium, sapele con medios enfocados y el sistema Claria para el directo. Dreadnought de por vida o polivalente moderna: cualquiera de las dos aguantar\u00e1 d\u00e9cadas.</p>';
+x.conclusion='<p>The result leaves little doubt: the <span class="product-name">Martin D-28 Dreadnought</span> is the reference. A solid Sitka spruce top, East Indian rosewood back and sides and the forward-shifted X-bracing that has defined bluegrass and studio sound for decades: an investment that appreciates over the years.</p><p>If your priority is fingerstyle, songwriting and amplified playing, the <span class="product-name">Taylor 314ce Next Generation</span> is the more comfortable, versatile alternative: a Grand Auditorium body, focused-mid sapele and the Claria system for the stage. Lifelong dreadnought or modern all-rounder: either will last for decades.</p>';
+fs.writeFileSync('data/guides.json',JSON.stringify(g,null,2));
+console.log('OK - palosa fuera:',!JSON.stringify(x).includes('palosa'),'| abeto fuera:',!JSON.stringify(x).includes('abeto Sitka'),'| palo santo fuera:',!JSON.stringify(x).includes('palo santo'));
