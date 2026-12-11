@@ -203,7 +203,7 @@ var QF_ES_MAP = {
   'Short-scale single-cut': 'Single-cut de escala corta',
   'Short-scale solid-body': 'Cuerpo sólido de escala corta',
   'Single-amp valve simulator': 'Simulador de válvulas de un ampli',
-  'Sinker redwood': 'Redwood sumergido',
+  'Sinker redwood': 'Secuoya roja sumergida',
   'Sitka spruce': 'Abeto Sitka',
   'Smart modeling combo': 'Combo con modelado inteligente',
   'Solid A+ Sitka spruce': 'Picea Sitka maciza A+',
