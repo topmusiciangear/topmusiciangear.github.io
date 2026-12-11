@@ -1175,3 +1175,6 @@ En espanol, los ajustes/ediciones/caracteristicas NO 'viven' en sitios ('los aju
 
 
 - **Best-electric-guitars-2026 opener veredicto (10/12/2026)**: el usuario tacho 'la que mas convence' como calco de 'the most convincing' -> 'De toda la seleccion, la Fender American Pro Stratocaster es la gran ganadora.' / EN 'is the clear winner.'
+
+
+- **Best-acoustic-guitars-for-beginners cards sin prefijo Guitarra (11/12/2026, deploy d150d8e333)**: igual que en parlor - el usuario vio 2 cards ES con 'Guitarra acustica...' - title_es de #461 Epiphone DR-100 ('Guitarra acustica Epiphone DR-100'->'Epiphone DR-100 Acoustic Guitar') y #460 Ibanez AW54 ('Guitarra acustica Ibanez AW54 Artwood'->'Ibanez AW54 Artwood Acoustic Guitar') igualadas al nombre EN + columnas de la tabla de esa guia. OJO: en ESTA guia quedan otros title_es con sufijo 'Acustica' ('Fender CD-60S Acustica', 'Yamaha FG800 Acustica', 'Yamaha FS800 Acustica', 'Alvarez Artist AD30 Dreadnought Acustica' + vpc name_es 'Epiphone DR-100 Acustica') - NO tocados (el usuario solo señalo los 2 con prefijo Guitarra); ofrecer barrido si los quiere igualados al EN tambien. temp/audit_es_caps3.js crashea intermitentemente (Node v25.9.0) pero en rerun paso con 0 - no bloquear deploys por el, correr aparte.
