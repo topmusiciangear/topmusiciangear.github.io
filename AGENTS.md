@@ -1172,3 +1172,6 @@ En espanol, los ajustes/ediciones/caracteristicas NO 'viven' en sitios ('los aju
 
 
 - **Best-electric-guitars-2026 cards MOVIDAS de sitio (10/12/2026)**: los textos dictados de American Pro + Ibanez iban para las cards de '¿Que productos hay en esta guia?' (products.json desc/desc_es #6 y #318) NO para las cards del veredicto - corregido: veredicto REVERTIDO a sus textos anteriores ('es el sonido de la musica moderna'/'AZ Oval C...bloque de acero') y desc/desc_es de productos con los textos dictados (AP: 'talon esculpido para llegar sin esfuerzo a los trastes altos...sonido moderno por excelencia - ideal para el estudio y el directo'; Ibanez: 'buque insignia HH...dyna-MIX10 diez combinaciones sonoras...perfecta para musicos versatiles'). Las desc de productos alimentan las cards de abajo + JSON-LD + TODAS las demas guias donde aparezcan #6/#318.
+
+
+- **Best-electric-guitars-2026 opener veredicto (10/12/2026)**: el usuario tacho 'la que mas convence' como calco de 'the most convincing' -> 'De toda la seleccion, la Fender American Pro Stratocaster es la gran ganadora.' / EN 'is the clear winner.'
