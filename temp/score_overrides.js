@@ -110,6 +110,9 @@ var GUIDE_SCORES = {
   "Yamaha C40 Clásica (Nylon)": 9.2,
   "Yamaha FGX800C": 9.2,
   "Yamaha C40 Classical (Nylon) Guitar": 9.2,
+  "Yamaha C40II Classical (Nylon) Guitar": 9.2,
+  "Yamaha C40II Clásica (Nylon)": 9.2,
+  "Yamaha FG800": 9.8,
   "Yamaha Pacifica 112V": 9.9,
   "Squier Affinity Series Stratocaster": 9.4,
   "Epiphone Les Paul Special-I": 9.3,
@@ -148,7 +151,7 @@ var GUIDE_SCORES = {
   "Fender CD-60S Acústica": 9.6,
   "Fender CD-60S Acoustic": 9.6,
   "Yamaha FG800 Acústica": 9.8,
-  "Yamaha FG800": 9.8
+  "Yamaha FG800": 9.8,
   "Yamaha FG800 Acoustic": 9.8,
   "Yamaha FS800": 9.5,
   "Yamaha FGX800C": 9.2,
