@@ -115,7 +115,6 @@ var GUIDE_SCORES = {
   "Yamaha FG800": 9.8,
   "Yamaha Pacifica 112V": 9.9,
   "Squier Affinity Series Stratocaster": 9.4,
-  "Epiphone Les Paul Special-I": 9.3,
   "Guitarra Eléctrica Inteligente Enya Nova Go Sonic": 9.2,
   "Enya Nova Go Sonic Smart Electric Guitar": 9.2,
   "Squier Sonic Mustang": 9,
