@@ -2382,6 +2382,9 @@ footer ul li a:hover { color: var(--accent); }
 
 .guide-product-card-desc-wrap {
   position: relative;
+  /* Absorbe el hueco sobrante: empuja el bloque de tiendas al fondo de la card
+     para que el boton azul primario quede alineado entre cards de una misma fila */
+  flex: 1 0 auto;
 }
 /* Reservar altura minima para tarjetas parejas; crece si hace falta y nunca recorta el texto */
 .guide-product-card-desc {
@@ -2398,8 +2401,10 @@ footer ul li a:hover { color: var(--accent); }
 .guide-product-card-stores {
   display: flex;
   gap: 8px;
-  margin-top: 4px;
-  padding-top: 0;
+  /* Fijado al fondo: el hueco sobrante de la descripcion queda ENTRE el texto
+     y el boton azul primario, asi todas las cards de la fila quedan alineadas */
+  margin-top: auto;
+  padding-top: 14px;
   flex-wrap: wrap;
 }
 
