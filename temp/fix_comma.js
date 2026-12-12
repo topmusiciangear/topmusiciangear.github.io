@@ -1,35 +1,11 @@
-const fs = require('fs');
-const B = 'C:/Users/Daniel/projects/topmusiciangear/';
-let bg = fs.readFileSync(B + 'build-guides.js', 'utf8');
-
-// Fix the malformed 684 block: normalize to compact format and add trailing comma
-const old684 = `  684: {
-     prices: { amazon: "$149.99", gear4music: "£115.00", andertons: "£105.00", zzounds: "$149.99", musicstore: "€138.00" }
-   }`;
-const new684 = `  684: {prices:{amazon:"$149.99",gear4music:"£115.00",andertons:"£105.00",zzounds:"$149.99",musicstore:"€138.00"}},`;
-
-if (bg.includes(old684)) {
-  bg = bg.replace(old684, new684);
-  console.log('Fixed 684 block');
-} else {
-  console.log('684 block not found exactly, trying line-by-line...');
-  const lines = bg.split('\n');
-  const idx = lines.findIndex(l => l.includes('684:'));
-  if (idx !== -1) {
-    // Replace lines idx through idx+2 with the fixed version
-    lines.splice(idx, 3, new684);
-    bg = lines.join('\n');
-    console.log('Fixed 684 via line splice');
-  }
-}
-
-fs.writeFileSync(B + 'build-guides.js', bg, 'utf8');
-
-try {
-  new Function(bg);
-  console.log('SYNTAX OK');
-} catch(e) {
-  console.log('SYNTAX ERROR: ' + e.message);
-  // Show context around error
-  const match = e.message.match(/line (\d+)/i);
-}
+﻿const fs=require('fs');
+// arreglar la coma en guide-scores.js
+let s=fs.readFileSync('js/guide-scores.js','utf8');
+s=s.split('"Yamaha FG800": 9.8\n  "Yamaha FG800 Acoustic": 9.8,').join('"Yamaha FG800": 9.8,\n  "Yamaha FG800 Acoustic": 9.8,');
+fs.writeFileSync('js/guide-scores.js',s);
+// score_overrides: mismo arreglo si aplica
+let so=fs.readFileSync('temp/score_overrides.js','utf8');
+if(so.includes('"Yamaha FG800": 9.8\n  "Yamaha FG800 Acoustic"')){ so=so.split('"Yamaha FG800": 9.8\n  "Yamaha FG800 Acoustic"').join('"Yamaha FG800": 9.8,\n  "Yamaha FG800 Acoustic"'); fs.writeFileSync('temp/score_overrides.js',so); }
+// verificar parseo
+const gs=require('./js/guide-scores.js');
+console.log('parse OK | FG800:',gs['best-acoustic-guitars-for-beginners']['Yamaha FG800'],'| CD-60S:',gs['best-acoustic-guitars-for-beginners']['Fender CD-60S Acoustic'],'| FS800:',gs['best-acoustic-guitars-for-beginners']['Yamaha FS800']);

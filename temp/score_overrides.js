@@ -147,6 +147,7 @@ var GUIDE_SCORES = {
   "Fender CD-60S Acústica": 9.6,
   "Fender CD-60S Acoustic": 9.6,
   "Yamaha FG800 Acústica": 9.8,
+  "Yamaha FG800": 9.8
   "Yamaha FG800 Acoustic": 9.8,
   "Yamaha FS800": 9.5,
   "Yamaha FGX800C": 9.2,

@@ -1236,3 +1236,6 @@ En espanol, los ajustes/ediciones/caracteristicas NO 'viven' en sitios ('los aju
 
 
 - **Best-acoustic-guitars-for-beginners sin 'Acoustic Guitar' EN (12/12/2026)**: el usuariovio 'Acoustic Guitar' en ingles en cards y tabla ES - title_es de #461 ('Epiphone DR-100 Acoustic Guitar') y #460 ('Ibanez AW54 Artwood Acoustic Guitar') eran EL TITULO EN literal (mi fix anterior de 'sin prefijo Guitarra' las igualo al EN). FIX: title_es 'Epiphone DR-100 Acustica' / 'Ibanez AW54 Artwood Acustica' + columnas tabla. 0 'Acoustic Guitar' en la pagina ES (JSON-LD incluido usa title_es).
+
+
+- **Best-acoustic-guitars-for-beginners card FG800 RAIZ (12/12/2026)**: el usuario seguia sin ver la card FG800 - la causa RAIZ: las cards del bloque '¿Que productos hay en esta guia?' NO salen de featuredProducts, salen de allProductIdsOrdered = los arrays products[] de las SECCIONES (ordenadas por score). S1 (review de la FG800) tenia products:[314] (la FGX800C!) - la FG800 #9025 no estaba en ninguna seccion. FIX: S1.products=[9025] + intro 'las siete'->'las ocho que merecen tu dinero' (EN eight). La featuredProducts era cosmética para este bloque. Leccion: para anadir un producto a una guia existente hay que anadirlo TAMBIEN al array products[] de su seccion de review, no solo a featuredProducts.
