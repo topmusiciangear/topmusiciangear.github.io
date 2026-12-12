@@ -1254,3 +1254,6 @@ En espanol, los ajustes/ediciones/caracteristicas NO 'viven' en sitios ('los aju
 
 
 - **Beginner-guitar picea tabla + cierre (12/12/2026)**: ultimos restos: la fila Trastes/diapason de la tabla tenia value_es 'Picea solida / nato', 'Picea / caoba', 'Picea / meranti' (las celdas ES de la tabla NO se habian barrido en la pasada anterior que solo toco secciones+FAQ) -> 'Abeto macizo / nato' etc. VERIFICADO EN VIVO: 0 restos totales en la guia (tabla 10 columnas correctas, seccion Epiphone, conclusion dictada).
+
+
+- **Beginner-guitar card FG800 score VERIFICADO (12/12/2026)**: la card de la FG800 en el catalogo SI tiene score badge 9.8 (verificado en el HTML local: image r2.gear4music.../602386, h3 'Yamaha FG800', score-badge con 9.8). El usuario la veia sin score por CACHE del navegador. El catalogo de beginner-guitar renderiza las 11 cards (10 vpc + FGX800C) en orden de score: Pacifica 9.9, FG800 9.8, CD-60S 9.6, Affinity 9.4, Epiphone 9.3, FGX800C 9.2, C40 9.2, Enya 9.2, CN-60S 9.2, Takamine 9.1, Mustang 9.0. El campo score:9.8 anadido a products.json #9025 como fallback.
