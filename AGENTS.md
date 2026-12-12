@@ -1233,3 +1233,6 @@ En espanol, los ajustes/ediciones/caracteristicas NO 'viven' en sitios ('los aju
 
 
 - **Best-acoustic-guitars-for-beginners scores revertidos (12/12/2026)**: el usuario aclaro que su instruccion original era SUBIR la CD-60S a 9.6 (no bajarla) - malinterpretado en la ronda anterior. REVERTIDO: CD-60S 9.6, FS800 9.5 (como estaban), FG800 nueva 9.8 (ya estaba). + 'abrazar un barril' (mi reemplazo defectuoso del calco 'abrazar una barca') ->'te resulta grande' (el patron anterior no casaba por texto posterior distinto - usar patrones CORTOS).
+
+
+- **Best-acoustic-guitars-for-beginners sin 'Acoustic Guitar' EN (12/12/2026)**: el usuariovio 'Acoustic Guitar' en ingles en cards y tabla ES - title_es de #461 ('Epiphone DR-100 Acoustic Guitar') y #460 ('Ibanez AW54 Artwood Acoustic Guitar') eran EL TITULO EN literal (mi fix anterior de 'sin prefijo Guitarra' las igualo al EN). FIX: title_es 'Epiphone DR-100 Acustica' / 'Ibanez AW54 Artwood Acustica' + columnas tabla. 0 'Acoustic Guitar' en la pagina ES (JSON-LD incluido usa title_es).
