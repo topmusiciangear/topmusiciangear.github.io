@@ -102,6 +102,7 @@ var GUIDE_SCORES = {
   "Ibanez TMB30 Talman": 8.9
  },
  "beginner-guitar": {
+  "Enya Nova Go Sonic": 9,
   "Yamaha FG800 Acústica": 9.8,
   "Yamaha FG800 Acoustic": 9.8,
   "Fender CD-60S Acústica": 9.6,
@@ -228,6 +229,7 @@ var GUIDE_SCORES = {
   "Ibanez SR300E": 9.2
  },
  "best-beginner-electric-guitar": {
+  "Enya Nova Go Sonic": 9.2,
   "Yamaha Pacifica 112V": 9.6,
   "Squier Affinity Series Stratocaster": 9.4,
   "Squier Sonic Stratocaster HT": 9.5,
@@ -308,6 +310,7 @@ var GUIDE_SCORES = {
   "Erica Synths Perkons HD-01": 9.5
  },
  "best-electric-guitar": {
+  "Enya Nova Go Sonic": 9.2,
   "Fender American Professional II Stratocaster": 9.8,
   "Strandberg Boden Essential 6": 9.2,
   "Ibanez AZ2402 Prestige": 9.5,
@@ -341,6 +344,7 @@ var GUIDE_SCORES = {
   "Fender American Professional II Telecaster": 9.6
  },
  "best-guitar-home-office": {
+  "Enya Nova Go Sonic": 9.1,
   "Donner HUSH-I EVO2": 9.6,
   "Yamaha SLG200S": 9.8,
   "Yamaha SLG200N": 9.4,
