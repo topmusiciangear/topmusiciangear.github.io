@@ -1245,3 +1245,6 @@ En espanol, los ajustes/ediciones/caracteristicas NO 'viven' en sitios ('los aju
 
 
 - **Best-acoustic-guitars-for-beginners badges FG800 RAIZ (12/12/2026)**: la FG800 era la unica de las 8 sin los quickfact badges bajo la nota - CAUSA RAIZ: el render emite los badges SOLO si el producto tiene el campo bestFor ({en,es}) - los otros 7 lo tenian, la #9025 que cree yo NO. FIX: bestFor {en:'Warm strumming', es:'Rasgueo calido'} -> badges: Rasgueo calido / Dreadnought / Abeto macizo / Nato-Okume / 650 mm (25 9/16"). LECCION: al crear un producto nuevo copiar TODOS los campos de un hermano de la misma familia (bestFor, facts, stores, desc, img) - el bestFor faltante no da error, simplemente no renderiza los badges.
+
+
+- **Best-acoustic-guitars-for-beginners badges FG800 4/4 (12/12/2026)**: el usuario señalo que el badge 'Nato/Okume' (aros y fondo) sobraba - las otras 7 cards no llevan badge de aros y fondo (solo Best For/Cuerpo/Tapa/Escala). FIX: fact 'Back & sides' eliminado de #9025 -> 4 badges como las demas: Rasgueo calido / Dreadnought / Abeto macizo / 650 mm (25 9/16").

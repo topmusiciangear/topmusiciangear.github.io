@@ -107,6 +107,7 @@ var GUIDE_SCORES = {
   "Fender CD-60S Acústica": 9.6,
   "Fender CD-60S Acoustic": 9.6,
   "Yamaha C40 Clásica (Nylon)": 9.2,
+  "Yamaha FGX800C": 9.2,
   "Yamaha C40 Classical (Nylon) Guitar": 9.2,
   "Yamaha Pacifica 112V": 9.9,
   "Squier Affinity Series Stratocaster": 9.4,
