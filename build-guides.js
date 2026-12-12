@@ -211,7 +211,7 @@ var QF_ES_MAP = {
   'Solid alder': 'Aliso macizo',
   'Solid cedar': 'Cedro macizo',
   'Solid mahogany': 'Caoba maciza',
-  'Solid okoume': 'Okoume macizo',
+  'Solid okoume': 'Okume macizo',
   'Solid spruce': 'Abeto macizo',
   'Solid-body short-scale': 'Cuerpo sólido de escala corta',
   'Solid-state': 'Estado sólido',
