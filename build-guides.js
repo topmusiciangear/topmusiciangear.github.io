@@ -206,7 +206,7 @@ var QF_ES_MAP = {
   'Sinker redwood': 'Secuoya roja sumergida',
   'Sitka spruce': 'Abeto Sitka',
   'Smart modeling combo': 'Combo con modelado inteligente',
-  'Solid A+ Sitka spruce': 'Picea Sitka maciza A+',
+  'Solid A+ Sitka spruce': 'Abeto Sitka macizo A+',
   'Solid Sitka spruce': 'Abeto Sitka macizo',
   'Solid alder': 'Aliso macizo',
   'Solid cedar': 'Cedro macizo',
