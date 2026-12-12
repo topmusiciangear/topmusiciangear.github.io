@@ -144,11 +144,11 @@ var GUIDE_SCORES = {
   "Dingwall Combustion 5-String Bass": 9.6
  },
  "best-acoustic-guitars-for-beginners": {
-  "Fender CD-60S Acústica": 9.6,
-  "Fender CD-60S Acoustic": 9.6,
+  "Fender CD-60S Acústica": 9.5,
+  "Fender CD-60S Acoustic": 9.5,
   "Yamaha FG800 Acústica": 9.8,
   "Yamaha FG800 Acoustic": 9.8,
-  "Yamaha FS800": 9.5,
+  "Yamaha FS800": 9.6,
   "Yamaha FGX800C": 9.2,
   "Martin LX1 Little Martin": 9.2,
   "Guitarra acústica Epiphone DR-100": 8.9,

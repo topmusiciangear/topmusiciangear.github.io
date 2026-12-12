@@ -35783,7 +35783,7 @@
     "badge": "",
     "desc": "The modern recording choice. Drag-and-drop workflow, intuitive smart templates, and seamless single-window interface. Includes native Fender amp emulations, mixers, and audio processors. Used by singer-songwriters and bands worldwide. The iconic workflow makes tracking instruments fast, and the integrated page suits composition as much as mixing.",
     "desc_es": "La opción moderna para grabación. Flujo de trabajo de arrastrar y soltar, plantillas inteligentes intuitivas e interfaz de ventana única sin complicaciones. Incluye emulaciones nativas de amplificadores Fender, mezcladores y procesadores de audio. Usado por cantautores y bandas de todo el mundo. El flujo de trabajo icónico hace que la grabación de instrumentos sea rápida y la página integrada se adapta tanto a la composición como a la mezcla.",
-    "img": "https://r2.gear4music.com/media/132/1325320/1200/preview.jpg",
+    "img": "img/products/1c62674bf1.webp",
     "score": 9.6,
     "bestFor": {
       "en": "Songwriters, live instrument recording & fluid mixing",
@@ -35846,7 +35846,7 @@
     "badge": "",
     "desc": "The electronic music choice. Clip-based Session view, advanced audio warping, and built-in interactive learning guides. Includes essential instruments, samplers, and MIDI tools. Used by DJs, sound designers, and live performers worldwide. The iconic clip launcher makes arrangement fast, and the fluid layout suits performance as much as composition.",
     "desc_es": "La opción de música electrónica. Vista Session basada en clips, avanzado time-stretching de audio y guías interactivas de aprendizaje integradas. Incluye instrumentos esenciales, samplers y herramientas MIDI. Usado por DJs, diseñadores de sonido y artistas en vivo de todo el mundo. El icónico lanzador de clips hace que la organización sea rápida y el diseño fluido se adapta tanto a la actuación como a la composición.",
-    "img": "https://r2.gear4music.com/media/105/1055261/1200/preview.jpg",
+    "img": "img/products/bbde770d34.webp",
     "score": 9.5,
     "bestFor": {
       "en": "Electronic music, live performance & sound design",
@@ -35908,7 +35908,7 @@
     "badge": "",
     "desc": "The traditional composer's choice. Timeline-based workflow, advanced MIDI tools, and high-precision audio engine. Includes chord helpers, virtual instruments, and MixConsole. Used by home studios and musicians worldwide. The iconic score assistance makes songwriting fast, and the fluid MIDI strum engine suits melodies as much as virtual orchestration.",
     "desc_es": "La opción del compositor tradicional. Flujo de trabajo basado en línea de tiempo, herramientas MIDI avanzadas y motor de audio de alta precisión. Incluye asistentes de acordes, instrumentos virtuales y MixConsole. Usado por estudios caseros y músicos de todo el mundo. La asistencia a partituras icónica hace que la composición sea rápida y el motor MIDI strum fluido se adapta tanto a melodías como a orquestación virtual.",
-    "img": "https://r2.gear4music.com/media/147/1470647/1200/preview.jpg",
+    "img": "img/products/0d329d7872.webp",
     "score": 9.1,
     "bestFor": {
       "en": "Traditional composition & MIDI workflows",
@@ -36903,5 +36903,60 @@
         "tone": "good"
       }
     ]
+  },
+  {
+    "id": 9025,
+    "title": "Yamaha FG800 Acoustic",
+    "title_es": "Yamaha FG800",
+    "category": "guitars",
+    "img": "img/products/53fab822c8.webp",
+    "stores": {
+      "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FYamaha-FG800-II-Acoustic-Natural%2F33HM",
+      "zzounds": "https://www.zzounds.com/a--925521/item--YAMFG800?siid=183486",
+      "musicstore": "https://www.musicstore.com/en_OE/EUR/Yamaha-FG-800-NT-Natural/art-GIT0050331-000",
+      "andertons": "https://www.andertons.co.uk/yamaha-fg800-acoustic-guitar-in-natural/",
+      "amazon": "https://www.amazon.com/dp/B01C92QHLC?tag=topmusicg-20",
+      "reverb": "https://reverb.com/marketplace?query=Yamaha%20FG800"
+    },
+    "facts": [
+      {
+        "icon": "guitar",
+        "value": "Dreadnought",
+        "label": {
+          "en": "Body shape",
+          "es": "Forma del cuerpo"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "wood",
+        "value": "Solid spruce",
+        "label": {
+          "en": "Top",
+          "es": "Tapa"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "wood",
+        "value": "Nato/Okume",
+        "label": {
+          "en": "Back & sides",
+          "es": "Aros y fondo"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "ruler",
+        "value": "25 9/16 in",
+        "label": {
+          "en": "Scale",
+          "es": "Escala"
+        },
+        "tone": "good"
+      }
+    ],
+    "desc": "The acoustic guitar with the best value for money. A solid spruce top with nato/okume back and sides and a rich, full voice that rivals guitars costing twice as much.",
+    "desc_es": "La guitarra acústica con la mejor relación calidad-precio. Tapa sólida de abeto, fondo y aros de nato/okume y un tono rico y lleno que rivaliza con guitarras que cuestan el doble."
   }
 ]
