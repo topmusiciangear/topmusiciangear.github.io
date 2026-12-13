@@ -373,6 +373,7 @@ var QF_ES_MAP = {
   'Dynamic / Lavalier': 'Dinámico / Solapa',
   'Cardioid / Omnidirectional': 'Cardioide / Omnidireccional',
   'Analog UHF': 'Analógico UHF',
+  'Cardioid / Omni': 'Cardioide / Omni',
   '25.4 in': '645 mm',
   '23.5 in': '597 mm',
   '25 in': '635 mm',

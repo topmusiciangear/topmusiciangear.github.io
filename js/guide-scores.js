@@ -256,7 +256,7 @@ var GUIDE_SCORES = {
  "best-condenser-mics": {
   "Neumann U 87 Ai": 9.8,
   "AKG C414 XLII": 9.7,
-  "Audio-Technica AT2020": 9.4,
+  "Audio-Technica AT2020": 9.2,
   "Rode NT1 Signature Series": 9.5,
   "Lewitt LCT 440 PURE": 9.1,
   "Neumann TLM 103": 9.4,
