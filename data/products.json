@@ -3021,8 +3021,8 @@
     "rating": 4.5,
     "reviews": 4567,
     "badge": "bestSeller",
-    "desc": "The industry standard for affordable wireless. Dual-channel handheld system with PG58 microphone capsules. Simple setup with one-touch frequency scanning and automatic pairing. Up to 14 hours of battery life. Reliable UHF performance for churches, clubs, and schools. Its channels are not frequency-coordinatable for festivals.",
-    "desc_es": "El estándar de la industria para inalámbricos asequibles. Sistema de doble canal con cápsulas PG58. Configuración sencilla con escaneo de frecuencia en un solo paso. Hasta 14 horas de batería. Rendimiento UHF confiable. Sus canales no se coordinan en frecuencia para festivales densos.",
+    "desc": "The industry standard for affordable dual simultaneous-channel wireless systems. It includes two handheld mics with PG58 capsules, one-step automatic frequency scanning and up to 14 hours of battery life on AA cells. It offers very reliable UHF performance for halls and events, though without advanced coordination tools for massive festivals.",
+    "desc_es": "El estándar de la industria para sistemas inalámbricos asequibles de doble canal simultáneo. Incluye dos micrófonos de mano con cápsula PG58, escaneo automático de frecuencias en un solo paso y hasta 14 horas de autonomía con pilas AA. Ofrece un rendimiento UHF muy fiable para salas y eventos, aunque sin herramientas avanzadas de coordinación para festivales masivos.",
     "img": "img/products/3b342eec95.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FPA-DJ-and-Lighting%2FShure-BLX288-PG58-K3E-Dual-Handheld-Wireless-Microphone-System%2FTU2",
@@ -3060,12 +3060,11 @@
       },
       {
         "icon": "volumeHigh",
-        "value": "Wireless",
+        "value": "Analog UHF",
         "label": {
           "en": "System",
           "es": "Sistema"
-        },
-        "tone": "good"
+        }
       }
     ]
   },
@@ -3128,16 +3127,16 @@
   },
   {
     "id": 93,
-    "title": "Sennheiser EW-D Dual Wireless System",
-    "title_es": "Sennheiser EW-D Sistema Inalámbrico Dual",
+    "title": "Sennheiser EW-D (Combo Set)",
+    "title_es": "Sennheiser EW-D (Combo Set)",
     "brand": "Sennheiser",
     "category": "microphones",
     "price": 999,
     "rating": 4.6,
     "reviews": 1200,
     "badge": "premium",
-    "desc": "Digital dual wireless system with handheld and bodypack transmitters. Includes EW-D EM receiver, SKM-S handheld with MMD 835 capsule, and SK bodypack with ME 2 lavalier. 134 dB dynamic range, 1.9 ms latency, Bluetooth Smart Assist App. Up to 90 channels, 56 MHz bandwidth, 300 ft range.",
-    "desc_es": "Sistema inalámbrico digital dual con transmisores de mano y petaca. Incluye receptor EW-D EM, mano SKM-S con cápsula MMD 835 y petaca SK con lavalier ME 2. 134 dB de rango dinámico, 1.9 ms de latencia, app Smart Assist. Hasta 90 canales, 56 MHz de ancho de banda, 90 m de alcance.",
+    "desc": "A professional digital wireless system including the single-channel EW-D EM receiver plus two transmission options to alternate: an SKM-S handheld transmitter with the MMD 835 capsule and an SK bodypack with the ME 2 lavalier mic. It offers 134 dB of dynamic range, 1.9 ms latency, Smart Assist app control, up to 90 simultaneous channels and a range of up to 100 meters.",
+    "desc_es": "Sistema inalámbrico digital profesional que incluye el receptor monocanal EW-D EM junto con dos opciones de emisión para alternar: un transmisor de mano SKM-S con cápsula MMD 835 y una petaca SK con micrófono de solapa ME 2. Ofrece 134 dB de rango dinámico, 1,9 ms de latencia, control por app Smart Assist, hasta 90 canales simultáneos y un alcance de hasta 100 metros.",
     "img": "img/products/185b14a3d9.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FPA-DJ-and-Lighting%2FSennheiser-EW-D-Dual-Wireless-System-with-ME2-and-835-S-U1-5-Band%2F3URI",
@@ -3150,36 +3149,33 @@
     "oos": [],
     "score": 9.8,
     "bestFor": {
-      "en": "Dual-channel wireless",
-      "es": "Inalámbrico de 2 canales"
+      "en": "Vocals & lavalier (Combo)",
+      "es": "Voz y solapa (Combo)"
     },
     "facts": [
       {
         "icon": "microphone",
-        "value": "Dynamic",
+        "value": "Dynamic / Lavalier",
         "label": {
           "en": "Type",
           "es": "Tipo"
-        },
-        "tone": "good"
+        }
       },
       {
         "icon": "wave",
-        "value": "Cardioid",
+        "value": "Cardioid / Omnidirectional",
         "label": {
           "en": "Pattern",
           "es": "Patrón"
-        },
-        "tone": "good"
+        }
       },
       {
         "icon": "volumeHigh",
-        "value": "Digital",
+        "value": "Digital UHF",
         "label": {
           "en": "System",
           "es": "Sistema"
-        },
-        "tone": "good"
+        }
       }
     ]
   },

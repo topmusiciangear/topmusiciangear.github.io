@@ -746,6 +746,7 @@ var GUIDE_SCORES = {
   "Vox AC30": 9.7
  },
  "blx288-vs-ewd": {
+  "Sennheiser EW-D (Combo Set)": 9.8,
   "Shure BLX288/PG58": 9.6,
   "Sennheiser EW-D Sistema Inalámbrico Dual": 9.8,
   "Sennheiser EW-D Dual Wireless System": 9.8
@@ -1312,6 +1313,7 @@ var GUIDE_SCORES = {
   "RCF NX 912-SMA": 9.9
  },
  "stage-wireless": {
+  "Sennheiser EW-D (Combo Set)": 9.8,
   "Sennheiser EW-D Sistema Inalámbrico Dual": 9.8,
   "Sennheiser EW-D Dual Wireless System": 9.8,
   "Sennheiser EW-D 835-S": 9.1,
