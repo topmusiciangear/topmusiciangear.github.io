@@ -6652,8 +6652,8 @@
     "rating": 4.6,
     "reviews": 4567,
     "badge": "bestSeller",
-    "desc": "The Squier Classic Vibe '60s Jazz Bass delivers authentic vintage vibe and tone at an affordable price. Fender-Designed alnico single-coil pickups deliver that punchy, articulate Jazz Bass voice that has defined countless records. Slim and comfortable C-shaped neck profile with easy-playing 9.5-inch radius fingerboard. Vintage-style bridge and tuning machines complete the classic look. The closest you can get to a vintage Fender without spending vintage Fender money.",
-    "desc_es": "El Squier Classic Vibe '60s Jazz Bass ofrece vibra y tono vintage auténtico a un precio asequible. Las pastillas alnico single-coil diseñadas por Fender ofrecen esa voz de Jazz Bass contundente y articulada. Perfil de mástil en C, delgado y cómodo. Puente y clavijero de estilo vintage. Lo más cercano a un Fender vintage sin pagar el precio de uno.",
+    "desc": "Authentic vintage tone and looks at a contained price. Its Fender-designed alnico single coils reproduce the articulate sound of a 60s Jazz Bass, paired with a slim C-profile neck and classic-style hardware.",
+    "desc_es": "Tono y estética vintage auténticos a un precio contenido. Sus pastillas simples de alnico diseñadas por Fender reproducen el sonido articulado de un Jazz Bass de los años 60, acompañado de un mástil fino con perfil en C y herrajes de estilo clásico.",
     "img": "img/products/b5e8dc07e3.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FSquier-Classic-Vibe-60s-Jazz-Bass-LRL-3-Tone-Sunburst%2F2U5G",
@@ -6710,8 +6710,8 @@
     "rating": 4.5,
     "reviews": 6789,
     "badge": "bestSeller",
-    "desc": "The world's best-selling bass guitar just got better. The Squier Affinity Precision Bass PJ combines a punchy split-coil Precision pickup with a bridge single-coil Jazz pickup for incredible tonal versatility. Lightweight poplar body with comfortable contours. Maple neck with 20-fret laurel fingerboard delivers fast, comfortable playability. The ultimate budget bass that punches way above its weight class.",
-    "desc_es": "El bajo más vendido del mundo acaba de mejorar. El Squier Affinity Precision Bass PJ combina una pastilla split-coil Precision contundente con una pastilla Jazz single-coil en el puente para una versatilidad tonal increíble. Cuerpo de álamo ligero con contornos cómodos. Mástil de arce con diapasón de laurel de 20 trastes. El bajo económico definitivo que rinde muy por encima de lo que su precio sugiere.",
+    "desc": "A classic way to start on the right foot, now in P/J configuration that joins Precision punch with defined Jazz Bass brightness. It has a lightweight poplar body with comfortable contours and a maple neck with a 20-fret laurel fingerboard, punching well above its entry-level range.",
+    "desc_es": "Un clásico para empezar con buen pie, ahora en configuración P/J que une la pegada del Precision con el brillo definido del Jazz Bass. Tiene un cuerpo ligero de álamo con rebajes cómodos y un mástil de arce con diapasón de laurel de 20 trastes, rindiendo muy por encima de su gama de entrada.",
     "img": "img/products/4859b2e70f.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FSquier-Affinity-Precision-Bass-PJ-MN-Black%2F3T04",
@@ -6768,8 +6768,8 @@
     "rating": 4.5,
     "reviews": 3456,
     "badge": "recommended",
-    "desc": "The Yamaha TRBX304 delivers professional-level performance at an accessible price point. Sculpted mahogany body with 5-piece maple/mahogany neck for incredible sustain and resonance. Active electronics with 5-position Performance EQ switch let you dial in everything from deep vintage thump to modern aggressive bite. The TRBX series is Yamaha's best-kept secret — used by pros but priced for everyone.",
-    "desc_es": "El Yamaha TRBX304 ofrece rendimiento de nivel profesional a un precio accesible. Cuerpo de caoba esculpido con mástil de 5 piezas arce/caoba para una sustain y resonancia increíbles. Electrónica activa con interruptor Performance EQ de 5 posiciones. La serie TRBX es el secreto mejor guardado de Yamaha.",
+    "desc": "Near-pro performance at a very reasonable price. It combines a sculpted mahogany body with a five-piece maple-mahogany neck for great stability, plus a 2-band active EQ and a 5-way Performance EQ switch to fit any style.",
+    "desc_es": "Ofrece un rendimiento casi profesional a un precio muy razonable. Combina un cuerpo esculpido de caoba con un mástil de cinco piezas de arce y caoba que aporta gran estabilidad, junto a un ecualizador activo de 2 bandas y un selector Performance EQ de 5 posiciones para adaptarse a cualquier estilo.",
     "img": "img/products/c03675ec85.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FYamaha-TRBX304-Bass-Candy-Apple-Red%2FQTG",
@@ -6807,12 +6807,11 @@
       },
       {
         "icon": "guitar",
-        "value": "Alder",
+        "value": "Mahogany",
         "label": {
           "en": "Body",
           "es": "Cuerpo"
-        },
-        "tone": "good"
+        }
       }
     ]
   },
@@ -6826,8 +6825,8 @@
     "rating": 4.4,
     "reviews": 5678,
     "badge": "recommended",
-    "desc": "The Ibanez SR300E delivers the famous SR series playability at an affordable price. Ultra-lightweight okoume body with sleek, double-cutaway design. Slim and fast SR4 neck profile — one of the thinnest in its class. Ibanez PowerSpan Dual Coil pickups with active 3-band EQ deliver massive tonal flexibility. The go-to bass for modern players who need speed, comfort, and versatility without breaking the bank.",
-    "desc_es": "El Ibanez SR300E ofrece la famosa tocabilidad de la serie SR a un precio asequible. Cuerpo de okoume ultraligero con diseño de doble cutaway. Perfil de mástil SR4 delgado y rápido. Pastillas PowerSpan Dual Coil con EQ activo de 3 bandas. El bajo ideal para músicos modernos que necesitan velocidad y versatilidad.",
+    "desc": "All the SR-series comfort at an affordable price, with an ultra-light nyatoh body and double cutaway. Its slim, fast SR4 neck profile plus PowerSpan pickups and a 3-band active EQ make it ideal for players chasing speed and tonal variety.",
+    "desc_es": "Toda la comodidad de la serie SR a un precio asequible, con un cuerpo ultraligero de nyatoh y doble rebaje (double cutaway). Su perfil de mástil SR4 delgado y rápido, sumado a las pastillas PowerSpan y al ecualizador activo de 3 bandas, lo hacen ideal para quienes buscan velocidad y variedad de sonidos.",
     "img": "img/products/f981802f35.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FIbanez-SR300E-Bass-Iron-Pewter%2F2975",
@@ -6884,8 +6883,8 @@
     "rating": 4.6,
     "reviews": 3456,
     "badge": "topQuality",
-    "desc": "The Sterling StingRay Ray4 brings the iconic Music Man StingRay sound within reach of every budget. A single ceramic humbucker delivers that signature thick, punchy tone that defined funk, rock, and slap bass. 2-band active preamp lets you shape your sound with precision. Lightweight basswood body with hard maple neck. The definitive affordable StingRay experience — used by everyone from Flea to your local hero.",
-    "desc_es": "El Sterling StingRay Ray4 trae el sonido icónico de Music Man StingRay al alcance de todos. Su pastilla humbucker de cerámica ofrece ese tono grueso y contundente que definió el funk y el rock. Preamplificador activo de 2 bandas. Cuerpo de tilo ligero con mástil de arce. La forma más asequible de vivir la experiencia StingRay.",
+    "desc": "The powerful, recognizable StingRay sound within anyone’s reach. Its ceramic humbucker and 2-band active preamp deliver that punchy timbre that defined funk and rock, mounted on a lightweight basswood body with a maple neck.",
+    "desc_es": "El sonido potente y reconocible del StingRay al alcance de cualquier bolsillo. Su pastilla doble (humbucker) cerámica y su previo activo de 2 bandas entregan ese timbre con pegada que definió el funk y el rock, montados sobre un cuerpo ligero de tilo con mástil de arce.",
     "img": "img/products/452af1a804.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FSterling-Stingray-Ray4-Bass-Black%2F3582",
@@ -15067,8 +15066,8 @@
     "img": "img/products/f195d54991.webp",
     "category": "bass",
     "brand": "Sire",
-    "desc": "The Sire Marcus Miller V5R is a passive four-string built around vintage feel: an alder body, roasted hard maple neck and rosewood fingerboard with Sire's Edgeless rolled edges and square block inlays. Marcus Vintage-J Revolution pickups with '70s-style spacing deliver punchy jazz-bass tone through simple volume and tone controls.",
-    "desc_es": "La Sire Marcus Miller V5R es un bajo de cuatro cuerdas pasivo con estética vintage: cuerpo de aliso, mástil de arce duro tostado y diapasón de palo rosa con bordes redondeados Edgeless e incrustaciones en bloque. Sus pastillas Marcus Vintage-J Revolution con separación estilo '70s ofrecen un tono jazz bass contundente con controles simples de volumen y tono.",
+    "desc": "A passive four-string bass with classic looks and very careful finishes: alder body, roasted maple neck and a rosewood fingerboard with rolled edges and block inlays. Its Marcus Vintage-J Revolution pickups deliver defined 70s-style sound with simple volume and tone controls.",
+    "desc_es": "Un bajo pasivo de cuatro cuerdas con estética clásica y acabados muy cuidados: cuerpo de aliso, mástil de arce tostado y diapasón de palisandro con bordes redondeados e incrustaciones en bloque. Sus pastillas Marcus Vintage-J Revolution ofrecen un sonido definido de estilo setentero con controles sencillos de volumen y tono.",
     "stores": {
       "gear4music": "https://www.gear4music.com/Guitar-and-Bass/Sire-Marcus-Miller-V5R-Bass-Tobacco-Sunburst/8D1L",
       "andertons": "https://www.andertons.co.uk/sire-marcus-miller-v5r-alder-4-string-bass-guitar-tobacco-sunburst/",
@@ -15100,12 +15099,11 @@
       },
       {
         "icon": "guitar",
-        "value": "Mahogany",
+        "value": "Alder",
         "label": {
           "en": "Body",
           "es": "Cuerpo"
-        },
-        "tone": "good"
+        }
       }
     ]
   },
@@ -25005,8 +25003,8 @@
     "price": 149,
     "rating": 4.7,
     "reviews": 11,
-    "desc": "30-inch (762 mm) short-scale with a punchy ceramic single-coil. Poplar body, satin maple C neck, 9.5-inch radius, 19 narrow-tall frets and master Volume plus Tone. The cheapest honest Fender-family bass. A narrow 1.5-inch nut keeps every fret within easy reach.",
-    "desc_es": "Escala corta 30\" (762 mm) con contundente single-coil cerámica. Cuerpo de álamo, mástil C de arce satinado, radio 9,5\", 19 trastes narrow tall y Volumen más Tono master. El bajo honesto más barato de la familia Fender.",
+    "desc": "A 30\" short-scale bass (762 mm) with a punchy single ceramic single-coil, lightweight poplar body and a satin maple neck with C profile. With 19 frets and basic volume and master tone controls, it is the simplest, most manageable option in the Fender family to start on.",
+    "desc_es": "Un bajo de escala corta de 30\" (762 mm) con una pastilla simple cerámica contundente, cuerpo ligero de álamo y mástil de arce satinado con perfil en C. Con 19 trastes y controles básicos de volumen y tono maestro, es la opción más sencilla y manejable de la familia Fender para empezar.",
     "img": "img/products/5d62f4a134.webp",
     "stores": {
       "gear4music": "https://www.gear4music.com/Guitar-and-Bass/Squier-Sonic-Bronco-Bass-Black/5E5O",
@@ -25022,30 +25020,27 @@
     "facts": [
       {
         "icon": "sineWave",
-        "value": "Short-scale ceramic single-coil",
+        "value": "1 ceramic single-coil",
         "label": {
           "en": "Pickups",
           "es": "Pastillas"
-        },
-        "tone": "good"
+        }
       },
       {
-        "icon": "ruler",
-        "value": "30\" (762 mm)",
+        "icon": "battery",
+        "value": "Passive",
         "label": {
-          "en": "Scale Length",
-          "es": "Longitud de escala"
-        },
-        "tone": "good"
+          "en": "Active / Passive",
+          "es": "Activo / Pasivo"
+        }
       },
       {
-        "icon": "weight",
-        "value": "~2.9 kg (6.4 lbs)",
+        "icon": "guitar",
+        "value": "Poplar",
         "label": {
-          "en": "Weight",
-          "es": "Peso"
-        },
-        "tone": "good"
+          "en": "Body",
+          "es": "Cuerpo"
+        }
       }
     ]
   },
@@ -31692,8 +31687,8 @@
     "brand": "Yamaha",
     "category": "bass",
     "price": 359,
-    "desc": "Indestructible alder bass with ceramic V3 P/J pickups, slim maple neck and passive Vol/Vol/Tone. 21 frets, 34-inch scale, open-gear tuners — a decade-long beginner bass. The neck is slimmer than earlier BBs, and 21 medium frets keep long practice sessions fatigue-free.",
-    "desc_es": "Bajo irrompible de aliso con pastillas cerámicas V3 P/J, mástil fino de maple y Vol/Vol/Tono pasivos. 21 trastes, escala de 34 pulgadas y clavijas abiertas: un bajo para una década. Mástil más fino que en BB previos y 21 trastes medianos que evitan la fatiga.",
+    "desc": "A rugged alder bass with ceramic V3 P/J pickups and no-nonsense passive controls (Vol/Vol/Tone). It features a standard 34\" scale, lightweight open-gear tuners and a slim maple neck with 21 medium frets designed for hours of fatigue-free playing.",
+    "desc_es": "Un bajo robusto de aliso con pastillas cerámicas V3 P/J y controles pasivos independientes (Vol/Vol/Tono) sin complicaciones. Cuenta con escala estándar de 34\", clavijas abiertas ligeras y un mástil fino de arce con 21 trastes medianos diseñado para tocar durante horas sin fatiga.",
     "img": "img/products/a6d6f177be.webp",
     "image": "img/products/a6d6f177be.webp",
     "stores": {
@@ -31747,8 +31742,8 @@
     "brand": "Ibanez",
     "category": "bass",
     "price": 249,
-    "desc": "30-inch short-scale offset bass with Dynamix P/J pickups, poplar body and jatoba board. Passive 2xVol/Tone, vintage tuners — PJ versatility with zero stretch. The Dynamix P/J pickups cover everything from thump to snap, while the low string tension keeps beginner fingers comfortable.",
-    "desc_es": "Bajo offset de escala corta 30 pulgadas con pastillas Dynamix P/J, cuerpo de álamo y diapasón de jatoba. Pasivo 2xVol/Tono, clavijas vintage: versatilidad PJ sin estirarse. Las pastillas Dynamix P/J cubren del golpe al chasquido, y la baja tensión cuida los dedos principiantes.",
+    "desc": "A retro-styled, short-scale bass (30\") with a poplar body and jatoba fingerboard. Its Dynamix P/J pickups with passive controls (2 volumes and tone) cover everything from round lows to a bright attack, while the lower string tension is kind to beginner fingers.",
+    "desc_es": "Bajo de estética retro y escala corta de 30\" con cuerpo de álamo y diapasón de jatoba. Sus pastillas Dynamix P/J con controles pasivos (2 volúmenes y tono) cubren desde graves redondos hasta un ataque brillante, mientras que la menor tensión de sus cuerdas cuida los dedos de quienes empiezan.",
     "img": "img/products/3715bf2c82.webp",
     "image": "img/products/3715bf2c82.webp",
     "stores": {
@@ -34066,8 +34061,8 @@
     "title_es": "Ibanez GSR200 GIO",
     "category": "basses",
     "image": "img/products/b3f38708e6.webp",
-    "desc": "Ibanez GSR200 GIO Bass in Black. Okoume body, maple neck, jatoba fretboard, 22 frets, PHAT II EQ, Dynamix PJ pickups. Excellent starter bass with versatile tone. Its slim body and ultra-narrow GSR4 neck reduce strain, while active Phat II EQ adds low-end punch.",
-    "desc_es": "El Ibanez GSR200 ofrece la legendaria comodidad de la serie Soundgear a un precio ideal para principiantes. Su cuerpo delgado de okoume combinado con el mástil GSR4 ultra estrecho reduce drásticamente el esfuerzo en las manos de los alumnos. Combina pastillas pasivas Dynamix P/J para una versatilidad absoluta, potenciadas por el circuito activo Phat II EQ, un control de un solo botón que inyecta un empuje brutal de frecuencias graves ideal para rock y metal.",
+    "desc": "The most comfortable gateway into the bass world thanks to the lightweight Soundgear design. Its slim body and narrow GSR4 neck reduce fatigue while practicing, while the Dynamix P/J pickups and the active Phat II bass boost add extra punch for rock and pop.",
+    "desc_es": "La puerta de entrada más cómoda al mundo del bajo gracias al diseño ligero de la serie Soundgear. Su cuerpo delgado y el mástil GSR4 estrecho reducen el cansancio al practicar, mientras que las pastillas Dynamix P/J y el refuerzo activo de graves Phat II aportan fuerza extra para rock y pop.",
     "price": 221,
     "score": 9.3,
     "stores": {
@@ -34089,26 +34084,23 @@
         "label": {
           "en": "Pickups",
           "es": "Pastillas"
-        },
-        "tone": "good"
+        }
       },
       {
-        "icon": "ruler",
-        "value": "34\" (864 mm)",
+        "icon": "battery",
+        "value": "Active (Phat II)",
         "label": {
-          "en": "Scale Length",
-          "es": "Longitud de escala"
-        },
-        "tone": "good"
+          "en": "Active / Passive",
+          "es": "Activo / Pasivo"
+        }
       },
       {
-        "icon": "weight",
-        "value": "~3.6 kg (7.9 lbs)",
+        "icon": "guitar",
+        "value": "Okoume",
         "label": {
-          "en": "Weight",
-          "es": "Peso"
-        },
-        "tone": "good"
+          "en": "Body",
+          "es": "Cuerpo"
+        }
       }
     ]
   },

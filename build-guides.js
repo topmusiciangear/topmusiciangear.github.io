@@ -374,6 +374,8 @@ var QF_ES_MAP = {
   'Cardioid / Omnidirectional': 'Cardioide / Omnidireccional',
   'Analog UHF': 'Analógico UHF',
   'Cardioid / Omni': 'Cardioide / Omni',
+  '1 ceramic single-coil': '1 single-coil cerámica',
+  'Active (Phat II)': 'Activo (Phat II)',
   'Supercardioid / Lobar': 'Supercardioide / Lobar',
   '25.4 in': '645 mm',
   '23.5 in': '597 mm',
