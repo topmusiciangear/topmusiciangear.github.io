@@ -125,7 +125,7 @@ var QF_ES_MAP = {
   'Low-Moderate': 'Bajo-moderado',
   'Machine or iLok': 'Machine o iLok',
   'Mahogany': 'Caoba',
-  'Mahogany + maple': 'Caoba + arce',
+  'Mahogany + maple': 'Caoba con tapa de arce',
   'Maple': 'Arce',
   'Marshall amp suite': 'Suite de amplis Marshall',
   'Mastering suite': 'Suite de mastering',
@@ -369,7 +369,7 @@ var QF_ES_MAP = {
   'H-1 ceramic humbucker': 'Humbucker cerámica H-1',
   'Spatial / Reverb (3 engines)': 'Espacial / Reverb (3 motores)',
   '25.5 in': '648 mm (25,5")',
-  '24.75 in': '629 mm',
+  '24.75 in': '629 mm (24,75")',
   '25.4 in': '645 mm',
   '23.5 in': '597 mm',
   '25 in': '635 mm',
@@ -8427,7 +8427,7 @@ header{position:sticky!important;top:0!important;transform:none!important}
         <button type="button" class="note-toggle" aria-expanded="false" data-open="${isEs ? 'Ver más detalles' : 'More details'}" data-close="${isEs ? 'Ver menos' : 'Show less'}"><span class="note-toggle-text">${isEs ? 'Ver más detalles' : 'More details'}</span><span class="note-toggle-arrow" aria-hidden="true">▼</span></button>
       </div>
       <script>(function(){var b=document.querySelector('.guide-product-card-currency-note .note-toggle');if(!b)return;var box=b.parentNode,ar=b.querySelector('.note-toggle-arrow'),tx=b.querySelector('.note-toggle-text');b.addEventListener('click',function(){var open=box.classList.toggle('is-open');b.setAttribute('aria-expanded',open?'true':'false');ar.textContent=open?'▲':'▼';tx.textContent=open?b.getAttribute('data-close'):b.getAttribute('data-open')})})();</script>
-      ${(function(){ var faqs = guideFaqs(guide); if (!faqs || !faqs.length) return ''; return '<div class="guide-faq"><h2 class="guide-faq-title">' + (isEs ? 'Preguntas frecuentes' : 'Frequently Asked Questions') + '</h2><div class="guide-faq-list">' + faqs.map(function(f){ return '<div class="guide-faq-item"><button class="guide-faq-question" onclick="var a=this.nextElementSibling;if(a.dataset.open){a.style.maxHeight=\'0px\';a.dataset.open=\'\';this.classList.remove(\'open\');setTimeout(function(){if(!a.dataset.open){a.style.display=\'none\'}},300)}else{this.classList.add(\'open\');a.style.display=\'block\';void a.offsetHeight;a.style.maxHeight=a.firstElementChild.scrollHeight+\'px\';a.dataset.open=\'1\'}">' + (isEs && f.q_es ? f.q_es : f.q) + '<span class="guide-faq-icon">+</span></button><div class="guide-faq-answer" style="display:none;max-height:0;overflow:hidden"><div class="guide-faq-answer-inner">' + (isEs && f.a_es ? f.a_es : f.a) + '</div></div></div>'; }).join('') + '</div></div>'; })()}
+      ${(function(){ var faqs = guideFaqs(guide); if (!faqs || !faqs.length) return ''; return '<div class="guide-faq"><h2 class="guide-faq-title">' + (isEs ? 'Preguntas frecuentes' : 'Frequently Asked Questions') + '</h2><div class="guide-faq-list">' + faqs.map(function(f){ return '<div class="guide-faq-item"><button class="guide-faq-question" onclick="var a=this.nextElementSibling;if(a.dataset.open){a.style.maxHeight=\'0px\';a.dataset.open=\'\';this.classList.remove(\'open\');setTimeout(function(){if(!a.dataset.open){a.style.display=\'none\'}},300)}else{this.classList.add(\'open\');a.style.display=\'block\';void a.offsetHeight;a.style.maxHeight=a.firstElementChild.scrollHeight+\'px\';a.dataset.open=\'1\'}">' + (isEs && f.q_es ? f.q_es : f.q) + '</button><div class="guide-faq-answer" style="display:none;max-height:0;overflow:hidden"><div class="guide-faq-answer-inner">' + (isEs && f.a_es ? f.a_es : f.a) + '</div></div></div>'; }).join('') + '</div></div>'; })()}
       ${conclusion ? `<div class="guide-conclusion"><h2 class="guide-conclusion-title">${isEs && guide.conclusion_title_es ? guide.conclusion_title_es : (guide.conclusion_title || (isEs ? 'Conclusión' : 'Conclusion'))}</h2><div class="guide-conclusion-content">${conclusionHighlighted.replace(/<strong>/g, '<strong style="color:var(--accent)">')}</div></div>` : ''}
 
       ${productCards ? `<div class="guide-products-grid"><h2 class="guide-products-title">${isEs ? (guide.productsTitle_es || '¿Qué productos hay en esta guía?') : (guide.productsTitle || 'What Products Are in This Guide?')}</h2><div class="guide-products-cards">${productCards}</div></div>` : ''}

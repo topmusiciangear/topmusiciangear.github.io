@@ -51,6 +51,7 @@ var GUIDE_SCORES = {
   "iZotope Trash": 9
  },
  "american-pro-vs-les-paul": {
+  "Fender American Pro Stratocaster": 9.8,
   "Fender American Professional II Stratocaster": 9.8,
   "Gibson Les Paul Standard '60s": 9.7
  },
