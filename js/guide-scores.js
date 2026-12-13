@@ -674,6 +674,17 @@ var GUIDE_SCORES = {
   "Akai Professional MPC XL": 9.8
  },
  "best-shotgun-mics": {
+  "Sennheiser MKH 416": 9.8,
+  "Rode NTG5": 9.4,
+  "Sennheiser MKE 600": 9.2,
+  "Audio-Technica AT875R": 8.8,
+  "Deity S-Mic 3": 8.9,
+  "Rode VideoMic NTG": 9,
+  "Rode VideoMic GO II Helix": 8.9,
+  "Sennheiser MKE 400": 8.9,
+  "Sennheiser MKH 50-P48": 9.5,
+  "Rode NTG3": 9.1,
+  "Audio-Technica AT897": 8.9,
   "Micrófono Sennheiser MKH 416 Shotgun": 9.8,
   "Sennheiser MKH 416 Shotgun Microphone": 9.8,
   "Kit de Micrófono Shotgun Rode NTG5": 9.4,

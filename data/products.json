@@ -15705,16 +15705,16 @@
   },
   {
     "id": 339,
-    "title": "Sennheiser MKH 416 Shotgun Microphone",
-    "title_es": "Micrófono Sennheiser MKH 416 Shotgun",
+    "title": "Sennheiser MKH 416",
+    "title_es": "Sennheiser MKH 416",
     "brand": "Sennheiser",
     "category": "microphones",
     "price": 849,
     "rating": 4.9,
     "reviews": 60,
     "badge": "legend",
-    "desc": "The broadcast-industry standard short shotgun. RF-condenser design shrugs off humidity, supercardioid reach and a tight pattern that isolates dialogue on noisy sets. Its RF condenser capsule resists humidity and temperature swings, while the flat, present response needs no EQ to sit in dialogue mixes.",
-    "desc_es": "El estándar de la industria para broadcast. Diseño condensador RF inmune a la humedad, alcance supercardioide y un patrón cerrado que aísla el diálogo en sets ruidosos. La cápsula RF resiste humedad y cambios de temperatura, y su respuesta plana apenas necesita EQ.",
+    "desc": "The undisputed standard in film and television. Its RF condenser capsule is immune to humidity and sudden temperature changes, while its tight pattern isolates dialogue in noisy exteriors with a balanced sound that barely needs EQ.",
+    "desc_es": "El estándar indiscutible en cine y televisión. Su cápsula de condensador RF es inmune a la humedad y a los cambios bruscos de temperatura, mientras que su patrón cerrado aísla los diálogos en exteriores ruidosos con un sonido equilibrado que apenas necesita ecualización.",
     "img": "img/products/8bf151a4fa.webp",
     "stores": {
       "amazon": "https://www.amazon.com/dp/B00030679K",
@@ -15742,12 +15742,11 @@
       },
       {
         "icon": "wave",
-        "value": "Lobar",
+        "value": "Supercardioid / Lobar",
         "label": {
           "en": "Pattern",
           "es": "Patrón"
-        },
-        "tone": "good"
+        }
       },
       {
         "icon": "volumeHigh",
@@ -15762,16 +15761,16 @@
   },
   {
     "id": 340,
-    "title": "Rode NTG5 Shotgun Microphone Kit",
-    "title_es": "Kit de Micrófono Shotgun Rode NTG5",
+    "title": "Rode NTG5",
+    "title_es": "Rode NTG5",
     "brand": "Rode",
     "category": "microphones",
     "price": 569,
     "rating": 4.5,
     "reviews": 26,
     "badge": "bestSeller",
-    "desc": "Featherweight (76 g) aluminum shotgun with RF-bias architecture and class-leading 10 dBA self-noise, plus a genuinely complete kit: WS10 windshield, cable, mount and case. It runs from P48 or P24 phantom power from any recorder, mixer or dedicated phantom supply, and reads slightly warm rather than bright.",
-    "desc_es": "Shotgun de aluminio ultraligero (76 g) con arquitectura RF-bias y auto-ruido de 10 dBA, el mejor de su clase, más un kit realmente completo: antiviento WS10, cable, soporte y estuche. Funciona con fantasma P48 o P24 y suena algo cálido en vez de brillante.",
+    "desc": "An ultra-light aluminum shotgun (76 g) with RF technology and just 10 dBA of self-noise, ideal for long boom-pole days. It runs on 24 V or 48 V phantom power and comes with a complete kit including the WS10 fur windshield, cable, suspension and hard case.",
+    "desc_es": "Un shotgun de aluminio ultraligero (76 g) con tecnología RF y apenas 10 dBA de ruido propio, ideal para largas jornadas con pértiga. Funciona con alimentación phantom de 24 V o 48 V y viene con un kit completo que incluye antiviento de pelo WS10, cable, suspensión y estuche rígido.",
     "img": "img/products/ba414a6a92.webp",
     "stores": {
       "amazon": "https://www.amazon.com/dp/B07ZL47SC8",
@@ -15800,12 +15799,11 @@
       },
       {
         "icon": "wave",
-        "value": "Supercardioid",
+        "value": "Supercardioid / Lobar",
         "label": {
           "en": "Pattern",
           "es": "Patrón"
-        },
-        "tone": "good"
+        }
       },
       {
         "icon": "volumeHigh",
@@ -15820,16 +15818,16 @@
   },
   {
     "id": 341,
-    "title": "Rode NTG3 Shotgun Microphone",
-    "title_es": "Micrófono Shotgun Rode NTG3",
+    "title": "Rode NTG3",
+    "title_es": "Rode NTG3",
     "brand": "Rode",
     "category": "microphones",
     "price": 699,
     "rating": 4.8,
     "reviews": 63,
     "badge": "premium",
-    "desc": "Full metal-jacket RF-bias shotgun built for professional location work. Handles humidity and temperature extremes that kill conventional condensers, with broadcast-flat response. It delivers 13 dBA of self-noise and 130 dB of maximum SPL, with a supercardioid pattern and phantom-only power.",
-    "desc_es": "Shotgun con cuerpo totalmente metálico con polarización RF para trabajo profesional de localización. Resiste humedad y temperaturas extremas que matan a los condensadores convencionales, con respuesta plana tipo broadcast. Ofrece 13 dBA de ruido propio, 130 dB de SPL máximo y patrón supercardioide, con phantom.",
+    "desc": "An all-metal shotgun with RF bias designed to withstand humidity and condensation on demanding shoots. It runs on 48 V phantom power and delivers natural broadcast-quality sound, with 13 dBA of self-noise and 130 dB max SPL.",
+    "desc_es": "Un micrófono de cañón metálico con polarización RF diseñado para resistir la humedad y la condensación en rodajes exigentes. Funciona con alimentación phantom de 48 V y ofrece un sonido natural de calidad broadcast, con 13 dBA de ruido propio y 130 dB de SPL máximo.",
     "img": "img/products/6b42276a71.webp",
     "stores": {
       "amazon": "https://www.amazon.com/dp/B00EALIPCK",
@@ -15856,12 +15854,11 @@
       },
       {
         "icon": "wave",
-        "value": "Supercardioid",
+        "value": "Supercardioid / Lobar",
         "label": {
           "en": "Pattern",
           "es": "Patrón"
-        },
-        "tone": "good"
+        }
       },
       {
         "icon": "volumeHigh",
@@ -15876,16 +15873,16 @@
   },
   {
     "id": 342,
-    "title": "Sennheiser MKE 600 Shotgun Microphone",
-    "title_es": "Micrófono Shotgun Sennheiser MKE 600",
+    "title": "Sennheiser MKE 600",
+    "title_es": "Sennheiser MKE 600",
     "brand": "Sennheiser",
     "category": "microphones",
     "price": 330,
     "rating": 4.8,
     "reviews": 234,
     "badge": "value",
-    "desc": "The indie filmmaker favorite: supercardioid reach with switchable low-cut and a battery/phantom design that works with any camera or recorder rig. The supercardioid capsule rejects noise from the sides, and the switchable low-cut tames handling rumble and wind noise on location.",
-    "desc_es": "El favorito del cineasta independiente: alcance supercardioide con corte de graves conmutable y diseño batería/fantasma que funciona con cualquier cámara o grabadora. La cápsula supercardioide rechaza el ruido lateral, y el corte de graves conmutable doma las vibraciones y el viento en exteriores.",
+    "desc": "The favorite for indie film and documentaries thanks to its value for money. It offers very clean directional pickup, a high-pass filter to reduce wind noise and dual power (AA battery or 48 V phantom) to connect to any camera or recorder.",
+    "desc_es": "El favorito para cine independiente y documentales por su relación calidad-precio. Ofrece una captación direccional muy limpia, filtro paso alto para reducir el ruido del viento y doble alimentación (pila AA o phantom de 48 V) para conectarlo a cualquier cámara o grabadora.",
     "img": "img/products/fd8be40c04.webp",
     "stores": {
       "amazon": "https://www.amazon.com/dp/B00B0YPAYQ",
@@ -15913,12 +15910,11 @@
       },
       {
         "icon": "wave",
-        "value": "Lobar",
+        "value": "Supercardioid / Lobar",
         "label": {
           "en": "Pattern",
           "es": "Patrón"
-        },
-        "tone": "good"
+        }
       },
       {
         "icon": "volumeHigh",
@@ -15933,16 +15929,16 @@
   },
   {
     "id": 343,
-    "title": "Audio-Technica AT897 Shotgun Microphone",
-    "title_es": "Micrófono Shotgun Audio-Technica AT897",
+    "title": "Audio-Technica AT897",
+    "title_es": "Audio-Technica AT897",
     "brand": "Audio-Technica",
     "category": "microphones",
     "price": 249,
     "rating": 4.6,
     "reviews": 27,
     "badge": "recommended",
-    "desc": "An 11-inch (279 mm) line-plus-gradient shotgun tuned for field production. Runs up to 1,200 hours on one AA or 11-52V phantom and mounts easily on boom poles and cameras. An 80 Hz roll-off switch tames traffic and handling rumble, while 145 g keeps booms light.",
-    "desc_es": "Shotgun line-plus-gradient de 279 mm afinado para producción de campo. Funciona hasta 1.200 horas con una pila AA o con fantasma de 11-52V y se monta fácilmente en pértigas y cámaras. El corte de 80 Hz reduce ruido de tráfico y pesa solo 145 g.",
+    "desc": "A 279 mm, 145 g model designed for field recording without entering the frame of compact cameras. It includes an 80 Hz high-pass filter and accepts phantom power (11-52 V) or a single AA battery lasting up to 1,200 hours.",
+    "desc_es": "Un modelo de 279 mm y 145 g diseñado para grabaciones de campo sin que entre en el encuadre de cámaras compactas. Incluye filtro de corte a 80 Hz y admite alimentación phantom (11-52 V) o una pila AA con hasta 1.200 horas de duración.",
     "img": "img/products/4651c5e886.webp",
     "stores": {
       "musicstore": "https://www.awin1.com/cread.php?awinmid=63816&awinaffid=2891111&ued=https%3A%2F%2Fwww.musicstore.com%2Fen_OE%2FEUR%2FAudio-Technica-AT897-Line-Gradient-Condenser-Microphone%2Fart-REC0003777-000",
@@ -15969,12 +15965,11 @@
       },
       {
         "icon": "wave",
-        "value": "Lobar",
+        "value": "Supercardioid / Lobar",
         "label": {
           "en": "Pattern",
           "es": "Patrón"
-        },
-        "tone": "good"
+        }
       },
       {
         "icon": "volumeHigh",
@@ -15989,16 +15984,16 @@
   },
   {
     "id": 344,
-    "title": "Deity S-Mic 3 Shotgun Microphone",
-    "title_es": "Micrófono Shotgun Deity S-Mic 3",
+    "title": "Deity S-Mic 3",
+    "title_es": "Deity S-Mic 3",
     "brand": "Deity",
     "category": "microphones",
     "price": 399,
     "rating": 4.7,
     "reviews": 842,
     "badge": "topQuality",
-    "desc": "Deity's flagship all-aluminum weather-resistant shotgun with a measured 12 dBA self-noise and a neutral, honest tone that punches far above its price bracket. It weighs just 80 grams and needs P24 or P48 phantom power, with no battery option at all.",
-    "desc_es": "Shotgun insignia de Deity totalmente de aluminio y resistente al clima, con auto-ruido medido de 12 dBA y un tono neutro y honesto que rinde muy por encima de su precio. Pesa 80 gramos y necesita fantasma P24 o P48, sin opción de pila.",
+    "desc": "Built in weather-sealed aluminum, it weighs just 80 g and records a self-noise of only 12 dBA. It offers a neutral tone that respects the voice without coloring it and runs on 24 V or 48 V phantom power.",
+    "desc_es": "Fabricado en aluminio sellado contra la intemperie, pesa apenas 80 g y registra un ruido propio de solo 12 dBA. Ofrece un tono neutro que respeta la voz sin colorearla y funciona con alimentación phantom de 24 V o 48 V.",
     "img": "img/products/a7318fec19.webp",
     "stores": {
       "official": "https://deitymic.com/products/s-mic-3/"
@@ -16020,12 +16015,11 @@
       },
       {
         "icon": "wave",
-        "value": "Supercardioid",
+        "value": "Supercardioid / Lobar",
         "label": {
           "en": "Pattern",
           "es": "Patrón"
-        },
-        "tone": "good"
+        }
       },
       {
         "icon": "volumeHigh",
@@ -16040,16 +16034,16 @@
   },
   {
     "id": 345,
-    "title": "Rode VideoMic NTG On-Camera Shotgun",
-    "title_es": "Micrófono On-Camera Rode VideoMic NTG",
+    "title": "Rode VideoMic NTG",
+    "title_es": "Rode VideoMic NTG",
     "brand": "Rode",
     "category": "microphones",
     "price": 259,
     "rating": 4.5,
     "reviews": 51,
     "badge": "bestSeller",
-    "desc": "A studio-grade shotgun for your camera hot shoe: rechargeable, infinitely variable gain, safety channel, USB-C audio interface mode and auto power-on/off. Its high-pass filters clean up street rumble before it reaches the edit, while the one-piece design suits run-and-gun filming.",
-    "desc_es": "Un shotgun de calidad de estudio para la zapata de tu cámara: recargable, ganancia infinitamente variable, canal de seguridad, modo interfaz USB-C y encendido automático. Los filtros de graves limpian el retumbo antes de editar y su diseño de una pieza facilita grabar en exteriores.",
+    "desc": "A shotgun mic designed to mount on the camera, with a rechargeable internal battery, continuous gain wheel, safety channel and auto power-on. Its USB-C port also lets you use it directly on the computer to record voiceover at home.",
+    "desc_es": "Un micrófono shotgun pensado para montar sobre la cámara, con batería interna recargable, rueda de ganancia continua, canal de seguridad y encendido automático. Además, su puerto USB-C permite usarlo directamente en el ordenador para grabar locuciones en casa.",
     "img": "img/products/d9e6dd6d97.webp",
     "stores": {
       "amazon": "https://www.amazon.com/dp/B081S9BCHF",
@@ -16078,36 +16072,34 @@
       },
       {
         "icon": "wave",
-        "value": "Supercardioid",
+        "value": "Supercardioid / Lobar",
         "label": {
           "en": "Pattern",
           "es": "Patrón"
-        },
-        "tone": "good"
+        }
       },
       {
         "icon": "volumeHigh",
-        "value": "120 dB",
+        "value": "130 dB",
         "label": {
           "en": "Max SPL",
           "es": "SPL máx."
-        },
-        "tone": "good"
+        }
       }
     ]
   },
   {
     "id": 346,
-    "title": "Sennheiser MKE 400 Compact Shotgun",
-    "title_es": "Shotgun Compacto Sennheiser MKE 400",
+    "title": "Sennheiser MKE 400",
+    "title_es": "Sennheiser MKE 400",
     "brand": "Sennheiser",
     "category": "microphones",
     "price": 200,
     "rating": 4.5,
     "reviews": 20,
     "badge": "value",
-    "desc": "Pocket-sized supercardioid with 3-stage gain, integrated windscreen, headphone output and 100+ hours from two AAA batteries - the easiest upgrade from any camera's built-in mic. TRS/TRRS auto-sensing mounts it on mirrorless bodies and phones, though reach stays modest for narrative work.",
-    "desc_es": "Supercardioide tamaño bolsillo con ganancia de 3 etapas, antiviento integrado, salida de auriculares y más de 100 horas con dos pilas AAA: la forma más fácil de mejorar el micrófono integrado de cualquier cámara. La detección TRS/TRRS lo adapta a cámaras y teléfonos.",
+    "desc": "Compact and easy to use when stepping up from any camera’s built-in mic. It adds three gain levels, an integrated windscreen, a headphone output for monitoring and over 100 hours of runtime on two AAA cells.",
+    "desc_es": "Compacto y fácil de usar para dar el salto desde el micrófono integrado de cualquier cámara. Incorpora tres niveles de ganancia, antiviento integrado, salida de auriculares para monitorizar el audio y más de 100 horas de autonomía con dos pilas AAA.",
     "img": "img/products/c237696521.webp",
     "stores": {
       "amazon": "https://www.amazon.com/dp/B08YS34YRS",
@@ -16134,12 +16126,11 @@
       },
       {
         "icon": "wave",
-        "value": "Supercardioid",
+        "value": "Supercardioid / Lobar",
         "label": {
           "en": "Pattern",
           "es": "Patrón"
-        },
-        "tone": "good"
+        }
       },
       {
         "icon": "volumeHigh",
@@ -16711,16 +16702,16 @@
   },
   {
     "id": 358,
-    "title": "Audio-Technica AT875R Short Shotgun Microphone",
-    "title_es": "Micrófono Shotgun Corto Audio-Technica AT875R",
+    "title": "Audio-Technica AT875R",
+    "title_es": "Audio-Technica AT875R",
     "brand": "Audio-Technica",
     "category": "microphones",
     "price": 189,
     "rating": 4.6,
     "reviews": 852,
     "badge": "recommended",
-    "desc": "A true short shotgun at 175 mm and 80 g with a disciplined line-plus-gradient pattern and an integral XLRM connector. Runs on 11-52V phantom from virtually any recorder or mixer. No battery option exists, and its roughly 20 dBA self-noise wants a decent preamp.",
-    "desc_es": "Shotgun corto real de 175 mm y 80 g con patrón line-plus-gradient disciplinado y conector XLRM integrado. Funciona con fantasma de 11-52V desde casi cualquier grabadora o mezclador. No admite pila, y su auto-ruido de unos 20 dBA pide un previo decente.",
+    "desc": "An ultra-short 175 mm, 80 g shotgun with an integrated XLR connector, ideal for small rigs or travel. It works with any 11-52 V phantom power and offers good side rejection, though its 20 dBA self-noise appreciates recorders with clean preamps.",
+    "desc_es": "Un shotgun ultracorto de 175 mm y 80 g con conector XLR integrado, ideal para equipos pequeños o viajes. Funciona con cualquier alimentación phantom de 11-52 V y ofrece un buen rechazo lateral, aunque su ruido propio de 20 dBA agradece grabadoras con previos limpios.",
     "img": "img/products/2daadbd531.webp",
     "stores": {
       "amazon": "https://www.amazon.com/dp/B000BQ79W0",
@@ -16746,12 +16737,11 @@
       },
       {
         "icon": "wave",
-        "value": "Lobar",
+        "value": "Supercardioid / Lobar",
         "label": {
           "en": "Pattern",
           "es": "Patrón"
-        },
-        "tone": "good"
+        }
       },
       {
         "icon": "volumeHigh",
@@ -16766,16 +16756,16 @@
   },
   {
     "id": 359,
-    "title": "Rode VideoMic GO II Helix On-Camera Shotgun",
-    "title_es": "Micrófono Shotgun Rode VideoMic GO II Helix",
+    "title": "Rode VideoMic GO II Helix",
+    "title_es": "Rode VideoMic GO II Helix",
     "brand": "Rode",
     "category": "microphones",
     "price": 99,
     "rating": 4.4,
     "reviews": 560,
     "badge": "value",
-    "desc": "The one-take shotgun: a 33 g line-plus-gradient capsule with automatic TRS output for cameras plus USB-C digital audio for phones, tablets and laptops. No batteries, no menus. It borrows the NTG series broadcast tuning but drops the gain wheel, pad and headphone jack entirely.",
-    "desc_es": "El shotgun de una toma: cápsula line-plus-gradient de 33 g con salida TRS automática para cámaras y audio digital USB-C para teléfonos, tablets y portátiles. Sin baterías ni menús. Hereda la afinación broadcast NTG sin rueda de ganancia, pad ni jack de auriculares.",
+    "desc": "A lightweight mic (33 g) ready to plug in and record, with no batteries or complicated menus. It includes a TRS minijack output for cameras and digital USB-C to record straight into phones, tablets or computers.",
+    "desc_es": "Un micrófono ligero (33 g) listo para conectar y grabar, sin baterías ni menús complicados. Incluye salida minijack TRS para cámaras y conexión digital USB-C para grabar directamente en teléfonos, tabletas u ordenadores.",
     "img": "img/products/fac764937c.webp",
     "stores": {
       "amazon": "https://www.amazon.com/dp/B0D6X93C58",
@@ -16818,16 +16808,16 @@
   },
   {
     "id": 360,
-    "title": "Sennheiser MKH 50-P48 Supercardioid Microphone",
-    "title_es": "Micrófono Supercardioide Sennheiser MKH 50-P48",
+    "title": "Sennheiser MKH 50-P48",
+    "title_es": "Sennheiser MKH 50-P48",
     "brand": "Sennheiser",
     "category": "microphones",
     "price": 1499,
     "rating": 4.9,
     "reviews": 24,
     "badge": "topQuality",
-    "desc": "The reference indoor dialogue mic: RF-condenser supercardioid with 12 dBA self-noise, switchable -10 dB pad and low-cut. Includes the MZS 40 suspension and MZW 41 windshield. With no rear lobe it avoids wall reflections and comb-filtering, and its RF condenser resists humidity.",
-    "desc_es": "El mic de diálogo para interiores de referencia: supercardioide condensador RF con auto-ruido de 12 dBA, pad de -10 dB y corte de graves conmutables. Incluye suspensión MZS 40 y antiviento MZW 41. Sin lóbulo trasero evita reflejos de pared; su condensador RF resiste humedad.",
+    "desc": "The reference mic for recording indoor dialogue. With no interference tube, it lacks the rear lobe that captures wall reflections in closed rooms, and it includes a humidity-resistant RF capsule, 12 dBA self-noise, a -10 dB pad and a high-pass filter.",
+    "desc_es": "El micrófono de referencia para grabar diálogos en interiores. Al no usar tubo de interferencia, carece del lóbulo trasero que capta los rebotes de las paredes en salas cerradas, e incluye cápsula RF resistente a la humedad, ruido propio de 12 dBA, atenuador de -10 dB y filtro paso alto.",
     "img": "img/products/6a1ef69fbd.webp",
     "stores": {
       "amazon": "https://www.amazon.com/dp/B008ZTAL0M",
@@ -16858,8 +16848,7 @@
         "label": {
           "en": "Pattern",
           "es": "Patrón"
-        },
-        "tone": "good"
+        }
       },
       {
         "icon": "volumeHigh",
