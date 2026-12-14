@@ -24,6 +24,7 @@ var QF_ES_MAP = {
   '2x Wide Range humbuckers': '2x humbuckers Wide Range',
   'Fender alnico split-coil': 'Split-coil Alnico de Fender',
   'Sidewinder humbucker': 'Humbucker Sidewinder',
+  '30.5" (775 mm)': '30,5" (775 mm)',
   'Alder (roasted pine select)': 'Aliso (pino tostado seleccionado)',
   'Algorithmic Reverb': 'Reverb algorítmica',
   'All-analog solid-state': 'Todo analógico de estado sólido',
