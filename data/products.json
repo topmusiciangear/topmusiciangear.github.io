@@ -37065,54 +37065,6 @@
     "brand": "Sterling by Music Man"
   },
   {
-    "id": 9029,
-    "title": "Fender Vintera II ’70s Competition Mustang Bass",
-    "title_es": "Fender Vintera II ’70s Competition Mustang Bass",
-    "desc": "A vintage-spec short-scale bass (30\") with a ’70s split single-coil pickup, a 7.25\" slab rosewood fingerboard with 20 vintage-tall frets and a strings-through-body Mustang bridge. Alder body with competition stripes and an Early ’70s C-shaped maple neck.",
-    "desc_es": "Un bajo de escala corta (30\") con especificaciones vintage: pastilla dividida de época de los 70, diapasón slab de palisandro de 7,25\" con 20 trastes altos estilo vintage y puente Mustang con encordado a través del cuerpo. Cuerpo de aliso con franjas competition y mástil de arce perfil C de principios de los 70.",
-    "img": "img/products/eac490ea0f.webp",
-    "price": 1239,
-    "category": "bass",
-    "bestFor": {
-      "en": "Authentic ’70s competition look and tone",
-      "es": "Estética y tono competition auténtico de los 70"
-    },
-    "facts": [
-      {
-        "icon": "sineWave",
-        "value": "Vintage ’70s Split-Coil",
-        "label": {
-          "en": "Pickups",
-          "es": "Pastillas"
-        },
-        "tone": "good"
-      },
-      {
-        "icon": "ruler",
-        "value": "30\" (762 mm)",
-        "label": {
-          "en": "Scale",
-          "es": "Escala"
-        },
-        "tone": "good"
-      },
-      {
-        "icon": "guitar",
-        "value": "Alder",
-        "label": {
-          "en": "Body",
-          "es": "Cuerpo"
-        },
-        "tone": "good"
-      }
-    ],
-    "stores": {
-      "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FFender-Vintera-II-70s-Mustang-Bass-RW-Competition-Burgundy%2F5SJF"
-    },
-    "score": 9.5,
-    "brand": "Fender"
-  },
-  {
     "id": 9030,
     "title": "Cort GB Short Scale Bass",
     "title_es": "Cort GB Short Scale Bass",
@@ -37306,17 +37258,17 @@
   },
   {
     "id": 9034,
-    "title": "Schecter Banshee Bass",
-    "title_es": "Schecter Banshee Bass",
-    "desc": "A vintage-inspired short-scale bass (30\") with an alder body, a bolt-on maple neck with carbon fiber reinforcement and a rosewood fingerboard with a 16\" radius. Its Diamond QPA split-coil pickup runs passive, and the high-mass bridge allows string-through or top-load stringing.",
-    "desc_es": "Un bajo de escala corta (30\") de inspiración vintage con cuerpo de aliso, mástil atornillado de arce con refuerzos de carbono y diapasón de palisandro con radio de 16\". Su pastilla dividida Diamond QPA funciona en pasivo, y su puente de gran masa admite encordado a través del cuerpo o por arriba.",
-    "img": "img/products/4a91156347.webp",
-    "price": 799,
+    "title": "Reverend Sentinel Bass",
+    "title_es": "Reverend Sentinel Bass",
+    "desc": "A boutique short-scale bass (30\") with a korina body, a five-piece korina/walnut neck with a medium oval profile and a rosewood fingerboard with a 12\" radius. Its P-Blade split pickup runs passive, and the high-mass bridge allows string-through or top-load stringing with Hipshot Ultralight tuners.",
+    "desc_es": "Un bajo boutique de escala corta (30\") con cuerpo de korina, mástil de cinco piezas de korina/nogal con perfil ovalado medio y diapasón de palisandro con radio de 12\". Su pastilla dividida P-Blade funciona en pasivo, y el puente de gran masa admite encordado a través del cuerpo o por arriba, con clavijas Hipshot Ultralight.",
+    "img": "img/products/23e6fc42fe.webp",
+    "price": 1299,
     "category": "bass",
     "facts": [
       {
         "icon": "sineWave",
-        "value": "Diamond QPA split-coil",
+        "value": "1x P-Blade split",
         "label": {
           "en": "Pickups",
           "es": "Pastillas"
@@ -37334,7 +37286,7 @@
       },
       {
         "icon": "guitar",
-        "value": "Alder",
+        "value": "Korina",
         "label": {
           "en": "Body",
           "es": "Cuerpo"
@@ -37343,13 +37295,15 @@
       }
     ],
     "stores": {
-      "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FSchecter-Banshee-Bass-Carbon-Grey%2F3B8N"
+      "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FReverend-Guitars-Sentinel-Bass-Metallic-Copper%2F7UOI",
+      "zzounds": "https://www.zzounds.com/item--RVRSNT?siid=387491",
+      "andertons": "https://www.andertons.co.uk/reverend-sentinel-bass-guitar-in-metallic-copper/"
     },
     "bestFor": {
-      "en": "Vintage split-coil tone with modern build",
-      "es": "Tono vintage de split-coil con construcción moderna"
+      "en": "Premium korina tone, single-pickup purity",
+      "es": "Tono de korina premium, pureza de una sola pastilla"
     },
     "score": 9,
-    "brand": "Schecter"
+    "brand": "Reverend"
   }
 ]

@@ -5630,11 +5630,6 @@ const TEST_SHOP_BTN = {
       gear4music: "£685.00"
     }
   },
-  9029: {
-    prices: {
-      gear4music: "£969.00"
-    }
-  },
   9030: {
     prices: {
       gear4music: "£299.00"
@@ -5642,7 +5637,8 @@ const TEST_SHOP_BTN = {
   },
   9034: {
     prices: {
-      gear4music: "£786.00"
+      gear4music: "£1,099.00",
+      andertons: "£1,049.00"
     }
   },
   9031: {

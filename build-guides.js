@@ -26,6 +26,7 @@ var QF_ES_MAP = {
   'Sidewinder humbucker': 'Humbucker Sidewinder',
   '1 Powersound humbucker': '1 humbucker Powersound',
   'Diamond QPA split-coil': 'Split-coil Diamond QPA',
+  '1x P-Blade split': '1x P-Blade dividida',
   '30.5" (775 mm)': '30,5" (775 mm)',
   'Alder (roasted pine select)': 'Aliso (pino tostado seleccionado)',
   'Algorithmic Reverb': 'Reverb algorítmica',
@@ -6961,11 +6962,6 @@ const TEST_SHOP_BTN = {
       gear4music: "£685.00"
     }
   },
-  9029: {
-    prices: {
-      gear4music: "£969.00"
-    }
-  },
   9030: {
     prices: {
       gear4music: "£299.00"
@@ -6973,7 +6969,8 @@ const TEST_SHOP_BTN = {
   },
   9034: {
     prices: {
-      gear4music: "£786.00"
+      gear4music: "£1,099.00",
+      andertons: "£1,049.00"
     }
   },
   9031: {
