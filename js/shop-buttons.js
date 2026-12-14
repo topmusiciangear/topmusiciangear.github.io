@@ -5615,12 +5615,6 @@ const TEST_SHOP_BTN = {
       amazon: "https://www.amazon.com/Ibanez-TMB30-Talman-Standard-Black/dp/B01BLLE250"
     }
   },
-  9026: {
-    prices: {
-      gear4music: "£1,299.00",
-      amazon: "$1,579.99"
-    }
-  },
   9027: {
     prices: {
       gear4music: "£1,399.00",

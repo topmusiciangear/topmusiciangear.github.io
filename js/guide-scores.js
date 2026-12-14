@@ -674,8 +674,7 @@ var GUIDE_SCORES = {
   "Akai Professional MPC XL": 9.8
  },
  "best-short-scale-basses": {
-  "Fender American Performer Mustang Bass": 9.8,
-  "Fender JMJ Road Worn Mustang Bass": 9.7,
+  "Fender JMJ Road Worn Mustang Bass": 9.8,
   "Sterling by Music Man StingRay Short Scale": 9.7,
   "Cort GB Short Scale Bass": 9.4,
   "Squier Paranormal Rascal Bass HH": 9.4,
