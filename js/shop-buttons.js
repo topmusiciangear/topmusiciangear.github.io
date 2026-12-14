@@ -5637,7 +5637,12 @@ const TEST_SHOP_BTN = {
   },
   9030: {
     prices: {
-      gear4music: "£399.00"
+      gear4music: "£299.00"
+    }
+  },
+  9034: {
+    prices: {
+      gear4music: "£786.00"
     }
   },
   9031: {

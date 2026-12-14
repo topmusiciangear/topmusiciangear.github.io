@@ -37114,21 +37114,21 @@
   },
   {
     "id": 9030,
-    "title": "G&L Tribute Fallout Bass",
-    "title_es": "G&L Tribute Fallout Bass",
-    "desc": "A short-scale bass (30\") with a US-designed MFD humbucker, a 3-way selector (parallel, split and bass boost) and a Saddle-Lock bridge. Poplar body, 19 medium frets and a comfortable offset body shape.",
-    "desc_es": "Un bajo de escala corta (30\") con pastilla humbucker MFD diseñada por Leo Fender, selector de 3 posiciones (paralelo, dividido y graves reforzados) y puente Saddle-Lock. Cuerpo de álamo, 19 trastes medium y una forma offset cómoda.",
-    "img": "img/products/f8acad330a.webp",
-    "price": 749,
+    "title": "Cort GB Short Scale Bass",
+    "title_es": "Cort GB Short Scale Bass",
+    "desc": "A modern short-scale bass (30\") with a poplar body, a roasted maple neck and fingerboard, a Powersound humbucker and an onboard Markbass MB-1 preamp with three-band EQ. Its three-way pickup switch toggles series, split and parallel modes, and a vintage-style bridge keeps things simple.",
+    "desc_es": "Un bajo moderno de escala corta (30\") con cuerpo de álamo, mástil y diapasón de arce tostado, pastilla humbucker Powersound y previo Markbass MB-1 integrado con ecualización de tres bandas. Su conmutador de tres posiciones alterna los modos serie, dividido y paralelo, y un puente de estilo vintage redondea el conjunto.",
+    "img": "img/products/80e04cbb4e.webp",
+    "price": 449,
     "category": "bass",
     "bestFor": {
-      "en": "Rock and indie with extra output",
-      "es": "Rock e indie con gran salida"
+      "en": "Active Markbass tone in a compact body",
+      "es": "Sonido Markbass activo en cuerpo compacto"
     },
     "facts": [
       {
         "icon": "sineWave",
-        "value": "MFD humbucker",
+        "value": "1 Powersound humbucker",
         "label": {
           "en": "Pickups",
           "es": "Pastillas"
@@ -37155,10 +37155,10 @@
       }
     ],
     "stores": {
-      "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FGandL-Tribute-Fallout-RW-Black%2F1YKA"
+      "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FCort-GB-Short-Scale-Bass-Forest-Green%2F7M8N"
     },
     "score": 9.4,
-    "brand": "G&L"
+    "brand": "Cort"
   },
   {
     "id": 9031,
@@ -37306,17 +37306,17 @@
   },
   {
     "id": 9034,
-    "title": "Epiphone EB-0 Bass",
-    "title_es": "Epiphone EB-0 Bass",
-    "desc": "A classic SG-style short-scale bass (30.5\") with a Sidewinder humbucker for deep, thick lows. Mahogany body, a bolt-on mahogany neck and a vintage-style adjustable 3-point bridge.",
-    "desc_es": "Un bajo clásico estilo SG de escala corta (30,5\") con pastilla humbucker Sidewinder para graves profundos y espesos. Cuerpo de caoba, mástil atornillado de caoba y puente vintage ajustable de 3 puntos.",
-    "img": "img/products/a44544a06d.webp",
-    "price": 449,
+    "title": "Schecter Banshee Bass",
+    "title_es": "Schecter Banshee Bass",
+    "desc": "A vintage-inspired short-scale bass (30\") with an alder body, a bolt-on maple neck with carbon fiber reinforcement and a rosewood fingerboard with a 16\" radius. Its Diamond QPA split-coil pickup runs passive, and the high-mass bridge allows string-through or top-load stringing.",
+    "desc_es": "Un bajo de escala corta (30\") de inspiración vintage con cuerpo de aliso, mástil atornillado de arce con refuerzos de carbono y diapasón de palisandro con radio de 16\". Su pastilla dividida Diamond QPA funciona en pasivo, y su puente de gran masa admite encordado a través del cuerpo o por arriba.",
+    "img": "img/products/4a91156347.webp",
+    "price": 799,
     "category": "bass",
     "facts": [
       {
         "icon": "sineWave",
-        "value": "Sidewinder humbucker",
+        "value": "Diamond QPA split-coil",
         "label": {
           "en": "Pickups",
           "es": "Pastillas"
@@ -37325,7 +37325,7 @@
       },
       {
         "icon": "ruler",
-        "value": "30.5\" (775 mm)",
+        "value": "30\" (762 mm)",
         "label": {
           "en": "Scale",
           "es": "Escala"
@@ -37334,7 +37334,7 @@
       },
       {
         "icon": "guitar",
-        "value": "Mahogany",
+        "value": "Alder",
         "label": {
           "en": "Body",
           "es": "Cuerpo"
@@ -37342,12 +37342,14 @@
         "tone": "good"
       }
     ],
-    "stores": {},
+    "stores": {
+      "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FSchecter-Banshee-Bass-Carbon-Grey%2F3B8N"
+    },
     "bestFor": {
-      "en": "Deep, thick SG-style lows",
-      "es": "Graves profundos estilo SG"
+      "en": "Vintage split-coil tone with modern build",
+      "es": "Tono vintage de split-coil con construcción moderna"
     },
     "score": 9,
-    "brand": "Epiphone"
+    "brand": "Schecter"
   }
 ]

@@ -678,11 +678,11 @@ var GUIDE_SCORES = {
  "Fender JMJ Road Worn Mustang Bass": 9.7,
  "Sterling by Music Man StingRay Short Scale": 9.7,
  "Fender Vintera II ’70s Competition Mustang Bass": 9.5,
- "G&L Tribute Fallout Bass": 9.4,
+ "Cort GB Short Scale Bass": 9.4,
  "Squier Paranormal Rascal Bass HH": 9.4,
  "Squier Classic Vibe ’60s Mustang Bass": 9.3,
  "Epiphone Newport Bass": 9.2,
- "Epiphone EB-0 Bass": 9,
+ "Schecter Banshee Bass": 9,
  "Ibanez TMB30 Talman": 8.9,
  "Ibanez Talman TMB30": 8.9
 },

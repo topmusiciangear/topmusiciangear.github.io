@@ -24,6 +24,8 @@ var QF_ES_MAP = {
   '2x Wide Range humbuckers': '2x humbuckers Wide Range',
   'Fender alnico split-coil': 'Split-coil Alnico de Fender',
   'Sidewinder humbucker': 'Humbucker Sidewinder',
+  '1 Powersound humbucker': '1 humbucker Powersound',
+  'Diamond QPA split-coil': 'Split-coil Diamond QPA',
   '30.5" (775 mm)': '30,5" (775 mm)',
   'Alder (roasted pine select)': 'Aliso (pino tostado seleccionado)',
   'Algorithmic Reverb': 'Reverb algorítmica',
@@ -6966,7 +6968,12 @@ const TEST_SHOP_BTN = {
   },
   9030: {
     prices: {
-      gear4music: "£399.00"
+      gear4music: "£299.00"
+    }
+  },
+  9034: {
+    prices: {
+      gear4music: "£786.00"
     }
   },
   9031: {
