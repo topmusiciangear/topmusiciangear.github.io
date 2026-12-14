@@ -6963,7 +6963,7 @@ const TEST_SHOP_BTN = {
   },
   9029: {
     prices: {
-      gear4music: "£699.00"
+      gear4music: "£969.00"
     }
   },
   9030: {
