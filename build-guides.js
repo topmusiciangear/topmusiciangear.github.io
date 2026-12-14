@@ -18,6 +18,12 @@ var QF_ES_MAP = {
   'Sitka spruce (VTS)': 'Abeto Sitka (VTS)',
   'Sitka spruce': 'Abeto Sitka',
   'Alder': 'Aliso',
+  '1 neodymium humbucker': '1 humbucker de neodimio',
+  'Vintage \u201970s Split-Coil': 'Split-Coil vintage de los 70',
+  'MFD humbucker': 'Humbucker MFD',
+  '2x Wide Range humbuckers': '2x humbuckers Wide Range',
+  'Fender alnico split-coil': 'Split-coil Alnico de Fender',
+  'Sidewinder humbucker': 'Humbucker Sidewinder',
   'Alder (roasted pine select)': 'Aliso (pino tostado seleccionado)',
   'Algorithmic Reverb': 'Reverb algorítmica',
   'All-analog solid-state': 'Todo analógico de estado sólido',
@@ -6935,6 +6941,46 @@ const TEST_SHOP_BTN = {
       andertons: "https://www.andertons.co.uk/ibanez-tmb30-bk-30-short-scale-bass-in-black/?search_query=Ibanez%20TMB30%20Talman",
       musicstore: "https://www.musicstore.com/en_OE/EUR/Ibanez-Standard-TMB30-BK-Black/art-BAS0008306-000",
       amazon: "https://www.amazon.com/Ibanez-TMB30-Talman-Standard-Black/dp/B01BLLE250"
+    }
+  },
+  9026: {
+    prices: {
+      gear4music: "£1,299.00"
+    }
+  },
+  9027: {
+    prices: {
+      gear4music: "£1,399.00"
+    }
+  },
+  9028: {
+    prices: {
+      gear4music: "£685.00"
+    }
+  },
+  9029: {
+    prices: {
+      gear4music: "£699.00"
+    }
+  },
+  9030: {
+    prices: {
+      gear4music: "£399.00"
+    }
+  },
+  9031: {
+    prices: {
+      gear4music: "£404.00"
+    }
+  },
+  9032: {
+    prices: {
+      gear4music: "£409.00"
+    }
+  },
+  9033: {
+    prices: {
+      gear4music: "£327.00"
     }
   },
   683: {
