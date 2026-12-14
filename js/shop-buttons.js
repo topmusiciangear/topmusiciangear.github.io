@@ -5644,7 +5644,8 @@ const TEST_SHOP_BTN = {
   9031: {
     prices: {
       gear4music: "£404.00"
-    }
+    },
+    oos: ["gear4music"]
   },
   9032: {
     prices: {
