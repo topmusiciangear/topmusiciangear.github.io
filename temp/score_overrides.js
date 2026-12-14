@@ -680,8 +680,8 @@ var GUIDE_SCORES = {
  "Cort GB Short Scale Bass": 9.4,
  "Squier Paranormal Rascal Bass HH": 9.4,
  "Squier Classic Vibe ’60s Mustang Bass": 9.3,
- "Epiphone Newport Bass": 9.2,
- "Reverend Sentinel Bass": 9,
+ "Epiphone Newport Bass": 9.1,
+ "Reverend Sentinel Bass": 9.6,
  "Ibanez TMB30 Talman": 8.9,
  "Ibanez Talman TMB30": 8.9
 },
