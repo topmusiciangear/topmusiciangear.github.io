@@ -2616,10 +2616,12 @@ const TEST_SHOP_BTN = {
       musicstore: "€369.00"
     },
     urls: {
-      zzounds: "https://www.zzounds.com/a--925521/item--HOFIVB"
+      zzounds: "https://www.zzounds.com/a--925521/item--HOFIVB",
+      gear4music: "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FHofner-Ignition-Violin-Bass-Sunburst%2F8CKL"
     },
     oos: [
-      "zzounds"
+      "zzounds",
+      "gear4music"
     ]
   },
   167: {
