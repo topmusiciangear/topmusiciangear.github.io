@@ -779,8 +779,8 @@ var GUIDE_SCORES = {
  },
  "budget-bass-like-expensive": {
   "Squier Classic Vibe '60s Jazz Bass": 9.2,
-  "Bajo Sire Marcus Miller V5 4 Cuerdas": 9.3,
-  "Sire Marcus Miller V5 4-String Bass": 9.3,
+  "Sire Marcus Miller V5": 9.9,
+  "Sire Marcus Miller V5 4-String Bass": 9.9,
   "Sterling by Music Man StingRay Ray4": 9.5,
   "Yamaha TRBX304": 9.8,
   "Ibanez SR300E": 9.2,
