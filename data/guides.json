@@ -58335,20 +58335,32 @@
       "title_es": "Comparativa de bajos económicos con sonido caro",
       "columns": [
         {
-          "title": "Squier Classic Vibe '60s Jazz Bass",
-          "title_es": "Squier Classic Vibe '60s Jazz"
-        },
-        {
           "title": "Sire Marcus Miller V5 4-String Bass",
           "title_es": "Sire Marcus Miller V5"
+        },
+        {
+          "title": "Yamaha TRBX304",
+          "title_es": "Yamaha TRBX304"
+        },
+        {
+          "title": "Yamaha BB434",
+          "title_es": "Yamaha BB434"
+        },
+        {
+          "title": "Fender Player II Precision Bass",
+          "title_es": "Fender Player II Precision"
+        },
+        {
+          "title": "Fender Player II Jazz Bass",
+          "title_es": "Fender Player II Jazz"
         },
         {
           "title": "Sterling by Music Man StingRay Ray4",
           "title_es": "Sterling by Music Man StingRay Ray4"
         },
         {
-          "title": "Yamaha TRBX304",
-          "title_es": "Yamaha TRBX304"
+          "title": "Squier Classic Vibe '60s Jazz Bass",
+          "title_es": "Squier Classic Vibe '60s Jazz"
         },
         {
           "title": "Ibanez SR300E",
@@ -58363,24 +58375,12 @@
           "title_es": "ESP LTD B-204SM"
         },
         {
-          "title": "Fender Player II Precision Bass",
-          "title_es": "Fender Player II Precision"
-        },
-        {
-          "title": "Fender Player II Jazz Bass",
-          "title_es": "Fender Player II Jazz"
+          "title": "G&L Tribute L-2000",
+          "title_es": "G&L Tribute L-2000"
         },
         {
           "title": "Epiphone Thunderbird '64 Bass",
           "title_es": "Epiphone Thunderbird '64"
-        },
-        {
-          "title": "Yamaha BB434",
-          "title_es": "Yamaha BB434"
-        },
-        {
-          "title": "G&L Tribute L-2000",
-          "title_es": "G&L Tribute L-2000"
         }
       ],
       "rows": [
@@ -58389,20 +58389,32 @@
           "label_es": "Ideal para",
           "values": [
             {
-              "value": "Vintage groove for rehearsing bands",
-              "value_es": "Groove vintage para ensayar en banda"
-            },
-            {
               "value": "Best-feeling build at the price",
               "value_es": "La mejor sensación de construcción por precio"
+            },
+            {
+              "value": "Versatile active bass for gigging",
+              "value_es": "Bajo activo versátil para directo"
+            },
+            {
+              "value": "Passive P/J with real sustain",
+              "value_es": "P/J pasivo con sustain de verdad"
+            },
+            {
+              "value": "Stage-level P-Bass without the Pro price",
+              "value_es": "P-Bass de nivel escenario sin precio Pro"
+            },
+            {
+              "value": "Best-value Fender for funk and R&B",
+              "value_es": "El Fender con mejor precio para funk y R&B"
             },
             {
               "value": "Punchy funk for gigging beginners",
               "value_es": "Funk con pegada para empezar en vivo"
             },
             {
-              "value": "Versatile active bass for gigging",
-              "value_es": "Bajo activo versátil para directo"
+              "value": "Vintage groove for rehearsing bands",
+              "value_es": "Groove vintage para ensayar en banda"
             },
             {
               "value": "Lightweight groove for beginners",
@@ -58417,24 +58429,12 @@
               "value_es": "Aspecto de arce moteado, volumen de escenario"
             },
             {
-              "value": "Stage-level P-Bass without the Pro price",
-              "value_es": "P-Bass de nivel escenario sin precio Pro"
-            },
-            {
-              "value": "Best-value Fender for funk and R&B",
-              "value_es": "El Fender con mejor precio para funk y R&B"
+              "value": "Passive, active or boosted from one bass",
+              "value_es": "Pasivo, activo o boosted en un solo bajo"
             },
             {
               "value": "Iconic reverse-body look & rock growl",
               "value_es": "Diseño de cuerpo inverso icónico y growl de rock"
-            },
-            {
-              "value": "Passive P/J with real sustain",
-              "value_es": "P/J pasivo con sustain de verdad"
-            },
-            {
-              "value": "Passive, active or boosted from one bass",
-              "value_es": "Pasivo, activo o boosted en un solo bajo"
             }
           ]
         },
@@ -58443,20 +58443,32 @@
           "label_es": "Madera del cuerpo",
           "values": [
             {
+              "value": "North American alder",
+              "value_es": "Aliso norteamericano"
+            },
+            {
+              "value": "Mahogany",
+              "value_es": "Caoba"
+            },
+            {
               "value": "Alder",
               "value_es": "Aliso"
             },
             {
-              "value": "North American alder",
-              "value_es": "Aliso norteamericano"
+              "value": "Alder",
+              "value_es": "Aliso"
+            },
+            {
+              "value": "Alder",
+              "value_es": "Aliso"
             },
             {
               "value": "Ash",
               "value_es": "Fresno"
             },
             {
-              "value": "Mahogany",
-              "value_es": "Caoba"
+              "value": "Alder",
+              "value_es": "Aliso"
             },
             {
               "value": "Mahogany / maple",
@@ -58471,24 +58483,12 @@
               "value_es": "Fresno, tapa de arce moteado"
             },
             {
-              "value": "Alder",
-              "value_es": "Aliso"
-            },
-            {
-              "value": "Alder",
-              "value_es": "Aliso"
+              "value": "Ash top over poplar",
+              "value_es": "Tapa de fresno sobre álamo"
             },
             {
               "value": "9-ply mahogany/walnut, neck-through",
               "value_es": "9 capas caoba/nogal, neck-through"
-            },
-            {
-              "value": "Alder",
-              "value_es": "Aliso"
-            },
-            {
-              "value": "Ash top over poplar",
-              "value_es": "Tapa de fresno sobre álamo"
             }
           ]
         },
@@ -58497,20 +58497,32 @@
           "label_es": "Mástil",
           "values": [
             {
-              "value": "Maple, vintage tint",
-              "value_es": "Arce, tinte vintage"
-            },
-            {
               "value": "Roasted maple C, 20 frets",
               "value_es": "Maple tostado en C, 20 trastes"
+            },
+            {
+              "value": "Maple, 24 frets",
+              "value_es": "Arce, 24 trastes"
+            },
+            {
+              "value": "5-pc maple/mahogany, 21 frets",
+              "value_es": "5 piezas arce/caoba, 21 trastes"
+            },
+            {
+              "value": "Modern C maple, 20 frets",
+              "value_es": "Modern C de maple, 20 trastes"
+            },
+            {
+              "value": "Modern C maple, 20 frets",
+              "value_es": "Modern C de maple, 20 trastes"
             },
             {
               "value": "Maple, 21 frets",
               "value_es": "Arce, 21 trastes"
             },
             {
-              "value": "Maple, 24 frets",
-              "value_es": "Arce, 24 trastes"
+              "value": "Maple, vintage tint",
+              "value_es": "Arce, tinte vintage"
             },
             {
               "value": "SR4 5-pc maple/walnut, jatoba board, 24 frets",
@@ -58525,24 +58537,12 @@
               "value_es": "5 piezas maple/jatoba en U fina, 24 trastes"
             },
             {
-              "value": "Modern C maple, 20 frets",
-              "value_es": "Modern C de maple, 20 trastes"
-            },
-            {
-              "value": "Modern C maple, 20 frets",
-              "value_es": "Modern C de maple, 20 trastes"
+              "value": "Hard-rock maple medium C, 21 frets",
+              "value_es": "Hard rock maple en C media, 21 trastes"
             },
             {
               "value": "Mahogany/walnut, 20 frets",
               "value_es": "Caoba/nogal, 20 trastes"
-            },
-            {
-              "value": "5-pc maple/mahogany, 21 frets",
-              "value_es": "5 piezas arce/caoba, 21 trastes"
-            },
-            {
-              "value": "Hard-rock maple medium C, 21 frets",
-              "value_es": "Hard rock maple en C media, 21 trastes"
             }
           ]
         },
@@ -58551,20 +58551,32 @@
           "label_es": "Trastes y diapasón",
           "values": [
             {
-              "value": "20, maple",
-              "value_es": "20, arce"
-            },
-            {
               "value": "20, roasted maple, rolled edges",
               "value_es": "20, maple tostado, bordes redondeados"
+            },
+            {
+              "value": "24, rosewood",
+              "value_es": "24, palo rosa"
+            },
+            {
+              "value": "21, rosewood, 10\" radius",
+              "value_es": "21, palisandro, radio 10\""
+            },
+            {
+              "value": "20, maple, 9.5\" radius",
+              "value_es": "20, arce, radio 9,5\""
+            },
+            {
+              "value": "20, rosewood or maple",
+              "value_es": "20, palisandro o arce"
             },
             {
               "value": "21, maple",
               "value_es": "21, arce"
             },
             {
-              "value": "24, rosewood",
-              "value_es": "24, palo rosa"
+              "value": "20, maple",
+              "value_es": "20, arce"
             },
             {
               "value": "24, rosewood",
@@ -58579,24 +58591,12 @@
               "value_es": "24 XJ, palisandro, cejuela 40 mm"
             },
             {
-              "value": "20, maple, 9.5\" radius",
-              "value_es": "20, arce, radio 9,5\""
-            },
-            {
-              "value": "20, rosewood or maple",
-              "value_es": "20, palisandro o arce"
+              "value": "21 medium jumbo, rosewood, 12\" radius",
+              "value_es": "21 medium jumbo, palisandro, radio 12\""
             },
             {
               "value": "20, Indian laurel, 12\" radius",
               "value_es": "20, laurel indio, radio 12\""
-            },
-            {
-              "value": "21, rosewood, 10\" radius",
-              "value_es": "21, palisandro, radio 10\""
-            },
-            {
-              "value": "21 medium jumbo, rosewood, 12\" radius",
-              "value_es": "21 medium jumbo, palisandro, radio 12\""
             }
           ]
         },
@@ -58605,20 +58605,32 @@
           "label_es": "Pastillas",
           "values": [
             {
-              "value": "2x Alnico J single coils",
-              "value_es": "2x singles Alnico J"
-            },
-            {
               "value": "2x Marcus Vintage-J Revolution",
               "value_es": "2x Marcus Vintage-J Revolution"
+            },
+            {
+              "value": "2x YGD humbuckers",
+              "value_es": "2x humbuckers YGD"
+            },
+            {
+              "value": "YGD V5 split P + V5 single J",
+              "value_es": "YGD V5 split P + V5 single J"
+            },
+            {
+              "value": "Player Series Alnico V split coil",
+              "value_es": "Split-coil Alnico V serie Player"
+            },
+            {
+              "value": "2x Player Series Alnico V J",
+              "value_es": "2x J Alnico V serie Player"
             },
             {
               "value": "1x ceramic humbucker (Sterling by Music Man)",
               "value_es": "1x humbucker cerámico (Sterling by Music Man)"
             },
             {
-              "value": "2x YGD humbuckers",
-              "value_es": "2x humbuckers YGD"
+              "value": "2x Alnico J single coils",
+              "value_es": "2x singles Alnico J"
             },
             {
               "value": "2x PowerSpan dual coil",
@@ -58633,24 +58645,12 @@
               "value_es": "2x humbuckers ESP SB-4"
             },
             {
-              "value": "Player Series Alnico V split coil",
-              "value_es": "Split-coil Alnico V serie Player"
-            },
-            {
-              "value": "2x Player Series Alnico V J",
-              "value_es": "2x J Alnico V serie Player"
+              "value": "2x G&L MFD humbuckers, Fullerton CA",
+              "value_es": "2x humbuckers G&L MFD, Fullerton CA"
             },
             {
               "value": "2x ProBucker 760 humbuckers",
               "value_es": "2 humbuckers ProBucker 760"
-            },
-            {
-              "value": "YGD V5 split P + V5 single J",
-              "value_es": "YGD V5 split P + V5 single J"
-            },
-            {
-              "value": "2x G&L MFD humbuckers, Fullerton CA",
-              "value_es": "2x humbuckers G&L MFD, Fullerton CA"
             }
           ]
         },
@@ -58663,6 +58663,18 @@
               "value_es": "Pasivo"
             },
             {
+              "value": "Active",
+              "value_es": "Activo"
+            },
+            {
+              "value": "Passive",
+              "value_es": "Pasivo"
+            },
+            {
+              "value": "Passive",
+              "value_es": "Pasivo"
+            },
+            {
               "value": "Passive",
               "value_es": "Pasivo"
             },
@@ -58671,8 +58683,8 @@
               "value_es": "Activo"
             },
             {
-              "value": "Active",
-              "value_es": "Activo"
+              "value": "Passive",
+              "value_es": "Pasivo"
             },
             {
               "value": "Active",
@@ -58687,24 +58699,12 @@
               "value_es": "Pasivo + EQ activa conmutable"
             },
             {
-              "value": "Passive",
-              "value_es": "Pasivo"
-            },
-            {
-              "value": "Passive",
-              "value_es": "Pasivo"
-            },
-            {
-              "value": "Passive",
-              "value_es": "Pasivo"
-            },
-            {
-              "value": "Passive",
-              "value_es": "Pasivo"
-            },
-            {
               "value": "Passive / active switchable",
               "value_es": "Pasivo / activo conmutable"
+            },
+            {
+              "value": "Passive",
+              "value_es": "Pasivo"
             }
           ]
         },
@@ -58767,20 +58767,32 @@
           "label_es": "Electrónica",
           "values": [
             {
-              "value": "2x volume, tone",
-              "value_es": "2x volumen, tono"
-            },
-            {
               "value": "2x volume, master tone",
               "value_es": "2x volumen, tono maestro"
+            },
+            {
+              "value": "Active EQ 3-band",
+              "value_es": "EQ activo 3 bandas"
+            },
+            {
+              "value": "Neck vol, bridge vol, master tone",
+              "value_es": "Vol mástil, vol puente, tono maestro"
+            },
+            {
+              "value": "Volume, tone",
+              "value_es": "Volumen, tono"
+            },
+            {
+              "value": "2x volume, tone",
+              "value_es": "2x volumen, tono"
             },
             {
               "value": "2-band active preamp, 9V",
               "value_es": "Preamplificador activo de 2 bandas, 9V"
             },
             {
-              "value": "Active EQ 3-band",
-              "value_es": "EQ activo 3 bandas"
+              "value": "2x volume, tone",
+              "value_es": "2x volumen, tono"
             },
             {
               "value": "Active 3-band EQ with 3-way Power Tap",
@@ -58795,24 +58807,12 @@
               "value_es": "Vol, balance, ABQ-3 activa 3 bandas"
             },
             {
-              "value": "Volume, tone",
-              "value_es": "Volumen, tono"
-            },
-            {
-              "value": "2x volume, tone",
-              "value_es": "2x volumen, tono"
+              "value": "Tri-Tone: vol, treble, bass + 3 switches",
+              "value_es": "Tri-Tone: vol, agudos, graves + 3 switches"
             },
             {
               "value": "2 volumes + master tone",
               "value_es": "2 volúmenes + tono maestro"
-            },
-            {
-              "value": "Neck vol, bridge vol, master tone",
-              "value_es": "Vol mástil, vol puente, tono maestro"
-            },
-            {
-              "value": "Tri-Tone: vol, treble, bass + 3 switches",
-              "value_es": "Tri-Tone: vol, agudos, graves + 3 switches"
             }
           ]
         },
@@ -58821,20 +58821,32 @@
           "label_es": "Clavijas",
           "values": [
             {
-              "value": "Vintage-style",
-              "value_es": "Estilo vintage"
-            },
-            {
               "value": "Premium open-gear",
               "value_es": "Open-gear premium"
+            },
+            {
+              "value": "Die-cast",
+              "value_es": "Fundidos"
+            },
+            {
+              "value": "Lightweight open-gear",
+              "value_es": "Open-gear ligeras"
+            },
+            {
+              "value": "Fender",
+              "value_es": "Fender"
+            },
+            {
+              "value": "Fender",
+              "value_es": "Fender"
             },
             {
               "value": "Schaller",
               "value_es": "Schaller"
             },
             {
-              "value": "Die-cast",
-              "value_es": "Fundidos"
+              "value": "Vintage-style",
+              "value_es": "Estilo vintage"
             },
             {
               "value": "Die-cast",
@@ -58849,24 +58861,12 @@
               "value_es": "LTD black nickel"
             },
             {
-              "value": "Fender",
-              "value_es": "Fender"
-            },
-            {
-              "value": "Fender",
-              "value_es": "Fender"
+              "value": "Traditional open-back",
+              "value_es": "Abiertas tradicionales"
             },
             {
               "value": "Open-gear, 19:1",
               "value_es": "Open-gear, 19:1"
-            },
-            {
-              "value": "Lightweight open-gear",
-              "value_es": "Open-gear ligeras"
-            },
-            {
-              "value": "Traditional open-back",
-              "value_es": "Abiertas tradicionales"
             }
           ]
         },
@@ -58875,28 +58875,12 @@
           "label_es": "Peso",
           "values": [
             {
-              "value": "8.0 lb (3.6 kg)",
-              "value_es": "3,6 kg"
-            },
-            {
-              "value": "Not published (varies by unit)",
-              "value_es": "No publicado (varía por unidad)"
-            },
-            {
               "value": "Not published (varies by unit)",
               "value_es": "No publicado (varía por unidad)"
             },
             {
               "value": "8.6 lb (3.9 kg)",
               "value_es": "3,9 kg"
-            },
-            {
-              "value": "Not published",
-              "value_es": "No publicado"
-            },
-            {
-              "value": "Not published (varies by unit)",
-              "value_es": "No publicado (varía por unidad)"
             },
             {
               "value": "Not published (varies by unit)",
@@ -58911,16 +58895,32 @@
               "value_es": "3,7 kg"
             },
             {
+              "value": "Not published (varies by unit)",
+              "value_es": "No publicado (varía por unidad)"
+            },
+            {
+              "value": "8.0 lb (3.6 kg)",
+              "value_es": "3,6 kg"
+            },
+            {
+              "value": "Not published",
+              "value_es": "No publicado"
+            },
+            {
+              "value": "Not published (varies by unit)",
+              "value_es": "No publicado (varía por unidad)"
+            },
+            {
+              "value": "Not published (varies by unit)",
+              "value_es": "No publicado (varía por unidad)"
+            },
+            {
+              "value": "Not published (varies by unit)",
+              "value_es": "No publicado (varía por unidad)"
+            },
+            {
               "value": "8.8 lb (4.0 kg)",
               "value_es": "4,0 kg"
-            },
-            {
-              "value": "Not published (varies by unit)",
-              "value_es": "No publicado (varía por unidad)"
-            },
-            {
-              "value": "Not published (varies by unit)",
-              "value_es": "No publicado (varía por unidad)"
             }
           ]
         }
@@ -58953,63 +58953,8 @@
           "Clavijas open-gear premium piden re-afinar",
           "Sin funda ni gig bag en casi ninguna región",
           "El hardware genérico traiciona el estilo vintage"
-        ]
-      },
-      {
-        "name": "Squier Classic Vibe '60s Jazz Bass",
-        "name_es": "Squier Classic Vibe '60s Jazz",
-        "pros": [
-          "Closest you can get to vintage Fender J tone without the price",
-          "Fender-Designed alnico single-coils with that unmistakable midrange growl",
-          "Comfortable '60s C-shaped neck and vintage-style hardware",
-          "It is the single best value in budget bass"
         ],
-        "pros_es": [
-          "Lo más cerca que puedes estar del tono Fender J vintage sin el precio",
-          "Single-coils alnico Fender-Designed con ese inconfundible gruñido en medios",
-          "Mástil C-shape estilo años 60 y hardware vintage",
-          "Es la mejor compra absoluta en bajos económicos"
-        ],
-        "cons": [
-          "Stock pickups don't quite match Custom Shop detail",
-          "Passive electronics only — no active preamp",
-          "Vintage-style bridge lacks fine intonation adjustment",
-          "A pickup swap to Fender Original '62s adds cost"
-        ],
-        "cons_es": [
-          "Las pastillas de serie no igualan el detalle de un Custom Shop",
-          "Solo electrónica pasiva — sin previo activo",
-          "El puente estilo vintage no permite ajuste fino de entonación",
-          "Un cambio a pastillas Fender Original '62 añade costo"
-        ]
-      },
-      {
-        "name": "Sterling by Music Man StingRay Ray4",
-        "name_es": "Sterling by Music Man StingRay Ray4",
-        "pros": [
-          "Iconic Music Man StingRay tone for a fraction of the price",
-          "Ceramic humbucker with a 2-band active preamp",
-          "Thick, punchy mid-forward sound that cuts through a band",
-          "Hard maple neck and lightweight basswood body"
-        ],
-        "pros_es": [
-          "Tono icónico de Music Man StingRay por una fracción del precio",
-          "Humbucker cerámica con previo activo de 2 bandas",
-          "Sonido grueso, contundente y presente que corta a través de la banda",
-          "Mástil de arce duro y cuerpo de tilo ligero"
-        ],
-        "cons": [
-          "A single humbucker means limited tonal variety",
-          "The basswood body isn't the most resonant",
-          "The active preamp needs a 9V battery",
-          "Sterling's hardware is built to a budget, so tuners and bridge feel less precise than the flagship Music Man models they copy"
-        ],
-        "cons_es": [
-          "Una sola humbucker significa variedad tonal limitada",
-          "El cuerpo de tilo no es de los más resonantes",
-          "El previo activo necesita una pila de 9V",
-          "El hardware de Sterling está hecho para un presupuesto, así que clavijas y puente se sienten menos precisos que en los Music Man insignia que imitan"
-        ]
+        "score": 9.9
       },
       {
         "name": "Yamaha TRBX304",
@@ -59037,175 +58982,8 @@
           "El tono moderno y neutro carece de carácter vintage",
           "El Performance EQ de 5 vías tiene cinco voces que aprender, así que espera unas sesiones hasta saber qué posición necesita cada canción",
           "Está subestimado, así que pocas tiendas lo tienen para probarlo"
-        ]
-      },
-      {
-        "name": "Ibanez SR300E",
-        "name_es": "Ibanez SR300E",
-        "pros": [
-          "One of the thinnest, fastest necks in the bass world",
-          "Ultra-lightweight nyatoh body with double-cutaway design",
-          "Power Tap switch gives vintage J-style tones rarely seen at this price",
-          "Active 3-band EQ for modern, studio-ready sound"
         ],
-        "pros_es": [
-          "Uno de los mástiles más delgados y rápidos del mundo del bajo",
-          "Cuerpo de nyatoh ultraligero con diseño de doble cutaway",
-          "El interruptor Power Tap ofrece tonos estilo J vintage raros a este precio",
-          "EQ activo de 3 bandas para sonido moderno listo para estudio"
-        ],
-        "cons": [
-          "The nyatoh body lacks the resonance of mahogany or alder rivals",
-          "The active 3-band EQ runs on a 9V battery, so a dead cell means dead tone mid-session",
-          "The slim neck isn't for players who prefer a chunkier feel",
-          "Pickups are clear but not as articulate as higher-end SRs"
-        ],
-        "cons_es": [
-          "El cuerpo de nyatoh no tiene la resonancia de los rivales de caoba o aliso",
-          "El EQ activo de 3 bandas funciona con una pila de 9V, así que una pila agotada significa tono muerto a mitad de sesión",
-          "El mástil delgado no es para quien prefiere una sensación más robusta",
-          "Las pastillas son claras pero no tan articuladas como las SR de alta calidad"
-        ]
-      },
-      {
-        "name": "Schecter Stiletto Stealth 4 Bass",
-        "name_es": "Schecter Stiletto Stealth 4",
-        "pros": [
-          "Schecter Diamond P and SuperRock MM pickups, serious output",
-          "Lightweight basswood body survives long rehearsals",
-          "Thin C neck with a 16-inch radius plays fast and bendable",
-          "Blacked-out hardware and 24 X-Jumbo fretwire"
-        ],
-        "cons": [
-          "Only a 2-band active EQ for shaping",
-          "S-Tek bridge is workmanlike, not exotic",
-          "No vintage warmth — Motown and jazz want another voice",
-          "Schecter Direct lists it out of stock"
-        ],
-        "pros_es": [
-          "Pastillas Diamond P y SuperRock MM con salida seria",
-          "Cuerpo ligero de tilo aguanta ensayos largos",
-          "Mástil Thin C con radio 16: rápido y para bending",
-          "Herrajes ennegrecidos y trastes 24 X-Jumbo"
-        ],
-        "cons_es": [
-          "Solo EQ activa de 2 bandas para moldear",
-          "Puente S-Tek funcional, nada exótico",
-          "Sin calidez vintage: Motown y jazz piden otra voz",
-          "Schecter Direct lo marca agotado"
-        ]
-      },
-      {
-        "name": "ESP LTD B-204SM Bass Guitar",
-        "name_es": "ESP LTD B-204SM",
-        "pros": [
-          "Spalted maple top over ash looks stage-ready out of the box",
-          "Passive SB-4 humbuckers plus switchable ABQ-3 3-band EQ",
-          "24 XJ frets and a fast thin-U neck for technical playing",
-          "Lightweight ash body suits long sessions and gigs"
-        ],
-        "cons": [
-          "Thin U profile and 40 mm nut suit experienced hands",
-          "Switchable electronics mean one more pre-show setting",
-          "Tone is clear and modern, not eccentric vintage",
-          "No case included"
-        ],
-        "pros_es": [
-          "Tapa de arce moteado sobre Fresno, lista para escenario",
-          "Humbuckers SB-4 pasivas más EQ ABQ-3 de 3 bandas conmutable",
-          "24 trastes XJ y mástil rápido en U fina para lo técnico",
-          "Cuerpo ligero de fresno para sesiones o bolos largos"
-        ],
-        "cons_es": [
-          "Perfil en U fino y cejuela de 40 mm piden manos expertas",
-          "Electrónica conmutable: un ajuste más antes de actuar",
-          "Tono claro y moderno, no vintage ecléctico",
-          "Sin funda incluida"
-        ]
-      },
-      {
-        "name": "Fender Player II Precision Bass",
-        "name_es": "Fender Player II Precision",
-        "pros": [
-          "Player Series Alnico V split-coil delivers that classic P-Bass punch",
-          "Alder body with a comfortable Modern C maple neck",
-          "Rolled fretboard edges and medium jumbo frets for smooth playability",
-          "4-saddle bridge with single-groove steel saddles holds tuning"
-        ],
-        "pros_es": [
-          "La pastilla Alnico V split-coil de la serie Player ofrece el punch clásico del P-Bass",
-          "Cuerpo de aliso con mástil de arce Modern C cómodo",
-          "Bordes de diapasón redondeados y trastes medium jumbo para una ejecución suave",
-          "Puente de 4 sillas con sillas de acero de ranura simple mantiene la afinación"
-        ],
-        "cons": [
-          "Passive electronics limit tonal shaping compared to active models",
-          "Alder body and maple neck are heavier than lighter tonewoods",
-          "No upgrade to the HiMass bridge or compound-radius fingerboard of the Pro line",
-          "Vintage bridge needs tools for on-the-fly tweaks"
-        ],
-        "cons_es": [
-          "Electrónica pasiva limita el moldeado tonal frente a modelos activos",
-          "El cuerpo de aliso y mástil de arce son más pesados que maderas ligeras",
-          "Sin el puente HiMass o el diapasón de radio compuesto de la línea Pro",
-          "El puente vintage exige herramientas para ajustes rápidos"
-        ]
-      },
-      {
-        "name": "Fender Player II Jazz Bass",
-        "name_es": "Fender Player II Jazz",
-        "pros": [
-          "Two Alnico V single-coil Jazz pickups in an alder body",
-          "Modern C maple neck with rolled fretboard edges for smooth playability",
-          "4-saddle bridge for precise setup and intonation",
-          "Versatile Jazz Bass tone at a mid-range price"
-        ],
-        "pros_es": [
-          "Dos pastillas single-coil Jazz Alnico V en cuerpo de aliso",
-          "Mástil de arce Modern C con bordes de diapasón redondeados para una ejecución suave",
-          "Puente de 4 sillas para ajuste preciso e intonación",
-          "Tono versátil de Jazz Bass a un precio de rango medio"
-        ],
-        "cons": [
-          "Single-coil pickups pick up more noise than humbuckers",
-          "Passive electronics limit tonal shaping compared to active models",
-          "Heavier than some budget alternatives with lighter bodies",
-          "Gloss neck finish gets sticky under hot stage lights"
-        ],
-        "cons_es": [
-          "Las pastillas single-coil captan más ruido que las humbuckers",
-          "Electrónica pasiva limita el moldeado tonal frente a modelos activos",
-          "Más pesado que algunas alternativas económicas con cuerpos ligeros",
-          "El mástil brillante se vuelve pegajoso con el calor"
-        ]
-      },
-      {
-        "name": "Epiphone Thunderbird '64 Bass",
-        "name_es": "Epiphone Thunderbird '64",
-        "pros": [
-          "9-ply mahogany/walnut neck-through build, a feature normally reserved for boutique-priced basses",
-          "Two ProBucker 760 humbuckers with individual volume plus master tone",
-          "Vintage Tune-O-Matic bridge, claw and rounded 60s neck nail the period look",
-          "It is the closest you can get to a brand-new vintage-original Thunderbird"
-        ],
-        "pros_es": [
-          "Construcción neck-through de 9 capas de caoba/nogal, normalmente reservada a bajos de precio boutique",
-          "Dos humbuckers ProBucker 760 con volumen propio cada una más un tono maestro",
-          "Puente Tune-O-Matic vintage, claw y mástil redondeado de los 60 que reproducen el look de época",
-          "Es lo más parecido que encontrarás a un Thunderbird original nuevo"
-        ],
-        "cons": [
-          "Open-gear tuners and a 20-fret neck look dated next to locking tuners and 22 frets",
-          "Heavy and prone to neck dive, like every reverse-body Thunderbird",
-          "Its thick tone is specialised, not versatile across genres",
-          "It is the priciest bass in this guide, so value hunters should look elsewhere"
-        ],
-        "cons_es": [
-          "Clavijas open-gear y solo 20 trastes se ven anticuados frente a clavijas bloqueantes y 22 trastes",
-          "Pesado y propenso al neck dive, como todo Thunderbird de cuerpo inverso",
-          "Su tono grueso es especializado, no versátil entre géneros",
-          "Es el bajo más caro de esta guía: si buscas la mejor relación calidad-precio, mira otras opciones"
-        ]
+        "score": 9.8
       },
       {
         "name": "Yamaha BB434",
@@ -59233,7 +59011,211 @@
           "Clavijas open-gear ligeras: hay que re-afinar a menudo",
           "Es uno de los pasivos más caros de esta lista",
           "El BB234 cubre lo mismo por la mitad de precio"
-        ]
+        ],
+        "score": 9.8
+      },
+      {
+        "name": "Fender Player II Precision Bass",
+        "name_es": "Fender Player II Precision",
+        "pros": [
+          "Player Series Alnico V split-coil delivers that classic P-Bass punch",
+          "Alder body with a comfortable Modern C maple neck",
+          "Rolled fretboard edges and medium jumbo frets for smooth playability",
+          "4-saddle bridge with single-groove steel saddles holds tuning"
+        ],
+        "pros_es": [
+          "La pastilla Alnico V split-coil de la serie Player ofrece el punch clásico del P-Bass",
+          "Cuerpo de aliso con mástil de arce Modern C cómodo",
+          "Bordes de diapasón redondeados y trastes medium jumbo para una ejecución suave",
+          "Puente de 4 sillas con sillas de acero de ranura simple mantiene la afinación"
+        ],
+        "cons": [
+          "Passive electronics limit tonal shaping compared to active models",
+          "Alder body and maple neck are heavier than lighter tonewoods",
+          "No upgrade to the HiMass bridge or compound-radius fingerboard of the Pro line",
+          "Vintage bridge needs tools for on-the-fly tweaks"
+        ],
+        "cons_es": [
+          "Electrónica pasiva limita el moldeado tonal frente a modelos activos",
+          "El cuerpo de aliso y mástil de arce son más pesados que maderas ligeras",
+          "Sin el puente HiMass o el diapasón de radio compuesto de la línea Pro",
+          "El puente vintage exige herramientas para ajustes rápidos"
+        ],
+        "score": 9.7
+      },
+      {
+        "name": "Fender Player II Jazz Bass",
+        "name_es": "Fender Player II Jazz",
+        "pros": [
+          "Two Alnico V single-coil Jazz pickups in an alder body",
+          "Modern C maple neck with rolled fretboard edges for smooth playability",
+          "4-saddle bridge for precise setup and intonation",
+          "Versatile Jazz Bass tone at a mid-range price"
+        ],
+        "pros_es": [
+          "Dos pastillas single-coil Jazz Alnico V en cuerpo de aliso",
+          "Mástil de arce Modern C con bordes de diapasón redondeados para una ejecución suave",
+          "Puente de 4 sillas para ajuste preciso e intonación",
+          "Tono versátil de Jazz Bass a un precio de rango medio"
+        ],
+        "cons": [
+          "Single-coil pickups pick up more noise than humbuckers",
+          "Passive electronics limit tonal shaping compared to active models",
+          "Heavier than some budget alternatives with lighter bodies",
+          "Gloss neck finish gets sticky under hot stage lights"
+        ],
+        "cons_es": [
+          "Las pastillas single-coil captan más ruido que las humbuckers",
+          "Electrónica pasiva limita el moldeado tonal frente a modelos activos",
+          "Más pesado que algunas alternativas económicas con cuerpos ligeros",
+          "El mástil brillante se vuelve pegajoso con el calor"
+        ],
+        "score": 9.6
+      },
+      {
+        "name": "Sterling by Music Man StingRay Ray4",
+        "name_es": "Sterling by Music Man StingRay Ray4",
+        "pros": [
+          "Iconic Music Man StingRay tone for a fraction of the price",
+          "Ceramic humbucker with a 2-band active preamp",
+          "Thick, punchy mid-forward sound that cuts through a band",
+          "Hard maple neck and lightweight basswood body"
+        ],
+        "pros_es": [
+          "Tono icónico de Music Man StingRay por una fracción del precio",
+          "Humbucker cerámica con previo activo de 2 bandas",
+          "Sonido grueso, contundente y presente que corta a través de la banda",
+          "Mástil de arce duro y cuerpo de tilo ligero"
+        ],
+        "cons": [
+          "A single humbucker means limited tonal variety",
+          "The basswood body isn't the most resonant",
+          "The active preamp needs a 9V battery",
+          "Sterling's hardware is built to a budget, so tuners and bridge feel less precise than the flagship Music Man models they copy"
+        ],
+        "cons_es": [
+          "Una sola humbucker significa variedad tonal limitada",
+          "El cuerpo de tilo no es de los más resonantes",
+          "El previo activo necesita una pila de 9V",
+          "El hardware de Sterling está hecho para un presupuesto, así que clavijas y puente se sienten menos precisos que en los Music Man insignia que imitan"
+        ],
+        "score": 9.5
+      },
+      {
+        "name": "Squier Classic Vibe '60s Jazz Bass",
+        "name_es": "Squier Classic Vibe '60s Jazz",
+        "pros": [
+          "Closest you can get to vintage Fender J tone without the price",
+          "Fender-Designed alnico single-coils with that unmistakable midrange growl",
+          "Comfortable '60s C-shaped neck and vintage-style hardware",
+          "It is the single best value in budget bass"
+        ],
+        "pros_es": [
+          "Lo más cerca que puedes estar del tono Fender J vintage sin el precio",
+          "Single-coils alnico Fender-Designed con ese inconfundible gruñido en medios",
+          "Mástil C-shape estilo años 60 y hardware vintage",
+          "Es la mejor compra absoluta en bajos económicos"
+        ],
+        "cons": [
+          "Stock pickups don't quite match Custom Shop detail",
+          "Passive electronics only — no active preamp",
+          "Vintage-style bridge lacks fine intonation adjustment",
+          "A pickup swap to Fender Original '62s adds cost"
+        ],
+        "cons_es": [
+          "Las pastillas de serie no igualan el detalle de un Custom Shop",
+          "Solo electrónica pasiva — sin previo activo",
+          "El puente estilo vintage no permite ajuste fino de entonación",
+          "Un cambio a pastillas Fender Original '62 añade costo"
+        ],
+        "score": 9.4
+      },
+      {
+        "name": "Ibanez SR300E",
+        "name_es": "Ibanez SR300E",
+        "pros": [
+          "One of the thinnest, fastest necks in the bass world",
+          "Ultra-lightweight nyatoh body with double-cutaway design",
+          "Power Tap switch gives vintage J-style tones rarely seen at this price",
+          "Active 3-band EQ for modern, studio-ready sound"
+        ],
+        "pros_es": [
+          "Uno de los mástiles más delgados y rápidos del mundo del bajo",
+          "Cuerpo de nyatoh ultraligero con diseño de doble cutaway",
+          "El interruptor Power Tap ofrece tonos estilo J vintage raros a este precio",
+          "EQ activo de 3 bandas para sonido moderno listo para estudio"
+        ],
+        "cons": [
+          "The nyatoh body lacks the resonance of mahogany or alder rivals",
+          "The active 3-band EQ runs on a 9V battery, so a dead cell means dead tone mid-session",
+          "The slim neck isn't for players who prefer a chunkier feel",
+          "Pickups are clear but not as articulate as higher-end SRs"
+        ],
+        "cons_es": [
+          "El cuerpo de nyatoh no tiene la resonancia de los rivales de caoba o aliso",
+          "El EQ activo de 3 bandas funciona con una pila de 9V, así que una pila agotada significa tono muerto a mitad de sesión",
+          "El mástil delgado no es para quien prefiere una sensación más robusta",
+          "Las pastillas son claras pero no tan articuladas como las SR de alta calidad"
+        ],
+        "score": 9.3
+      },
+      {
+        "name": "Schecter Stiletto Stealth 4 Bass",
+        "name_es": "Schecter Stiletto Stealth 4",
+        "pros": [
+          "Schecter Diamond P and SuperRock MM pickups, serious output",
+          "Lightweight basswood body survives long rehearsals",
+          "Thin C neck with a 16-inch radius plays fast and bendable",
+          "Blacked-out hardware and 24 X-Jumbo fretwire"
+        ],
+        "cons": [
+          "Only a 2-band active EQ for shaping",
+          "S-Tek bridge is workmanlike, not exotic",
+          "No vintage warmth — Motown and jazz want another voice",
+          "Schecter Direct lists it out of stock"
+        ],
+        "pros_es": [
+          "Pastillas Diamond P y SuperRock MM con salida seria",
+          "Cuerpo ligero de tilo aguanta ensayos largos",
+          "Mástil Thin C con radio 16: rápido y para bending",
+          "Herrajes ennegrecidos y trastes 24 X-Jumbo"
+        ],
+        "cons_es": [
+          "Solo EQ activa de 2 bandas para moldear",
+          "Puente S-Tek funcional, nada exótico",
+          "Sin calidez vintage: Motown y jazz piden otra voz",
+          "Schecter Direct lo marca agotado"
+        ],
+        "score": 9.2
+      },
+      {
+        "name": "ESP LTD B-204SM Bass Guitar",
+        "name_es": "ESP LTD B-204SM",
+        "pros": [
+          "Spalted maple top over ash looks stage-ready out of the box",
+          "Passive SB-4 humbuckers plus switchable ABQ-3 3-band EQ",
+          "24 XJ frets and a fast thin-U neck for technical playing",
+          "Lightweight ash body suits long sessions and gigs"
+        ],
+        "cons": [
+          "Thin U profile and 40 mm nut suit experienced hands",
+          "Switchable electronics mean one more pre-show setting",
+          "Tone is clear and modern, not eccentric vintage",
+          "No case included"
+        ],
+        "pros_es": [
+          "Tapa de arce moteado sobre Fresno, lista para escenario",
+          "Humbuckers SB-4 pasivas más EQ ABQ-3 de 3 bandas conmutable",
+          "24 trastes XJ y mástil rápido en U fina para lo técnico",
+          "Cuerpo ligero de fresno para sesiones o bolos largos"
+        ],
+        "cons_es": [
+          "Perfil en U fino y cejuela de 40 mm piden manos expertas",
+          "Electrónica conmutable: un ajuste más antes de actuar",
+          "Tono claro y moderno, no vintage ecléctico",
+          "Sin funda incluida"
+        ],
+        "score": 9.1
       },
       {
         "name": "G&L Tribute L-2000",
@@ -59261,7 +59243,37 @@
           "Descatalogado: la fábrica cerró en 2025, solo queda stock remanente",
           "Las clavijas abiertas tradicionales son el eslabón débil",
           "La tapa de fresno va sin filetes ni acabado de nivel insignia"
-        ]
+        ],
+        "score": 9
+      },
+      {
+        "name": "Epiphone Thunderbird '64 Bass",
+        "name_es": "Epiphone Thunderbird '64",
+        "pros": [
+          "9-ply mahogany/walnut neck-through build, a feature normally reserved for boutique-priced basses",
+          "Two ProBucker 760 humbuckers with individual volume plus master tone",
+          "Vintage Tune-O-Matic bridge, claw and rounded 60s neck nail the period look",
+          "It is the closest you can get to a brand-new vintage-original Thunderbird"
+        ],
+        "pros_es": [
+          "Construcción neck-through de 9 capas de caoba/nogal, normalmente reservada a bajos de precio boutique",
+          "Dos humbuckers ProBucker 760 con volumen propio cada una más un tono maestro",
+          "Puente Tune-O-Matic vintage, claw y mástil redondeado de los 60 que reproducen el look de época",
+          "Es lo más parecido que encontrarás a un Thunderbird original nuevo"
+        ],
+        "cons": [
+          "Open-gear tuners and a 20-fret neck look dated next to locking tuners and 22 frets",
+          "Heavy and prone to neck dive, like every reverse-body Thunderbird",
+          "Its thick tone is specialised, not versatile across genres",
+          "It is the priciest bass in this guide, so value hunters should look elsewhere"
+        ],
+        "cons_es": [
+          "Clavijas open-gear y solo 20 trastes se ven anticuados frente a clavijas bloqueantes y 22 trastes",
+          "Pesado y propenso al neck dive, como todo Thunderbird de cuerpo inverso",
+          "Su tono grueso es especializado, no versátil entre géneros",
+          "Es el bajo más caro de esta guía: si buscas la mejor relación calidad-precio, mira otras opciones"
+        ],
+        "score": 8.9
       }
     ],
     "datePublished": "2026-08-19",

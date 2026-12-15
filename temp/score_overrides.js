@@ -778,21 +778,21 @@ var GUIDE_SCORES = {
   "RØDE RØDECaster Pro II": 9.6
  },
  "budget-bass-like-expensive": {
-  "Squier Classic Vibe '60s Jazz Bass": 9.2,
+  "Squier Classic Vibe '60s Jazz Bass": 9.4,
   "Sire Marcus Miller V5": 9.9,
   "Sire Marcus Miller V5 4-String Bass": 9.9,
   "Sterling by Music Man StingRay Ray4": 9.5,
   "Yamaha TRBX304": 9.8,
-  "Ibanez SR300E": 9.2,
-  "Bajo Schecter Stiletto Stealth 4": 9.3,
-  "Schecter Stiletto Stealth 4 Bass": 9.3,
+  "Ibanez SR300E": 9.3,
+  "Bajo Schecter Stiletto Stealth 4": 9.2,
+  "Schecter Stiletto Stealth 4 Bass": 9.2,
   "Bajo ESP LTD B-204SM": 9.1,
   "ESP LTD B-204SM Bass Guitar": 9.1,
-  "Fender Player II Precision Bass": 9.6,
-  "Fender Player II Jazz Bass": 9.5,
-  "Epiphone Thunderbird '64 Bass": 8.7,
+  "Fender Player II Precision Bass": 9.7,
+  "Fender Player II Jazz Bass": 9.6,
+  "Epiphone Thunderbird '64 Bass": 8.9,
   "Yamaha BB434": 9.8,
-  "G&L Tribute L-2000": 9.3
+  "G&L Tribute L-2000": 9
  },
  "budget-headphones": {
   "Sennheiser HD 560S": 9.8,
