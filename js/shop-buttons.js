@@ -5642,7 +5642,10 @@ const TEST_SHOP_BTN = {
     prices: {
       gear4music: "£404.00"
     },
-    oos: ["gear4music"]
+    urls: {
+      gear4music: "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FSquier-Paranormal-Rascal-Bass-HH-Metallic-Black%2F5F9D"
+    },
+    oos: ["gear4music", "zzounds"]
   },
   9032: {
     prices: {
@@ -5654,7 +5657,11 @@ const TEST_SHOP_BTN = {
     prices: {
       gear4music: "£327.00",
       andertons: "£399.00"
-    }
+    },
+    urls: {
+      gear4music: "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FEpiphone-Newport-Bass-Pacific-Blue%2F51PH"
+    },
+    oos: ["gear4music"]
   },
   683: {
     prices: {
