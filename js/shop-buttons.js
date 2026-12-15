@@ -5643,7 +5643,8 @@ const TEST_SHOP_BTN = {
       gear4music: "£404.00"
     },
     urls: {
-      gear4music: "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FSquier-Paranormal-Rascal-Bass-HH-Metallic-Black%2F5F9D"
+      gear4music: "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FSquier-Paranormal-Rascal-Bass-HH-Metallic-Black%2F5F9D",
+      zzounds: "https://www.zzounds.com/item--SQUPRBHH"
     },
     oos: ["gear4music", "zzounds"]
   },
