@@ -948,16 +948,20 @@ var GUIDE_SCORES = {
  },
  "fender-bass-guide": {
   "Fender American Ultra II Precision Bass": 9.8,
+  "Fender American Ultra II Precision": 9.8,
   "Fender Player II Precision Bass": 9.5,
   "Fender Player II Precision": 9.5,
   "Fender American Professional II Jazz Bass": 9.4,
+  "Fender American Professional II Jazz": 9.4,
   "Fender American Professional II Jazz Bass V": 9.2,
   "Fender Player II Jazz Bass": 9.3,
   "Fender Player II Jazz": 9.3,
   "Fender American Professional II Precision Bass": 9.2,
+  "Fender American Professional II Precision": 9.2,
   "Squier Classic Vibe '60s Jazz Bass": 9.1,
   "Squier Classic Vibe '60s Jazz": 9.1,
-  "Squier Affinity Series Precision Bass PJ": 8.9
+  "Squier Affinity Series Precision Bass PJ": 8.9,
+  "Squier Affinity Series Precision PJ": 8.9
  },
  "fender-guide": {
   "Fender Player II Stratocaster HSS": 9.3,

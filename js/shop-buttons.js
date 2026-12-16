@@ -1184,15 +1184,21 @@ const TEST_SHOP_BTN = {
     prices: {
       amazon: "$1,739.99",
       zzounds: "$1,939.99",
-      andertons: "£1,599.00",
-      musicstore: "€1,799.00",
       gear4music: "£1,849.00"
-    }
+    },
+    urls: {
+      andertons: "https://www.andertons.co.uk/search.php?search_query=Fender%20American%20Professional%20II%20Jazz%20Bass",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/search?SearchText=Fender%20American%20Professional%20II%20Jazz%20Bass"
+    },
+    oos: [
+      "andertons",
+      "musicstore"
+    ]
   },
   157: {
     prices: {
       amazon: "$529.99",
-      andertons: "£399.00",
+      andertons: "£419.00",
       gear4music: "£419.00",
       musicstore: "€488.00"
     },
