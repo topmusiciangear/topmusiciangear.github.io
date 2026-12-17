@@ -135,18 +135,16 @@ var GUIDE_SCORES = {
   "PreSonus StudioLive 32SC": 8.8
  },
  "best-5-string-basses": {
-  "Ibanez GSR205B Gio Bass": 8.9,
-  "Sterling by Music Man SUB Ray5": 8.9,
-  "Yamaha TRBX305 Bass": 9.3,
-  "Squier Affinity Jazz Bass V": 9,
-  "Schecter Stiletto Stealth-5 Bass Guitar": 9.4,
-  "Yamaha BB435 Bass": 9.4,
-  "Ibanez SR505A Bass": 9.3,
-  "Squier Classic Vibe '70s Jazz Bass V": 9.2,
-  "Fender American Professional II Jazz Bass V": 9.7,
-  "Fender American Ultra II Jazz Bass V": 9.8,
-  "Ibanez EHB1005MS Headless Bass": 9.7,
-  "Dingwall Combustion 5-String Bass": 9.6
+  "Music Man StingRay Special 5": 9.8,
+  "Fender American Professional Jazz Bass V": 9.6,
+  "Ibanez BTB805MS Bass Workshop": 9.5,
+  "Yamaha BB735A": 9.4,
+  "Fender Player II Modified Active Jazz Bass V": 9.3,
+  "Ibanez SR505E Bass": 9.2,
+  "Sire Marcus Miller V5 5-String": 9.1,
+  "Sire Marcus Miller V5": 9.1,
+  "Yamaha TRBX305 Bass": 9.0,
+  "Sterling by Music Man SUB Ray5": 8.9
  },
  "best-acoustic-guitars-for-beginners": {
   "Fender CD-60S Acústica": 9.6,
@@ -975,7 +973,7 @@ var GUIDE_SCORES = {
   "Fender Player II Precision": 9.3,
   "Fender American Professional Jazz Bass": 9.6,
   "Fender American Professional Jazz": 9.6,
-  "Fender American Professional II Jazz Bass V": 9.2,
+  "Fender American Professional Jazz Bass V": 9.4,
   "Fender Player II Jazz Bass": 9.2,
   "Fender Player II Jazz": 9.2,
   "Fender American Professional Precision Bass": 9.5,

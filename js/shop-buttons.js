@@ -1199,10 +1199,7 @@ const TEST_SHOP_BTN = {
     },
     urls: {
       zzounds: "https://www.zzounds.com/a--925521/item--SQU0374530?siid=262218"
-    },
-    oos: [
-      "zzounds"
-    ]
+    }
   },
   158: {
     prices: {
@@ -4873,14 +4870,7 @@ const TEST_SHOP_BTN = {
       musicstore: "€229.00"
     }
   },
-  538: {
-    prices: {
-      gear4music: "£309.00",
-      musicstore: "€349.00",
-      zzounds: "$299.00",
-      andertons: "£289.00"
-    }
-  },
+
   539: {
     prices: {
       andertons: "£449.00",
@@ -4907,86 +4897,53 @@ const TEST_SHOP_BTN = {
       "zzounds"
     ]
   },
-  541: {
-    prices: {
-      zzounds: "$399.99",
-      andertons: "£279.00",
-      gear4music: "£279.00",
-      musicstore: "€329.00"
-    }
-  },
-  542: {
-    prices: {
-      andertons: "£669.00",
-      gear4music: "£669.00",
-      zzounds: "$699.00",
-      amazon: "$699.00"
-    }
-  },
-  543: {
-    prices: {
-      gear4music: "£759.00",
-      amazon: "$659.99",
-      musicstore: "€799.00"
-    },
+
+
+
+  544: {
     urls: {
-      zzounds: "https://www.zzounds.com/item--YAMBB435"
+      gear4music: "https://www.gear4music.com/Guitar-and-Bass/Ibanez-SR505E-5-String-Bass-Brown-Mahogany/78BG"
     },
     oos: [
-      "zzounds"
+      "gear4music"
     ]
   },
-  544: {
+
+  9035: {
     prices: {
-      andertons: "£629.00",
-      gear4music: "£629.00",
-      musicstore: "€749.00",
-      zzounds: "$750.00",
-      amazon: "$749.99"
+      gear4music: "£2,599.00"
     }
   },
-  545: {
+  9036: {
     prices: {
-      gear4music: "£439.00",
-      zzounds: "$560.00",
-      musicstore: "€529.00"
+      gear4music: "£1,139.00"
+    }
+  },
+  9037: {
+    prices: {
+      gear4music: "£899.00"
+    }
+  },
+  9038: {
+    prices: {
+      gear4music: "£1,049.00"
+    }
+  },
+  9039: {
+    prices: {
+      gear4music: "£439.00"
     }
   },
   546: {
     prices: {
-      musicstore: "€1,899.00",
-      andertons: "£1,599.00"
-    },
-    urls: {
-      gear4music: "https://www.gear4music.com/Guitar-and-Bass/Fender-American-Professional-II-Jazz-Bass-V-RW-Olympic-White/3J06",
-      zzounds: "https://www.zzounds.com/item--FEN0193992"
-    },
-    oos: [
-      "gear4music",
-      "zzounds"
-    ]
-  },
-  547: {
-    prices: {
-      andertons: "£2,299.00",
-      zzounds: "$2519.99",
-      musicstore: "€2,479.00",
-      gear4music: "£2,351.00"
+      gear4music: "£1,999.00",
+      andertons: "£1,899.00",
+      musicstore: "€2,249.00"
     }
   },
-  548: {
-    prices: {
-      gear4music: "£1,044.00",
-      zzounds: "$1,400.00",
-      andertons: "£1,149.00"
-    }
-  },
-  549: {
-    prices: {
-      andertons: "£2,049.00",
-      musicstore: "€2,440.00"
-    }
-  },
+
+
+
   550: {
     prices: {
       gear4music: "£142.00",
