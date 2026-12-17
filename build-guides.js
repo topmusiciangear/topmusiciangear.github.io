@@ -8792,6 +8792,26 @@ if (!fs.existsSync(outDir)) fs.mkdirSync(outDir);
 var onlyIds = process.env.ONLY_GUIDES ? process.env.ONLY_GUIDES.split(',') : null;
 guides.forEach((guide, idx) => {
   if (onlyIds && onlyIds.indexOf(guide.id) === -1) return;
+  // AUTO: portada = foto del ganador (producto con mayor score de esta guia)
+  (function(){
+    const ids = new Set();
+    (guide.featuredProducts||[]).forEach(p=>ids.add(p));
+    (guide.sections||[]).forEach(s=>(s.products||[]).forEach(p=>ids.add(p)));
+    let best=null, bestSc=-1;
+    ids.forEach(id=>{
+      const pr = products.find(p=>p.id===id);
+      if(!pr||!pr.img) return;
+      let sc = NaN;
+      const blk = GUIDE_SCORES[guide.id];
+      if(blk){
+        const cand = [pr.title, pr.title_es].map(t=>t&&blk[t]).find(v=>v!==undefined);
+        if(cand!==undefined) sc = parseFloat(cand);
+      }
+      if(isNaN(sc)) sc = parseFloat(pr.score);
+      if(!isNaN(sc) && sc>bestSc){ bestSc=sc; best=pr; }
+    });
+    if(best && best.img) guide.image = best.img;
+  })();
   ['en', 'es'].forEach(lang => {
     const html = buildGuidePage(guide, lang, idx);
     const filename = lang === 'es' ? `${guide.id}_es.html` : `${guide.id}.html`;
