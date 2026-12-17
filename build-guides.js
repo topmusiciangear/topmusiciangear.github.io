@@ -2532,7 +2532,7 @@ const TEST_SHOP_BTN = {
       musicstore: "€488.00"
     },
     urls: {
-      zzounds: "https://www.zzounds.com/a--925521/item--SQU0303075"
+      zzounds: "https://www.zzounds.com/a--925521/item--SQU0374530?siid=262218"
     },
     oos: [
       "zzounds"
