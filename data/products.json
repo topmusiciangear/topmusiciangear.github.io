@@ -758,8 +758,8 @@
     "rating": 4.9,
     "reviews": 3456,
     "badge": "topQuality",
-    "desc": "The gold standard for portable recording. Legendary RME drivers, SteadyClock FS jitter suppression, and clean AD/DA conversion. TotalMix FX packs a routing matrix with FX sends and submixes at zero latency, and the driver architecture keeps round-trip latency low for live and orchestral sessions.",
-    "desc_es": "La referencia absoluta en grabación portátil. Legendarios drivers RME, supresión de jitter SteadyClock FS y conversión AD/DA impecable. TotalMix FX ofrece una matriz de enrutamiento con envíos de FX y submixes a latencia cero, y los controladores mantienen baja la latencia para directo y orquesta.",
+    "desc": "The absolute reference for professional portable recording. Combines RME’s legendary drivers with SteadyClock FS jitter suppression and pristine AD/DA conversion. Its TotalMix FX mixer offers a routing matrix with FX sends and submixes at zero latency, while its drivers keep response ultra-fast both live and when playing demanding virtual instruments.",
+    "desc_es": "La referencia absoluta en grabación portátil profesional. Combina los legendarios controladores de RME con la supresión de jitter SteadyClock FS y una conversión AD/DA impecable. Su mezclador TotalMix FX ofrece una matriz de enrutamiento con envíos de efectos y submezclas a latencia cero, mientras sus drivers mantienen una respuesta ultrarrápida tanto en directo como al tocar instrumentos virtuales exigentes.",
     "img": "img/products/807c3e6806.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FRecording-and-Computers%2FRME-Babyface-Pro-FS%2F37CM",
@@ -779,7 +779,7 @@
     "facts": [
       {
         "icon": "layers",
-        "value": "4-in / 4-out (12 total)",
+        "value": "4-in / 4-out (12x12 with ADAT)",
         "label": {
           "en": "Inputs / Outputs",
           "es": "Entradas / Salidas"
@@ -788,7 +788,7 @@
       },
       {
         "icon": "microphone",
-        "value": "2, +65 dB",
+        "value": "2 preamps, up to 76 dB",
         "label": {
           "en": "Preamps",
           "es": "Preamps"
@@ -1967,8 +1967,8 @@
     "rating": 4.6,
     "reviews": 4567,
     "badge": "recommended",
-    "desc": "The best value in its class. Full-color LCD metering, ESS Sabre32 Ultra DAC, and loopback for streaming. The only interface in its class with a full-color LCD with real-time level meters for all inputs and outputs. Hardware loopback routes streams with zero latency.",
-    "desc_es": "La mejor relación calidad-precio de su clase. Medidores LCD a todo color, DAC ESS Sabre32 Ultra y loopback para streaming. La única interfaz de su clase con pantalla LCD a color con medidores de nivel en tiempo real para todas las entradas y salidas.",
+    "desc": "The best value in its class for home studios. ESS Sabre32 Ultra DAC converters, built-in loopback for streaming and a full-color LCD with real-time level meters for all inputs and outputs — unique at this price.",
+    "desc_es": "La mejor relación calidad-precio de su categoría para home studio. Equipa conversores DAC ESS Sabre32 Ultra, función loopback integrada para streaming y una pantalla LCD a todo color con medidores de nivel en tiempo real para todas sus entradas y salidas, algo único en su rango de precio.",
     "img": "img/products/f4a53a7544.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FRecording-and-Computers%2FMOTU-M2-2-Channel-Audio-Interface%2F3N7M",
@@ -1997,7 +1997,7 @@
       },
       {
         "icon": "microphone",
-        "value": "2, 60 dB gain",
+        "value": "2 preamps, 60 dB gain",
         "label": {
           "en": "Preamps",
           "es": "Preamps"
@@ -20573,7 +20573,7 @@
     "desc_es": "Cuerpo de aliso, mástil de arce Modern C con bordes de diapasón redondeados y pastilla dividida (split-coil) Alnico V de la serie Player. Incorpora radio de 9,5 pulgadas, trastes medium jumbo y puente de cuatro selletas de acero.",
     "img": "img/products/f931446b7c.webp",
     "stores": {
-      "zzounds": "https://www.zzounds.com/a--925521/item--FEN0140472",
+      "zzounds": "https://www.zzounds.com/item--FEN0140472?siid=356673",
       "reverb": "https://reverb.com/p/fender-player-ii-precision-bass",
       "andertons": "https://www.andertons.co.uk/fender-player-ii-precision-bass-maple-fingerboard-black/",
       "gear4music": "https://www.gear4music.com/Guitar-and-Bass/Fender-Player-II-Precision-Bass-MN-Black/6HZM",

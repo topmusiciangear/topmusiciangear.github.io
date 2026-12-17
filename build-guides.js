@@ -6,6 +6,10 @@ const { icon } = require('./js/icons.js');
 // Traducción ES de los valores de quickfacts (solo se aplica cuando isEs y el valor es string plano).
 // Claves = valores EXACTOS de data/products.json facts[].value. Lo que no está en el mapa se muestra tal cual.
 var QF_ES_MAP = {
+  '4-in / 4-out (12x12 with ADAT)': '4 analógicas / 4 salidas (12x12 con ADAT)',
+  '2 preamps, up to 76 dB': '2 previos, hasta 76 dB',
+  '2-in / 2-out': '2 entradas / 2 salidas',
+  '2 preamps, 60 dB gain': '2 previos, 60 dB de ganancia',
   'ACB + FM + samples': 'ACB + FM + muestras',
   'Not published': 'No publicado',
   'AI de-esser': 'De-esser con IA',
