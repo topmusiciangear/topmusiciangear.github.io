@@ -802,6 +802,8 @@ var QF_ES_MAP = {
   '1/4" in; XLR + 2x 1/4" outs': 'entrada de 1/4"; XLR + 2x salidas de 1/4"',
   '2x 1/4" in + thru, 2x XLR out': '2x entradas de 1/4" + thru, 2x salidas XLR',
   'V-Mod II split coil': 'V-Mod II split coil',
+  'V-Mod III split coil': 'Split-coil V-Mod III',
+  '2x V-Mod III J single coils': '2x singles V-Mod III J',
   '2x V-Mod II J single coils': '2x V-Mod II J single coils',
   'VST2/AU/AAX (no VST3/CLAP)': 'VST2/AU/AAX (no VST3/CLAP)',
   '200W (100W standalone)': '200W (100W autónomo)',
@@ -2504,28 +2506,23 @@ const TEST_SHOP_BTN = {
   },
   155: {
     prices: {
-      amazon: "$1,689.99",
-      zzounds: "$1,889.99",
-      gear4music: "£1,879.00"
+      zzounds: "$1,849.99",
+      andertons: "£1,949.00",
+      gear4music: "£1,949.00"
     },
-    oos: [
-      "andertons"
-    ]
+    urls: {
+      musicstore: "https://www.musicstore.com/en_OE/EUR/Fender-American-Professional-Precision-Bass-RW-3-Color-Sunburst/art-BAS0013322-000"
+    }
   },
   156: {
     prices: {
-      amazon: "$1,739.99",
-      zzounds: "$1,939.99",
-      gear4music: "£1,849.00"
+      zzounds: "$1,899.99",
+      andertons: "£1,899.00",
+      gear4music: "£1,899.00"
     },
     urls: {
-      andertons: "https://www.andertons.co.uk/search.php?search_query=Fender%20American%20Professional%20II%20Jazz%20Bass",
-      musicstore: "https://www.musicstore.com/en_OE/EUR/search?SearchText=Fender%20American%20Professional%20II%20Jazz%20Bass"
-    },
-    oos: [
-      "andertons",
-      "musicstore"
-    ]
+      musicstore: "https://www.musicstore.com/en_OE/EUR/Fender-American-Professional-Jazz-Bass-RW-3-Color-Sunburst/art-BAS0013332-000"
+    }
   },
   157: {
     prices: {

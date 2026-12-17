@@ -1172,28 +1172,23 @@ const TEST_SHOP_BTN = {
   },
   155: {
     prices: {
-      amazon: "$1,689.99",
-      zzounds: "$1,889.99",
-      gear4music: "£1,879.00"
+      zzounds: "$1,849.99",
+      andertons: "£1,949.00",
+      gear4music: "£1,949.00"
     },
-    oos: [
-      "andertons"
-    ]
+    urls: {
+      musicstore: "https://www.musicstore.com/en_OE/EUR/Fender-American-Professional-Precision-Bass-RW-3-Color-Sunburst/art-BAS0013322-000"
+    }
   },
   156: {
     prices: {
-      amazon: "$1,739.99",
-      zzounds: "$1,939.99",
-      gear4music: "£1,849.00"
+      zzounds: "$1,899.99",
+      andertons: "£1,899.00",
+      gear4music: "£1,899.00"
     },
     urls: {
-      andertons: "https://www.andertons.co.uk/search.php?search_query=Fender%20American%20Professional%20II%20Jazz%20Bass",
-      musicstore: "https://www.musicstore.com/en_OE/EUR/search?SearchText=Fender%20American%20Professional%20II%20Jazz%20Bass"
-    },
-    oos: [
-      "andertons",
-      "musicstore"
-    ]
+      musicstore: "https://www.musicstore.com/en_OE/EUR/Fender-American-Professional-Jazz-Bass-RW-3-Color-Sunburst/art-BAS0013332-000"
+    }
   },
   157: {
     prices: {
