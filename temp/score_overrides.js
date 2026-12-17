@@ -1234,6 +1234,7 @@ var GUIDE_SCORES = {
  },
  "pro-basses": {
   "Fender American Ultra II Precision Bass": 9.7,
+  "Fender American Ultra II Precision": 9.7,
   "Music Man StingRay Special": 9.8
  },
  "pro-daw": {
