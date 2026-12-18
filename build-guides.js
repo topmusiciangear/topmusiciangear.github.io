@@ -8816,6 +8816,88 @@ var onlyIds = process.env.ONLY_GUIDES ? process.env.ONLY_GUIDES.split(',') : nul
 // OVERRIDES POR GUIA: textos de tarjeta/facts especificos de UNA guia para productos que
 // aparecen en varias (REGLA: cada guia tiene su texto unico; products.json NUNCA cambia por esto).
 var GUIDE_PRODUCT_OVERRIDES = {
+  'best-digital-pianos': {
+    570: {
+      desc: "The reference console model for demanding pianists at home. Combines the GrandTouch-S mechanics with escapement, CFX and Bösendorfer piano samples with Grand Expression Modeling, immersive 30 W × 2 speakers, Bluetooth audio and MIDI, USB audio interface (44.1 kHz / 24-bit) and a tall cabinet with the presence of an upright piano.",
+      desc_es: "El modelo de consola de referencia para pianistas exigentes en casa. Combina la mecánica GrandTouch-S con escape, muestras de los pianos CFX y Bösendorfer con Grand Expression Modeling, altavoces envolventes de 30 W × 2, Bluetooth de audio y MIDI, interfaz de audio USB (44,1 kHz / 24 bits) y un mueble alto con presencia de piano vertical.",
+      bestFor: {en:"Premium console closest to an acoustic grand",es:"Mueble premium más cercano al piano acústico"},
+      facts: [
+        {"icon":"piano","value":"GrandTouch-S (escapement)","label":{"en":"Keyboard action","es":"Acción del teclado"},"tone":"good"},
+        {"icon":"layers","value":"256","label":{"en":"Polyphony","es":"Polifonía"},"tone":"good"},
+        {"icon":"weight","value":"57 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"}
+      ]
+    },
+    141: {
+      desc: "The portable piano with the best touch in its category. It incorporates 88 keys with the PHA-4 Standard mechanism with escapement and ivory feel, SuperNATURAL sound engine, 256-note polyphony, 22 W stereo speakers and Bluetooth audio and MIDI connectivity.",
+      desc_es: "El piano portátil con mejor pulsación de su categoría. Incorpora 88 teclas con el mecanismo PHA-4 Standard con escape y tacto de marfil, motor de sonido SuperNATURAL, 256 notas de polifonía, altavoces estéreo de 22 W y conectividad Bluetooth de audio y MIDI.",
+      bestFor: {en:"Best-feel portable for serious practice",es:"Portátil con mejor tacto para práctica seria"},
+      facts: [
+        {"icon":"piano","value":"PHA-4 Standard (escapement)","label":{"en":"Keyboard action","es":"Acción del teclado"},"tone":"good"},
+        {"icon":"layers","value":"256","label":{"en":"Polyphony","es":"Polifonía"},"tone":"good"},
+        {"icon":"weight","value":"14.8 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"}
+      ]
+    },
+    140: {
+      desc: "The compact and light successor to the classic P-125. It mounts 88 weighted keys with Graded Hammer Compact (GHC) action, CFX concert piano samples with VRM Lite resonance, USB audio and MIDI interface and Bluetooth (audio depending on region) in only 11.5 kg.",
+      desc_es: "El sucesor compacto y ligero del clásico P-125. Monta 88 teclas contrapesadas con acción Graded Hammer Compact (GHC), muestras del piano de concierto CFX con resonancia VRM Lite, interfaz USB de audio y MIDI y Bluetooth (con audio según la región) en solo 11,5 kg.",
+      bestFor: {en:"Compact home piano with CFX sound",es:"Piano de hogar compacto con sonido CFX"},
+      facts: [
+        {"icon":"piano","value":"GHC (Graded Hammer Compact)","label":{"en":"Keyboard action","es":"Acción del teclado"},"tone":"good"},
+        {"icon":"layers","value":"192","label":{"en":"Polyphony","es":"Polifonía"},"tone":"good"},
+        {"icon":"weight","value":"11.5 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"}
+      ]
+    },
+    567: {
+      desc: "Classic living-room cabinet piano with GrandTouch-E mechanics (with escapement and synthetic ivory and ebony covers), CFX grand piano samples with VRM Lite, 192-note polyphony, three pedals and USB connection to use the Smart Pianist app. It is the ideal option for those who practise seriously at home.",
+      desc_es: "Piano de mueble clásico para el salón con mecánica GrandTouch-E (con escape y cubiertas sintéticas de marfil y ébano), muestras del piano de cola CFX con VRM Lite, 192 notas de polifonía, tres pedales y conexión USB para usar la aplicación Smart Pianist. Es la opción ideal para quienes practican en serio en casa.",
+      bestFor: {en:"Classic living-room console",es:"Mueble clásico para el salón"},
+      facts: [
+        {"icon":"piano","value":"GrandTouch-E (escapement)","label":{"en":"Keyboard action","es":"Acción del teclado"},"tone":"good"},
+        {"icon":"layers","value":"192","label":{"en":"Polyphony","es":"Polifonía"},"tone":"good"},
+        {"icon":"weight","value":"42 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"}
+      ]
+    },
+    565: {
+      desc: "Affordable console piano equipped with the PHA-4 Standard action with escapement, SuperNATURAL sound engine, 256-note polyphony, integrated triple pedal unit and Bluetooth audio and MIDI. It is designed for students and beginners looking for a compact and reliable cabinet.",
+      desc_es: "Piano de consola asequible equipado con la acción PHA-4 Standard con escape, motor de sonido SuperNATURAL, 256 notas de polifonía, pedalera triple integrada y Bluetooth de audio y MIDI. Está pensado para estudiantes y principiantes que buscan un mueble compacto y fiable.",
+      bestFor: {en:"Console with true escapement feel",es:"Mueble con auténtico escape"},
+      facts: [
+        {"icon":"piano","value":"PHA-4 Standard (escapement)","label":{"en":"Keyboard action","es":"Acción del teclado"},"tone":"good"},
+        {"icon":"layers","value":"256","label":{"en":"Polyphony","es":"Polifonía"},"tone":"good"},
+        {"icon":"weight","value":"37 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"}
+      ]
+    },
+    573: {
+      desc: "The entry point to the Arius range with 88 weighted GHS keys, CFX grand samples with VRM Lite, 192-note polyphony and USB connection for digital scores. It includes a fixed cabinet with sliding cover, triple pedal unit with half pedal and 8 W + 8 W speakers.",
+      desc_es: "La puerta de entrada a la gama Arius con 88 teclas contrapesadas GHS, muestras del gran cola CFX con VRM Lite, 192 notas de polifonía y conexión USB para partituras digitales. Incluye mueble fijo con tapa deslizante, triple pedalera con medio pedal y altavoces de 8 W + 8 W.",
+      bestFor: {en:"Most affordable furniture console",es:"Mueble más asequible"},
+      facts: [
+        {"icon":"piano","value":"GHS (no escapement)","label":{"en":"Keyboard action","es":"Acción del teclado"},"tone":"good"},
+        {"icon":"layers","value":"192","label":{"en":"Polyphony","es":"Polifonía"},"tone":"good"},
+        {"icon":"weight","value":"38 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"}
+      ]
+    },
+    572: {
+      desc: "Compact 88-key portable piano that mounts exactly the same PHA-4 Standard keyboard with escapement as the FP-30X. It adds a SuperNATURAL sound engine, Bluetooth MIDI and built-in speakers, offering the most faithful hammer response in its price range.",
+      desc_es: "Piano portátil compacto de 88 teclas que monta exactamente el mismo teclado PHA-4 Standard con escape que el FP-30X. Suma motor de sonido SuperNATURAL, Bluetooth MIDI y altavoces integrados, ofreciendo la respuesta de martillo más fiel en su franja de precio.",
+      bestFor: {en:"First serious piano on a budget",es:"Primer piano serio con presupuesto ajustado"},
+      facts: [
+        {"icon":"piano","value":"PHA-4 Standard (escapement)","label":{"en":"Keyboard action","es":"Acción del teclado"},"tone":"good"},
+        {"icon":"layers","value":"96","label":{"en":"Polyphony","es":"Polifonía"},"tone":"good"},
+        {"icon":"weight","value":"12.6 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"}
+      ]
+    },
+    571: {
+      desc: "Ultrathin 88-key piano with Smart Scaled Hammer Action mechanics, AiR sound engine, 192-note polyphony, battery operation and Bluetooth adapter for audio and MIDI. With just 232 mm of depth, it is designed for small apartments without giving up weighted touch.",
+      desc_es: "Piano ultradelgado de 88 teclas con mecánica Smart Scaled Hammer Action, motor de sonido AiR, 192 notas de polifonía, funcionamiento a pilas y adaptador Bluetooth para audio y MIDI. Con solo 232 mm de fondo, está pensado para pisos pequeños sin renunciar al tacto contrapesado.",
+      bestFor: {en:"Slim apartment piano with full hammer feel",es:"Piano de apartamento fino con tacto de martillo completo"},
+      facts: [
+        {"icon":"piano","value":"Smart Scaled Hammer Action","label":{"en":"Keyboard action","es":"Acción del teclado"},"tone":"good"},
+        {"icon":"layers","value":"192","label":{"en":"Polyphony","es":"Polifonía"},"tone":"good"},
+        {"icon":"weight","value":"11.2 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"}
+      ]
+    }
+  },
   'scarlett-vs-volt': {
     15: {
       desc: "The fourth generation of the most popular interface on the market. It offers 120 dB of dynamic range, two clean preamps with 69 dB of gain capable of moving demanding dynamic microphones, automatic level adjustment with Clip Safe protection, Air mode to add vocal presence and loopback for live shows.",
