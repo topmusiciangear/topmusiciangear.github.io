@@ -973,7 +973,7 @@ var GUIDE_SCORES = {
   "Fender CD-60S Acoustic": 9.6
  },
  "fix-clipping-scarlett": {
-  "Focusrite Scarlett 2i2 4th Gen": 9.7
+  "Focusrite Scarlett 2i2 4th Gen": 9.2
  },
  "fx-plugins": {
   "Soundtoys 5.5 Bundle": 9.8,

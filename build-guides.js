@@ -8816,6 +8816,18 @@ var onlyIds = process.env.ONLY_GUIDES ? process.env.ONLY_GUIDES.split(',') : nul
 // OVERRIDES POR GUIA: textos de tarjeta/facts especificos de UNA guia para productos que
 // aparecen en varias (REGLA: cada guia tiene su texto unico; products.json NUNCA cambia por esto).
 var GUIDE_PRODUCT_OVERRIDES = {
+  'fix-clipping-scarlett': {
+    15: {
+      desc: "The fourth generation of the most popular interface for home studios stands out for incorporating Auto Gain and Clip Safe protection, which automatically adjusts levels to avoid accidental distortion. It also offers 120 dB of dynamic range, preamps with 69 dB of gain capable of moving any dynamic microphone, Air mode to add vocal presence and loopback function for live streams and podcasts.",
+      desc_es: "La cuarta generación de la interfaz más popular para estudios caseros destaca por incorporar Auto Gain y protección Clip Safe, que ajusta automáticamente los niveles para evitar distorsiones accidentales. Además, ofrece 120 dB de rango dinámico, previos con 69 dB de ganancia capaces de mover cualquier micrófono dinámico, modo Air para dar presencia vocal y función loopback para directos y pódcasts.",
+      bestFor: {en:"Best all-around entry interface",es:"La opción de entrada más versátil"},
+      facts: [
+        {"icon":"layers","value":"2-in / 2-out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2, +69 dB gain","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    }
+  },
   'budget-interfaces': {
     53: {
       desc: "Console-grade preamps in a compact format. It packs the same Class-A microphone preamps as Audient\u2019s ASP8024 console (with 58 dB of gain), dual headphone outputs, a JFET DI instrument input and the ScrollControl function for easily managing your monitors.",
