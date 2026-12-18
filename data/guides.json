@@ -4889,14 +4889,14 @@
     "category": "interfaces",
     "image": "img/products/aebe473566.webp",
     "badge": "recommended",
-    "intro": "The Audient iD14 MkII and MOTU M2 are the interfaces that audio engineers buy for themselves when they need something small that sounds big.",
-    "intro_es": "La Audient iD14 MkII y la MOTU M2 son las interfaces que los ingenieros de audio compran para sí mismos cuando necesitan algo pequeño que suene grande.",
+    "intro": "The battle to rule the modern home studio pits two brilliant offerings in its price range against each other: the analogue character of the Audient iD14 MkII’s console preamps versus the surgical conversion and precision metering of the MOTU M2.",
+    "intro_es": "El duelo por reinar en el home studio moderno enfrenta a dos propuestas brillantes en su rango de precio: el carácter analógico de los previos de consola de la Audient iD14 MkII frente a la conversión quirúrgica y los medidores de precisión de la MOTU M2.",
     "sections": [
       {
         "heading": "Is the Audient iD14 MkII the Best for Console-Quality Preamps?",
-        "heading_es": "¿Es la Audient iD14 MkII la mejor para previos de calidad de consola?",
-        "content": "<p><strong>The iD14 MkII inherits preamp design directly from Audient's ASP8024 console range. The same Class-A discrete circuit found in their flagship large-format consoles used in professional studios worldwide.</strong> The result is a preamp with 58dB of gain that sounds warm, detailed, and open, especially on acoustic sources. What truly sets the iD14 apart is its scroll control and monitor management — you can use it as a dedicated monitor controller with talkback, dim, cut, and multiple output assignment. The ADAT expandability lets you grow to 8 additional inputs later, making it the more future-proof option for growing studios.</p>",
-        "content_es": "<p><strong>La iD14 MkII hereda el diseño de su previo directamente de la gama de consolas ASP8024 de Audient — el mismo circuito discreto Clase-A que se encuentra en sus consolas insignia de gran formato utilizadas en estudios profesionales de todo el mundo.</strong> El resultado es un previo con 58 dB de ganancia que suena cálido, detallado y abierto, especialmente en fuentes acústicas. Lo que distingue a la iD14 es su rueda ScrollControl y la gestión de monitores: puedes usarla como un controlador de monitores dedicado con talkback, atenuación, silencio y asignación de múltiples salidas. La expansión ADAT te permite añadir hasta 8 entradas adicionales más adelante, convirtiéndola en la opción con más futuro para estudios en crecimiento.</p>",
+        "heading_es": "¿Es la Audient iD14 MkII la mejor opción por sus previos de consola?",
+        "content": "<p><strong>The iD14 MkII inherits its preamp design directly from Audient’s ASP8024 console range, with the same discrete Class-A circuit found in its large-format desks used in professional studios worldwide.</strong> The result is a preamp with 58 dB of gain that delivers a warm, detailed and open sound, especially on acoustic sources. Add to that the ScrollControl wheel and complete monitor management: you can use it as a dedicated controller with talkback, Dim, Cut and multiple output assignment. Its ADAT expansion also lets you add up to 8 more digital inputs later, making it the option with the most headroom for growing studios.</p>",
+        "content_es": "<p><strong>La iD14 MkII hereda el diseño de sus previos directamente de la gama de consolas ASP8024 de Audient, con el mismo circuito discreto Clase A presente en sus mesas de gran formato utilizadas en estudios profesionales de todo el mundo.</strong> El resultado es un previo con 58 dB de ganancia que ofrece un sonido cálido, detallado y abierto, especialmente en fuentes acústicas. A esto se suman la rueda ScrollControl y una completa gestión de monitores: puedes utilizarla como un controlador dedicado con talkback, atenuación (Dim), silencio (Cut) y asignación de múltiples salidas. Además, su expansión ADAT permite añadir hasta 8 entradas digitales más adelante, convirtiéndola en la opción con mayor proyección para estudios en crecimiento.</p>",
         "products": [
           53
         ],
@@ -4910,9 +4910,9 @@
       },
       {
         "heading": "Is the MOTU M2 the Best for Converter Quality?",
-        "heading_es": "¿Es la MOTU M2 la mejor para calidad de convertidores?",
-        "content": "<p><strong>The MOTU M2 packs the same converter technology as the company's flagship 8A-AVB interfaces, delivering 120dB of dynamic range on the input and 123dB on the output — class-leading specs at this price.</strong> The full-color LCD screen gives you real-time metering for both inputs that is accurate and easy to read from across the room. The loopback feature is implemented at the hardware level, meaning zero-latency routing for streaming without complex software configuration. ESS Sabre32 Ultra DAC technology ensures your headphone output is reference-grade accurate.</p>",
-        "content_es": "<p><strong>La MOTU M2 incorpora la misma tecnología de convertidores que las interfaces insignia 8A-AVB de la compañía, ofreciendo 120 dB de rango dinámico en la entrada y 123 dB en la salida, especificaciones líderes en su clase a este precio.</strong> La pantalla LCD a color te proporciona una medición en tiempo real precisa y fácil de leer desde cualquier lugar de la habitación. La función de loopback está implementada en hardware, lo que permite encaminar con latencia cero para streaming sin configuración compleja de software. La tecnología ESS Sabre32 Ultra DAC garantiza que tu salida de auriculares sea precisa como referencia.</p>",
+        "heading_es": "¿Es la MOTU M2 la mejor por calidad de convertidores?",
+        "content": "<p><strong>The MOTU M2 incorporates the renowned ESS Sabre32 Ultra conversion technology, offering 115 dB of dynamic range on the inputs and 120 dB on the main outputs — outstanding figures for its price segment.</strong> Its full-colour LCD screen provides precise real-time level meters that are easy to read from anywhere in the room. Its integrated loopback also lets you route computer audio with no latency and no complex setup for streaming, while the ESS Sabre32 DAC guarantees a clean, detailed headphone output.</p>",
+        "content_es": "<p><strong>La MOTU M2 incorpora la reconocida tecnología de conversión ESS Sabre32 Ultra, ofreciendo 115 dB de rango dinámico en las entradas y 120 dB en las salidas principales, cifras sobresalientes en su segmento de precio.</strong> Su pantalla LCD a todo color ofrece medidores de nivel precisos en tiempo real y fáciles de leer desde cualquier punto de la sala. Además, su función de loopback integrada permite enrutar el audio del ordenador sin latencia y sin configuraciones complejas para streaming, mientras que el DAC ESS Sabre32 garantiza una salida de auriculares de gran limpieza y detalle.</p>",
         "products": [
           54
         ],
@@ -4926,9 +4926,9 @@
       },
       {
         "heading": "Which Matters More — Preamp Character or Converter Specs?",
-        "heading_es": "¿Qué importa más — el carácter del previo o las especificaciones del convertidor?",
-        "content": "<p><strong>The Audient iD14 prioritizes preamp character and monitor control, while the MOTU M2 focuses on conversion accuracy and technical performance.</strong> Audient designed the iD14 to sound like an expensive console channel — a touch of harmonic richness and a musical top end that flatters microphones. MOTU built the M2 to be the most accurate capture device possible, with vanishingly low noise and distortion. For mixing and critical listening, the M2's converters are revelatory. For tracking vocals and acoustic guitar, the iD14's preamps make everything sound just a bit more expensive. You cannot have both in one box at this price.</p>",
-        "content_es": "<p><strong>La Audient iD14 prioriza el carácter del previo y el control de monitores, mientras que la MOTU M2 se centra en la precisión de conversión y el rendimiento técnico.</strong> Audient diseñó la iD14 para sonar como un canal de consola costoso: un toque de riqueza armónica y unos agudos musicales que favorecen a las voces. MOTU construyó la M2 para ser el dispositivo de captura más preciso posible, con ruido y distorsión extremadamente bajos. Para la mezcla y la escucha crítica, los convertidores de la M2 son realmente reveladores. Para grabar voces y guitarra acústica, los previos de la iD14 hacen que todo suene un poco más caro. No puedes tener ambos en una sola caja a este precio.</p>",
+        "heading_es": "¿Qué importa más: el carácter del previo o la calidad de conversión?",
+        "content": "<p><strong>The Audient iD14 MkII prioritises preamp musicality and monitor control, while the MOTU M2 bets on technical precision and transparency.</strong> Audient designed the iD14 to deliver the harmonic richness and smooth top end typical of an analogue console, which especially flatters voices and acoustic guitars. MOTU, for its part, built the M2 to capture the signal with the highest possible fidelity, with extremely low noise and distortion levels. For mixing or critical listening, the M2’s converters are very revealing; for recording characterful acoustic sources, the iD14’s preamps make the difference. It is hard to combine both virtues in a single interface at this price range.</p>",
+        "content_es": "<p><strong>La Audient iD14 MkII prioriza la musicalidad del previo y el control de monitores, mientras que la MOTU M2 apuesta por la precisión técnica y la transparencia.</strong> Audient diseñó la iD14 para aportar el toque de riqueza armónica y los agudos suaves propios de una consola analógica, algo que favorece especialmente a las voces y guitarras acústicas. Por su parte, MOTU construyó la M2 para capturar la señal con la máxima fidelidad posible, con niveles de ruido y distorsión extremadamente bajos. Para mezclar o realizar escucha crítica, los convertidores de la M2 resultan muy reveladores; para grabar fuentes acústicas con personalidad, los previos de la iD14 marcan la diferencia. Es difícil reunir ambas virtudes en una sola interfaz de este rango de precio.</p>",
         "products": [
           53
         ],
@@ -4942,9 +4942,9 @@
       },
       {
         "heading": "Audient iD14 MkII or MOTU M2: Which Wins for Your Studio?",
-        "heading_es": "Audient iD14 MkII o MOTU M2: ¿cuál gana para tu estudio?",
-        "content": "<p><strong>If you record primarily vocals and acoustic instruments and want a preamp that brings out the best in your microphones, the Audient iD14 MkII is the one.</strong> Its monitor control features and ADAT expansion make it the more complete studio hub. If you mix or produce electronic music where transparent conversion matters most, the MOTU M2 is the technical winner with its ESS DAC and class-leading dynamic range. For producers who do a bit of everything, both are excellent. The iD14 for character, the M2 for accuracy.</p> <p>See how the iD14 MkII and M2 rank against the rest in <a href=\"/guides/best-interface.html\" class=\"guide-link-btn\">best audio interface guide</a> Both are pro-grade choices, so let your preferred sound character and workflow decide the winner.</p>",
-        "content_es": "<p><strong>Si grabas principalmente voces e instrumentos acústicos y quieres un previo que saque lo mejor de los micrófonos, la Audient iD14 MkII es la indicada.</strong> Sus funciones de control de monitores y la expansión ADAT la convierten en el centro de estudio más completo. Si mezclas o produces música electrónica donde la conversión transparente es lo que más importa, la MOTU M2 es la ganadora técnica con su ESS DAC y rango dinámico líder en su clase. Para productores que hacen un poco de todo, ambas son excelentes: la iD14 para carácter, la M2 para precisión.</p> <p>Mira cómo la iD14 MkII y la M2 se posicionan frente al resto en nuestra <a href=\"/guides/best-interface_es.html\" class=\"guide-link-btn\">guía de la mejor interfaz de audio</a>. Ambas son opciones serias para un estudio, así que deja que tu sonido preferido y tu proceso decidan el ganador.</p>",
+        "heading_es": "Audient iD14 MkII o MOTU M2: ¿cuál encaja mejor en tu estudio?",
+        "content": "<p><strong>If you regularly record voices and acoustic instruments and want a preamp that gets the most out of your microphones, the Audient iD14 MkII is the right choice.</strong> Its monitor control features and the ability to expand it over ADAT make it a very complete control centre. If instead you produce electronic music or focus on mixing and want a totally neutral conversion, the MOTU M2 stands out thanks to its ESS Sabre32 chip and visual meters unique in its category. For versatile producers, either one will more than deliver: the iD14 brings character and the M2 offers surgical precision.</p><p>You can compare both models side by side in <a href=\"/guides/best-interface.html\" class=\"guide-link-btn\">our best audio interface guide</a>. Both are very serious tools for any home studio, so let your workflow decide the winner.</p>",
+        "content_es": "<p><strong>Si grabas habitualmente voces e instrumentos acústicos y buscas un previo que saque todo el partido a tus micrófonos, la Audient iD14 MkII es la elección acertada.</strong> Sus funciones de control de monitores y la posibilidad de ampliarla por ADAT la convierten en un centro de control muy completo. En cambio, si produces música electrónica o te centras en la mezcla y buscas una conversión totalmente neutra, la MOTU M2 destaca gracias a su chip ESS Sabre32 y unos medidores visuales únicos en su categoría. Para productores versátiles, cualquiera de las dos cumplirá con creces: la iD14 aporta carácter y la M2 ofrece precisión quirúrgica.</p><p>Puedes comparar ambos modelos frente a frente en nuestra <a href=\"/guides/best-interface_es.html\" class=\"guide-link-btn\">guía de las mejores interfaces de audio</a>. Ambas son herramientas muy serias para cualquier home studio, así que deja que tu flujo de trabajo decida la ganadora.</p>",
         "products": [
           53
         ],
@@ -4957,13 +4957,11 @@
         "specs": {}
       }
     ],
-    "conclusion": "<p>The difference is in the details, and <span class=\"product-name\">Audient iD14 MkII</span> wins there. The same Class-A mic pres found in Audient's ASP8024 console.</p>",
-    "conclusion_es": "<p>La diferencia está en los detalles, y ahí gana <span class=\"product-name\">Audient iD14 MkII</span>. Los mismos previos de micrófono Clase A que se encuentran en la consola ASP8024 de Audient.</p>",
-    "verdict": "<p><strong>Side by side, <span class=\"product-name\">Audient iD14 MkII</span> comes out ahead.</strong> Console-grade preamps in a compact interface. The same Class-A mic pres found in Audient's ASP8024 console. Dual headphone outputs and JFET DI input for instruments.</p><p><strong><span class=\"product-name\">MOTU M2</span></strong> — The best value in its class. Full-color LCD metering, ESS Sabre32 Ultra DAC, and loopback for streaming.</p>",
-    "verdict_es": "<p><strong>Puestos uno frente al otro, <span class=\"product-name\">Audient iD14 MkII</span> sale mejor.</strong> Preamplificadores con calidad de consola en una interfaz compacta. Los mismos previos de micrófono Clase A que se encuentran en la consola ASP8024 de Audient. Salidas de auriculares duales y entrada DI JFET para instrumentos.</p><p><strong><span class=\"product-name\">MOTU M2</span></strong> — La mejor relación calidad-precio de su clase. Medidores LCD a todo color, DAC ESS Sabre32 Ultra y loopback para streaming.</p>",
+    "conclusion": "<p>If I had to keep one for daily work, I’d pick the <span class=\"product-name\">Audient iD14 MkII</span>. In the end, when you are recording voices or guitars, what makes the difference is having good preamps that respond well from minute one, a beefy JFET input to plug a bass or guitar straight in, and the peace of mind of being able to expand it over ADAT as the studio grows. The <span class=\"product-name\">MOTU M2</span> is a marvel for what it costs, but the Audient gives you an extra point of solidity and musicality.</p>",
+    "conclusion_es": "<p>Si me tengo que quedar con una para trabajar a diario, elijo la <span class=\"product-name\">Audient iD14 MkII</span>. Al final, cuando estás grabando voces o guitarras, lo que marca la diferencia es tener unos buenos previos que respondan bien desde el minuto uno, una entrada JFET con cuerpo para enchufar el bajo o la guitarra directa y la tranquilidad de poder ampliarla por ADAT si el estudio crece. La <span class=\"product-name\">MOTU M2</span> es una maravilla por lo que cuesta, pero la Audient te da un punto extra de solidez y musicalidad.</p>",
+    "verdict": "<p><strong>The <span class=\"product-name\">Audient iD14 MkII</span> wins this comparison thanks to its Class-A microphone preamps derived from the ASP8024 console, its JFET instrument input, its dual headphone outputs and its ADAT expandability.</strong> It is the most complete and musical interface for recording voices and instruments at home.</p><p><strong><span class=\"product-name\">MOTU M2</span></strong> — The best value-for-money option if you prioritise transparent conversion, with ESS Sabre32 Ultra converters, a full-colour LCD screen and hardware loopback for streaming.</p>",
+    "verdict_es": "<p><strong>La <span class=\"product-name\">Audient iD14 MkII</span> gana esta comparativa gracias a sus previos de micrófono Clase A heredados de la consola ASP8024, su entrada de instrumento JFET, la doble salida de auriculares y la posibilidad de ampliarla por ADAT.</strong> Es la interfaz más completa y musical para grabar voces e instrumentos en casa.</p><p><strong><span class=\"product-name\">MOTU M2</span></strong> — La mejor opción por relación calidad-precio si priorizas la conversión transparente, con convertidores ESS Sabre32 Ultra, pantalla LCD a todo color y loopback por hardware para streaming.</p>",
     "featuredProducts": [
-      53,
-      53,
       53,
       54
     ],
@@ -4985,10 +4983,10 @@
       "brand2": "MOTU",
       "rating1": 4.7,
       "rating2": 4.6,
-      "faq_q1_en": "I record acoustic guitar and want my first real interface — do I chase previo character or converter quality ?",
-      "faq_a1_en": "Buy the MOTU M2 for the best value — ESS Sabre32 Ultra conversion, accurate LCD metering and hardware loopback make it a bargain. Buy the Audient iD14 MkII if you record vocals and guitars and want console-grade Class-A previos plus a dedicated JFET DI. The M2 is the smarter budget buy; the iD14 is worth the premium for live mic and instrument recording.",
-      "faq_q2_en": "What is the difference between the Audient iD14 MkII and the MOTU M2?",
-      "faq_a2_en": "The MOTU M2 is a 2-in/2-out interface with ESS Sabre32 Ultra DACs, full-color LCD meters and hardware loopback for streaming. The Audient iD14 MkII is a 2-in/4-out unit with the same Class-A previo circuits as Audient mixing consoles, a dedicated JFET DI for guitar and bass, and a 2-in/2-out USB audio interface plus a separate monitor output. The M2 wins on conversion and metering; the iD14 wins on previo quality and the guitar DI.",
+      "faq_q1_en": "I record acoustic guitar and want my first serious interface: should I look for preamp character or converter quality?",
+      "faq_a1_en": "Choose the MOTU M2 if you want the best value for money: ESS Sabre32 Ultra conversion, very precise LCD meters and hardware loopback at a very affordable price. Go for the Audient iD14 MkII if you record voices and acoustic or electric guitars and want Class-A preamps with console character plus a dedicated JFET instrument input. In short: the M2 is the more balanced buy if your budget is tight, while the iD14 justifies the price difference for acoustic and live-instrument recording.",
+      "faq_q2_en": "What is the main difference between the Audient iD14 MkII and the MOTU M2?",
+      "faq_a2_en": "The MOTU M2 is a 2x2 interface that stands out for its ESS Sabre32 Ultra DAC chip, full-colour LCD screen with real-time meters, 5-pin MIDI ports and hardware loopback for streaming. The Audient iD14 MkII is a 2x4 unit (expandable to 10x4 over ADAT) with the same Class-A preamp circuits as Audient’s large-format consoles, a JFET instrument input for guitar and bass, and dual headphone outputs. The M2 wins on visualisation and MIDI connectivity; the iD14 wins on preamp quality, extra outputs and expansion capability.",
       "specs": [
         {
           "label_es": "Preamplificadores",
@@ -5029,36 +5027,36 @@
       "best2_es": "Precisión de convertidores",
       "key1_es": "Preamplificador de Grado Consola con 58dB de Ganancia",
       "key2_es": "Convertidores ESS Sabre32 con 120dB de Rango dinámico",
-      "faq_q1_es": "Grabo guitarra acústica y quiero mi primera interfaz seria — ¿busco carácter de previo o calidad de convertidores?",
-      "faq_a1_es": "Compra el MOTU M2 por la mejor relación calidad-precio — conversión ESS Sabre32 Ultra, medidores LCD precisos y loopback por hardware lo convierten en un chollo. Compra el Audient iD14 MkII si grabas voces y guitarras y quieres previos Clase-A de grado consola más un DI JFET dedicado. El M2 es la compra económica más inteligente; el iD14 justifica el sobrecoste para grabación en vivo con micro e instrumento.",
-      "faq_q2_es": "¿Cuál es la diferencia entre el Audient iD14 MkII y el MOTU M2?",
-      "faq_a2_es": "El MOTU M2 es una interfaz 2-in/2-out con DAC ESS Sabre32 Ultra, medidores LCD a todo color y loopback por hardware para streaming. El Audient iD14 MkII es una unidad 2-in/4-out con los mismos circuitos de previo Clase-A que las consolas Audient, un DI JFET dedicado para guitarra y bajo, y una salida de monitor separada. El M2 gana en conversión y medidores; el iD14 gana en calidad de previo y el DI de guitarra.",
-      "faq_q3_en": "Do these interfaces need extra software to get started?",
-      "faq_a3_en": "Both are plug-and-play. The MOTU M2 is class-compliant, so it works with no drivers on macOS and with a simple driver install on Windows. The Audient iD14 MkII also installs quickly and includes the Audient iD software console for routing and headphone mix control. Neither requires an account or subscription to start recording.",
-      "faq_q4_en": "Is the Audient iD14 MkII worth more than the MOTU M2?",
-      "faq_a4_en": "For most home producers, no — unless you value the previos. The MOTU M2 has ESS Sabre32 Ultra conversion and loud, accurate metering that are genuinely excellent with ESS conversion and clear metering for home producers who prioritize accurate capture. The iD14 MkII justifies its premium with console-grade Class-A previos and a dedicated JFET DI that guitarists and singers will notice. If you record a lot of live mic and instrument takes, pay for the iD14; if you mostly use soft synths and loops, save the money with the M2.",
-      "faq_q5_en": "Which interface has better driver stability for Windows users?",
-      "faq_a5_en": "The Audient iD14 MkII has class-compliant drivers that work reliably across Windows versions with minimal setup. The MOTU M2 uses MOTU's own driver which is also stable but occasionally requires updates. Both are solid, but Audient's simpler driver setup edges ahead for Windows users.",
-      "faq_q3_es": "¿Necesitan software extra estas interfaces para empezar?",
-      "faq_a3_es": "Ambas son conectar y usar. El MOTU M2 es class-compliant, así que funciona sin drivers en macOS y con una instalación simple en Windows. El Audient iD14 MkII también se instala rápido e incluye la consola de software Audient iD para enrutamiento y control de la mezcla de auriculares. Ninguna requiere cuenta ni suscripción para empezar a grabar.",
-      "faq_q4_es": "¿Merece la pena el Audient iD14 MkII más que el MOTU M2?",
-      "faq_a4_es": "Para la mayoría de productores en casa, no — salvo que valores los previos. El MOTU M2 tiene conversión ESS Sabre32 Ultra y medidores precisos y visibles, excelentes a mitad de precio, así que es la mejor opción en relación calidad-precio. El iD14 MkII justifica su prima con previos Clase-A de grado consola y un DI JFET dedicado que guitarristas y cantantes notarán. Si grabas muchas tomas en vivo con micro y guitarra, paga por la iD14; si usas sobre todo soft synths y loops, ahorra con la M2.",
-      "faq_q5_es": "¿Qué interfaz tiene mejores controladores para usuarios de Windows?",
-      "faq_a5_es": "La Audient iD14 MkII tiene controladores class-compliant que funcionan en todas las versiones de Windows. La MOTU M2 usa su propio controlador que también es estable pero requiere actualizaciones. Audient es más simple para Windows."
+      "faq_q1_es": "Grabo guitarra acústica y quiero mi primera interfaz seria, ¿busco carácter de previo o calidad de convertidores?",
+      "faq_a1_es": "Elige la MOTU M2 si buscas la mejor relación calidad-precio, ya que ofrece conversión ESS Sabre32 Ultra, medidores LCD muy precisos y loopback por hardware a un precio muy ajustado. Opta por la Audient iD14 MkII si vas a grabar voces y guitarras acústicas o eléctricas y quieres previos Clase A con carácter de consola más una entrada de instrumento JFET dedicada. En resumen: la M2 es la compra más equilibrada si tienes el presupuesto justo, mientras que la iD14 justifica la diferencia de precio para grabación acústica y de instrumentos en vivo.",
+      "faq_q2_es": "¿Cuál es la principal diferencia entre la Audient iD14 MkII y la MOTU M2?",
+      "faq_a2_es": "La MOTU M2 es una interfaz 2x2 que destaca por su chip DAC ESS Sabre32 Ultra, su pantalla LCD a todo color con medidores en tiempo real, puertos MIDI de 5 pines y loopback por hardware para streaming. La Audient iD14 MkII es una unidad 2x4 (ampliable a 10x4 por ADAT) con los mismos circuitos de previo Clase A que las consolas de gran formato de Audient, una entrada de instrumento JFET para guitarra y bajo, y doble salida de auriculares. La M2 destaca en visualización y conectividad MIDI; la iD14 gana en calidad de previo, salidas extra y capacidad de expansión.",
+      "faq_q3_en": "Do these interfaces need additional software to start working?",
+      "faq_a3_en": "Both are ready to connect and record from the first minute. The MOTU M2 and the Audient iD14 MkII are both natively compatible (class-compliant) on macOS without installing drivers, while on Windows you just need to download the official installer to enable low-latency ASIO and their control panels (Audient iD for the mixer and loopback on the Audient). Neither requires paid subscriptions to start working.",
+      "faq_q4_en": "Is it worth paying more for the Audient iD14 MkII over the MOTU M2?",
+      "faq_a4_en": "It depends on how you work in your studio. The MOTU M2 is usually a bit cheaper and offers ESS Sabre32 Ultra conversion and excellent visual meters, making it ideal if you mainly produce with virtual synths, samples and electronic music. The Audient iD14 MkII justifies that small extra spend thanks to its Class-A preamps, JFET DI input, 4 line outputs and the ability to add 8 more channels over ADAT — advantages you will appreciate especially if you frequently record real voices and instruments.",
+      "faq_q5_en": "Which interface offers better drivers for Windows users?",
+      "faq_a5_en": "Both come with dedicated, very stable ASIO drivers for Windows 10 and 11. The MOTU M2 has historically stood out for exceptionally low round-trip latency figures on Windows thanks to its optimised drivers. The Audient iD14 MkII also offers very solid and stable performance through its official Audient iD installer, although it is advisable to connect it to a USB-C port that supplies enough power.",
+      "faq_q3_es": "¿Necesitan software adicional estas interfaces para empezar a funcionar?",
+      "faq_a3_es": "Ambas están listas para conectar y grabar desde el primer minuto. Tanto la MOTU M2 como la Audient iD14 MkII son compatibles de forma nativa (class-compliant) en macOS sin necesidad de instalar controladores, mientras que en Windows basta con descargar su instalador oficial para habilitar la baja latencia ASIO y sus paneles de control (Audient iD para el mezclador y loopback en la Audient). Ninguna requiere crear suscripciones de pago para empezar a trabajar.",
+      "faq_q4_es": "¿Merece la pena pagar más por la Audient iD14 MkII frente a la MOTU M2?",
+      "faq_a4_es": "Depende de cómo trabajes en tu estudio. La MOTU M2 suele ser algo más económica y ofrece conversión ESS Sabre32 Ultra y unos medidores visuales excelentes, por lo que resulta ideal si produces principalmente con sintetizadores virtuales, samples y música electrónica. La Audient iD14 MkII justifica ese pequeño desembolso extra gracias a sus previos Clase A, su entrada DI JFET, sus 4 salidas de línea y la posibilidad de añadir 8 canales más por ADAT, ventajas que agradecerás especialmente si grabas voces e instrumentos reales con frecuencia.",
+      "faq_q5_es": "¿Qué interfaz ofrece mejores controladores para usuarios de Windows?",
+      "faq_a5_es": "Ambas cuentan con controladores ASIO dedicados y muy estables para Windows 10 y 11. La MOTU M2 destaca históricamente por ofrecer cifras de latencia de ida y vuelta excepcionalmente bajas en Windows gracias a sus drivers optimizados. Por su parte, la Audient iD14 MkII también ofrece un rendimiento muy sólido y estable mediante su instalador oficial Audient iD, aunque conviene asegurarse de conectarla a un puerto USB-C que suministre suficiente energía."
     },
     "comparison": {
       "rows": [
         {
           "label": "Best For",
           "label_es": "Ideal para",
-          "val1": "Home studio with console preamps",
-          "val2": "Budget home recording",
-          "val1_es": "Home studio con preamps de consola",
-          "val2_es": "Grabación doméstica económica"
+          "val1": "Home studio with console preamps and expansion",
+          "val2": "Budget home recording, streaming and precise metering",
+          "val1_es": "Home studio con previos de consola y expansión",
+          "val2_es": "Grabación doméstica, streaming y medidores precisos"
         },
         {
           "label": "Year",
-          "label_es": "Año",
+          "label_es": "Año de lanzamiento",
           "val1": "2021",
           "val2": "2020",
           "val1_es": "2021",
@@ -5067,58 +5065,58 @@
         {
           "label": "Connectivity",
           "label_es": "Conectividad",
-          "val1": "USB-C (USB 3.0)",
-          "val2": "USB-C (USB 2.0)",
-          "val1_es": "USB-C (USB 3.0)",
-          "val2_es": "USB-C (USB 2.0)"
+          "val1": "USB-C (USB 2.0 protocol)",
+          "val2": "USB-C (USB 2.0 protocol)",
+          "val1_es": "USB-C (protocolo USB 2.0)",
+          "val2_es": "USB-C (protocolo USB 2.0)"
         },
         {
           "label": "Inputs",
           "label_es": "Entradas",
-          "val1": "2x combo XLR + 1x JFET inst + ADAT in",
-          "val2": "2x combo XLR/TRS mic/line/Hi-Z",
-          "val1_es": "2x combo XLR + 1x JFET inst + ADAT in",
-          "val2_es": "2x combo XLR/TRS mic/line/Hi-Z"
+          "val1": "2 combo XLR/TRS + 1 JFET instrument + optical ADAT input (up to 8 channels)",
+          "val2": "2 combo XLR/TRS (mic/line/Hi-Z)",
+          "val1_es": "2 combos XLR/TRS + 1 instrumento JFET + entrada óptica ADAT (hasta 8 canales)",
+          "val2_es": "2 combos XLR/TRS (micrófono/línea/Hi-Z)"
         },
         {
           "label": "Outputs",
           "label_es": "Salidas",
-          "val1": "4x line out + 2x HP",
-          "val2": "2x TRS line + 2x RCA + 1x HP",
-          "val1_es": "4x line out + 2x HP",
-          "val2_es": "2x TRS line + 2x RCA + 1x HP"
+          "val1": "4 TRS line + 2 headphones (6.35 mm and 3.5 mm jack)",
+          "val2": "2 main TRS + 2 RCA (duplicated) + 1 headphones",
+          "val1_es": "4 de línea TRS + 2 auriculares (jack 6,3 mm y minijack 3,5 mm)",
+          "val2_es": "2 principales TRS + 2 RCA (duplicadas) + 1 auriculares"
         },
         {
-          "label": "Sample Rate",
-          "label_es": "Tasa de muestreo",
-          "val1": "96 kHz / 24-bit",
-          "val2": "192 kHz / 24-bit",
-          "val1_es": "96 kHz / 24-bit",
-          "val2_es": "192 kHz / 24-bit"
+          "label": "Max resolution",
+          "label_es": "Resolución máxima",
+          "val1": "24-bit / 96 kHz",
+          "val2": "24-bit / 192 kHz",
+          "val1_es": "24 bits / 96 kHz",
+          "val2_es": "24 bits / 192 kHz"
         },
         {
           "label": "Preamp Gain",
           "label_es": "Ganancia de preamplificador",
-          "val1": "58 dB (mic)",
-          "val2": "+60 dB (mic) / +57 dB (line)",
-          "val1_es": "58 dB (mic)",
-          "val2_es": "+60 dB (mic) / +57 dB (line)"
+          "val1": "58 dB (microphone)",
+          "val2": "+60 dB (microphone) / +57 dB (line)",
+          "val1_es": "58 dB (micrófono)",
+          "val2_es": "+60 dB (micrófono) / +57 dB (línea)"
         },
         {
           "label": "Dynamic Range",
           "label_es": "Rango dinámico",
-          "val1": "120 dB (ADC) / 125.5 dB (out)",
-          "val2": "120 dB (ESS Sabre32)",
-          "val1_es": "120 dB (ADC) / 125,5 dB (out)",
-          "val2_es": "120 dB (ESS Sabre32)"
+          "val1": "120 dB (A/D) / 125.5 dB (D/A)",
+          "val2": "115 dB (A/D) / 120 dB (D/A ESS Sabre32)",
+          "val1_es": "120 dB (A/D) / 125,5 dB (D/A)",
+          "val2_es": "115 dB (A/D) / 120 dB (D/A ESS Sabre32)"
         },
         {
           "label": "DSP",
-          "label_es": "DSP",
-          "val1": "N/A (software mixer)",
-          "val2": "N/A (ESS Sabre32 Ultra DAC)",
-          "val1_es": "N/D (mezclador por software)",
-          "val2_es": "N/A (ESS Sabre32 Ultra DAC)"
+          "label_es": "Procesamiento DSP",
+          "val1": "No (Audient iD software mixer)",
+          "val2": "No (hardware-direct monitoring)",
+          "val1_es": "No (mezclador Audient iD por software)",
+          "val2_es": "No (monitorización directa por hardware)"
         },
         {
           "label": "MIDI I/O",
@@ -5126,31 +5124,31 @@
           "val1": "No",
           "val2": "Yes (5-pin DIN)",
           "val1_es": "No",
-          "val2_es": "Sí (DIN 5-pin)"
+          "val2_es": "Sí (DIN de 5 pines)"
         },
         {
           "label": "Loopback",
           "label_es": "Loopback",
-          "val1": "No",
-          "val2": "Yes",
-          "val1_es": "No",
-          "val2_es": "Sí"
+          "val1": "Yes (via Audient iD mixer)",
+          "val2": "Yes (hardware-integrated)",
+          "val1_es": "Sí (vía mezclador Audient iD)",
+          "val2_es": "Sí (integrado en hardware)"
         },
         {
           "label": "Bus Powered",
-          "label_es": "Alimentación USB",
-          "val1": "Yes",
-          "val2": "Yes",
-          "val1_es": "Sí",
-          "val2_es": "Sí"
+          "label_es": "Alimentación por bus",
+          "val1": "Yes (requires high-current USB-C port)",
+          "val2": "Yes (standard USB bus)",
+          "val1_es": "Sí (requiere puerto USB-C de alta corriente)",
+          "val2_es": "Sí (bus USB estándar)"
         },
         {
           "label": "Special Features",
-          "label_es": "Características especiales",
-          "val1": "ScrollControl, MIDI, ADAT expandable",
-          "val1_es": "ScrollControl, MIDI, ADAT expandible",
-          "val2": "ESS Sabre32 DAC, LCD meters, MIDI, loopback",
-          "val2_es": "DAC ESS Sabre32, medidores LCD, MIDI, loopback"
+          "label_es": "Funciones destacadas",
+          "val1": "ScrollControl, JFET input, ADAT expansion and monitor control",
+          "val1_es": "ScrollControl, entrada JFET, expansión ADAT y control de monitores",
+          "val2": "ESS Sabre32 converters, colour LCD, MIDI and DC-coupled outputs",
+          "val2_es": "Convertidores ESS Sabre32, pantalla LCD a color, MIDI y salidas DC-coupled"
         }
       ]
     },
@@ -5166,60 +5164,60 @@
         "name": "Audient iD14 MkII",
         "name_es": "Audient iD14 MkII",
         "pros": [
-          "Console mic preamp from ASP4816 class-A discrete topology with 74dB gain",
-          "iD Scroll Control lets volume knob control any DAW parameter",
-          "ADAT input adds 8 channels for total of 10",
-          "Direct monitor with built-in talkback",
-          "Discrete JFET instrument input for warm DI recording"
+          "ASP8024-HE console preamps: a discrete Class-A circuit with 58 dB of clean, musical gain, identical to Audient’s large-format desks",
+          "ScrollControl wheel: lets you use the main volume knob as a control wheel to adjust any parameter of your DAW or plugins",
+          "Optical ADAT expansion: adds up to 8 additional digital inputs for a total of 10 simultaneous input channels",
+          "Monitor control and talkback: includes dedicated Dim and Cut buttons plus a talkback function using any connected microphone or the computer mic",
+          "JFET instrument input: a discrete circuit designed to add harmonic warmth when recording guitars and basses straight in"
         ],
         "pros_es": [
-          "preamplificador de consola ASP4816 con topología clase-A discreta y 74dB de ganancia",
-          "El iD Scroll Control permite controlar cualquier parámetro del DAW desde el mando de volumen",
-          "ADAT añade 8 canales para total de 10",
-          "Monitoreo directo con talkback incorporado",
-          "Entrada JFET discreta para grabación DI cálida"
+          "Previos de consola ASP8024-HE: circuito discreto Clase A con 58 dB de ganancia limpia y musical, idéntico al de las mesas de gran formato de Audient",
+          "Rueda ScrollControl: permite usar el potencioméetro principal de volumen como rueda de control para ajustar cualquier parámetro de tu DAW o plugins",
+          "Expansión óptica ADAT: añade hasta 8 entradas digitales adicionales para alcanzar un total de 10 canales de entrada simultáneos",
+          "Control de monitores y talkback: incluye botones dedicados de atenuación (Dim), silencio (Cut) y función talkback usando cualquier micrófono conectado o el micro del ordenador",
+          "Entrada de instrumento JFET: circuito discreto diseñado para aportar calidez armónica al grabar guitarras y bajos directamente por línea"
         ],
         "cons": [
-          "Loop-back requires separate software installation",
-          "Bundled software minimal with only Cubase lite",
-          "Headphone outputs share cue mix no independent routing",
-          "USB-C port recessed causing drops with thick cables"
+          "No MIDI ports: unlike the MOTU M2, it lacks 5-pin MIDI connectors for controlling external synths or keyboards",
+          "Shared headphone mix: although it has two front outputs (6.35 mm jack and 3.5 mm mini-jack), both receive exactly the same mix",
+          "Demanding on USB power: delivering full 48V phantom power requires connecting to a modern USB-C port (at least 900 mA / 1.5 A)",
+          "No dedicated physical controls on the front: adjusting parameters like loopback, phase invert or high-pass filter depends on the Audient iD software mixer"
         ],
         "cons_es": [
-          "El loop-back requiere instalar un software por separado",
-          "Software incluido mínimo: solo Cubase Lite",
-          "Las salidas de auriculares comparten la misma mezcla sin routing independiente",
-          "El puerto USB-C empotrado causa cortes con cables gruesos"
+          "Sin puertos MIDI: a diferencia de la MOTU M2, carece de conectores MIDI de 5 pines para controlar sintetizadores o teclados externos",
+          "Mezcla de auriculares compartida: aunque dispone de dos salidas frontales (jack de 6,3 mm y minijack de 3,5 mm), ambas reciben exactamente la misma mezcla",
+          "Exigente con la alimentación USB: para entregar los 48V de alimentación phantom a pleno rendimiento requiere conectarse a un puerto USB-C moderno (de al menos 900 mA / 1,5 A)",
+          "Sin controles físicos dedicados en el frontal: el ajuste de parámetros como loopback, inversión de fase o filtro paso alto depende del mezclador por software Audient iD"
         ]
       },
       {
         "name": "MOTU M2",
         "name_es": "MOTU M2",
         "pros": [
-          "ESS Sabre32 Ultra DAC 120dB dynamic range same as premium mastering DACs",
-          "Full-color LCD with real-time metering for all I/O",
-          "Hardware loop-back with two independent stereo channels",
-          "DC-coupled outputs for control voltage to modular synths",
-          "CueMix DSP zero-latency monitoring with per-channel EQ"
+          "ESS Sabre32 Ultra conversion: delivers 120 dB of dynamic range on the main outputs and headphone quality worthy of much costlier gear",
+          "Full-colour LCD screen: shows precise real-time level meters for both inputs and outputs, unique in its price range",
+          "Integrated loopback: makes it easy to blend computer audio with microphones in real time, ideal for streaming, podcasting or video calls",
+          "DC-coupled outputs: let you send control voltage (CV) signals from your DAW to modulate analogue synths or Eurorack systems",
+          "Full MIDI connectivity: includes 5-pin MIDI IN/OUT ports on the rear panel, plus balanced TRS and unbalanced RCA outputs"
         ],
         "pros_es": [
-          "DAC ESS Sabre32 Ultra con 120dB, el mismo que usan los DAC de mastering",
-          "LCD a color con medidores en tiempo real para toda la E/S",
-          "Loop-back hardware con dos canales estéreo independientes",
-          "Salidas DC-coupled para voltaje control a sintetizadores",
-          "CueMix DSP monitoreo latencia cero EQ por canal"
+          "Conversión ESS Sabre32 Ultra: ofrece 120 dB de rango dinámico en las salidas principales y una calidad de auriculares digna de equipos mucho más costosos",
+          "Pantalla LCD a todo color: muestra medidores de nivel precisos en tiempo real tanto para las entradas como para las salidas, algo único en su rango de precio",
+          "Loopback integrado: facilita la mezcla del audio del ordenador con los micrófonos en tiempo real, ideal para streaming, pódcast o videollamadas",
+          "Salidas acopladas en CC (DC-coupled): permiten enviar señales de voltaje de control (CV) desde el DAW para modular sintetizadores analógicos o sistemas Eurorack",
+          "Conectividad MIDI completa: incorpora puertos MIDI IN/OUT de 5 pines en el panel trasero, además de salidas balanceadas TRS y no balanceadas RCA"
         ],
         "cons": [
-          "MOTU driver installation complex requiring separate packages",
-          "Driver updates lag months after major OS releases",
-          "CueMix UI looks outdated with no dark mode",
-          "Mic preamps only 60dB gain audible noise above 50dB"
+          "No DSP mixer or internal effects: unlike higher-end MOTU models (such as the UltraLite-mk5), it does not include CueMix software or DSP EQ/reverb",
+          "No expansion: it is strictly limited to its 2 physical inputs and 2 outputs, with no optical ADAT input for adding channels in the future",
+          "Single headphone output: it has only one 6.35 mm front connector, versus the Audient’s two simultaneous outputs",
+          "Basic monitoring control: direct monitoring is activated through front buttons with no way to create custom submixes by software"
         ],
         "cons_es": [
-          "La instalación del driver de MOTU es compleja y requiere paquetes por separado",
-          "Las actualizaciones llegan meses después del lanzamiento del sistema operativo",
-          "La interfaz CueMix se ve anticuada y no tiene modo oscuro",
-          "Los previos solo ofrecen 60dB de ganancia y ruido audible por encima de 50dB"
+          "Sin mezclador DSP ni efectos internos: a diferencia de modelos superiores de MOTU (como la UltraLite-mk5), no incluye el software CueMix ni ecualización o reverberación por DSP",
+          "Sin posibilidad de expansión: está limitada estrictamente a sus 2 entradas y 2 salidas físicas, sin entrada óptica ADAT para ampliar canales en el futuro",
+          "Una sola salida de auriculares: cuenta únicamente con un conector frontal de 6,3 mm, frente a las dos salidas simultáneas de la Audient",
+          "Control de monitorización básico: la escucha directa se activa mediante botones frontales sin posibilidad de crear submezclas personalizadas por software"
         ]
       }
     ],

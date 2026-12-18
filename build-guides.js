@@ -321,6 +321,10 @@ var QF_ES_MAP = {
   '2 preamps, up to +65 dB (76 dB range)': '2 previos, hasta +65 dB (rango de 76 dB)',
   '4x4 analog in/out (12x12 ADAT)': '4x4 anal\u00f3gicas (12x12 ADAT)',
   '2x6 analog in/out (10x6 ADAT)': '2x6 anal\u00f3gicas (10x6 ADAT)',
+  '2x4 analog in/out (10x4 ADAT)': '2x4 anal\u00f3gicas (10x4 ADAT)',
+  '2x2 analog in/out': '2x2 anal\u00f3gicas',
+  '2 preamps (58 dB)': '2 previos (58 dB)',
+  '2 preamps (60 dB)': '2 previos (60 dB)',
   '2-in / 4-out (+ ADAT)': '2 entradas / 4 salidas (+ ADAT)',
   '2-in / 5-out': '2 entradas / 5 salidas',
   '200W RMS (pair)': '200W RMS (par)',
@@ -8804,6 +8808,28 @@ var onlyIds = process.env.ONLY_GUIDES ? process.env.ONLY_GUIDES.split(',') : nul
 // OVERRIDES POR GUIA: textos de tarjeta/facts especificos de UNA guia para productos que
 // aparecen en varias (REGLA: cada guia tiene su texto unico; products.json NUNCA cambia por esto).
 var GUIDE_PRODUCT_OVERRIDES = {
+  'audient-vs-motu': {
+    53: {
+      desc: "Professional console sound in a desktop format. It packs the same 58 dB Class-A preamps as Audient's large-format ASP8024 desks, plus a beefy JFET instrument input for recording guitars and basses straight in. It also includes dual headphone outputs, 8-channel optical ADAT expansion and the ScrollControl wheel for handling your monitors and DAW with total comfort.",
+      desc_es: "Sonido de consola profesional en formato de escritorio. Monta los mismos previos Clase A de 58 dB que las mesas de gran formato ASP8024 de Audient, acompanados de una entrada de instrumento JFET con mucho cuerpo para grabar guitarras y bajos por linea. Además, incluye doble salida de auriculares, expansión óptica ADAT de 8 canales y la rueda ScrollControl para manejar tus monitores y tu DAW con total comodidad.",
+      bestFor: {en:"Console preamps at home",es:"Previos de consola en casa"},
+      facts: [
+        {"icon":"layers","value":"2x4 analog in/out (10x4 ADAT)","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2 preamps (58 dB)","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    54: {
+      desc: "The best value in its class for home studios. ESS Sabre32 Ultra DAC converters, built-in loopback for streaming and a full-color LCD with real-time level meters for all inputs and outputs — unique at this price.",
+      desc_es: "La mejor relación calidad-precio de su categoría para home studio. Equipa conversores DAC ESS Sabre32 Ultra, función loopback integrada para streaming y una pantalla LCD a todo color con medidores de nivel en tiempo real para todas sus entradas y salidas, algo único en su rango de precio.",
+      bestFor: {en:"Precise conversion and metering",es:"Conversión y medidores precisos"},
+      facts: [
+        {"icon":"layers","value":"2x2 analog in/out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2 preamps (60 dB)","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C (USB 2.0)","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    }
+  },
   'apollo-vs-babyface': {
     17: {
       desc: "The absolute reference for professional portable recording. Combines RME\u2019s legendary drivers with SteadyClock FS jitter suppression and pristine AD/DA conversion. Its TotalMix FX mixer offers a routing matrix with FX sends and submixes with zero latency, while its drivers keep response ultra-fast both live and when playing demanding virtual instruments.",
