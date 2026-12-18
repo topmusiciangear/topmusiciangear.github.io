@@ -8816,6 +8816,18 @@ var onlyIds = process.env.ONLY_GUIDES ? process.env.ONLY_GUIDES.split(',') : nul
 // OVERRIDES POR GUIA: textos de tarjeta/facts especificos de UNA guia para productos que
 // aparecen en varias (REGLA: cada guia tiene su texto unico; products.json NUNCA cambia por esto).
 var GUIDE_PRODUCT_OVERRIDES = {
+  'rme-vs-motu': {
+    54: {
+      desc: "The best value for money in its category for home studios. It features ESS Sabre32 Ultra DAC converters, a built-in loopback function for streaming and a full-colour LCD with real-time level meters for all its inputs and outputs, something unique in its price range.",
+      desc_es: "La mejor relación calidad-precio de su categoría para estudios domésticos. Equipa convertidores DAC ESS Sabre32 Ultra, función loopback integrada para streaming y una pantalla LCD a todo color con medidores de nivel en tiempo real para todas sus entradas y salidas, algo único en su rango de precio.",
+      bestFor: {en:"Budget home recording",es:"Grabación doméstica económica"},
+      facts: [
+        {"icon":"layers","value":"2-in / 2-out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2 preamps, 60 dB gain","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C (USB 2.0)","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    }
+  },
   'premium-interfaces': {
     183: {
       desc: "Professional 188-channel USB 3.0 interface with RME\u2019s legendary driver stability. It integrates 135 dB D/A conversion, SteadyClock FS clock, a 48-channel TotalMix FX mixer, autonomous DURec recording to USB memories, MADI connectivity and four Hi-Z instrument inputs.",
