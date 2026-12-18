@@ -8816,6 +8816,68 @@ var onlyIds = process.env.ONLY_GUIDES ? process.env.ONLY_GUIDES.split(',') : nul
 // OVERRIDES POR GUIA: textos de tarjeta/facts especificos de UNA guia para productos que
 // aparecen en varias (REGLA: cada guia tiene su texto unico; products.json NUNCA cambia por esto).
 var GUIDE_PRODUCT_OVERRIDES = {
+  'premium-interfaces': {
+    183: {
+      desc: "Professional 188-channel USB 3.0 interface with RME\u2019s legendary driver stability. It integrates 135 dB D/A conversion, SteadyClock FS clock, a 48-channel TotalMix FX mixer, autonomous DURec recording to USB memories, MADI connectivity and four Hi-Z instrument inputs.",
+      desc_es: "Interfaz profesional USB 3.0 de 188 canales con la legendaria estabilidad de controladores de RME. Integra conversi\u00f3n D/A de 135 dB, reloj SteadyClock FS, mezclador TotalMix FX de 48 canales, grabaci\u00f3n aut\u00f3noma DURec a memorias USB, conectividad MADI y cuatro entradas de instrumento Hi-Z.",
+      bestFor: {en:"Touring and complex routing",es:"Giras y enrutamiento complejo"},
+      facts: [
+        {"icon":"gauge","value":"D/A 135 dB","label":{"en":"Conversion","es":"Conversi\u00f3n"},"tone":"good"},
+        {"icon":"microphone","value":"Transparent","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB 3.0 + MADI","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    513: {
+      desc: "A 16\u00d722-channel rack interface over Thunderbolt 3 equipped with eight Unison preamps and HEXA Core UAD processing. It lets you record with Neve, API and Manley emulations without perceptible latency, adding built-in monitor correction, automatic gain, 7.1 support and a 130 dB dual-crystal clock.",
+      desc_es: "Interfaz en formato rack de 16\u00d722 canales por Thunderbolt 3 equipada con ocho previos Unison y procesamiento HEXA Core UAD. Permite grabar con emulaciones de Neve, API y Manley sin latencia perceptible, sumando correcci\u00f3n de monitores integrada, ganancia autom\u00e1tica, soporte 7.1 y reloj de doble cristal de 130 dB.",
+      bestFor: {en:"Band tracking with UAD DSP",es:"Grabaci\u00f3n de bandas con DSP UAD"},
+      facts: [
+        {"icon":"gauge","value":"D/A 130 dB","label":{"en":"Conversion","es":"Conversi\u00f3n"},"tone":"good"},
+        {"icon":"microphone","value":"8\u00d7 Unison","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"Thunderbolt 3 (Tipo-C)","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    512: {
+      desc: "A USB-C desktop interface compatible with AES67 and Dante networks. It incorporates two Neumann preamps up to +78 dB, a touchscreen with DSP processing (equalisation, dynamics and reverb), 136 dBA reference conversion up to 192 kHz and a dual headphone amplifier with crossfeed function.",
+      desc_es: "Interfaz de sobremesa USB-C compatible con redes AES67 y Dante. Incorpora dos previos Neumann de hasta +78 dB, pantalla t\u00e1ctil con procesamiento DSP (ecualizaci\u00f3n, din\u00e1mica y reverb), conversi\u00f3n de referencia de 136 dBA hasta 192 kHz y doble amplificador de auriculares con funci\u00f3n crossfeed.",
+      bestFor: {en:"Reference conversion, 2 pres",es:"Conversi\u00f3n de referencia con 2 pres"},
+      facts: [
+        {"icon":"gauge","value":"A/D 136 dBA","label":{"en":"Conversion","es":"Conversi\u00f3n"},"tone":"good"},
+        {"icon":"microphone","value":"2\u00d7 Neumann, 78 dB","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C + AES67/RAVENNA","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    676: {
+      desc: "A 24\u00d732-channel Thunderbolt 3 flagship with eight discrete console preamps (75 dB and Smartgain), 32-bit/192 kHz ESS conversion (133 dB) and ultra-fast native recording at 0.99 ms. macOS only, it includes DB25, ADAT, dual monitor outputs and physical ORBIT impedance control to shape dynamic and ribbon microphones.",
+      desc_es: "Buque insignia de 24\u00d732 canales por Thunderbolt 3 con ocho previos discretos de consola (75 dB y Smartgain), conversi\u00f3n ESS de 32 bits/192 kHz (133 dB) y grabaci\u00f3n nativa ultrarr\u00e1pida a 0,99 ms. Exclusiva para macOS, incluye puertos DB25, ADAT, doble salida de monitores y control f\u00edsico de impedancia ORBIT para moldear micr\u00f3fonos din\u00e1micos y de cinta.",
+      bestFor: {en:"Console sound, 8 pres",es:"Sonido de consola con 8 pres"},
+      facts: [
+        {"icon":"gauge","value":"32-bit/192 kHz ESS","label":{"en":"Conversion","es":"Conversi\u00f3n"},"tone":"good"},
+        {"icon":"microphone","value":"8\u00d7 consola, 75 dB","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"Thunderbolt 3","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    515: {
+      desc: "A USB-C interface and monitor controller designed for immersive mixing up to 9.1.6 Dolby Atmos via 16 analogue outputs. It integrates a dual DSP processor with 32 room calibration profiles, eight-band EQ per channel, bass management, ADAT/AES ports and two console preamps with a clean/colour switch.",
+      desc_es: "Interfaz USB-C y controlador de monitores dise\u00f1ado para mezcla inmersiva hasta 9.1.6 Dolby Atmos mediante 16 salidas anal\u00f3gicas. Integra doble procesador DSP con 32 perfiles de calibraci\u00f3n de sala, ecualizaci\u00f3n de ocho bandas por canal, gesti\u00f3n de graves, puertos ADAT/AES y dos previos de consola con interruptor limpio/color.",
+      bestFor: {en:"Immersive monitoring control",es:"Control de monitorizaci\u00f3n inmersiva"},
+      facts: [
+        {"icon":"gauge","value":"D/A 126.5 dB","label":{"en":"Conversion","es":"Conversi\u00f3n"},"tone":"good"},
+        {"icon":"microphone","value":"2\u00d7 consola","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C + ADAT/AES","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    677: {
+      desc: "A 1U rack interface with 30\u00d744 channels and dual Thunderbolt 3 and USB connectivity. It gathers twelve discrete 75 dB preamps, 24-bit/192 kHz conversion (130 dB) with AFC clock, room acoustic correction and a hybrid platform of 6 DSP and 2 FPGA with 50 integrated effects at near-zero latency.",
+      desc_es: "Interfaz de rack 1U de 30\u00d744 canales con doble conectividad Thunderbolt 3 y USB. Re\u00fane doce previos discretos de 75 dB, conversi\u00f3n a 24 bits/192 kHz (130 dB) con reloj AFC, correcci\u00f3n ac\u00fasticas de sala y una plataforma h\u00edbrida de 6 DSP y 2 FPGA con 50 efectos integrados a latencia casi nula.",
+      bestFor: {en:"DSP tracking with 12 pres",es:"Grabaci\u00f3n con DSP y 12 previos"},
+      facts: [
+        {"icon":"gauge","value":"130 dB, AFC clock","label":{"en":"Conversion","es":"Conversi\u00f3n"},"tone":"good"},
+        {"icon":"microphone","value":"12\u00d7 discretos, 75 dB","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"Thunderbolt 3 + USB","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    }
+  },
   'portable-interfaces': {
     17: {
       desc: "The absolute reference for professional portable recording. Combines RME\u2019s legendary drivers with SteadyClock FS jitter suppression and pristine AD/DA conversion. Its TotalMix FX mixer offers effect sends and submixes at zero latency, maintaining an ultra-fast response both live and when playing demanding virtual instruments.",
