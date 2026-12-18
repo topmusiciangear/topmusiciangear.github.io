@@ -317,6 +317,8 @@ var QF_ES_MAP = {
   '2 Hi-Z + 2 mic pres': '2 Hi-Z + 2 previos de micro',
   '2-in / 2-out': '2 entradas / 2 salidas',
   '2-in / 4-out': '2 entradas / 4 salidas',
+  '4-in / 4-out analog (12x12 with ADAT)': '4 entradas / 4 salidas analógicas (12x12 con ADAT)',
+  '2 preamps, up to +65 dB (76 dB range)': '2 previos, hasta +65 dB (rango de 76 dB)',
   '2-in / 4-out (+ ADAT)': '2 entradas / 4 salidas (+ ADAT)',
   '2-in / 5-out': '2 entradas / 5 salidas',
   '200W RMS (pair)': '200W RMS (par)',
@@ -8797,6 +8799,26 @@ const outDir = path.join(dir, 'guides');
 if (!fs.existsSync(outDir)) fs.mkdirSync(outDir);
 
 var onlyIds = process.env.ONLY_GUIDES ? process.env.ONLY_GUIDES.split(',') : null;
+// OVERRIDES POR GUIA: textos de tarjeta/facts especificos de UNA guia para productos que
+// aparecen en varias (REGLA: cada guia tiene su texto unico; products.json NUNCA cambia por esto).
+var GUIDE_PRODUCT_OVERRIDES = {
+  'apollo-vs-babyface': {
+    17: {
+      desc: "The absolute reference for professional portable recording. Combines RME\u2019s legendary drivers with SteadyClock FS jitter suppression and pristine AD/DA conversion. Its TotalMix FX mixer offers a routing matrix with FX sends and submixes with zero latency, while its drivers keep response ultra-fast both live and when playing demanding virtual instruments.",
+      desc_es: "La referencia absoluta en grabaci\u00f3n port\u00e1til profesional. Combina los legendarios controladores de RME con la supresi\u00f3n de jitter SteadyClock FS y una conversi\u00f3n AD/DA impecable. Su mezclador TotalMix FX ofrece una matriz de enrutamiento con env\u00edos de efectos y submezclas sin latencia, mientras sus drivers mantienen una respuesta ultrarr\u00e1pida tanto en directo como al tocar instrumentos virtuales exigentes.",
+      facts: [
+        {"icon":"layers","value":"4-in / 4-out analog (12x12 with ADAT)","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2 preamps, up to +65 dB (76 dB range)","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB 2.0","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    16: {
+      desc: "Elite-class 10x6 Thunderbolt 3 interface for Mac and Windows. UAD-2 DUO or QUAD Core processing, two Unison preamps with Auto-Gain, 24-bit/192 kHz conversion and the Essentials+ plugin bundle for near-zero-latency tracking. Its Unison technology reconfigures the input impedance and gain to replicate classic preamps like Neve or API.",
+      desc_es: "Interfaz de \u00e9lite 10x6 Thunderbolt 3 para Mac y Windows. Incorpora procesamiento UAD-2 DUO o QUAD Core, dos preamplificadores Unison con funci\u00f3n Auto-Gain, conversi\u00f3n de 24 bits/192 kHz y el paquete de plugins Essentials+ para grabar con latencia casi nula. Su tecnolog\u00eda Unison reconfigura la impedancia y ganancia de entrada para replicar previos cl\u00e1sicos como Neve o API."
+    }
+  }
+};
+
 guides.forEach((guide, idx) => {
   if (onlyIds && onlyIds.indexOf(guide.id) === -1) return;
   // AUTO: portada = foto del ganador (producto con mayor score de esta guia)
@@ -8822,6 +8844,21 @@ guides.forEach((guide, idx) => {
     });
     if(best && best.img) guide.image = best.img;
   })();
+  // Aplicar overrides de tarjeta SOLO para esta guia (restaurar despues del build EN+ES)
+  const GPO = GUIDE_PRODUCT_OVERRIDES[guide.id];
+  const GPO_SAVED = {};
+  if (GPO) {
+    Object.keys(GPO).forEach(function(pid){
+      const pr = products.find(function(p){ return p.id === Number(pid); });
+      if(!pr) return;
+      GPO_SAVED[pid] = { desc: pr.desc, desc_es: pr.desc_es, facts: pr.facts, bestFor: pr.bestFor };
+      const ov = GPO[pid];
+      if(ov.desc !== undefined) pr.desc = ov.desc;
+      if(ov.desc_es !== undefined) pr.desc_es = ov.desc_es;
+      if(ov.bestFor !== undefined) pr.bestFor = ov.bestFor;
+      if(ov.facts !== undefined) pr.facts = ov.facts;
+    });
+  }
   ['en', 'es'].forEach(lang => {
     const html = buildGuidePage(guide, lang, idx);
     const filename = lang === 'es' ? `${guide.id}_es.html` : `${guide.id}.html`;
@@ -8830,6 +8867,13 @@ guides.forEach((guide, idx) => {
     if (guide.id === "best-drum-machine" && lang === "es") { console.log("DEBUG WRITE:", html.includes("dólar") ? "DOLAR" : "EURO"); }
     if (guide.id === "best-drum-machine" && lang === "es") console.log("DEBUG HTML DrumBrute ES:", html.includes("dólar") ? "DOLAR" : (html.includes("euro") ? "EURO" : "NEITHER"));
   });
+  if (GPO_SAVED && Object.keys(GPO_SAVED).length) {
+    Object.keys(GPO_SAVED).forEach(function(pid){
+      const pr = products.find(function(p){ return p.id === Number(pid); });
+      const sv = GPO_SAVED[pid];
+      pr.desc = sv.desc; pr.desc_es = sv.desc_es; pr.facts = sv.facts; pr.bestFor = sv.bestFor;
+    });
+  }
 });
 
 // ===== GENERATE SITEMAP =====
