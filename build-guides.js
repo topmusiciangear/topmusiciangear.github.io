@@ -951,7 +951,10 @@ var TMG_ABOUT_ES = {
 };
 function tmgCatCrumb(cat, isEs) {
   var e = TMG_CAT_NAMES[cat];
-  var name = e ? (isEs ? e[1] : e[0]) : String(cat || '').replace(/_/g, ' ').replace(/\b\w/g, function(c) { return c.toUpperCase(); });
+  // Categorias fuera del mapa (ej. starter-studio en 'misc', sin seccion propia):
+  // migaja "Guias" que lleva a la home, vista de TODAS las guias (sin ?cat=).
+  if (!e) return { name: isEs ? 'Guías' : 'Guides', url: (isEs ? '/es/' : '/') + '#guides' };
+  var name = isEs ? e[1] : e[0];
   var url = (isEs ? '/es/' : '/') + '?cat=' + encodeURIComponent(cat || '') + '#guides';
   return { name: name, url: url };
 }
@@ -8404,7 +8407,7 @@ header{position:sticky!important;top:0!important;transform:none!important}
         <a href="${isEs ? '/es/' : '/'}">${isEs ? 'Inicio' : 'Home'}</a> / <a href="${tmgCatCrumb(guide.category, isEs).url}">${tmgCatCrumb(guide.category, isEs).name}</a> / <span>${title}</span>
       </nav>
       <div class="guide-back-row">
-        <a href="${isEs ? '/es/' : '/'}?cat=${guide.category}#guides" class="guide-back-btn">${icon('arrow-left', 'fa-solid')} ${isEs ? 'Volver a guías' : 'Back to Guides'}</a>
+        <a href="${tmgCatCrumb(guide.category, isEs).url}" class="guide-back-btn">${icon('arrow-left', 'fa-solid')} ${isEs ? 'Volver a guías' : 'Back to Guides'}</a>
       </div>
       <div class="guide-detail-header">
         <h1 class="guide-detail-title">${title}</h1>
@@ -8483,7 +8486,7 @@ header{position:sticky!important;top:0!important;transform:none!important}
         </div>
       </div>
       <div class="guide-back-row">
-        <a href="${isEs ? '/es/' : '/?cat=' + guide.category + '#guides'}" class="guide-back-btn">${icon('arrow-left', 'fa-solid')} ${isEs ? 'Volver a guías' : 'Back to Guides'}</a>
+        <a href="${tmgCatCrumb(guide.category, isEs).url}" class="guide-back-btn">${icon('arrow-left', 'fa-solid')} ${isEs ? 'Volver a guías' : 'Back to Guides'}</a>
       </div>
     </div>
 
@@ -8797,7 +8800,10 @@ var onlyIds = process.env.ONLY_GUIDES ? process.env.ONLY_GUIDES.split(',') : nul
 guides.forEach((guide, idx) => {
   if (onlyIds && onlyIds.indexOf(guide.id) === -1) return;
   // AUTO: portada = foto del ganador (producto con mayor score de esta guia)
+  // EXCEPCION manual: guias con portada propia (NUNCA sobrescrita por el ganador)
+  const GUIDE_COVER_OVERRIDES = { 'starter-studio': 'img/starter-studio.jpg' };
   (function(){
+    if (GUIDE_COVER_OVERRIDES[guide.id]) { guide.image = GUIDE_COVER_OVERRIDES[guide.id]; return; }
     const ids = new Set();
     (guide.featuredProducts||[]).forEach(p=>ids.add(p));
     (guide.sections||[]).forEach(s=>(s.products||[]).forEach(p=>ids.add(p)));
