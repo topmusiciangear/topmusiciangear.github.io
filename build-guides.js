@@ -7452,9 +7452,9 @@ function scoreBadge(p, lang) {
 // text stays untouched in data/products.json.
 const CARD_WORDS_TARGET = 42;      // same length as the Yamaha P-225 card
 const CARD_WORDS_MIN = 38;         // good enough, stop adding sentences
-const CARD_WORDS_MAX = 70;         // 2-3 words over the target is fine, more is not
-const CARD_WORDS_HARD_MAX = 80;    // finish a whole sentence before cutting it
-const CARD_WORDS_LAST_RESORT = 90; // better a long complete sentence than a stub
+const CARD_WORDS_MAX = 80;         // 2-3 words over the target is fine, more is not
+const CARD_WORDS_HARD_MAX = 90;    // finish a whole sentence before cutting it
+const CARD_WORDS_LAST_RESORT = 100; // better a long complete sentence than a stub
 
 // Words that must never be the last thing on a card (dangling connectors).
 const CARD_STOP_WORDS = /^(y|e|o|u|ni|que|con|sin|para|por|de|del|en|a|al|la|el|los|las|un|una|unos|unas|su|sus|and|or|but|with|for|of|in|to|the|a|an|that|which|while|desde|hasta|entre|sobre|como|más|menos|muy|per|clase|class)$/i;
@@ -8816,6 +8816,98 @@ var onlyIds = process.env.ONLY_GUIDES ? process.env.ONLY_GUIDES.split(',') : nul
 // OVERRIDES POR GUIA: textos de tarjeta/facts especificos de UNA guia para productos que
 // aparecen en varias (REGLA: cada guia tiene su texto unico; products.json NUNCA cambia por esto).
 var GUIDE_PRODUCT_OVERRIDES = {
+  'budget-interfaces': {
+    53: {
+      desc: "Console-grade preamps in a compact format. It packs the same Class-A microphone preamps as Audient\u2019s ASP8024 console (with 58 dB of gain), dual headphone outputs, a JFET DI instrument input and the ScrollControl function for easily managing your monitors.",
+      desc_es: "Preamplificadores con calidad de consola en un formato compacto. Incorpora los mismos previos de micr\u00f3fono Clase A de la consola ASP8024 de Audient (con 58 dB de ganancia), doble salida de auriculares, entrada de instrumento DI JFET y la funci\u00f3n ScrollControl para gestionar los monitores con facilidad.",
+      bestFor: {en:"Warm console preamps for home studios",es:"Previos c\u00e1lidos de consola en casa"},
+      facts: [
+        {"icon":"layers","value":"2-in / 4-out (+ ADAT)","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2 Clase A (58 dB)","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    18: {
+      desc: "Solid State Logic in an interface. Legendary SSL 4K preamps, Legacy 4K analogue channel strip, and professional monitoring features. Updated MKII with 32-bit/192 kHz converters. SSL preamps offer 64 dB of gain, while MIDI I/O, DC-coupled outputs and loopback suit keyboards and streaming.",
+      desc_es: "El car\u00e1cter de Solid State Logic en tu escritorio. Incluye los cl\u00e1sicos previos SSL con 64 dB de ganancia, el circuito anal\u00f3gico Legacy 4K y funciones avanzadas de monitorizaci\u00f3n. Su versi\u00f3n renovada ofrece conversi\u00f3n a 32 bits / 192 kHz, puertos MIDI, salidas DC-coupled y loopback para teclados y directos.",
+      bestFor: {en:"High-headroom recording and MIDI",es:"Grabaci\u00f3n con mucho margen y MIDI"},
+      facts: [
+        {"icon":"layers","value":"2-in / 4-out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2 (64 dB)","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    54: {
+      desc: "One of the best value-for-money ratios in its category for home studios. ESS Sabre32 Ultra DAC converters, built-in loopback for streaming and a full-color LCD with real-time level meters for all inputs and outputs.",
+      desc_es: "Una de las mejores relaciones calidad-precio de su categor\u00eda para estudios caseros. Equipa convertidores DAC ESS Sabre32 Ultra, funci\u00f3n loopback integrada para streaming y una pantalla LCD a todo color con medidores de nivel en tiempo real para todas sus entradas y salidas.",
+      bestFor: {en:"Clear metering and great conversion",es:"Medici\u00f3n clara y gran conversi\u00f3n"},
+      facts: [
+        {"icon":"layers","value":"2-in / 2-out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2 (60 dB)","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C (USB 2.0)","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    15: {
+      desc: "The fourth generation of the most popular interface on the market. It offers 120 dB of dynamic range, preamps with 69 dB of gain capable of moving any dynamic microphone, Air mode to add vocal presence and loopback routing for streaming and podcasts.",
+      desc_es: "La cuarta generaci\u00f3n de la interfaz m\u00e1s popular del mercado. Ofrece 120 dB de rango din\u00e1mico, previos con 69 dB de ganancia capaces de mover cualquier micr\u00f3fono din\u00e1mico, modo Air para aportar presencia vocal y enrutamiento loopback para streaming y p\u00f3dcasts.",
+      bestFor: {en:"Best all-around entry interface",es:"La opci\u00f3n de entrada m\u00e1s vers\u00e1til"},
+      facts: [
+        {"icon":"layers","value":"2-in / 2-out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2 (69 dB)","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    263: {
+      desc: "A 2-in/2-out USB-C interface combining a Vintage mode (based on the classic UA 610 valve preamp) with a real analogue compressor inspired by the mythical 1176. It features 24-bit/192 kHz conversion, 55 dB of clean gain, MIDI connections and an excellent headphone amplifier.",
+      desc_es: "Interfaz USB-C de 2 entradas y 2 salidas que combina un modo Vintage (basado en el cl\u00e1sico previo a v\u00e1lvulas UA 610) con un compresor anal\u00f3gico real inspirado en el limitador 1176. Cuenta con conversi\u00f3n a 24 bits / 192 kHz, 55 dB de ganancia limpia, conexiones MIDI y un excelente amplificador de auriculares.",
+      bestFor: {en:"Finished vocals with analog compression",es:"Voces pulidas con compresi\u00f3n anal\u00f3gica"},
+      facts: [
+        {"icon":"layers","value":"2-in / 2-out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2, Vintage 610 + compresor 76 (55 dB)","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    55: {
+      desc: "Universal Audio sound quality with simple, direct handling. Its Vintage mode emulates the classic UA 610 valve preamp, accompanied by two preamps with 55 dB of clean gain, 24-bit/192 kHz conversion, MIDI connections, direct monitoring and a retro-styled metal chassis.",
+      desc_es: "Calidad de sonido Universal Audio con un manejo sencillo y directo. Su modo Vintage emula el cl\u00e1sico previo a v\u00e1lvulas UA 610, acompa\u00f1ado de dos previos con 55 dB de ganancia limpia, conversi\u00f3n a 24 bits / 192 kHz, conexiones MIDI, monitorizaci\u00f3n directa y un chasis met\u00e1lico de est\u00e9tica retro.",
+      bestFor: {en:"Vintage-toned home recording",es:"Grabaci\u00f3n casera con tono vintage"},
+      facts: [
+        {"icon":"layers","value":"2-in / 2-out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2, modo Vintage 610 (55 dB)","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    262: {
+      desc: "A compact 2-in/2-out USB-C interface designed for recording without complications. It stands out for its Smartgain system, which adjusts levels automatically while you play, plus 58 dB of clean gain, a JFET instrument input, loopback and direct USB power.",
+      desc_es: "Interfaz USB-C compacta de 2 entradas y 2 salidas pensada para grabar sin complicaciones. Destaca por su sistema Smartgain, que ajusta los niveles autom\u00e1ticamente mientras tocas, adem\u00e1s de ofrecer 58 dB de ganancia limpia, entrada de instrumento JFET, loopback y alimentaci\u00f3n directa por USB.",
+      bestFor: {en:"Easy recording for beginners",es:"Grabaci\u00f3n sencilla para principiantes"},
+      facts: [
+        {"icon":"layers","value":"2-in / 2-out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2 EVO (58 dB)","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    550: {
+      desc: "A 24-bit/96 kHz USB 2.0 interface in 1U rack format with 18 inputs and 20 outputs, equipped with 8 MIDAS-designed preamps with phantom power. Includes dual headphone outputs, latency-free direct monitoring, MIDI and optical ADAT expansion to reach up to 16 preamps by connecting an ADA8200 module.",
+      desc_es: "Interfaz USB 2.0 en formato rack de 18 entradas y 20 salidas, equipada con 8 previos dise\u00f1ados por MIDAS con alimentaci\u00f3n phantom. Incluye conversi\u00f3n a 24 bits / 96 kHz, doble salida de auriculares, monitorizaci\u00f3n directa sin latencia, MIDI y expansi\u00f3n \u00f3ptica ADAT para alcanzar hasta 16 previos conectando un m\u00f3dulo ADA8200.",
+      bestFor: {en:"Multi-mic drums and bands on a budget",es:"Bater\u00edas y bandas con presupuesto ajustado"},
+      facts: [
+        {"icon":"layers","value":"18-in / 20-out (+ ADAT)","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"8, dise\u00f1o MIDAS","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB 2.0 (Tipo-B)","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    551: {
+      desc: "A 2-in/2-out USB-C interface powered by USB, with 110 dB of dynamic range and conversion up to 24-bit/192 kHz. It integrates a rear USB-A port (up to 250 mA) for MIDI controllers, 5-pin MIDI ports and stereo loopback. Includes a complete software package with Ableton Live Lite, Analog Lab Intro, 4 Arturia effects, Guitar Rig 6 LE and 3-month subscriptions to Auto-Tune and Splice.",
+      desc_es: "Interfaz USB-C de 2 entradas y 2 salidas alimentada por USB, con 110 dB de rango din\u00e1mico y conversi\u00f3n hasta 24 bits / 192 kHz. Integra un puerto USB-A trasero (hasta 250 mA) para controladores MIDI, puertos MIDI de 5 pines y loopback est\u00e9reo. Incluye un completo paquete de software con Ableton Live Lite, Analog Lab Intro, 4 efectos de Arturia, Guitar Rig 6 LE y suscripciones de 3 meses a Auto-Tune y Splice.",
+      bestFor: {en:"Laptop producers needing hub plus software",es:"Productores con port\u00e1til que buscan hub y software"},
+      facts: [
+        {"icon":"layers","value":"2-in / 2-out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2 (56 dB)","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C + hub USB-A","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    }
+  },
   'best-interface': {
     17: {
       desc: "The absolute reference for professional portable recording. Combines RME\u2019s legendary drivers with SteadyClock FS jitter suppression and pristine AD/DA conversion. Its TotalMix FX mixer offers a routing matrix with FX sends and submixes with zero latency, while its drivers keep response ultra-fast both live and when playing demanding virtual instruments.",
