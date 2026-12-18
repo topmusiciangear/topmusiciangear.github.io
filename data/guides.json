@@ -33475,14 +33475,14 @@
     "category": "interfaces",
     "image": "img/products/807c3e6806.webp",
     "badge": "topQuality",
-    "intro": "An audio interface is the bridge between your instruments and your computer. It converts analog signals (from microphones and guitars) into digital data your DAW can record, and converts digital audio back into analog so you can hear it through headphones or speakers. This guide covers every type of interface — from budget USB sticks to professional rackmount units.",
-    "intro_es": "Una interfaz de audio es el puente entre los instrumentos y tu ordenador. Convierte señales analógicas (de micrófonos y guitarras) en datos digitales que el DAW puede grabar, y convierte audio digital de vuelta a analógico para que puedas escucharlo por auriculares o altavoces. Esta guía cubre cada tipo de interfaz — desde interfaces USB compactas económicas hasta unidades en rack profesionales.",
+    "intro": "Choosing the right audio interface is the most important decision when building or upgrading your studio. It is the heart that connects your microphones and instruments to the computer, and the quality of its preamps and converters determines the final sound of every take. In this guide we analyse the best current models, from compact and affordable options to get started up to professional desktop references.",
+    "intro_es": "Elegir la interfaz de audio adecuada es la decisión más importante al montar o actualizar tu estudio. Es el corazón que conecta tus micrófonos e instrumentos con el ordenador, y de la calidad de sus previos y convertidores depende el sonido final de cada toma. En esta guía analizamos los mejores modelos actuales, desde opciones compactas y económicas para empezar hasta referencias profesionales de sobremesa.",
     "sections": [
       {
         "heading": "Budget Audio Interfaces for Home Recording",
         "heading_es": "Interfaces de audio económicas para grabación casera",
-        "content": "<p><strong>The entry-level range is where most home recordists should start: check input count, preamp gain and USB compatibility before buying.</strong> The Focusrite Scarlett 2i2 has been the default recommendation for years for solo recording of vocals and guitar with clean preamps because it works, sounds clean, and has enough inputs for most solo recording. The PreSonus AudioBox USB 96 ($100) is even cheaper and still delivers usable preamps.</p><p>At this price, you're paying for reliability and preamp quality. The preamps are the circuits that boost your microphone signal — cheap preamps add noise and distortion. The Audient iD2 ($200) has preamps that sound noticeably better than the competition at this price point.</p><p>For detailed comparisons, see <a class=\"guide-link-btn\" href=\"/guides/budget-interfaces.html\">Best audio interfaces under $300</a> <a class=\"guide-link-btn\" href=\"/guides/scarlett-vs-ssl.html\">Scarlett 2i2 vs SSL 2+: Best Preamps for Home Vocals?</a>  <a class=\"guide-link-btn\" href=\"/guides/scarlett-vs-volt.html\">Scarlett 2i2 vs UA Volt 2: Budget Interface Pick</a></p>",
-        "content_es": "<p><strong>El rango de $100–$300 es donde la mayoría de grabadores caseros deberían empezar.</strong> La Focusrite Scarlett 2i2 ha sido la recomendación estándar para grabar voz y guitarra en casa con previos limpios durante años porque funciona, suena limpio y tiene suficientes entradas para la mayoría de grabaciones solistas. La PreSonus AudioBox USB 96 es la alternativa más sencilla para principiantes que necesitan previos dignos para sus primeras maquetas sin complicaciones.</p><p>En este precio, estás pagando por fiabilidad y calidad de previos. Los previos son los circuitos que amplifican la señal del micrófono — previos baratos añaden ruido y distorsión. La Audient iD2 ($200) tiene previos que suenan notablemente mejor que la competencia en este rango de precio.</p><p>Para comparativas detalladas, consulta nuestros <a class=\"guide-link-btn\" href=\"/guides/budget-interfaces_es.html\">Mejores interfaces de audio por menos de $300</a> <a class=\"guide-link-btn\" href=\"/guides/scarlett-vs-ssl_es.html\">Scarlett 2i2 vs SSL 2+: ¿mejores previos para voces en casa?</a> <a class=\"guide-link-btn\" href=\"/guides/scarlett-vs-volt_es.html\">Scarlett 2i2 vs UA Volt 2 Gen 2: interfaz económica</a></p>",
+        "content": "<p><strong>The $100–$300 range is the ideal starting point for most home studios.</strong> The Focusrite Scarlett 2i2 has been the standard recommendation for years for recording voice and guitar at home because it is reliable, sounds clean and offers the inputs needed for solo musicians. The PreSonus AudioBox USB 96 is an even simpler and more affordable alternative for those looking to take their first steps without complications.</p><p>In this price range you are investing in stability and preamp quality, which are the circuits responsible for amplifying the microphone signal without adding noise or distortion. If you can stretch the budget a little to $349, the Audient iD2 offers console preamps far above the average for its category.</p><p>For more detailed analysis, check our guides on <a class=\"guide-link-btn\" href=\"/guides/budget-interfaces.html\">the best audio interfaces under $300</a>, the <a class=\"guide-link-btn\" href=\"/guides/scarlett-vs-ssl.html\">Scarlett 2i2 vs. SSL 2+</a> comparison or our <a class=\"guide-link-btn\" href=\"/guides/scarlett-vs-volt.html\">Scarlett 2i2 vs. UA Volt 2 Gen 2</a> duel.</p>",
+        "content_es": "<p><strong>El rango de 100 $ a 300 $ es el punto de partida ideal para la mayoría de estudios domésticos.</strong> La Focusrite Scarlett 2i2 lleva años siendo la recomendación estándar para grabar voz y guitarra en casa porque es fiable, suena limpia y ofrece las entradas necesarias para músicos solistas. Por su parte, la PreSonus AudioBox USB 96 es una alternativa aún más sencilla y asequible para quienes buscan dar sus primeros pasos sin complicaciones.</p><p>En esta franja de precios estás invirtiendo en estabilidad y en la calidad de los preamplificadores, que son los circuitos encargados de amplificar la señal del micrófono sin añadir ruido ni distorsión. Si puedes estirar un poco el presupuesto hasta los 349 $, la Audient iD2 ofrece unos previos de consola muy superiores a la media de su categoría.</p><p>Para análisis más detallados, consulta nuestras guías sobre <a class=\"guide-link-btn\" href=\"/guides/budget-interfaces_es.html\">las mejores interfaces de audio por menos de 300 $</a>, la comparativa <a class=\"guide-link-btn\" href=\"/guides/scarlett-vs-ssl_es.html\">Scarlett 2i2 vs. SSL 2+</a> o nuestro duelo <a class=\"guide-link-btn\" href=\"/guides/scarlett-vs-volt_es.html\">Scarlett 2i2 vs. UA Volt 2 Gen 2</a>.</p>",
         "products": [
           15,
           18,
@@ -33519,9 +33519,9 @@
       },
       {
         "heading": "Focusrite Scarlett 2i2 4th Gen: 120 dB of Range on the Entry Tier",
-        "heading_es": "Focusrite Scarlett 2i2 4th Gen: 120 dB de rango en la",
-        "content": "<strong>Value in interfaces shows up as fewer retakes, not longer spec sheets.</strong> The Scarlett 2i2 fourth generation builds that case with two microphone preamps offering up to 69 dB of gain, 120 dB of dynamic range, and conversion rated at 24-bit and 192 kHz. Air mode lifts dull sources, while Auto Gain, Clip Safe, and loopback simplify tracking and streaming. The USB-C 2-in/2-out layout covers a mic plus guitar or keys without menu diving. The unit suits recordists wanting the most forgiving all-around entry point for vocals and instruments at home. Twin inputs and bus power cap simultaneous sources and headroom-hungry dynamics, so growing drum setups or ribbon collections eventually demand a larger sibling rather than another adapter.",
-        "content_es": "<strong>El valor de una interfaz se nota en menos tomas repetidas, no en hojas de datos más largas.</strong> El Scarlett 2i2 de cuarta generación lo demuestra con dos previos de hasta 69 dB de ganancia, 120 dB de rango dinámico y conversión de 24 bits a 192 kHz. El modo Air revive fuentes apagadas, mientras Auto Gain, Clip Safe y loopback simplifican la toma y el streaming. La configuración USB-C de dos entradas y dos salidas cubre voz más guitarra o teclas sin menús. Es la unidad para quien busca la puerta de entrada más amable para voz e instrumentos en casa. Las dos entradas y la alimentación por bus limitan las fuentes simultáneas y los dinámicos exigentes, así que una batería creciente o una colección de cintas requerirá con el tiempo un hermano mayor en lugar de otro adaptador.",
+        "heading_es": "Focusrite Scarlett 2i2 4ª Gen: 120 dB de rango dinámico y máxima sencillez",
+        "content": "<p><strong>The true value of an interface lies in avoiding repeated takes, not in showing off figures on paper.</strong> The Focusrite Scarlett 2i2 fourth generation proves it with two silent preamps offering up to 69 dB of gain, 120 dB of dynamic range and 24-bit/192 kHz conversion. Air mode adds brightness and presence to vocals and acoustic instruments, while the Auto Gain, Clip Safe and loopback functions simplify both recording and streaming. Its USB-C 2-in/2-out format is the most intuitive and reliable option to start recording at home, although its two-channel limit will force you to move up to a higher model if you ever need to record drums or several sources at once.</p>",
+        "content_es": "<p><strong>El verdadero valor de una interfaz está en evitar tomas repetidas, no en presumir de cifras sobre el papel.</strong> La Focusrite Scarlett 2i2 de cuarta generación lo demuestra con dos previos silenciosos de hasta 69 dB de ganancia, 120 dB de rango dinámico y conversión de 24 bits/192 kHz. El modo Air aporta brillo y presencia en voces e instrumentos acústicos, mientras que las funciones Auto Gain, Clip Safe y loopback simplifican tanto la grabación como el streaming. Su formato USB-C de 2 entradas y 2 salidas es la opción más intuitiva y fiable para empezar a grabar en casa, aunque su límite de dos canales te obligará a dar el salto a un modelo superior si en el futuro necesitas grabar baterías o varias fuentes a la vez.</p>",
         "products": [
           15
         ],
@@ -33535,9 +33535,9 @@
       },
       {
         "heading": "SSL 2+ MKII: 64 dB and a 4K Channel Strip",
-        "heading_es": "SSL 2+ MKII: 64 dB y un canal 4K",
-        "content": "<strong>Headroom plus direction makes interfaces decisions easier than converter numbers alone.</strong> The 2+ MKII pairs two SSL preamps with 64 dB of gain against 32-bit and 192 kHz conversion, then adds the Legacy 4K analogue circuit for console-style bite. MIDI I/O, DC-coupled outputs, and loopback widen the brief toward keyboards, modular control, and streaming. The 2-in/4-out USB-C frame routes monitors and a second feed independently. The interface suits tracking engineers who prize punch and dimension on the way in and accept learning the Legacy balance. Printing analogue color commits the tone early, and heavy-handed use during inexperienced sessions hardens later, so cautious ears get more from the box than maximalist ones.",
-        "content_es": "<strong>Margen y carácter deciden más que los números del conversor.</strong> El 2+ MKII combina dos previos SSL de 64 dB con conversión de 24 bits a 192 kHz y suma el circuito analógico Legacy 4K para la mordida de consola. El MIDI, las salidas DC-coupled y el loopback amplían las posibilidades hacia teclados, control modular y streaming. El formato USB-C de dos entradas y cuatro salidas enruta monitores y una segunda mezcla por separado. Es la interfaz para técnicos de toma que valoran pegada y dimensión desde el origen, dispuestos a dominar el equilibrio del Legacy. Grabar con color analógico compromete el timbre desde el inicio, y el exceso en manos inexpertas endurece la mezcla, así que los prudentes le sacan más partido que los maximalistas.",
+        "heading_es": "SSL 2+ MKII: 64 dB y carácter analógico 4K",
+        "content": "<p><strong>Dynamic range and sonic character matter more than the cold figures of conversion.</strong> The SSL 2+ MKII pairs two 64 dB preamps with 24-bit/192 kHz conversion and adds the analogue Legacy 4K circuit to deliver the classic punch of Solid State Logic consoles. Its MIDI connectivity, DC-coupled outputs and loopback function extend its use to synthesizers, modular gear and streaming. Thanks to its USB-C 2-in/4-out format, it lets you send independent mixes to monitors and headphones. It is the ideal interface for those seeking brightness and character from the take itself; that said, recording with analogue colour takes judgement so as not to harden the mix before its time.</p>",
+        "content_es": "<p><strong>El margen dinámico y el carácter sonoro deciden más que las cifras frías de conversión.</strong> La SSL 2+ MKII combina dos previos de 64 dB con conversión de 24 bits/192 kHz y suma el circuito analógico Legacy 4K para aportar la pegada clásica de las consolas Solid State Logic. Su conectividad MIDI, las salidas acopladas en CC (DC-coupled) y la función loopback amplían su uso hacia sintetizadores, equipos modulares y streaming. Gracias a su formato USB-C de 2 entradas y 4 salidas, permite enviar mezclas independientes a monitores y auriculares. Es la interfaz ideal para quienes buscan brillo y carácter desde la propia toma; eso sí, grabar con color analógico exige criterio para no endurecer la mezcla antes de tiempo.</p>",
         "products": [
           18
         ],
@@ -33552,8 +33552,8 @@
       {
         "heading": "Universal Audio Apollo Twin X Gen 2: UAD Monitoring at Near-Zero Latency",
         "heading_es": "Universal Audio Apollo Twin X Gen 2: monitorización UAD con latencia casi nula",
-        "content": "<strong>Tracking through plugins without latency changes how singers and guitarists perform.</strong> The Apollo Twin X second generation enables that workflow with a 10-in/6-out Thunderbolt 3 frame, DUO Core DSP for near-zero-latency UAD processing, and two Unison preamps with Auto-Gain across 24-bit and 192 kHz conversion. The Essentials+ bundle loads compressors and equalizers straight into the monitoring path. Build and metering feel purpose-built for daily professional use. The interface suits producers committed to the UAD ecosystem who track vocals and guitars through emulated chains. Thunderbolt dependence, DSP ceilings, and plugin costs narrow the audience, so native-only workflows or USB-only computers gain little from the premium attached to the badge.",
-        "content_es": "<strong>Grabar con plugins sin latencia cambia la interpretación de voces y guitarras.</strong> El Apollo Twin X de segunda generación sostiene ese flujo con conexión Thunderbolt 3 de diez entradas y seis salidas, DSP DUO Core para proceso UAD casi sin retardo y dos previos Unison con Auto-Gain sobre conversión de 24 bits a 192 kHz. El paquete Essentials+ carga compresores y ecualizadores en la ruta de monitoreo. La construcción y la medición transmiten uso profesional diario. Es la interfaz para productores atados al ecosistema UAD que graban voz y guitarra con cadenas emuladas. La dependencia de Thunderbolt, los límites del DSP y el coste de los plugins estrechan el público: los equipos solo nativos o solo USB rentabilizan poco el sobreprecio del insignia.",
+        "content": "<p><strong>Monitoring yourself through plugins without latency transforms the performance of voices and guitars.</strong> The second-generation Apollo Twin X achieves this workflow through Thunderbolt 3 connectivity (10 inputs and 6 outputs), DUO or QUAD Core DSP processing and two Unison preamps with Auto-Gain over 24-bit/192 kHz conversion. It includes the Essentials+ bundle as standard to insert classic compressors and equalizers directly into the take. It is the perfect interface for producers embedded in the UAD ecosystem; on the other hand, its dependence on Thunderbolt, the cost of additional plugins and the DSP limits mean it is not worth it if you work exclusively with native plugins or standard USB ports.</p>",
+        "content_es": "<p><strong>Grabar escuchándote a través de plugins sin retardo transforma la interpretación de voces y guitarras.</strong> La Apollo Twin X de segunda generación logra este flujo de trabajo mediante conectividad Thunderbolt 3 (10 entradas y 6 salidas), procesamiento DSP DUO o QUAD Core y dos previos Unison con Auto-Gain sobre conversión de 24 bits/192 kHz. Incluye de serie el paquete Essentials+ para insertar compresores y ecualizadores clásicos directamente en la toma. Es la interfaz perfecta para productores integrados en el ecosistema UAD; por el contrario, su dependencia de Thunderbolt, el coste de los plugins adicionales y los límites del DSP hacen que no compense si trabajas exclusivamente con plugins nativos o puertos USB estándar.</p>",
         "products": [
           16
         ],
@@ -33568,8 +33568,8 @@
       {
         "heading": "RME Babyface Pro FS: SteadyClock FS and the Long Haul",
         "heading_es": "RME Babyface Pro FS: SteadyClock FS y la larga distancia",
-        "content": "<strong>Drivers decide mobile sessions long before preamp flavor enters the chat.</strong> The Babyface Pro FS stakes its name on legendary RME driver stability, SteadyClock FS jitter suppression, and low-distortion AD/DA conversion at up to 192 kHz. Two preamps with 65 dB of gain feed a 4-in/4-out core expandable toward twelve channels, while TotalMix FX, MIDI, and ADAT handle routing and growth. The compact USB 2.0 chassis survives bags and hotel desks. The unit suits travelling recordists and location engineers who rank reliability and clocking above channel count. The price of admission buys fewer simultaneous inputs than bulkier rivals, and mastering TotalMix takes an evening, so channel-hungry bands should look toward rackmount RME instead.",
-        "content_es": "<strong>Los drivers deciden las sesiones móviles antes de que entre el color del previo.</strong> El Babyface Pro FS debe su nombre a la legendaria estabilidad de los drivers RME, la supresión de jitter SteadyClock FS y una conversión AD/DA impecable hasta 192 kHz. Dos previos de 65 dB atacan un núcleo de cuatro entradas y cuatro salidas ampliable hacia doce canales, mientras TotalMix FX, MIDI y ADAT resuelven conexiones y ampliaciones. El formato compacto USB 2.0 sobrevive a mochilas y escritorios de hotel. Es la unidad para grabadores viajeros y técnicos de exteriores que anteponen fiabilidad y sincronía a cantidad de canales. El precio de entrada supone menos entradas simultáneas que rivales más voluminosos, y dominar TotalMix requiere una tarde, así que las bandas con muchos canales mirarán mejor hacia un RME de rack.",
+        "content": "<p><strong>On mobile sessions, driver stability matters even more than preamp colour.</strong> The RME Babyface Pro FS owes its worldwide fame to practically infallible drivers, SteadyClock FS jitter suppression and transparent AD/DA conversion up to 192 kHz. Its two 65 dB preamps feed a core of 4 analogue inputs and 4 outputs expandable to 12 channels over ADAT, while TotalMix FX and the included MIDI solve any routing need. Its compact USB 2.0 chassis handles the pace of tours and backpacks without problem. It is the ideal choice for live engineers and travelling musicians who prioritise absolute reliability; that said, its price is high and mastering TotalMix takes an afternoon.</p>",
+        "content_es": "<p><strong>En sesiones móviles, la estabilidad de los controladores importa incluso más que el color del previo.</strong> La RME Babyface Pro FS debe su fama mundial a unos drivers prácticamente infalibles, la supresión de jitter SteadyClock FS y una conversión AD/DA transparente hasta 192 kHz. Sus dos previos de 65 dB alimentan un núcleo de 4 entradas y 4 salidas analógicas ampliable hasta 12 canales por ADAT, mientras que TotalMix FX y el MIDI incluido resuelven cualquier necesidad de enrutamiento. Su chasis compacto USB 2.0 aguanta sin problemas el ritmo de giras y mochilas. Es la elección ideal para técnicos de directo y músicos viajeros que priorizan la fiabilidad absoluta; eso sí, su precio es elevado y dominar TotalMix requiere dedicarle una tarde.</p>",
         "products": [
           17
         ],
@@ -33584,8 +33584,8 @@
       {
         "heading": "MOTU M2: The Only Full-Colour Screen at This Price",
         "heading_es": "MOTU M2: la única pantalla a color a este precio",
-        "content": "<strong>Meters prevent the silent killer of home recording: tracking blind.</strong> The M2 answers with the only full-color LCD in its class, showing live level bars for every input and output at a glance. Behind the display sit two preamps with 60 dB of gain, an ESS Sabre32 Ultra DAC, and 192 kHz conversion, plus loopback for streaming and MIDI for keys. The 2-in/2-out USB-C path stays deliberately simple. The interface suits beginners and podcasters who want visual confidence while learning gain staging on vocals and instruments. Two channels and bus-powered outputs cap loud bands and hungry headphones alike, so expanding lineups or power-hungry planars eventually outgrow the tidy little window.",
-        "content_es": "<strong>Los medidores evitan el asesino silencioso de la grabación casera: grabar a ciegas.</strong> El M2 responde con la única pantalla LCD a color de su clase, con barras de nivel en vivo para cada entrada y salida, visibles de un vistazo. Tras la pantalla esperan dos previos de 60 dB, DAC ESS Sabre32 Ultra y conversión a 192 kHz, más loopback para streaming y MIDI para teclas. La conexión USB-C de dos entradas y dos salidas apuesta por lo simple. Es la interfaz para principiantes y podcasters que buscan confianza visual mientras aprenden a ajustar ganancia en voces e instrumentos. Los dos canales y la alimentación por bus dejan atrás tanto a bandas ruidosas como a auriculares exigentes: las formaciones crecientes o los planares más exigentes acabarán superando la pulcra ventanita.",
+        "content": "<p><strong>Good metering prevents the most common error when recording at home: working blind.</strong> The MOTU M2 stands out for incorporating the only full-colour LCD screen in its category, with real-time level bars for every input and output. Inside it packs two 60 dB preamps, ESS Sabre32 Ultra conversion at 192 kHz, hardware loopback for live streams and 5-pin MIDI ports. Its USB-C 2-in/2-out design bets on absolute simplicity, making it an excellent option for producers and content creators seeking visual precision. On the downside, its two channels and bus power fall short if you plan to record full bands or use very high-impedance headphones.</p>",
+        "content_es": "<p><strong>Una buena medición evita el error más común al grabar en casa: trabajar a ciegas.</strong> La MOTU M2 destaca por incorporar la única pantalla LCD a todo color de su categoría, con barras de nivel en tiempo real para cada entrada y salida. En su interior equipa dos previos de 60 dB, conversión ESS Sabre32 Ultra a 192 kHz, loopback por hardware para directos y puertos MIDI de 5 pines. Su diseño USB-C de 2 entradas y 2 salidas apuesta por la sencillez absoluta, convirtiéndola en una opción excelente para productores y creadores de contenido que buscan precisión visual. Por contrapartida, sus dos canales y su alimentación por bus se quedan cortos si planeas grabar bandas completas o usar auriculares de muy alta impedancia.</p>",
         "products": [
           54
         ],
@@ -33603,8 +33603,8 @@
         "products": [
           263
         ],
-        "content": "<p><strong>The Volt 276 is the Volt 2 Gen 2 with one big addition: a real analog compressor on the way in.</strong> Everything else is familiar UA territory: a 2-in/2-out USB-C interface, two preamps with 55 dB of clean gain, phantom power, MIDI I/O and a class-leading headphone amp, running at 24-bit/192 kHz. The Vintage mode voices the preamp after the classic UA 610 tube preamp, the same circuit found in studios since the 1960s.</p><p><strong>The 76 compressor is the reason to pay the extra $100 over the Volt 2 Gen 2.</strong> It is an analog circuit inspired by the Universal Audio 1176, the FET compressor heard on countless records, and it works before the signal reaches your computer. That means peaks are tamed on the way in, so you can record hotter without clipping and skip the compressor plugin later. It has a fixed, musical character rather than deep controls, which is exactly what a beginner wants: one button that makes vocals and guitars sit.</p><p><strong>Know the limits before you buy.</strong> There are only two analog inputs and no ADAT expansion, so a drum kit or a full band is out of reach. If you will never touch a compressor, the cheaper Volt 2 Gen 2 gives you the same preamps and conversion for about $100 less.</p>",
-        "content_es": "<p><strong>El Volt 276 es el Volt 2 Gen 2 con un gran añadido: un compresor analógico real en la entrada.</strong> Todo lo demás es terreno conocido de UA: una interfaz USB-C de 2 entradas y 2 salidas, dos previos con 55 dB de ganancia limpia, alimentación phantom, MIDI I/O y un amplificador de auriculares de primera, funcionando a 24 bits/192 kHz. El modo Vintage colorea el previo como el clásico previo de tubo UA 610, el carácter del circuito de los estudios desde los años 60.</p><p><strong>El compresor 76 es el motivo para pagar los $100 extra sobre el Volt 2 Gen 2.</strong> Es un circuito analógico inspirado en el Universal Audio 1176, el compresor FET de infinidad de discos, y trabaja antes de que la señal llegue al ordenador. Eso significa que los picos se doman en la entrada, así que puedes grabar con más nivel sin saturar y saltarte el plugin de compresor después. Tiene un carácter musical fijo en vez de controles profundos, que es justo lo que quiere un principiante: un botón que coloca voces y guitarras.</p><p><strong>Conoce los límites antes de comprar.</strong> Solo hay dos entradas analógicas y no hay expansión ADAT, así que una batería o una banda completa quedan fuera. Si nunca vas a usar un compresor, el Volt 2 Gen 2 más barato te da los mismos previos y la misma conversión por unos $100 menos.</p>",
+        "content": "<p><strong>The Volt 276 adds a real analogue compressor directly to the input stage on top of the Volt range formula.</strong> In terms of connectivity and sound it offers a USB-C 2-in/2-out interface, two preamps with 55 dB of clean gain, 48V phantom power, 5-pin MIDI ports and a very powerful headphone amplifier, all with 24-bit/192 kHz conversion. It also includes Vintage mode, which emulates the harmonic warmth of the UA 610 valve preamps used in studios since the 1960s.</p><p><strong>The 76 compressor is the main reason to pay the extra $70–80 over the Volt 2 Gen 2.</strong> It is an analogue circuit inspired by the legendary Universal Audio 1176 that acts before digital conversion. This lets you control volume peaks from the take itself, record at a higher level without saturating and save processing later. It offers three preset modes (voice, guitar and fast) instead of complex adjustments, ideal if you want to improve the sound with a single button.</p><p><strong>Keep its limits in mind before deciding.</strong> It has only two analogue inputs and no optical ADAT expansion, so it is not suitable for recording drums or full bands. If you prefer to compress only with plugins inside your DAW, the Volt 2 Gen 2 offers similar conversion quality for less money.</p>",
+        "content_es": "<p><strong>La Volt 276 añade a la fórmula de la gama Volt un compresor analógico real directamente en la etapa de entrada.</strong> A nivel de conexiones y sonido ofrece una interfaz USB-C de 2 entradas y 2 salidas, dos previos con 55 dB de ganancia limpia, alimentación phantom de 48V, puertos MIDI de 5 pines y un amplificador de auriculares muy potente, todo con conversión a 24 bits/192 kHz. Además, incluye el modo Vintage, que emula la calidez armónica de los previos a válvulas UA 610 utilizados en estudios desde los años 60.</p><p><strong>El compresor 76 es el principal motivo para pagar los 70–80 $ adicionales frente a la Volt 2 Gen 2.</strong> Se trata de un circuito analógico inspirado en el legendario Universal Audio 1176 que actúa antes de la conversión digital. Esto permite controlar los picos de volumen desde la propia toma, grabar con mayor nivel sin saturar y ahorrar procesamiento posterior. Ofrece tres modos prefijados (voz, guitarra y rápido) en lugar de ajustes complejos, algo ideal si buscas mejorar el sonido con un solo botón.</p><p><strong>Ten en cuenta sus límites antes de decidirte.</strong> Dispone únicamente de dos entradas analógicas y carece de expansión óptica ADAT, por lo que no es adecuada para grabar baterías ni bandas completas. Si prefieres comprimir únicamente con plugins dentro de tu DAW, la Volt 2 Gen 2 te ofrece una calidad de conversión similar por menos dinero.</p>",
         "verdict": "",
         "verdict_es": "",
         "pros": [],
@@ -33619,8 +33619,8 @@
         "products": [
           9011
         ],
-        "content": "<p><strong>The iD2 puts two fully analogue Audient Console mic preamps on your desk — the same discrete circuit found in the ASP8024-HE console, now with 75 dB of clean gain and 32-bit/192 kHz conversion.</strong> The preamps deliver the same detailed, warm sound that made the iD14 a favorite, but with significantly more headroom. True 48V phantom power on both channels even when bus-powered over USB, and 128 dB of dynamic range on the DAC keeps monitoring honest.</p><p><strong>The reason to pick it over the Scarlett is growth.</strong> The optical input accepts ADAT or SPDIF, adding up to eight extra channels for drums or a full band later. A JFET instrument input replicates a valve-amp front end for guitars and bass, two headphone outputs (jack plus mini-jack) drive headphones up to 300 ohms, and the programmable iD button puts dim, cut, mono sum or talkback under one finger. The software mixer handles ultra-low-latency direct monitoring and independent artist mixes.</p><p><strong>New to the iD2: onboard DSP.</strong> The iD2 runs EQ, compression and reverb directly on the interface, not your computer, freeing CPU for plugins. RoomTune monitor correction calibrates your speakers to your room, and the Analogue Tone Suite (ORBIT, HMX, LIFT, GLOW) adds four tone-shaping options. Monitor control for two speaker pairs makes it a proper studio hub.</p><p><strong>Know the trade-offs.</strong> At around $349 it costs more than the Scarlett, and the 2-in/4-out analog frame means the expansion story depends on buying an external preamp unit later. Guitarists who want a built-in analog compressor on the way in may prefer the Volt 276.</p>",
-        "content_es": "<p><strong>El iD2 pone dos previos de micrófono Audient Console totalmente analógicos en tu escritorio — el mismo circuito discreto de la consola ASP8024-HE, ahora con 75 dB de ganancia limpia y conversión de 32 bits/192 kHz.</strong> Los previos entregan el mismo sonido detallado y cálido que hizo del iD14 un favorito, pero con mucho más margen. Alimentación phantom 48V real en ambos canales incluso con alimentación USB, y 128 dB de rango dinámico en el DAC mantiene la monitorización honesta.</p><p><strong>La razón para elegirlo sobre el Scarlett es el crecimiento.</strong> La entrada óptica acepta ADAT o SPDIF, añadiendo hasta ocho canales extra para batería o banda completa más adelante. Una entrada de instrumento JFET replica un frontal de amplificador de válvulas para guitarras y bajos, dos salidas de auriculares (jack y mini-jack) manejan auriculares de hasta 300 ohmios, y el botón iD programable pone dim, cut, suma mono o talkback bajo un solo dedo. El mezclador de software gestiona monitorización directa ultra-baja latencia y mezclas de artista independientes.</p><p><strong>Nuevo en el iD2: DSP integrado.</strong> El iD2 ejecuta EQ, compresión y reverb directamente en la interfaz, no en tu ordenador, liberando CPU para plugins. La corrección de monitores RoomTune calibra tus altavoces a tu sala, y el Analogue Tone Suite (ORBIT, HMX, LIFT, GLOW) añade cuatro opciones de moldeado tonal. El control de monitores para dos pares de altavoces lo convierte en un hub de estudio completo.</p><p><strong>Conoce las limitaciones.</strong> A unos $349 cuesta más que el Scarlett, y el formato analógico de 2 entradas/4 salidas significa que la historia de expansión depende de comprar una unidad de previos externa más adelante. Guitarristas que quieren un compresor analógico integrado en la entrada pueden preferir el Volt 276.</p>",
+        "content": "<p><strong>The Audient iD2 brings two fully analogue microphone preamps to your desk, based on the same discrete circuit of the ASP8024-HE console, now with 75 dB of clean gain and 32-bit/192 kHz conversion.</strong> They deliver the same warm, detailed sound that made the iD range famous, but with more dynamic headroom and true 48V phantom power on both channels even when USB-powered. Its D/A conversion reaches 128 dB of dynamic range to guarantee a totally honest listen.</p><p><strong>Its big advantage over basic models is expansion capability.</strong> The optical input accepts ADAT or S/PDIF signal to add up to 8 extra channels if you decide to record drums or bands in the future. It includes a JFET instrument input, dual headphone outputs (jack and mini-jack) capable of driving models up to 300 ohms, and the programmable iD button to control functions like dim, cut, mono sum or talkback.</p><p><strong>It also incorporates internal DSP processing.</strong> It runs EQ, compression and reverb directly on the interface without consuming computer resources, and integrates RoomTune acoustic calibration along with the Analogue Tone Suite package (ORBIT, HMX, LIFT and GLOW) and control for two pairs of monitors.</p><p><strong>Keep its limits in mind.</strong> At an approximate price of $349, it costs considerably more than a Scarlett 2i2, and making use of its 10 total inputs requires buying an external ADAT preamp later. If you want direct analogue compression at the take without menus, the Volt 276 may interest you more.</p>",
+        "content_es": "<p><strong>La Audient iD2 lleva dos previos de micrófono totalmente analógicos a tu escritorio, basados en el mismo circuito discreto de la consola ASP8024-HE, ahora con 75 dB de ganancia limpia y conversión de 32 bits/192 kHz.</strong> Ofrecen el mismo sonido cálido y detallado que hizo famosa a la gama iD, pero con mayor margen dinámico y alimentación phantom de 48V real en ambos canales incluso alimentada por USB. Su conversión D/A alcanza los 128 dB de rango dinámico para garantizar una escucha totalmente honesta.</p><p><strong>Su gran ventaja frente a modelos básicos es la capacidad de expansión.</strong> La entrada óptica admite señal ADAT o S/PDIF para añadir hasta 8 canales extra si decides grabar baterías o bandas en el futuro. Incluye una entrada de instrumento JFET, doble salida de auriculares (jack y minijack) capaz de mover modelos de hasta 300 ohmios y el botón programable iD para controlar funciones como dim, cut, suma en mono o talkback.</p><p><strong>Además, incorpora procesamiento DSP interno.</strong> Ejecuta ecualización, compresión y reverberación directamente en la interfaz sin consumir recursos del ordenador, e integra la calibración acústica RoomTune junto al paquete Analogue Tone Suite (ORBIT, HMX, LIFT y GLOW) y control para dos pares de monitores.</p><p><strong>Ten en cuenta sus límites.</strong> Con un precio aproximado de 349 $, cuesta bastante más que una Scarlett 2i2, y aprovechar sus 10 entradas totales requiere comprar un previo ADAT externo más adelante. Si buscas compresión analógica directa en la toma sin menús, puede interesarte más la Volt 276.</p>",
         "verdict": "",
         "verdict_es": "",
         "pros": [],
@@ -33635,8 +33635,8 @@
         "products": [
           9012
         ],
-        "content": "<p><strong>The Volt 2 Gen 2 is UA quality with modern control: two digitally controlled preamps with 60 dB of clean gain, 32-bit/192 kHz conversion, a full-color Smart Display, and Auto-Gain with Clip Protection, all in a bus-powered USB-C box.</strong> Three Tone Shaping modes (Warmth, Focus, Shine) replace the single Vintage mode of the original, letting you voice each input independently after the classic UA 610 tube preamp, a solid-state response, or a British Class-A presence lift.</p><p><strong>At around $219 it is the cheapest way into the UA sound, now with much more flexibility.</strong> Independent 48V phantom power per channel (the original shared phantom between channels), a dedicated headphone output with its own volume, direct monitoring with zero latency, and full UAD Console app integration with session recall and low-latency cue mixes. The Smart Display shows input levels, gain, and phantom status at a glance.</p><p><strong>Know the limits.</strong> Two analog inputs with no ADAT expansion means no drums and no band recording. The Gen 2 removed the MIDI I/O that the original Volt 2 had, so hardware synth users lose a connection. If you want a compressor on the way in, the Volt 276 adds an analog 76 circuit for about $70–$80 more.</p>",
-        "content_es": "<p><strong>El Volt 2 Gen 2 es calidad UA con control moderno: dos previos controlados digitalmente con 60 dB de ganancia limpia, conversión de 32 bits/192 kHz, pantalla Smart Display a color y Auto-Gain con protección contra recorte, todo en una caja USB-C alimentada por bus.</strong> Tres modos de moldeado tonal (Warmth, Focus, Shine) reemplazan el modo Vintage único del original, permitiendo moldear cada entrada independientemente tras el clásico previo de tubo UA 610, una respuesta de estado sólido o un realce de presencia Class-A británico.</p><p><strong>A unos $219 es la forma más barata de entrar en el sonido UA, ahora con mucha más flexibilidad.</strong> Alimentación phantom 48V independiente por canal (el original compartía phantom entre canales), salida de auriculares dedicada con su propio volumen, monitorización directa con latencia cero e integración completa con la app UAD Console con recuperación de sesión y mezclas de cue de baja latencia. La Smart Display muestra niveles de entrada, ganancia y estado phantom de un vistazo.</p><p><strong>Conoce las limitaciones.</strong> Dos entradas analógicas sin expansión ADAT significa sin batería ni grabación de banda. El Gen 2 eliminó el MIDI I/O que tenía el Volt 2 original, por lo que los usuarios de sintetizadores hardware pierden una conexión. Si quieres un compresor en la entrada, el Volt 276 añade un circuito analógico 76 por unos $70–$80 más.</p>",
+        "content": "<p><strong>The Volt 2 Gen 2 brings together Universal Audio’s classic sound with modern digital control: two preamps with 60 dB of clean gain, 32-bit/192 kHz conversion, a full-colour Smart Display and Auto-Gain function with clip protection, all in a bus-powered USB-C chassis.</strong> Its three tone profiles (Warmth, Focus and Shine) replace the single Vintage mode of the first generation, letting you choose on each channel between the warmth of the UA 610 valve preamp, a neutral solid-state response or a Class-A presence lift.</p><p><strong>At around $219, it is the most accessible entry point to the UA sound with current features.</strong> It incorporates independent 48V phantom power per channel, latency-free direct monitoring and full integration with the UAD Console application to save settings and manage headphone mixes.</p><p><strong>Keep its limits in mind.</strong> Its two analogue inputs do not support ADAT expansion, so it is not suitable for recording drums or bands. Also, this second generation drops the 5-pin MIDI ports of the original model. If you want built-in analogue compression at the take, the Volt 276 adds the 76 circuit for about $70–80 extra.</p>",
+        "content_es": "<p><strong>La Volt 2 Gen 2 reúne el sonido clásico de Universal Audio con un control digital moderno: dos previos con 60 dB de ganancia limpia, conversión de 32 bits/192 kHz, pantalla Smart Display a color y función Auto-Gain con protección contra recortes, todo en un chasis USB-C alimentado por bus.</strong> Sus tres perfiles tonales (Warmth, Focus y Shine) sustituyen al modo Vintage único de la primera generación, permitiendo elegir en cada canal entre la calidez del previo a válvulas UA 610, una respuesta neutra de estado sólido o un realce de presencia Clase A.</p><p><strong>Por unos 219 $, es la puerta de entrada más accesible al sonido UA con prestaciones actuales.</strong> Incorpora alimentación phantom de 48V independiente por canal, monitorización directa sin latencia e integración completa con la aplicación UAD Console para guardar ajustes y gestionar mezclas de auriculares.</p><p><strong>Ten en cuenta sus límites.</strong> Sus dos entradas analógicas no admiten expansión ADAT, por lo que no sirve para grabar baterías o bandas. Además, esta segunda generación prescinde de los puertos MIDI de 5 pines del modelo original. Si buscas compresión analógica integrada en la toma, la Volt 276 añade el circuito 76 por unos 70–80 $ adicionales.</p>",
         "verdict": "",
         "verdict_es": "",
         "pros": [],
@@ -33651,8 +33651,8 @@
         "products": [
           679
         ],
-        "content": "<p><strong>The AXE I/O is the only interface here designed from the strings up.</strong> Two front Hi-Z inputs run triple-topology pres — PURE for transparency, JFET for tube-like warmth, ACTIVE for hot pickups — with Z-TONE impedance and a pickup selector shaping tone before a single plugin loads. Behind them: two combo mic/line inputs with phantom, 24-bit/192 kHz conversion at 117 dB, and a noiseless Amp Out for reamping without a DI box.</p><p><strong>Guitar workflow extras seal it.</strong> An onboard tuner with display keeps sessions in tune, the preset encoder browses AmpliTube patches from the desk, dual pedal/switch inputs take wah and volume, and MIDI I/O talks to keyboards and e-drums. IK Multimedia AmpliTube 5 SE, TONEX SE and Ableton Live Lite ship in the box. Around ~$399, it is the home-recording pick the moment a guitar is involved — overkill if you only track vocals.</p>",
-        "content_es": "<p><strong>La AXE I/O es la única interfaz aquí diseñada solo para guitarristas.</strong> Sus entradas de instrumento (Hi-Z) frontales atacan un previo con triple circuito analógico: el modo PURE ofrece una transparencia absoluta; el circuito JFET aporta la calidez armónica típica de los amplificadores de válvulas; y el modo ACTIVE adapta la ganancia para pastillas activas de alta salida. Todo esto se complementa con el control de impedancia variable Z-TONE y un selector de pastillas que te permite moldear el tono analógico antes de que la señal entre a cualquier plugin. También trae dos entradas combo para micrófono/línea con alimentación phantom, conversión a 24 bits/192 kHz con 117 dB de rango dinámico y una salida dedicada Amp Out con interruptor de tierra (ground lift) para hacer reamping directo sin necesidad de una caja DI externa.</p><p>Los extras para guitarristas completan el paquete: incorpora un práctico afinador visual en el chasis, un encoder asignable para navegar por los presets de AmpliTube sin tocar el ratón del ordenador, doble entrada para pedales de expresión o conmutadores externos (ideales para controlar efectos de wah o volumen) y conectividad MIDI de 5 pines. De serie incluye las licencias de IK Multimedia AmpliTube 5 SE, TONEX SE y Ableton Live Lite. Por ~$399, es la mejor inversión de escritorio si hay una guitarra de por medio, aunque resultará excesiva si tu único propósito es grabar voces.</p>",
+        "content": "<p><strong>The AXE I/O is designed specifically for guitarists and bassists.</strong> Its front Hi-Z channel offers three analogue modes (PURE, JFET and ACTIVE), Z-TONE impedance control and a pickup selector to shape the sound before it reaches plugins. Its panel is completed by two rear combo inputs for mic or line with phantom, 24-bit/192 kHz conversion (117 dB of dynamic range) and an isolated Amp Out for reamping without additional DI boxes.</p><p><strong>Its practical extras round out the package.</strong> It integrates a tuner on the chassis, an assignable wheel to switch AmpliTube presets without using the mouse, two inputs for control pedals and 5-pin MIDI ports. It includes AmpliTube 5 SE, TONEX SE and Ableton Live Lite licences. It sits around $399, a great investment if you record guitars, though unnecessary if you only want to capture voices.</p>",
+        "content_es": "<p><strong>La AXE I/O está pensada específicamente para guitarristas y bajistas.</strong> Su canal frontal Hi-Z ofrece tres modos analógicos (PURE, JFET y ACTIVE), control de impedancia Z-TONE y selector de pastillas para moldear el sonido antes de llegar a los plugins. Completa su panel con dos entradas traseras combo para micro o línea con phantom, conversión a 24 bits/192 kHz (117 dB de rango dinámico) y una salida Amp Out aislada para hacer reamping sin cajas DI adicionales.</p><p><strong>Sus extras prácticos redondean el conjunto.</strong> Integra un afinador en el chasis, una rueda asignable para cambiar preajustes de AmpliTube sin usar el ratón, dos entradas para pedales de control y puertos MIDI de 5 pines. Incluye licencias de AmpliTube 5 SE, TONEX SE y Ableton Live Lite. Ronda los 399 $, una gran inversión si grabas guitarras, aunque innecesaria si solo buscas capturar voces.</p>",
         "verdict": "",
         "verdict_es": "",
         "pros": [],
@@ -33662,10 +33662,10 @@
         "specs": {}
       }
     ],
-    "conclusion": "<p>If budget is no obstacle and you want the most reliable long-term investment, make it the RME Babyface Pro FS — its rock-solid drivers, SteadyClock FS jitter suppression, and pristine conversion remain unmatched. If you want pro studio sound for a fraction of the price, the Audient iD2 delivers console-grade preamps, onboard DSP, and room to grow, while the Focusrite Scarlett 2i2 4th Gen stays the easiest plug-and-play starting point.</p>",
-    "conclusion_es": "<p>Si el presupuesto no es un obstáculo y quieres la inversión a largo plazo más fiable, elige el RME Babyface Pro FS — sus drivers inquebrantables, la supresión de jitter SteadyClock FS y su conversión impecable siguen sin rival. Si quieres sonido de estudio profesional por una fracción del precio, el Audient iD2 ofrece preamplificadores con calidad de consola, DSP integrado y margen para crecer, mientras que el Focusrite Scarlett 2i2 4th Gen sigue siendo el punto de partida plug-and-play más sencillo.</p>",
-    "verdict": "<p><strong>Out of the whole selection, <span class=\"product-name\">RME Babyface Pro FS</span> is the most convincing.</strong> The gold standard for portable recording. Legendary RME drivers, SteadyClock FS jitter suppression, and clean AD/DA conversion.</p><p><strong><span class=\"product-name\">Universal Audio Apollo Twin X Gen 2</span></strong> — Elite-class 10x6 Thunderbolt 3 interface for Mac and Windows.</p><p><strong><span class=\"product-name\">Audient iD2</span></strong> — Console-grade preamps with ADAT expansion. Two Audient Console mic preamps with 75 dB gain, 32-bit/192 kHz conversion, onboard DSP (EQ, compression, reverb), RoomTune monitor correction, and monitor control for two speaker pairs.</p><p><strong><span class=\"product-name\">SSL 2+ MKII</span></strong> — Solid State Logic in an interface. Legendary SSL 4K preamps, Legacy 4K analogue channel strip, and professional monitoring features.</p><p><strong><span class=\"product-name\">MOTU M2</span></strong> — The best value in its class. Full-color LCD metering, ESS Sabre32 Ultra DAC, and loopback for streaming.</p><p><strong><span class=\"product-name\">Universal Audio Volt 2 Gen 2</span></strong> — UA quality with three Tone Shaping modes (Warmth, Focus, Shine), 32-bit/192 kHz conversion, a full-color Smart Display, and Auto-Gain with Clip Protection. Two digitally controlled preamps with 60 dB gain and independent 48V phantom per channel.</p><p><strong><span class=\"product-name\">Focusrite Scarlett 2i2 4th Gen</span></strong> — The world's best-selling audio interface just got better. 120dB dynamic range, Air mode, and Loopback for streaming. Studio-quality conversion.</p><p><strong><span class=\"product-name\">Universal Audio Volt 276</span></strong> — A 2-in/2-out USB-C interface with a real analog 76 compressor inspired by the UA 1176 and a Vintage mode based on the UA 610 preamp.</p><p><strong><span class=\"product-name\">IK Multimedia AXE I/O</span></strong> — Guitar-first 2-in/5-out USB interface with triple-topology Hi-Z inputs (JFET/PURE/ACTIVE), Z-TONE impedance, onboard tuner and noiseless Amp Out.</p>",
-    "verdict_es": "<p><strong>De toda la selección, <span class=\"product-name\">RME Babyface Pro FS</span> es el que más convence.</strong> La referencia absoluta en grabación portátil. Legendarios drivers RME, supresión de jitter SteadyClock FS y conversión AD/DA impecable.</p><p><strong><span class=\"product-name\">Universal Audio Apollo Twin X Gen 2</span></strong> — Interfaz 10x6 Thunderbolt 3 para Mac y Windows.</p><p><strong><span class=\"product-name\">Audient iD2</span></strong> — Preamplificadores con calidad de consola con expansión ADAT. Dos previos Audient Console con 75 dB de ganancia, conversión de 32 bits/192 kHz, DSP integrado (EQ, compresión, reverb), corrección de monitores RoomTune y control de monitores para dos pares de altavoces.</p><p><strong><span class=\"product-name\">SSL 2+ MKII</span></strong> — Solid State Logic en una interfaz. Legendarios preamplificadores SSL 4K, channel strip analógico Legacy 4K y funciones profesionales de monitoreo.</p><p><strong><span class=\"product-name\">MOTU M2</span></strong> — La mejor relación calidad-precio de su clase. Medidores LCD a todo color, DAC ESS Sabre32 Ultra y loopback para streaming.</p><p><strong><span class=\"product-name\">Universal Audio Volt 2 Gen 2</span></strong> — Calidad UA con tres modos de moldeado tonal (Warmth, Focus, Shine), conversión de 32 bits/192 kHz, pantalla Smart Display a color y Auto-Gain con protección contra recorte. Dos previos controlados digitalmente con 60 dB de ganancia y phantom 48V independiente por canal.</p><p><strong><span class=\"product-name\">Focusrite Scarlett 2i2 4th Gen</span></strong> — La interfaz de audio más vendida del mundo acaba de mejorar. 120dB de rango dinámico, modo Air y Loopback para streaming. Conversión con calidad de estudio.</p><p><strong><span class=\"product-name\">Universal Audio Volt 276</span></strong> — Una interfaz USB-C de 2 entradas y 2 salidas con un compresor analógico real 76 inspirado en el UA 1176 y un modo Vintage basado en el previo UA 610.</p><p><strong><span class=\"product-name\">IK Multimedia AXE I/O</span></strong> — Interfaz USB 2-in/5-out pensada para guitarra con Hi-Z de triple topología (JFET/PURE/ACTIVE), impedancia Z-TONE, afinador a bordo y Amp Out sin ruido.</p>",
+    "conclusion": "<p>If budget is not a problem and you are looking for a definitive investment, choose the <span class=\"product-name\">RME Babyface Pro FS</span>. Its infallible drivers, the SteadyClock FS clock and transparent conversion remain unrivalled in portable format. If you prefer to get closer to that studio sound for a fraction of the price, the <span class=\"product-name\">Audient iD2</span> offers console preamps, integrated DSP and ADAT expansion to grow, while the <span class=\"product-name\">Focusrite Scarlett 2i2</span> 4th generation remains the simplest and most intuitive option to start recording from the first minute.</p>",
+    "conclusion_es": "<p>Si el presupuesto no es un problema y buscas una inversión definitiva, elige la <span class=\"product-name\">RME Babyface Pro FS</span>. Sus drivers infalibles, el reloj SteadyClock FS y una conversión transparente siguen sin tener rival en formato portátil. Si prefieres acercarte a ese sonido de estudio por una fracción de su precio, la <span class=\"product-name\">Audient iD2</span> ofrece previos de consola, DSP integrado y expansión ADAT para crecer, mientras que la <span class=\"product-name\">Focusrite Scarlett 2i2</span> de 4ª generación sigue siendo la opción más sencilla e intuitiva para empezar a grabar desde el primer minuto.</p>",
+    "verdict": "<p><strong>Out of the whole selection, the <span class=\"product-name\">RME Babyface Pro FS</span> is the most convincing.</strong> It is the absolute reference for professional portable recording thanks to its legendary low-latency drivers, SteadyClock FS jitter suppression and a totally transparent AD/DA conversion.</p><ul><li><strong><span class=\"product-name\">Universal Audio Apollo Twin X Gen 2</span></strong>: The best option for recording with analogue emulations in real time. 10x6 Thunderbolt 3 interface with Unison preamps and integrated DSP processing.</li><li><strong><span class=\"product-name\">Audient iD2</span></strong>: The best balance between console sound and expansion. It packs two Class-A preamps with 75 dB of gain, integrated DSP, RoomTune acoustic correction and an optical ADAT input.</li><li><strong><span class=\"product-name\">SSL 2+ MKII</span></strong>: The classic Solid State Logic character in a compact format. It stands out for its 64 dB preamps, the analogue Legacy 4K circuit and its two independent headphone outputs.</li><li><strong><span class=\"product-name\">MOTU M2</span></strong>: The best value for money for the home studio. ESS Sabre32 Ultra conversion, colour LCD screen with precise meters, MIDI ports and integrated loopback.</li><li><strong><span class=\"product-name\">Universal Audio Volt 2 Gen 2</span></strong>: Modern sound with digital control. Three tone profiles (Warmth, Focus, Shine), colour screen, Auto-Gain function and independent per-channel phantom power.</li><li><strong><span class=\"product-name\">Focusrite Scarlett 2i2 4th Gen</span></strong>: The simplest and most versatile standard for getting started. 69 dB of clean gain, Air mode, automatic gain setting and a complete software package.</li><li><strong><span class=\"product-name\">Universal Audio Volt 276</span></strong>: Ideal for taming dynamics from the take. Combines the character of the UA 610 valve preamp with a real analogue compressor inspired by the classic 1176.</li><li><strong><span class=\"product-name\">IK Multimedia AXE I/O</span></strong>: The definitive tool for guitarists and bassists. Triple-topology Hi-Z inputs, Z-TONE impedance control, built-in tuner and a dedicated reamping output.</li></ul>",
+    "verdict_es": "<p><strong>De toda la selección, la <span class=\"product-name\">RME Babyface Pro FS</span> es la que más convence.</strong> Es la referencia absoluta en grabación portátil profesional gracias a sus legendarios drivers de baja latencia, la supresión de jitter SteadyClock FS y una conversión AD/DA totalmente transparente.</p><ul><li><strong><span class=\"product-name\">Universal Audio Apollo Twin X Gen 2</span></strong>: La mejor opción para grabar con emulaciones analógicas en tiempo real. Interfaz 10x6 Thunderbolt 3 con previos Unison y procesamiento DSP integrado.</li><li><strong><span class=\"product-name\">Audient iD2</span></strong>: El mejor equilibrio entre sonido de consola y expansión. Equipa dos previos Clase A con 75 dB de ganancia, DSP integrado, corrección acústica RoomTune y entrada óptica ADAT.</li><li><strong><span class=\"product-name\">SSL 2+ MKII</span></strong>: El carácter clásico de Solid State Logic en formato compacto. Destaca por sus previos de 64 dB, el circuito analógico Legacy 4K y sus dos salidas de auriculares independientes.</li><li><strong><span class=\"product-name\">MOTU M2</span></strong>: La mejor relación calidad-precio para el home studio. Ofrece conversión ESS Sabre32 Ultra, pantalla LCD a color con medidores precisos, puertos MIDI y loopback integrado.</li><li><strong><span class=\"product-name\">Universal Audio Volt 2 Gen 2</span></strong>: Sonido moderno con control digital. Incorpora tres perfiles tonales (Warmth, Focus, Shine), pantalla a color, función Auto-Gain y alimentación phantom independiente por canal.</li><li><strong><span class=\"product-name\">Focusrite Scarlett 2i2 4ª Gen</span></strong>: El estándar más sencillo y versátil para empezar. Ofrece 69 dB de ganancia limpia, modo Air, ajuste automático de ganancia y un completo paquete de software.</li><li><strong><span class=\"product-name\">Universal Audio Volt 276</span></strong>: Ideal para domar dinámicas desde la toma. Combina el carácter del previo a válvulas UA 610 con un compresor analógico real inspirado en el clásico 1176.</li><li><strong><span class=\"product-name\">IK Multimedia AXE I/O</span></strong>: La herramienta definitiva para guitarristas y bajistas. Incluye entradas Hi-Z de triple topología, control de impedancia Z-TONE, afinador integrado y salida dedicada para reamping.</li></ul>",
     "featuredProducts": [
       17,
       16,
@@ -33714,27 +33714,27 @@
       "best2_es": "",
       "key1_es": "",
       "key2_es": "",
-      "faq_q1_en": "What is the best audio interface to start a home studio?",
-      "faq_a1_en": "For most people, the Scarlett 2i2 4th Gen is the answer. It has 120dB dynamic range, redesigned clean preamps, an Air mode for presence and loopback routing for streaming and podcasting. It is the complete starter interface — reliable, well-priced and good enough to grow with you for years.",
-      "faq_q2_en": "Is the SSL 2+ MKII worth it over a cheaper interface for vocals?",
-      "faq_a2_en": "If you record a lot of vocals and want console character, yes. The SSL 2+ MKII has the famous 4K button that adds British console-style presence and punch to your recordings, plus dual headphone outputs with independent levels. A cheaper interface like the Scarlett is cleaner and fine for most recording, but the SSL gives vocals that polished, colored quality right at the source.",
-      "faq_q1_es": "¿Cuál es la mejor opción interfaz de audio para empezar un home studio?",
-      "faq_a1_es": "Para la mayoría, la Scarlett 2i2 de 4ª gen es la respuesta. Tiene 120dB de rango dinámico, previos limpios rediseñados, modo Air para presencia y enrutamiento loopback para streaming y podcast. Es la interfaz de inicio completa — fiable, a buen precio y lo bastante buena para crecer contigo durante años.",
-      "faq_q2_es": "¿Merece la pena la SSL 2+ MKII frente a una interfaz más barata para voces?",
-      "faq_a2_es": "Si grabas muchas voces y quieres carácter de consola, sí. La SSL 2+ MKII tiene el famoso botón 4K que añade presencia y punch estilo consola británica a tus grabaciones, más dos salidas de auriculares con niveles independientes. Una interfaz más barata como la Scarlett es más limpia y sirve para la mayoría, pero la SSL da a las voces esa calidad pulida y con color en la fuente.",
+      "faq_q1_en": "Which audio interface is best for starting a home studio?",
+      "faq_a1_en": "For most users, the Focusrite Scarlett 2i2 4th generation is the most balanced option. It offers 120 dB of dynamic range, clean preamps with 69 dB of gain, Air mode to give presence to vocals and integrated loopback for streaming or podcasting. It is a very complete, intuitive starter interface and solid enough to accompany you for years.",
+      "faq_q2_en": "Is the SSL 2+ MKII worth it over a cheaper interface for recording vocals?",
+      "faq_a2_en": "If you record vocals often and want classic studio character, yes. The SSL 2+ MKII incorporates the analogue Legacy 4K circuit, which brings British-console brightness and punch from the take itself, plus two independent headphone outputs. A more neutral interface like the Scarlett offers a cleaner, more versatile sound, but the SSL delivers vocals with a more polished character from the source.",
+      "faq_q1_es": "¿Cuál es la mejor interfaz de audio para empezar un home studio?",
+      "faq_a1_es": "Para la mayoría de usuarios, la Focusrite Scarlett 2i2 de 4ª generación es la opción más equilibrada. Ofrece 120 dB de rango dinámico, previos limpios con 69 dB de ganancia, modo Air para dar presencia a las voces y loopback integrado para streaming o pódcast. Es una interfaz de inicio muy completa, intuitiva y lo bastante sólida para acompañarte durante años.",
+      "faq_q2_es": "¿Merece la pena la SSL 2+ MKII frente a una interfaz más económica para grabar voces?",
+      "faq_a2_es": "Si grabas voces con frecuencia y buscas carácter de estudio clásico, sí. La SSL 2+ MKII incorpora el circuito analógico Legacy 4K, que aporta brillo y pegada al estilo de las consolas británicas desde la propia toma, además de contar con dos salidas de auriculares independientes. Una interfaz más neutra como la Scarlett ofrece un sonido más limpio y versátil, pero la SSL entrega las voces con un matiz más pulido de origen.",
       "specs": [],
-      "faq_q3_en": "Do I need an Apollo Twin X Gen 2 to record with UAD plugins?",
-      "faq_a3_en": "Yes — the UAD plugins that matter require Apollo hardware or a UAD-2 DSP unit. The Apollo Twin X Gen 2 runs Unison preamp emulations and onboard plugins with near-zero latency, which is a real advantage when tracking vocals or guitars with effects. If you do not want to commit to UAD, native plugins from FabFilter, Waves and SSL give you comparable results with any interface.",
-      "faq_q3_es": "¿Necesito un Apollo Twin X Gen 2 para grabar con plugins UAD?",
-      "faq_a3_es": "Sí — los plugins UAD que importan requieren hardware Apollo o una unidad DSP UAD-2. El Apollo Twin X Gen 2 ejecuta emulaciones de previo Unison y plugins integrados con latencia casi nula, una ventaja real al grabar voces o guitarras con efectos. Si no quieres comprometerte con UAD, los plugins nativos de FabFilter, Waves y SSL dan resultados comparables con cualquier interfaz.",
-      "faq_q4_en": "Is the RME Babyface Pro FS worth the premium price?",
-      "faq_a4_en": "For professionals who rely on stability, yes. The RME Babyface Pro FS is renowned for rock-solid drivers, ultra-low latency and TotalMix FX routing — it fits in a backpack yet delivers conversion that outclasses interfaces twice its price. The trade-off is a small unit with minimal hands-on controls. If driver reliability and clean conversion matter most, it is worth every cent; if not, cheaper interfaces sound great too.",
-      "faq_q4_es": "¿Merece la pena el precio premium del RME Babyface Pro FS?",
-      "faq_a4_es": "Para profesionales que dependen de la estabilidad, sí. El RME Babyface Pro FS es famoso por sus drivers ultrafiables, latencia ultrabaja y enrutamiento TotalMix FX — cabe en una mochila y ofrece conversión que supera a interfaces del doble de precio. La contrapartida es una unidad pequeña con pocos controles manuales. Si la fiabilidad de drivers y la conversión impecable importan más, vale cada céntimo; si no, las interfaces baratas también suenan genial.",
+      "faq_q3_en": "Do I need an Apollo Twin X Gen 2 to use Universal Audio plugins?",
+      "faq_a3_en": "It depends on how you want to use them. If you want to record in real time through Unison preamps and effect chains with no latency, yes, you need an Apollo interface or a UAD-2 DSP accelerator. However, if you only want to use Universal Audio effects while mixing, the brand now offers much of its catalogue in native format (UADx), compatible with any audio interface without dedicated hardware.",
+      "faq_q3_es": "¿Necesito una Apollo Twin X Gen 2 para usar plugins de Universal Audio?",
+      "faq_a3_es": "Depende de cómo quieras utilizarlos. Si buscas grabar en tiempo real pasando por previos Unison y cadenas de efectos sin latencia, sí necesitas una interfaz Apollo o un acelerador DSP UAD-2. En cambio, si solo quieres usar los efectos de Universal Audio durante la mezcla, hoy en día la marca ofrece gran parte de su catálogo en formato nativo (UADx), compatible con cualquier interfaz de audio sin necesidad de hardware dedicado.",
+      "faq_q4_en": "Is the RME Babyface Pro FS worth its price?",
+      "faq_a4_en": "For live musicians and engineers who depend on absolute stability, yes. The RME Babyface Pro FS stands out for its practically infallible drivers, minimal latency and the routing power of TotalMix FX in a chassis that fits in any backpack. In return, it offers few direct physical controls on its surface. If you prioritise total reliability and transparent conversion, it is a long-term investment; if you only record occasionally at home, more affordable models will give you excellent results.",
+      "faq_q4_es": "¿Merece la pena pagar el precio de la RME Babyface Pro FS?",
+      "faq_a4_es": "Para músicos de directo y técnicos que dependen de la estabilidad absoluta, sí. La RME Babyface Pro FS destaca por unos drivers prácticamente infalibles, una latencia mínima y la potencia de enrutamiento de TotalMix FX en un chasis que cabe en cualquier mochila. A cambio, ofrece pocos controles físicos directos en la superficie. Si priorizas la fiabilidad total y una conversión transparente, es una inversión a largo plazo; si solo grabas de forma ocasional en casa, modelos más asequibles te darán un resultado excelente.",
       "faq_q5_en": "Is the Audient iD2 a good interface for guitarists?",
-      "faq_a5_en": "Yes, it is one of the best for direct recording. The iD2 has the same console-grade Class-A preamps as Audient mixing desks plus a dedicated JFET DI input designed for direct guitar and bass. That combination — warm mic preamps and a proper instrument input — makes it a favorite for musicians who record both vocals and guitars at home.",
-      "faq_q5_es": "¿Es el Audient iD2 una buena interfaz para guitarristas?",
-      "faq_a5_es": "Sí, es de las mejores para grabación directa. El iD2 tiene los mismos previos Clase-A de grado consola que las mesas Audient más una entrada DI JFET pensada para guitarra y bajo conectados en directo. Esa combinación — previos cálidos y entrada de instrumento de verdad — lo convierte en favorito de músicos que graban voces y guitarras en casa."
+      "faq_a5_en": "Yes, it is one of the best desktop options for recording guitar and bass directly by line. It combines the same Class-A preamps as Audient’s large-format consoles with a JFET instrument input designed to add harmonic warmth and natural response when playing. Also, if you are looking for a model designed exclusively for guitarists with a built-in tuner and reamping output, the IK Multimedia AXE I/O is also worth a look.",
+      "faq_q5_es": "¿Es la Audient iD2 una buena interfaz para guitarristas?",
+      "faq_a5_es": "Sí, es una de las mejores opciones de escritorio para grabar guitarra y bajo directamente por línea. Combina los mismos previos Clase A de las consolas de gran formato de Audient con una entrada de instrumento JFET diseñada para aportar calidez armónica y respuesta natural al tocar. Además, si buscas un modelo pensado exclusivamente para guitarristas con afinador integrado y salida de reamping, también merece la pena mirar la IK Multimedia AXE I/O."
     },
     "description_es": "Probamos los mejores interfaces de audio con análisis en mano, especificaciones y precios reales para ayudarte a elegir la opción adecuada.",
     "author": {
@@ -33811,39 +33811,39 @@
           "values": [
             {
               "value": "Best all-around entry interface",
-              "value_es": "La mejor interfaz de entrada versátil"
+              "value_es": "Primera interfaz versátil y sencilla"
             },
             {
-              "value": "High-headroom recording & MIDI",
-              "value_es": "Grabación con gran margen dinámico y MIDI"
+              "value": "Classic SSL sound and MIDI connections",
+              "value_es": "Sonido clásico SSL y conexiones MIDI"
             },
             {
               "value": "Pro UAD plugin tracking",
-              "value_es": "Grabación profesional con plugins UAD"
+              "value_es": "Grabación con plugins UAD en tiempo real"
             },
             {
               "value": "Pro mobile recording",
               "value_es": "Grabación móvil profesional"
             },
             {
-              "value": "Warm console preamps for home studios",
-              "value_es": "Previos cálidos de consola para tu estudio"
+              "value": "Console preamps and ADAT expansion",
+              "value_es": "Previos de consola y expansión ADAT"
             },
             {
               "value": "Clear metering for beginner recording",
-              "value_es": "Medición clara para grabar empezando"
+              "value_es": "Medidores precisos y conversión neutra"
             },
             {
               "value": "Tone-shaping & easy workflow",
-              "value_es": "Moldeado tonal y flujo de trabajo fácil"
+              "value_es": "Moldeado tonal y control moderno"
             },
             {
               "value": "Analog compression on the way in",
-              "value_es": "Compresión analógica en la entrada"
+              "value_es": "Compresión analógica desde la toma"
             },
             {
               "value": "Guitar & bass recording",
-              "value_es": "Grabar guitarra y bajo"
+              "value_es": "Grabar guitarra y bajo eléctrico"
             }
           ]
         },
@@ -33903,15 +33903,15 @@
             },
             {
               "value": "10-in / 6-out",
-              "value_es": "10 entradas / 6 salidas"
+              "value_es": "2x6 analógicas (10x6 ADAT)"
             },
             {
               "value": "4-in / 4-out (12 total)",
-              "value_es": "4 entradas / 4 salidas (12 en total)"
+              "value_es": "4x4 analógicas (12x12 ADAT)"
             },
             {
               "value": "10-in / 6-out (2-in / 4-out analog + ADAT)",
-              "value_es": "10-in / 6-out (2-in / 4-out analógico + ADAT)"
+              "value_es": "2x4 analógicas (10x4 ADAT)"
             },
             {
               "value": "2-in / 2-out",
@@ -33927,7 +33927,7 @@
             },
             {
               "value": "2-in / 5-out",
-              "value_es": "2-in / 5-out"
+              "value_es": "2 entradas / 5 salidas"
             }
           ]
         },
@@ -33937,45 +33937,45 @@
           "values": [
             {
               "value": "2, +69 dB gain",
-              "value_es": "2, +69 dB de ganancia"
+              "value_es": "2 previos (+69 dB)"
             },
             {
               "value": "2, 64 dB gain",
-              "value_es": "2, 64 dB de ganancia"
+              "value_es": "2 previos (+64 dB)"
             },
             {
               "value": "2 Unison",
-              "value_es": "2 Unison"
+              "value_es": "2 previos Unison (+65 dB)"
             },
             {
               "value": "2, +65 dB",
-              "value_es": "2, +65 dB"
+              "value_es": "2 previos (+65 dB)"
             },
             {
               "value": "2, 75 dB gain",
-              "value_es": "2, 75 dB de ganancia"
+              "value_es": "2 previos (+75 dB)"
             },
             {
               "value": "2, 60 dB gain",
-              "value_es": "2, 60 dB de ganancia"
+              "value_es": "2 previos (+60 dB)"
             },
             {
               "value": "2, 60 dB gain",
-              "value_es": "2, 60 dB de ganancia"
+              "value_es": "2 previos (+60 dB)"
             },
             {
               "value": "2, 55 dB gain",
-              "value_es": "2, 55 dB de ganancia"
+              "value_es": "2 previos (+55 dB)"
             },
             {
               "value": "2 Hi-Z + 2 mic pres",
-              "value_es": "2 Hi-Z + 2 previos micro"
+              "value_es": "2 previos micro + 2 Hi-Z"
             }
           ]
         },
         {
-          "label": "Sample Rate",
-          "label_es": "Frecuencia de muestreo",
+          "label": "Max frequency",
+          "label_es": "Frecuencia máx.",
           "values": [
             {
               "value": "192 kHz",
@@ -34024,20 +34024,12 @@
               "value_es": "24 bits"
             },
             {
-              "value": "32-bit",
-              "value_es": "32-bit"
-            },
-            {
               "value": "24-bit",
               "value_es": "24 bits"
             },
             {
               "value": "24-bit",
               "value_es": "24 bits"
-            },
-            {
-              "value": "32-bit",
-              "value_es": "32-bit"
             },
             {
               "value": "24-bit",
@@ -34045,7 +34037,15 @@
             },
             {
               "value": "32-bit",
-              "value_es": "32-bit"
+              "value_es": "32 bits"
+            },
+            {
+              "value": "24-bit",
+              "value_es": "24 bits"
+            },
+            {
+              "value": "32-bit",
+              "value_es": "32 bits"
             },
             {
               "value": "24-bit",
@@ -34053,7 +34053,7 @@
             },
             {
               "value": "24-bit",
-              "value_es": "24-bit"
+              "value_es": "24 bits"
             }
           ]
         },
@@ -34100,12 +34100,12 @@
           ]
         },
         {
-          "label": "Special Features",
-          "label_es": "Características especiales",
+          "label": "Key features",
+          "label_es": "Funciones destacadas",
           "values": [
             {
               "value": "Auto Gain, Clip Safe, loopback",
-              "value_es": "Auto Gain, Clip Safe, loopback"
+              "value_es": "Auto-Gain, Clip Safe, modo Air, loopback"
             },
             {
               "value": "Legacy 4K, loopback, MIDI, DC-coupled",
@@ -34113,7 +34113,7 @@
             },
             {
               "value": "DUO DSP, UAD plugins",
-              "value_es": "DUO DSP, plugins UAD"
+              "value_es": "DSP UAD-2, previos Unison, Auto-Gain"
             },
             {
               "value": "TotalMix FX, SteadyClock FS, MIDI, ADAT",
@@ -34121,15 +34121,15 @@
             },
             {
               "value": "Smartgain, RoomTune, DSP FX, JFET DI, ADAT",
-              "value_es": "Smartgain, RoomTune, DSP FX, JFET DI, ADAT"
+              "value_es": "Smartgain, RoomTune, DSP FX, DI JFET, ADAT"
             },
             {
               "value": "Full-color LCD, ESS Sabre32 DAC, loopback, MIDI",
-              "value_es": "LCD a color, DAC ESS Sabre32, loopback, MIDI"
+              "value_es": "Pantalla LCD a color, DAC ESS Sabre32, MIDI, loopback"
             },
             {
               "value": "Tone Shaping (3 modes), Smart Display, Auto-Gain, loopback",
-              "value_es": "Moldeado tonal (3 modos), Smart Display, Auto-Gain, loopback"
+              "value_es": "3 modos tonales, Smart Display, Auto-Gain, loopback"
             },
             {
               "value": "76 compressor, Vintage mode, MIDI",
@@ -34137,7 +34137,7 @@
             },
             {
               "value": "Onboard tuner, Z-TONE, Amp Out, MIDI",
-              "value_es": "Afinador a bordo, Z-TONE, Amp Out, MIDI"
+              "value_es": "Afinador integrado, Z-TONE, Amp Out, MIDI"
             }
           ]
         }
@@ -34148,256 +34148,252 @@
         "name": "Focusrite Scarlett 2i2 4th Gen",
         "name_es": "Focusrite Scarlett 2i2 4ª Gen",
         "pros": [
-          "Clean, low-noise preamps with 69dB of gain and 120dB dynamic range",
-          "Air mode adds an ISA-inspired presence lift for vocals",
-          "Stable, well-documented drivers on Windows, macOS and iOS",
-          "Solid software bundle including Ableton Live Lite"
+          "69 dB preamps: very clean, silent amplification with 120 dB of dynamic range",
+          "Air mode: adds presence and top-end brightness inspired by Focusrite’s classic ISA preamps",
+          "Stable drivers: reliable and simple operation on Windows, macOS and iPadOS",
+          "Great software package: includes Ableton Live Lite, Pro Tools Intro+ and a wide selection of effects"
         ],
         "cons": [
-          "No MIDI I/O — hardware synths and drum machines need a separate adapter",
-          "Only one headphone output and two inputs, with no ADAT expansion",
-          "USB-only, so older USB 2.0 laptops need a compatible port",
-          "No onboard DSP for direct monitoring effects"
+          "No MIDI ports: no 5-pin DIN connections for keyboards or vintage drum machines",
+          "No channel expansion: limited to two physical inputs and a single headphone output",
+          "No internal DSP effects: direct monitoring applies no hardware EQ or reverb",
+          "No extra dedicated line output: only one stereo pair for main monitors"
         ],
         "pros_es": [
-          "preamplificadores limpios y de bajo ruido con 69dB de ganancia y 120dB de rango dinámico",
-          "El modo Air añade un realce de presencia inspirado en ISA para voces",
-          "Drivers estables y bien documentados en Windows, macOS e iOS",
-          "Un sólido paquete de software que incluye Ableton Live Lite"
+          "Previos de 69 dB: amplificación muy limpia y silenciosa con 120 dB de rango dinámico",
+          "Modo Air: añade presencia y brillo en agudos inspirado en los previos clásicos ISA de Focusrite",
+          "Drivers estables: funcionamiento fiable y sencillo en Windows, macOS e iPadOS",
+          "Gran paquete de software: incluye Ableton Live Lite, Pro Tools Intro+ y una amplia selección de efectos"
         ],
         "cons_es": [
-          "Sin MIDI I/O — los sintetizadores y cajas de ritmos hardware necesitan un adaptador aparte",
-          "Solo una salida de auriculares y dos entradas, sin expansión ADAT",
-          "Solo USB, así que los portátiles antiguos con USB 2.0 necesitan un puerto compatible",
-          "Sin DSP integrado para efectos en monitoreo directo"
+          "Sin puertos MIDI: no tiene conexiones DIN de 5 pines para teclados o cajas de ritmos antiguos",
+          "Sin expansión de canales: limitada a dos entradas físicas y una única salida de auriculares",
+          "Sin efectos DSP internos: la monitorización directa no aplica ecualización ni reverberación por hardware",
+          "Sin salida de línea dedicada extra: solo cuenta con un par estéreo para monitores principales"
         ]
       },
       {
         "name": "SSL 2+ MKII",
         "name_es": "SSL 2+ MKII",
         "pros": [
-          "Legacy 4K button delivers SSL console character in the analog domain",
-          "Full MIDI In/Out for hardware synths and drum machines",
-          "Dual independent headphone outputs for recording with others",
-          "Higher gain and 32-bit/192kHz converters on the MKII"
+          "Analogue Legacy 4K circuit: adds the harmonic shine and punch of classic Solid State Logic consoles",
+          "Full MIDI connectivity: includes 5-pin input and output ports for synths and drum machines",
+          "Dual headphone outputs: two front jacks with independent control for recording with another musician",
+          "Improved preamps: delivers 64 dB of clean gain with 24-bit / 192 kHz conversion"
         ],
         "cons": [
-          "Costs more than the Scarlett for the same two preamps",
-          "Only 2 inputs — you pay for character and routing, not channels",
-          "Full functionality needs the SSL 360 software setup",
-          "Single 4K flavour, no multi-voice colour options"
+          "Higher cost for two channels: costs more than direct rivals with the same number of inputs",
+          "Limited to two inputs: no optical ADAT expansion for adding channels",
+          "SSL 360 dependency: configuring routing and loopback requires installing its control software",
+          "Single analogue profile: the 4K button offers one type of colouration with no alternative modes"
         ],
         "pros_es": [
-          "El botón Legacy 4K entrega el carácter de consola SSL en el dominio analógico",
-          "MIDI entrada/salida completo para sintetizadores y cajas de ritmos hardware",
-          "Dos salidas de auriculares independientes para grabar con otros",
-          "Mayor ganancia y convertidores de 32-bit/192kHz en el MKII"
+          "Circuito analógico Legacy 4K: añade el brillo armónico y la pegada de las consolas clásicas de Solid State Logic",
+          "Conectividad MIDI completa: incluye puertos de entrada y salida de 5 pines para sintetizadores y cajas de ritmos",
+          "Doble salida de auriculares: dos tomas frontales con control independiente para grabar con otro músico",
+          "Previos mejorados: entrega 64 dB de ganancia limpia con conversión de 24 bits / 192 kHz"
         ],
         "cons_es": [
-          "Cuesta más que la Scarlett por los mismos dos previos",
-          "Solo 2 entradas — pagas por carácter y enrutamiento, no por canales",
-          "La funcionalidad completa necesita la configuración del software SSL 360",
-          "Un solo color 4K, sin más voces de saturación"
+          "Coste más alto por dos canales: cuesta más que rivales directas con el mismo número de entradas",
+          "Limitada a dos entradas: no cuenta con expansión óptica ADAT para crecer en canales",
+          "Dependencia de SSL 360: configurar el enrutamiento y el loopback exige instalar su software de control",
+          "Un solo perfil analógico: el botón 4K ofrece un único tipo de coloración sin modos alternativos"
         ]
       },
       {
         "name": "Universal Audio Apollo Twin X Gen 2",
         "name_es": "Universal Audio Apollo Twin X Gen 2",
         "pros": [
-          "UAD-2 DUO Core DSP for near-zero-latency plugin tracking",
-          "Two Unison preamps that load faithful models of classic UA mic preamps",
-          "Elite-class 10x6 Thunderbolt 3 interface for Mac and Windows",
-          "Essentials+ plugin bundle included"
+          "UAD-2 DSP processing: track vocals and instruments with analogue emulations in real time and without delay",
+          "Unison preamps: physically adjust their impedance to behave like classic Neve, API or SSL preamps",
+          "Thunderbolt 3 connectivity: delivers 10 inputs and 6 outputs with minimal latency on Mac and Windows",
+          "Included software: ships with the Essentials+ collection to start recording with classic compressors and EQs"
         ],
         "cons": [
-          "Requires Thunderbolt, ideal for newer Macs but not all Windows laptops",
-          "Premium price — far above starter interface budgets",
-          "Best value realises once you invest in the UAD plugin ecosystem",
-          "DSP limits force plugin freezing in large sessions"
+          "Requires a Thunderbolt port: does not work on computers with only standard USB ports",
+          "High price: far above the usual budget of an initial home studio",
+          "Closed ecosystem: its internal chips only run Universal Audio’s own plugins",
+          "Limited DSP capacity: on heavily loaded mixes it forces you to freeze tracks or use native plugins"
         ],
         "pros_es": [
-          "Procesamiento UAD-2 DUO Core para grabar con plugins con latencia casi nula",
-          "Dos previos Unison que cargan modelos fieles de los clásicos previos de UA",
-          "Interfaz de élite 10x6 Thunderbolt 3 para Mac y Windows",
-          "Incluye el paquete de plugins Essentials+"
+          "Procesamiento DSP UAD-2: permite grabar voces e instrumentos con emulaciones analógicas en tiempo real y sin retardo",
+          "Previos Unison: ajustan su impedancia física para comportarse como previos clásicos de Neve, API o SSL",
+          "Conectividad Thunderbolt 3: ofrece 10 entradas y 6 salidas con una latencia mínima en Mac y Windows",
+          "Software incluido: viene con la colección Essentials+ para empezar a grabar con compresores y ecualizadores clásicos"
         ],
         "cons_es": [
-          "Requiere Thunderbolt, ideal para Macs recientes pero no para todos los portátiles Windows",
-          "Precio premium — muy por encima del presupuesto de interfaces iniciales",
-          "Su mejor valor se nota al invertir en el ecosistema de plugins UAD",
-          "El DSP limita y obliga a congelar plugins en sesiones grandes"
+          "Exige puerto Thunderbolt: no funciona en ordenadores que solo tengan puertos USB estándar",
+          "Precio alto: se sitúa muy por encima del presupuesto habitual de un estudio doméstico inicial",
+          "Ecosistema cerrado: sus chips internos solo ejecutan plugins propios de Universal Audio",
+          "Capacidad DSP limitada: en mezclas muy cargadas obliga a congelar pistas o usar plugins nativos"
         ]
       },
       {
         "name": "RME Babyface Pro FS",
         "name_es": "RME Babyface Pro FS",
         "pros": [
-          "Rock-solid RME drivers and SteadyClock FS jitter suppression",
-          "Pristine AD/DA conversion in a compact portable body",
-          "Class-leading stability and long product lifecycle",
-          "Dependable for long sessions on the road"
+          "World-reference drivers: unbeatable stability on Windows and macOS with ultra-low latency",
+          "SteadyClock FS clock: removes digital jitter with accuracy worthy of master converters",
+          "Pristine AD/DA conversion: totally transparent sound in a compact, robust aluminium chassis",
+          "Portability and autonomy: runs on USB bus power (even with an iPad) with no external supply needed"
         ],
         "cons": [
-          "Premium price for the class",
-          "Smaller feature set than multi-I/O interfaces at similar cost",
-          "Advanced TotalMix routing has a learning curve",
-          "Breakout cable dongle clutters mobile setups"
+          "High price: a significant investment versus desktop models with more physical inputs",
+          "Few analogue inputs: only 2 microphone preamps on the chassis; adding channels requires an external ADAT preamp",
+          "Learning curve: the TotalMix FX mixer is very powerful but takes practice at first",
+          "External MIDI adapter: needs the specific included cable to use the MIDI connections"
         ],
         "pros_es": [
-          "Drivers RME extremadamente estables con supresión de jitter SteadyClock FS",
-          "Conversión AD/DA impecable en un cuerpo compacto y portátil",
-          "Estabilidad líder en su clase y un largo ciclo de vida de producto",
-          "Fiable para sesiones largas en la carretera"
+          "Drivers de referencia mundial: estabilidad insuperable en Windows y macOS con latencia ultrabaja",
+          "Reloj SteadyClock FS: elimina el jitter digital con una precisión propia de convertidores maestros",
+          "Conversión AD/DA impecable: sonido totalmente transparente en un chasis compacto y robusto de aluminio",
+          "Portabilidad y autonomía: funciona alimentada por bus USB (incluso con iPad) sin necesidad de fuente externa"
         ],
         "cons_es": [
-          "Precio premium para su categoría",
-          "Menos entradas que interfaces multi-I/O de coste similar",
-          "El enrutamiento avanzado de TotalMix tiene curva de aprendizaje",
-          "El cable breakout desordena los montajes móviles"
+          "Precio elevado: supone una inversión alta frente a modelos de escritorio con más entradas físicas",
+          "Pocas entradas analógicas: solo dispone de 2 previos de micrófono en el chasis; ampliar canales exige un previo ADAT externo",
+          "Curva de aprendizaje: su mezclador TotalMix FX es muy potente, pero requiere práctica al principio",
+          "Adaptador MIDI externo: necesita un cable específico incluido para usar las conexiones MIDI"
         ]
       },
       {
         "name": "Audient iD2",
         "name_es": "Audient iD2",
         "pros": [
-          "Two Audient Console mic preamps with 75 dB gain, the same discrete circuit as the ASP8024-HE",
-          "32-bit/192 kHz conversion with 128 dB dynamic range and onboard DSP (EQ, compression, reverb)",
-          "ADAT expansion adds up to 8 channels for drums or full bands",
-          "RoomTune monitor correction and Analogue Tone Suite (ORBIT, HMX, LIFT, GLOW)",
-          "Monitor control for two speaker pairs with talkback and dim"
+          "Console preamps: two discrete Class-A preamps with 75 dB of clean gain based on the ASP8024-HE desk",
+          "32-bit DSP and conversion: delivers 128 dB of dynamic range with built-in EQ, compression and reverb",
+          "Optical ADAT expansion: lets you add up to 8 extra channels for recording drums or full bands",
+          "Room and monitor control: includes RoomTune acoustic calibration, analogue tone profiles and management for two speaker pairs"
         ],
         "cons": [
-          "At $349 it costs more than the Scarlett 2i2",
-          "2-in/4-out analog frame means expansion depends on buying an external preamp later",
-          "USB 2.0 speed (not USB 3.0 or Thunderbolt)",
-          "No MIDI I/O for hardware synths"
+          "Price above the basic range: around $349, exceeding the cost of starter interfaces like the Scarlett 2i2",
+          "Only two built-in preamps: making use of its 10 inputs requires buying an external ADAT preamp separately",
+          "USB 2.0 protocol: although it uses a USB-C connector, it operates under the USB 2.0 standard",
+          "No MIDI ports: lacks 5-pin DIN connectors for external synths"
         ],
         "pros_es": [
-          "Dos previos de micrófono Audient Console con 75 dB de ganancia, el mismo circuito discreto que la ASP8024-HE",
-          "Conversión de 32 bits/192 kHz con 128 dB de rango dinámico y DSP integrado (EQ, compresión, reverb)",
-          "La expansión ADAT añade hasta 8 canales para batería o bandas completas",
-          "Corrección de monitores RoomTune y Analogue Tone Suite (ORBIT, HMX, LIFT, GLOW)",
-          "Control de monitores para dos pares de altavoces con talkback y dim"
+          "Previos de consola: dos previos discretos Clase A con 75 dB de ganancia limpia basados en la mesa ASP8024-HE",
+          "DSP y conversión de 32 bits: ofrece 128 dB de rango dinámico con ecualización, compresión y reverberación integradas",
+          "Expansión óptica ADAT: permite sumar hasta 8 canales adicionales para grabar baterías o bandas completas",
+          "Control de sala y monitores: incluye calibración acústica RoomTune, perfiles tonales analógicos y gestión para dos pares de altavoces"
         ],
         "cons_es": [
-          "A $349 cuesta más que el Scarlett 2i2",
-          "El formato analógico de 2 entradas/4 salidas significa que la expansión depende de comprar un previo externo después",
-          "Velocidad USB 2.0 (no USB 3.0 ni Thunderbolt)",
-          "Sin MIDI I/O para sintetizadores hardware"
+          "Precio superior a la gama básica: ronda los 349 $, superando el coste de interfaces de inicio como la Scarlett 2i2",
+          "Solo dos previos integrados: aprovechar sus 10 entradas exige comprar un previo ADAT externo aparte",
+          "Protocolo USB 2.0: aunque usa conector USB-C, opera bajo estándar USB 2.0",
+          "Sin puertos MIDI: carece de conectores DIN de 5 pines para sintetizadores externos"
         ]
       },
       {
         "name": "MOTU M2",
         "name_es": "MOTU M2",
         "pros": [
-          "Full-color LCD metering shows real-time levels for both inputs and outputs",
-          "ESS Sabre32 Ultra DAC delivers conversion quality found in pricier units",
-          "Built-in MIDI I/O and loopback for streamers and podcasters",
-          "Low-latency performance with solid Windows and macOS drivers"
+          "Colour LCD screen: shows precise real-time level meters for all inputs and outputs",
+          "ESS Sabre32 Ultra conversion: offers sonic cleanliness found in higher-end gear",
+          "Integrated MIDI and loopback: makes it easy to control hardware keyboards and live streams",
+          "Low-latency drivers: very solid and fast performance on both Windows and macOS"
         ],
         "cons": [
-          "Bundled software is thinner than the Scarlett's package",
-          "Preamps offer about 60dB of gain, behind the Scarlett's 69dB",
-          "Rear panel lacks a USB hub port, so dongles need an external hub",
-          "Plastic knobs feel less premium than the chassis"
+          "Basic software package: includes fewer production tools than rivals like Focusrite",
+          "60 dB preamps: have slightly less range than the Scarlett 2i2’s 69 dB for very demanding microphones",
+          "No extra USB ports: no rear USB hub for plugging in licence keys",
+          "Plastic controls: the knobs feel less robust than the metal chassis"
         ],
         "pros_es": [
-          "Medición LCD a todo color que muestra los niveles en tiempo real de entradas y salidas",
-          "El DAC ESS Sabre32 Ultra entrega una calidad de conversión propia de unidades más caras",
-          "MIDI I/O integrado y loopback para streamers y podcasters",
-          "Bajo rendimiento de latencia con drivers sólidos en Windows y macOS"
+          "Pantalla LCD a color: muestra medidores de nivel precisos en tiempo real para todas las entradas y salidas",
+          "Conversión ESS Sabre32 Ultra: ofrece una limpieza sonora propia de equipos de gama superior",
+          "MIDI y loopback integrados: facilita tanto el control de teclados hardware como las emisiones en directo",
+          "Drivers de baja latencia: rendimiento muy sólido y rápido tanto en Windows como en macOS"
         ],
         "cons_es": [
-          "El software incluido es más ligero que el paquete de la Scarlett",
-          "Los previos ofrecen unos 60dB de ganancia, detrás de los 69dB de la Scarlett",
-          "El panel trasero carece de puerto USB hub, así que los dongles necesitan un hub externo",
-          "Perillas plásticas menos premium que el chasis"
+          "Paquete de software básico: incluye menos herramientas de producción que competidoras como Focusrite",
+          "Previos de 60 dB: tienen algo menos de recorrido que los 69 dB de la Scarlett 2i2 para micrófonos muy exigentes",
+          "Sin puertos USB adicionales: no integra concentrador USB trasero para conectar llaves de licencia",
+          "Controles de plástico: los potencioméetros tienen un tacto menos robusto que su chasis metálico"
         ]
       },
       {
         "name": "Universal Audio Volt 2 Gen 2",
         "name_es": "Universal Audio Volt 2 Gen 2",
         "pros": [
-          "Three Tone Shaping modes (Warmth, Focus, Shine) replace the single Vintage mode",
-          "32-bit/192 kHz conversion with 119 dB dynamic range on mic inputs",
-          "Full-color Smart Display showing levels, gain, and phantom status",
-          "Independent 48V phantom power per channel (original shared phantom)",
-          "Auto-Gain with Clip Protection and UAD Console app integration"
+          "Three tone modes: the Warmth, Focus and Shine profiles let you shape the character of each input when recording",
+          "32-bit / 192 kHz conversion: captures up to 119 dB of dynamic range on the microphone inputs",
+          "Smart Display: clearly shows signal levels, gain and phantom power status",
+          "Independent phantom power: lets you enable 48V separately on each channel, alongside the Auto-Gain function"
         ],
         "cons": [
-          "No MIDI I/O (removed from the original Volt 2)",
-          "Only 2 analog inputs, no ADAT expansion",
-          "No onboard compressor (Volt 276 has the 76 circuit)",
-          "Shared headphone output volume (no independent headphone level)"
+          "No MIDI ports: drops the 5-pin MIDI connectivity the first generation included",
+          "Only two inputs: no optical ADAT expansion for adding channels in the future",
+          "No analogue compressor: does not include the 76 compression circuit found in the Volt 276",
+          "Single headphone jack: has only one front output for headphones"
         ],
         "pros_es": [
-          "Tres modos de moldeado tonal (Warmth, Focus, Shine) reemplazan el modo Vintage único",
-          "Conversión de 32 bits/192 kHz con 119 dB de rango dinámico en entradas de micrófono",
-          "Pantalla Smart Display a color mostrando niveles, ganancia y estado phantom",
-          "Alimentación phantom 48V independiente por canal (el original compartía phantom)",
-          "Auto-Gain con protección contra recorte e integración con la app UAD Console"
+          "Tres modos tonales: los perfiles Warmth, Focus y Shine permiten moldear el carácter de cada entrada al grabar",
+          "Conversión de 32 bits / 192 kHz: captura hasta 119 dB de rango dinámico en las entradas de micrófono",
+          "Pantalla Smart Display: muestra niveles de señal, ganancia y estado de la alimentación phantom con claridad",
+          "Alimentación phantom independiente: permite activar los 48V por separado en cada canal, junto a la función Auto-Gain"
         ],
         "cons_es": [
-          "Sin MIDI I/O (eliminado del Volt 2 original)",
-          "Solo 2 entradas analógicas, sin expansión ADAT",
-          "Sin compresor integrado (el Volt 276 tiene el circuito 76)",
-          "Volumen de salida de auriculares compartido (sin nivel independiente)"
+          "Sin puertos MIDI: elimina la conectividad MIDI de 5 pines que sí incluía la primera generación",
+          "Solo dos entradas: carece de expansión óptica ADAT para ampliar canales en el futuro",
+          "Sin compresor analógico: no incluye el circuito de compresión 76 presente en el modelo Volt 276",
+          "Una sola toma de auriculares: dispone de una única salida frontal para cascos"
         ]
       },
       {
         "name": "Universal Audio Volt 276",
         "name_es": "Universal Audio Volt 276",
         "pros": [
-          "Built-in analog 76 compressor inspired by the Universal Audio 1176, no plugin needed",
-          "Vintage mode based on the classic UA 610 tube preamp",
-          "55 dB of clean gain plus phantom power and MIDI I/O",
-          "24-bit/192 kHz conversion with a class-leading headphone amp"
+          "Analogue 76 compressor: controls volume peaks before digital conversion, inspired by the classic 1176",
+          "Vintage mode: emulates the harmonic warmth of the UA 610 valve preamps",
+          "MIDI and good headphones: includes 5-pin MIDI ports and a powerful headphone amplifier",
+          "24-bit / 192 kHz conversion: clean sound with 55 dB of clean gain on its two preamps"
         ],
         "cons": [
-          "Only 2 analog inputs, no room to grow into multi-mic recording",
-          "No ADAT expansion for growing input count",
-          "Compressor has a fixed character, less flexible than a plugin",
-          "Costs about $70–$80 more than the Volt 2 Gen 2, essentially for the compressor"
+          "Only two inputs: does not allow recording drums or expanding via ADAT",
+          "Fixed-setting compressor: offers three quick presets (voice, guitar, fast) with no fine manual control",
+          "55 dB of gain: can be a bit tight with very low-output dynamic mics without an extra preamp",
+          "Premium over the Volt 2: costs about $70–80 more than the base model, mainly for the compressor"
         ],
         "pros_es": [
-          "Compresor analógico 76 integrado inspirado en el Universal Audio 1176, sin plugins",
-          "Modo Vintage basado en el clásico previo de tubo UA 610",
-          "55 dB de ganancia limpia más alimentación phantom y MIDI I/O",
-          "Conversión de 24 bits/192 kHz con un amplificador de auriculares de primera"
+          "Compresor analógico 76: controla los picos de volumen antes de la conversión digital, inspirado en el clásico 1176",
+          "Modo Vintage: emula la calidez armónica de los previos a válvulas UA 610",
+          "MIDI y buenos auriculares: incluye puertos MIDI de 5 pines y un amplificador de auriculares potente",
+          "Conversión de 24 bits / 192 kHz: sonido nítido con 55 dB de ganancia limpia en sus dos previos"
         ],
         "cons_es": [
-          "Solo 2 entradas analógicas, sin margen para crecer a multi-mic",
-          "Sin expansión ADAT para ampliar entradas",
-          "El compresor tiene un carácter fijo, menos flexible que un plugin",
-          "Cuesta unos $70–$80 más que el Volt 2 Gen 2, básicamente por el compresor"
+          "Solo dos entradas: no permite grabar baterías ni ampliarse mediante ADAT",
+          "Compresor con ajustes fijos: ofrece tres preajustes rápidos (voz, guitarra, rápido) sin control manual fino",
+          "Ganancia de 55 dB: puede quedarse algo justa con micrófonos dinámicos de muy baja salida sin previo adicional",
+          "Sobreprecio frente al Volt 2: cuesta unos 70–80 $ más que el modelo base principalmente por el compresor"
         ]
       },
       {
         "name": "IK Multimedia AXE I/O",
         "name_es": "IK Multimedia AXE I/O",
         "pros": [
-          "Guitar-first design: 2 Hi-Z inputs with JFET/PURE/ACTIVE topologies",
-          "Onboard tuner + Z-TONE impedance shape tone before plugins",
-          "Dedicated Amp Out for noiseless reamping, no DI box needed",
-          "IK Multimedia AmpliTube 5 SE + TONEX SE + Ableton Live Lite in the box"
+          "Guitar inputs: two Hi-Z channels with three selectable circuits (JFET, PURE and ACTIVE)",
+          "Tuner and Z-TONE control: lets you adjust pickup impedance and tune straight from the chassis",
+          "Dedicated Amp Out: makes reamping into real amplifiers easy, with no ground noise or external DI boxes",
+          "Guitar software included: comes with AmpliTube 5 SE, TONEX SE and Ableton Live Lite ready to use"
         ],
         "cons": [
-          "2-in/5-out limits full-band recording",
-          "USB 2.0 Type-B in a USB-C world",
-          "Guitar focus wastes features if you only record vocals",
-          "Preset encoder tied to the AmpliTube workflow"
+          "Very specialised focus: its guitar features are overkill if you only record vocals or podcasts",
+          "Classic USB-B port: uses the square USB 2.0 connector instead of the current USB-C standard",
+          "Limited to two preamps: its 2-input / 5-output configuration is not designed for band recording",
+          "Selector tied to AmpliTube: the preset wheel is designed specifically to navigate its own software"
         ],
         "pros_es": [
-          "Diseño guitarrero: 2 Hi-Z con topologías JFET/PURE/ACTIVE",
-          "Afinador a bordo + impedancia Z-TONE moldean antes de plugins",
-          "Amp Out dedicado para reamp sin ruido, sin caja DI",
-          "IK Multimedia AmpliTube 5 SE + TONEX SE + Ableton Live Lite en la caja"
+          "Entradas para guitarra: dos canales Hi-Z con tres circuitos seleccionables (JFET, PURE y ACTIVE)",
+          "Afinador y control Z-TONE: permite ajustar la impedancia de las pastillas y afinar directamente desde el chasis",
+          "Salida Amp Out dedicada: facilita el reamping hacia amplificadores reales sin ruidos de masa ni cajas DI externas",
+          "Software guitarrero incluido: viene con AmpliTube 5 SE, TONEX SE y Ableton Live Lite listos para usar"
         ],
         "cons_es": [
-          "Su 2-in/5-out limita grabar bandas completas",
-          "USB 2.0 tipo B en un mundo USB-C",
-          "El enfoque guitarra sobra si solo grabas voces",
-          "El encoder de presets ata al flujo AmpliTube"
+          "Enfoque muy especializado: sus funciones para guitarra sobran si solo vas a grabar voces o pódcast",
+          "Puerto USB-B clásico: utiliza el conector USB 2.0 cuadrado en lugar del estándar actual USB-C",
+          "Limitada a dos previos: su configuración de 2 entradas y 5 salidas no está pensada para grabar bandas",
+          "Selector ligado a AmpliTube: la rueda de preajustes está diseñada específicamente para navegar por su propio software"
         ]
       }
     ],

@@ -321,6 +321,14 @@ var QF_ES_MAP = {
   '2 preamps, up to +65 dB (76 dB range)': '2 previos, hasta +65 dB (rango de 76 dB)',
   '4x4 analog in/out (12x12 ADAT)': '4x4 anal\u00f3gicas (12x12 ADAT)',
   '2x6 analog in/out (10x6 ADAT)': '2x6 anal\u00f3gicas (10x6 ADAT)',
+  '1 Hi-Z + 2 mic preamps': '1 Hi-Z + 2 previos micro',
+  '2 preamps (+55 dB)': '2 previos (+55 dB)',
+  '2 preamps (+75 dB)': '2 previos (+75 dB)',
+  '2 preamps (+60 dB)': '2 previos (+60 dB)',
+  '2 preamps (+69 dB)': '2 previos (+69 dB)',
+  '2 preamps (+64 dB)': '2 previos (+64 dB)',
+  '2 Unison preamps (+65 dB)': '2 previos Unison (+65 dB)',
+  '2 preamps (+65 dB)': '2 previos (+65 dB)',
   '2x4 analog in/out (10x4 ADAT)': '2x4 anal\u00f3gicas (10x4 ADAT)',
   '2x2 analog in/out': '2x2 anal\u00f3gicas',
   '2 preamps (58 dB)': '2 previos (58 dB)',
@@ -8808,6 +8816,98 @@ var onlyIds = process.env.ONLY_GUIDES ? process.env.ONLY_GUIDES.split(',') : nul
 // OVERRIDES POR GUIA: textos de tarjeta/facts especificos de UNA guia para productos que
 // aparecen en varias (REGLA: cada guia tiene su texto unico; products.json NUNCA cambia por esto).
 var GUIDE_PRODUCT_OVERRIDES = {
+  'best-interface': {
+    17: {
+      desc: "The absolute reference for professional portable recording. Combines RME\u2019s legendary drivers with SteadyClock FS jitter suppression and pristine AD/DA conversion. Its TotalMix FX mixer offers a routing matrix with FX sends and submixes with zero latency, while its drivers keep response ultra-fast both live and when playing demanding virtual instruments.",
+      desc_es: "La referencia absoluta en grabaci\u00f3n port\u00e1til profesional. Combina los legendarios controladores de RME con la supresi\u00f3n de jitter SteadyClock FS y una conversi\u00f3n AD/DA impecable. Su mezclador TotalMix FX ofrece una matriz de enrutamiento con env\u00edos de efectos y submezclas sin latencia, mientras sus drivers mantienen una respuesta ultrarr\u00e1pida tanto en directo como al tocar instrumentos virtuales exigentes.",
+      bestFor: {en:"Pro mobile recording",es:"Grabaci\u00f3n m\u00f3vil profesional"},
+      facts: [
+        {"icon":"layers","value":"4x4 analog in/out (12x12 ADAT)","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2 preamps (+65 dB)","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB 2.0","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    16: {
+      desc: "Elite-class 10x6 Thunderbolt 3 interface for Mac and Windows. UAD-2 DUO or QUAD Core processing, two Unison preamps with Auto-Gain, 24-bit/192 kHz conversion and the Essentials+ plugin bundle for near-zero-latency tracking. Its Unison technology reconfigures the input impedance and gain to replicate classic preamps like Neve or API.",
+      desc_es: "Interfaz de \u00e9lite 10x6 Thunderbolt 3 para Mac y Windows. Incorpora procesamiento UAD-2 DUO o QUAD Core, dos preamplificadores Unison con funci\u00f3n Auto-Gain, conversi\u00f3n de 24 bits/192 kHz y el paquete de plugins Essentials+ para grabar con latencia casi nula. Su tecnolog\u00eda Unison reconfigura la impedancia y ganancia de entrada para replicar previos cl\u00e1sicos como Neve o API.",
+      bestFor: {en:"Pro UAD plugin tracking",es:"Grabaci\u00f3n con plugins UAD"},
+      facts: [
+        {"icon":"layers","value":"2x6 analog in/out (10x6 ADAT)","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2 Unison preamps (+65 dB)","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"Thunderbolt 3","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    18: {
+      desc: "Solid State Logic in an interface. Legendary SSL 4K preamps, Legacy 4K analogue channel strip, and professional monitoring features. Updated MKII with 32-bit/192 kHz converters. SSL preamps offer 64 dB of gain, while MIDI I/O, DC-coupled outputs and loopback suit keyboards and streaming.",
+      desc_es: "El car\u00e1cter cl\u00e1sico de Solid State Logic en formato de escritorio. Sus dos previos entregan 64 dB de ganancia con conversi\u00f3n de 24 bits/192 kHz e incorporan el circuito anal\u00f3gico Legacy 4K para aportar pegada y brillo desde la toma. Suma puertos MIDI, salidas acopladas en CC, loopback y doble salida de auriculares independiente.",
+      bestFor: {en:"Classic SSL sound and MIDI",es:"Sonido cl\u00e1sico SSL y MIDI"},
+      facts: [
+        {"icon":"layers","value":"2-in / 4-out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2 preamps (+64 dB)","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    15: {
+      desc: "The world's best-selling audio interface just got better. 120 dB dynamic range, Air mode, and Loopback for streaming. Studio-quality conversion. Up to 24-bit conversion captures clean takes, Air mode adds presence and gentle high lift, and generous gain handles dynamic microphones without a booster.",
+      desc_es: "La puerta de entrada m\u00e1s intuitiva y vers\u00e1til para grabar en casa. Sus dos previos ofrecen hasta 69 dB de ganancia limpia con 120 dB de rango din\u00e1mico y conversi\u00f3n a 24 bits/192 kHz, sumando el modo Air para dar presencia a las voces y funci\u00f3n loopback para emisiones en directo.",
+      bestFor: {en:"Best all-around entry interface",es:"Primera interfaz vers\u00e1til y sencilla"},
+      facts: [
+        {"icon":"layers","value":"2-in / 2-out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2 preamps (+69 dB)","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    54: {
+      desc: "The best value in its class for home studios. ESS Sabre32 Ultra DAC converters, built-in loopback for streaming and a full-color LCD with real-time level meters for all inputs and outputs \u2014 unique at this price.",
+      desc_es: "La mejor relaci\u00f3n calidad-precio para empezar con precisi\u00f3n visual. Equipa convertidores ESS Sabre32 Ultra, funci\u00f3n loopback integrada para directos y una pantalla LCD a todo color con medidores de nivel en tiempo real para todas sus entradas y salidas, algo \u00fanico en su rango de precio.",
+      bestFor: {en:"Clear metering for beginners",es:"Medidores precisos y conversi\u00f3n neutra"},
+      facts: [
+        {"icon":"layers","value":"2-in / 2-out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2 preamps (+60 dB)","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C (USB 2.0)","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    9011: {
+      desc: "Console-grade preamps with ADAT expansion. Two Audient Console mic preamps with 75 dB of clean gain, 32-bit/192 kHz conversion with 128 dB dynamic range, and onboard DSP (EQ, compression, reverb). RoomTune monitor correction, Analogue Tone Suite (ORBIT, HMX, LIFT, GLOW), and monitor control for two speaker pairs. USB-C bus powered.",
+      desc_es: "Sonido de consola profesional con expansi\u00f3n ADAT. Equipa dos previos de micr\u00f3fono Audient Console con 75 dB de ganancia limpia, conversi\u00f3n de 32 bits/192 kHz con 128 dB de rango din\u00e1mico y DSP integrado (ecualizaci\u00f3n, compresi\u00f3n y reverberaci\u00f3n). Incluye calibraci\u00f3n ac\u00fastica RoomTune, el paquete Analogue Tone Suite (ORBIT, HMX, LIFT, GLOW) y control para dos pares de monitores alimentado por USB-C.",
+      bestFor: {en:"Console preamps with room to grow",es:"Previos de consola y expansi\u00f3n ADAT"},
+      facts: [
+        {"icon":"layers","value":"2x4 analog in/out (10x4 ADAT)","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2 preamps (+75 dB)","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    9012: {
+      desc: "UA quality with three Tone Shaping modes and 32-bit/192 kHz conversion. Two digitally controlled preamps with 60 dB gain (Warmth, Focus, Shine modes), full-color Smart Display, Auto-Gain with Clip Protection, independent 48V phantom per channel, and bus-powered USB-C operation. Integrates with UAD Console and LUNA.",
+      desc_es: "Sonido UA con control digital moderno. Cuenta con dos previos de 60 dB con tres perfiles tonales (Warmth, Focus y Shine), conversi\u00f3n de 32 bits/192 kHz, pantalla a color, funci\u00f3n Auto-Gain, alimentaci\u00f3n phantom independiente por canal e integraci\u00f3n con UAD Console.",
+      bestFor: {en:"UA tone with modern control",es:"Sonido UA con control moderno"},
+      facts: [
+        {"icon":"layers","value":"2-in / 2-out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2 preamps (+60 dB)","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    263: {
+      desc: "A 2-in/2-out USB-C interface with a real analog 76 compressor inspired by the UA 1176 and a Vintage mode based on the UA 610 preamp. 24-bit/192 kHz conversion, 55 dB of clean gain, phantom power, MIDI I/O and a class-leading headphone amp.",
+      desc_es: "Compresi\u00f3n anal\u00f3gica directa antes de llegar al ordenador. Combina dos previos de 55 dB con modo Vintage (basado en el previo a v\u00e1lvulas UA 610) y un compresor anal\u00f3gico real inspirado en el cl\u00e1sico 1176, adem\u00e1s de puertos MIDI de 5 pines y conversi\u00f3n de 24 bits/192 kHz.",
+      bestFor: {en:"Compression on the way in",es:"Compresi\u00f3n anal\u00f3gica en la toma"},
+      facts: [
+        {"icon":"layers","value":"2-in / 2-out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2 preamps (+55 dB)","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    679: {
+      desc: "Guitar-first 2-in/5-out USB interface with triple-topology Hi-Z inputs (JFET/PURE/ACTIVE), Z-TONE impedance, built-in tuner and noiseless Amp Out. 2 mic pres with phantom, MIDI, 24-bit/192 kHz, AmpliTube 5 SE + TONEX SE included. PURE, JFET and ACTIVE modes shape tone before any plugin loads.",
+      desc_es: "La herramienta definitiva para grabar guitarra y bajo el\u00e9ctrico. Integra una entrada frontal Hi-Z con tres circuitos anal\u00f3gicos (JFET, PURE y ACTIVE), control de impedancia Z-TONE, afinador integrado y salida Amp Out para reamping, acompa\u00f1ada de dos previos de micro, MIDI y licencias de AmpliTube 5 SE y TONEX SE.",
+      bestFor: {en:"Guitar and bass recording",es:"Grabaci\u00f3n de guitarra y bajo"},
+      facts: [
+        {"icon":"layers","value":"2-in / 5-out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"1 Hi-Z + 2 mic preamps","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB 2.0","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    }
+  },
   'audient-vs-motu': {
     53: {
       desc: "Professional console sound in a desktop format. It packs the same 58 dB Class-A preamps as Audient's large-format ASP8024 desks, plus a beefy JFET instrument input for recording guitars and basses straight in. It also includes dual headphone outputs, 8-channel optical ADAT expansion and the ScrollControl wheel for handling your monitors and DAW with total comfort.",
