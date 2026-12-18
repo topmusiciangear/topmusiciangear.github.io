@@ -8811,7 +8811,7 @@ var GUIDE_PRODUCT_OVERRIDES = {
   'audient-vs-motu': {
     53: {
       desc: "Professional console sound in a desktop format. It packs the same 58 dB Class-A preamps as Audient's large-format ASP8024 desks, plus a beefy JFET instrument input for recording guitars and basses straight in. It also includes dual headphone outputs, 8-channel optical ADAT expansion and the ScrollControl wheel for handling your monitors and DAW with total comfort.",
-      desc_es: "Sonido de consola profesional en formato de escritorio. Monta los mismos previos Clase A de 58 dB que las mesas de gran formato ASP8024 de Audient, acompanados de una entrada de instrumento JFET con mucho cuerpo para grabar guitarras y bajos por linea. Además, incluye doble salida de auriculares, expansión óptica ADAT de 8 canales y la rueda ScrollControl para manejar tus monitores y tu DAW con total comodidad.",
+      desc_es: "Sonido de consola profesional en formato de escritorio. Monta los mismos previos Clase A de 58 dB que las mesas de gran formato ASP8024 de Audient, acompañados de una entrada de instrumento JFET con mucho cuerpo para grabar guitarras y bajos por línea. Además, incluye doble salida de auriculares, expansión óptica ADAT de 8 canales y la rueda ScrollControl para manejar tus monitores y tu DAW con total comodidad.",
       bestFor: {en:"Console preamps at home",es:"Previos de consola en casa"},
       facts: [
         {"icon":"layers","value":"2x4 analog in/out (10x4 ADAT)","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
