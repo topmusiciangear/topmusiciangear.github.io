@@ -85531,14 +85531,14 @@
     "category": "interfaces",
     "image": "img/products/807c3e6806.webp",
     "badge": "recommended",
-    "intro": "A portable audio interface needs to do one thing well: work reliably wherever you are. In a hotel room, backstage at a gig, or at a friend's house, it needs to be compact, easy to power on the road, and sound good enough for professional work. This guide covers the best options for traveling producers.",
-    "intro_es": "Una interfaz de audio portátil necesita hacer una cosa bien: funcionar de manera fiable donde sea que estés. Ya estés grabando en una habitación de hotel, tras el escenario en un concierto o en casa de un amigo, necesita ser compacta, fácil de alimentar fuera del estudio y sonar lo suficientemente bien para trabajo profesional. Esta guía cubre las mejores opciones para productores que viajan.",
+    "intro": "A portable audio interface must meet one basic premise: work with total reliability wherever you are. Whether you are recording in a hotel room, backstage before a concert, or at another musician’s house, it needs to be compact, easy to power without plugs, and offer studio sound. In this guide we analyse the best current models for producers and musicians who travel.",
+    "intro_es": "Una interfaz de audio portátil debe cumplir una premisa básica: funcionar con total fiabilidad estés donde estés. Ya sea grabando en la habitación de un hotel, entre bastidores antes de un concierto o en casa de otro músico, necesita ser compacta, fácil de alimentar sin enchufes y ofrecer sonido de estudio. En esta guía analizamos los mejores modelos actuales para productores y músicos que viajan.",
     "sections": [
       {
         "heading": "What Makes a Good Portable Interface",
         "heading_es": "Qué hace que una interfaz portátil sea buena",
-        "content": "<p><strong>Portability comes down to size, power requirements, and build quality.</strong> The best portable interfaces fit in a laptop bag pocket, run off bus power (no separate power supply), and feature all-metal chassis that survive being thrown in a backpack with cables and adapters. Plastic bodies crack; metal ones dent but keep working.</p><p>Bus power is critical — it means the interface draws all its power directly from your laptop's USB or Thunderbolt port. Most models in this guide, including the RME Babyface Pro FS, Apogee Duet 3, and Focusrite Scarlett 2i2, are fully bus-powered. The Universal Audio Apollo Solo USB uses its included power supply on Windows (the Thunderbolt 3 model runs bus-powered), and only a high-channel touring box like the MOTU UltraLite mk5 needs wall power to drive 18 inputs, 22 outputs, and studio-grade DACs.</p><p>For the full interface breakdown, see <a class=\"guide-link-btn\" href=\"/guides/best-interface.html\">Best audio interfaces</a>  <a class=\"guide-link-btn\" href=\"/guides/budget-interfaces.html\">Best budget interfaces</a></p>",
-        "content_es": "<p><strong>La portabilidad depende de tres cosas: tamaño, requisitos de energía y calidad de construcción.</strong> Las mejores interfaces portátiles caben en el bolsillo de una funda de portátil, funcionan con alimentación por bus (sin fuente de alimentación separada) y tienen chasis todo de metal que aguantan el traqueteo en una mochila con cables y adaptadores. Los cuerpos de plástico se rompen; los de metal se abollan pero siguen funcionando.</p><p>La alimentación por bus es crítica — significa que la interfaz toma toda su energía directamente del puerto USB o Thunderbolt de tu portátil. La mayoría de modelos de esta guía, incluidos la RME Babyface Pro FS, la Apogee Duet 3 y la Focusrite Scarlett 2i2, son completamente alimentadas por bus. La Universal Audio Apollo Solo USB usa su fuente de alimentación incluida en Windows (el modelo Thunderbolt 3 funciona por bus), y solo una caja de gira con muchos canales como la MOTU UltraLite mk5 necesita enchufe para mover 18 entradas, 22 salidas y convertidores de nivel estudio.</p><p>Para la guía completa de interfaces, consulta nuestra <a class=\"guide-link-btn\" href=\"/guides/best-interface_es.html\">Mejor interfaz de audio: guía completa para grabación casera</a>  <a class=\"guide-link-btn\" href=\"/guides/budget-interfaces_es.html\">Mejores interfaces de audio por menos de $300</a></p>",
+        "content": "<p><strong>Portability depends on three factors: size, power and build quality.</strong> The best portable interfaces fit in the pocket of a computer sleeve, run powered directly via USB (without the need for an external transformer) and feature an all-metal chassis capable of withstanding knocks in a backpack alongside cables and adapters. Plastic cases eventually break; metal ones get marked but keep working.</p><p>Direct power is key, since it draws current from your computer’s USB or Thunderbolt port without carrying extra power supplies. Most options here take power from the computer itself, with few exceptions: the Windows USB version of the Universal Audio model requires its included transformer (unlike its Thunderbolt variant for Mac), and MOTU’s multi-channel unit needs to be plugged into the mains to power its 18 inputs and 22 outputs.</p><p>For more details on other models, check out our <a class=\"guide-link-btn\" href=\"/guides/best-interface.html\">studio interface guides</a> and <a class=\"guide-link-btn\" href=\"/guides/budget-interfaces.html\">budget options</a>.</p>",
+        "content_es": "<p><strong>La portabilidad depende de tres factores: tamaño, alimentación y calidad de construcción.</strong> Las mejores interfaces portátiles caben en el bolsillo de una funda de ordenador, funcionan alimentadas directamente por USB (sin necesidad de transformador externo) y cuentan con un chasis totalmente metálico capaz de aguantar los golpes en una mochila junto a cables y adaptadores. Las carcasas de plástico acaban rompiéndose; las de metal se marcan, pero siguen funcionando.</p><p>La alimentación directa es clave, ya que toma la corriente del puerto USB o Thunderbolt de tu ordenador sin cargar con fuentes extra. La mayoría de opciones aquí toman energía del propio ordenador, salvo contadas excepciones: la versión USB para Windows del modelo de Universal Audio requiere su transformador incluido (a diferencia de su variante Thunderbolt para Mac), y la unidad multicanal de MOTU exige enchufarse a la corriente para alimentar sus 18 entradas y 22 salidas.</p><p>Para ampliar detalles sobre otros modelos, consulta nuestras <a class=\"guide-link-btn\" href=\"/guides/best-interface_es.html\">guías de interfaces para estudio</a> y <a class=\"guide-link-btn\" href=\"/guides/budget-interfaces_es.html\">opciones económicas</a>.</p>",
         "products": [],
         "verdict": "",
         "verdict_es": "",
@@ -85551,8 +85551,8 @@
       {
         "heading": "Best Portable Interfaces Compared",
         "heading_es": "Mejores interfaces portátiles comparadas",
-        "content": "<p><strong>The Universal Audio Apollo Solo and Apogee Duet 3 are the two best pro-grade portable interfaces for tracking on the road; both pair onboard DSP with zero-latency sessions.</strong> The Apollo Solo brings Unison preamp modeling and UAD plug-ins for instant studio tone in hotel rooms, while the Duet 3 delivers mastering-grade conversion in an ultra-slim aluminum body that slides flat into a laptop sleeve.</p><p>For musicians traveling with hardware synths or running live backing tracks, the MOTU UltraLite mk5 packs 18 inputs and 22 outputs into a rugged half-rack steel housing, while the Audient iD14 MkII and Focusrite Scarlett 2i2 4th Gen remain the smartest compact picks for players who want clean, reliable recording without flagship pricing.</p><p>For a direct comparison, see <a class=\"guide-link-btn\" href=\"/guides/scarlett-vs-volt.html\">Scarlett 2i2 vs UA Volt 2: Budget Interface Pick</a> <a class=\"guide-link-btn\" href=\"/guides/audient-vs-motu.html\">Audient iD14 vs MOTU M2: USB-C Interface Duel</a></p>",
-        "content_es": "<p><strong>La Universal Audio Apollo Solo y la Apogee Duet 3 son las dos mejores interfaces portátiles profesionales para grabar fuera del estudio; ambas combinan DSP integrado con sesiones a latencia cero.</strong> La Apollo Solo aporta modelado de previos Unison y plugins UAD para tono de estudio instantáneo en habitaciones de hotel, mientras que la Duet 3 entrega conversión de nivel masterización en un cuerpo de aluminio ultraplano que entra plano en una funda de portátil.</p><p>Para músicos que viajan con sintes hardware o reproducen pistas en directo, la MOTU UltraLite mk5 mete 18 entradas y 22 salidas en una robusta carcasa de acero half-rack, mientras que la Audient iD14 MkII y la Focusrite Scarlett 2i2 4ª Gen siguen siendo las opciones compactas más sensatas para quien quiere grabación limpia y fiable sin precio de gama alta.</p><p>Para una comparativa directa, consulta nuestra <a class=\"guide-link-btn\" href=\"/guides/scarlett-vs-volt_es.html\">Scarlett 2i2 vs UA Volt 2: interfaz económica</a> <a class=\"guide-link-btn\" href=\"/guides/audient-vs-motu_es.html\">Audient iD14 vs MOTU M2: duelo de interfaces USB-C</a></p>",
+        "content": "<p><strong>To record outside the studio with maximum quality, the Apogee and Universal Audio options stand out for integrating internal zero-latency processing.</strong> The Universal Audio proposal emulates classic preamps and effects in real time in any hotel, while the Apogee model offers mastering conversion in an extra-thin aluminium body that fits in any sleeve.</p><p>If you travel with synthesizers or release tracks live, MOTU’s alternative offers 18 inputs and 22 outputs in half-rack, while Audient’s and Focusrite’s compact units are the most practical and reliable without reaching flagship prices.</p><p>If you are unsure between entry-level ranges, check out our <a class=\"guide-link-btn\" href=\"/guides/scarlett-vs-volt.html\">direct comparisons of budget interfaces</a>.</p>",
+        "content_es": "<p><strong>Para grabar fuera del estudio con máxima calidad, las opciones de Apogee y Universal Audio destacan por integrar procesamiento interno a latencia cero.</strong> La propuesta de Universal Audio emula previos clásicos y efectos en tiempo real en cualquier hotel, mientras que el modelo de Apogee ofrece conversión de masterización en un cuerpo de aluminio extrafino que cabe en cualquier funda.</p><p>Si viajas con sintetizadores o lanzas pistas en directo, la alternativa de MOTU ofrece 18 entradas y 22 salidas en medio rack, mientras que las unidades compactas de Audient y Focusrite son las más prácticas y fiables sin llegar a precios de gama alta.</p><p>Si dudas entre gamas de entrada, revisa nuestras <a class=\"guide-link-btn\" href=\"/guides/scarlett-vs-volt_es.html\">comparativas directas de interfaces económicas</a>.</p>",
         "products": [],
         "verdict": "",
         "verdict_es": "",
@@ -85564,9 +85564,9 @@
       },
       {
         "heading": "RME Babyface Pro FS: Drivers That Never Miss a Deadline",
-        "heading_es": "RME Babyface Pro FS: drivers que nunca fallan",
-        "content": "<strong>Hotel rooms and train seats rarely behave like control rooms, yet deadlines travel anyway.</strong> The Babyface Pro FS answers with 4-in and 4-out operation across 12 total channels, two preamps reaching +65 dB, and 192 kHz conversion at 24-bit over USB 2.0. TotalMix FX, SteadyClock FS jitter control, MIDI and ADAT expand routing, while the compact chassis keeps backpack rigs credible for pro mobile recording. The interface belongs with traveling engineers and session players who prioritize driver stability and clean AD-DA over extra knobs. The admission price is complexity: TotalMix rewards study and punishes hurried level rides, so beginners wanting one-fader simplicity may prefer a leaner box before stepping up.",
-        "content_es": "<strong>Las habitaciones de hotel y los asientos de tren rara vez se comportan como un estudio, pero los plazos viajan igual.</strong> El Babyface Pro FS responde con operación de 4 entradas y 4 salidas en 12 canales totales, dos previos de hasta +65 dB y conversión de 192 kHz a 24-bit por USB 2.0. TotalMix FX, control de jitter SteadyClock FS, MIDI y ADAT amplían el encaminamiento, mientras el chasis compacto mantiene creíble el equipo de mochila para grabación móvil profesional. La interfaz pertenece a técnicos itinerantes e instrumentistas que priorizan estabilidad de controladores y conversión pulcra sobre botones extra. El precio es la complejidad: TotalMix premia el estudio y castiga las prisas con niveles, así que quienes buscan un solo fader quizá prefieran una caja sencilla antes de dar el salto.",
+        "heading_es": "RME Babyface Pro: estabilidad total de controladores",
+        "content": "<p><strong>Recording in hotels or trains demands gear that never fails when deadlines press.</strong> This unit offers 4 analogue inputs and 4 outputs (expandable to 12 channels), preamps with +65 dB of gain and 192 kHz conversion over USB 2.0. Its TotalMix FX mixer and SteadyClock FS clock make it the favourite of touring engineers who prioritise absolute stability in a compact chassis. Its only drawback is the learning curve: TotalMix requires configuring the routing calmly before each session.</p>",
+        "content_es": "<p><strong>Grabar en hoteles o trenes exige un equipo que nunca falle cuando aprietan los plazos.</strong> Esta unidad ofrece 4 entradas y 4 salidas analógicas (ampliables a 12 canales), previos con +65 dB de ganancia y conversión a 192 kHz por USB 2.0. Su mezclador TotalMix FX y el reloj SteadyClock FS la convierten en la favorita de técnicos en gira que priorizan estabilidad absoluta en un chasis compacto. Su único peaje es la curva de aprendizaje: TotalMix requiere configurar el enrutamiento con calma antes de cada sesión.</p>",
         "products": [
           17
         ],
@@ -85580,9 +85580,9 @@
       },
       {
         "heading": "Universal Audio Apollo Solo: Console Preamps and UAD DSP in a Backpack",
-        "heading_es": "Universal Audio Apollo Solo: previos de consola y DSP UAD en la mochila",
-        "content": "<strong>Hotel rooms rarely behave like tracking studios, yet vocal and guitar sessions still happen between tour dates.</strong> The Apollo Solo answers with 2-in and 4-out operation, two Unison preamps reaching +65 dB, and 192 kHz conversion at 24-bit over USB 3. Onboard UAD-2 SOLO Core DSP prints Neve, API and 1176 analog color at near-zero latency, and the Heritage Edition bundles more than 20 classic UAD plug-ins so the studio tone travels with the interface. The solid aluminum chassis survives daily backpack transit. Windows users connect over USB-C; Mac owners with a Thunderbolt 3 port can pick the bus-powered sibling instead. The boundary arrives with processing headroom: a single DSP core fills up quickly on dense mixes, two analog inputs leave no ADAT path when sessions expand, and the USB edition needs its external power supply rather than drawing power from the laptop.",
-        "content_es": "<strong>Las habitaciones de hotel rara vez se comportan como un estudio, pero las sesiones de voz y guitarra siguen ocurriendo entre fechas de gira.</strong> La Apollo Solo responde con 2 entradas y 4 salidas, dos previos Unison de hasta +65 dB y conversión de 192 kHz a 24 bits por USB 3. El DSP UAD-2 SOLO Core integrado imprime el color analógico de Neve, API y 1176 con latencia casi nula, y la Heritage Edition incluye más de 20 plugins UAD clásicos para que el tono de estudio viaje con la interfaz. El chasis de aluminio macizo aguanta el día a día en la mochila. En Windows se conecta por USB-C; los usuarios de Mac con puerto Thunderbolt 3 pueden optar por la hermana alimentada por bus. El límite llega con el margen de procesamiento: un solo núcleo DSP se llena rápido en mezclas densas, las dos entradas analógicas dejan sin ruta ADAT cuando la sesión crece y la edición USB requiere su fuente de alimentación externa en vez de tirar del puerto del portátil.",
+        "heading_es": "Apollo Solo: sonido de consola y efectos UAD",
+        "content": "<p><strong>It lets you record voices and guitars with a professional finish between tour dates.</strong> It features 2 inputs and 4 outputs, Unison preamps at +65 dB and internal DSP processing to apply classic emulations with near-zero latency in a very sturdy metal chassis. On Mac it runs powered by Thunderbolt 3, while the USB version for Windows requires its external power supply. Its main limits are the capacity of its single DSP core on dense mixes and the absence of ADAT optical expansion.</p>",
+        "content_es": "<p><strong>Permite grabar voces y guitarras con acabado profesional entre fechas de gira.</strong> Cuenta con 2 entradas y 4 salidas, previos Unison de +65 dB y procesamiento DSP interno para aplicar emulaciones clásicas con retardo casi nulo en un chasis metálico muy resistente. En Mac funciona alimentada por Thunderbolt 3, mientras que la versión USB para Windows requiere su fuente externa. Sus mayores límites son la capacidad de su único núcleo DSP en mezclas densas y la ausencia de expansión óptica ADAT.</p>",
         "products": [
           9013
         ],
@@ -85597,8 +85597,8 @@
       {
         "heading": "Apogee Duet 3: Mastering-Grade Conversion in a Laptop Sleeve",
         "heading_es": "Apogee Duet 3: conversión de nivel masterización en una funda de portátil",
-        "content": "<strong>Thick desktop boxes fight for space in carry-on bags where every millimeter counts.</strong> The Duet 3 slides flat into a laptop sleeve while delivering 2-in and 4-out routing, two transparent preamps at +65 dB, and 192 kHz conversion at 24-bit over USB-C. Hardware DSP runs the Symphony ECS channel strip without taxing laptop CPUs, and an aluminum body with a scratch-resistant glass top shrugs off constant flights and hotel sessions. The interface fits traveling producers and songwriters working across Mac, Windows and iPad who refuse to compromise converter depth. The catch sits in the breakout cable: forgetting that multi-pin lead at home halts the session until a replacement arrives.",
-        "content_es": "<strong>Las cajas de escritorio gruesas pelean el espacio en el equipaje de mano, donde cada milímetro cuenta.</strong> La Duet 3 entra plana en una funda de portátil mientras entrega enrutamiento de 2 entradas y 4 salidas, dos previos transparentes de +65 dB y conversión de 192 kHz a 24 bits por USB-C. El DSP de hardware corre el channel strip Symphony ECS sin castigar la CPU del portátil, y el cuerpo de aluminio con tapa de cristal antirrayaduras aguanta vuelos y sesiones de hotel sin quejarse. Es la interfaz de productores y compositores que viajan entre Mac, Windows e iPad sin renunciar a la profundidad de conversión. La trampa está en el cable breakout: olvidar ese cable multipin en casa detiene la sesión hasta que llegue un reemplazo.",
+        "content": "<p><strong>Thick desktop interfaces take up space in carry-on luggage, where every millimetre counts.</strong> The Duet 3 fits flat in a computer sleeve and offers 2 inputs and 4 outputs, two transparent +65 dB preamps and 24-bit/192 kHz conversion over USB-C. Its internal DSP processor runs the Symphony ECS effects chain without overloading the computer, while the aluminium chassis with a resistant glass surface withstands flights and hotel sessions without problems. It is ideal for producers and composers who switch between Mac, Windows and iPad without giving up the highest sound quality. Its only weak point is the multi-connector (breakout) cable: forgetting it at home stops the session completely until you get a replacement.</p>",
+        "content_es": "<p><strong>Las interfaces de escritorio gruesas restan espacio en el equipaje de mano, donde cada milímetro cuenta.</strong> La Duet 3 cabe plana en una funda de ordenador y ofrece 2 entradas y 4 salidas, dos previos transparentes de +65 dB y conversión a 24 bits/192 kHz por USB-C. Su procesador DSP interno ejecuta la cadena de efectos Symphony ECS sin sobrecargar el ordenador, mientras que el chasis de aluminio con superficie de cristal resistente soporta vuelos y sesiones de hotel sin problemas. Es ideal para productores y compositores que alternan entre Mac, Windows e iPad sin renunciar a la máxima calidad sonora. Su único punto débil es el cable multiconector (breakout): olvidarlo en casa detiene la sesión por completo hasta conseguir un repuesto.</p>",
         "products": [
           9014
         ],
@@ -85612,9 +85612,9 @@
       },
       {
         "heading": "MOTU UltraLite mk5: Tour-Ready Multi-I/O in a Half-Rack Box",
-        "heading_es": "MOTU UltraLite mk5: multie/S lista para gira en una caja half-rack",
-        "content": "<strong>Two-channel boxes fall short the moment hardware synths, backing tracks and click feeds enter a live rig.</strong> The UltraLite mk5 packs 18 inputs and 22 outputs into a rugged half-rack steel housing, pairing ESS Sabre32 Ultra DACs with two +74 dB preamps and 192 kHz conversion at 24-bit over USB-C. Built-in CueMix 5 DSP mixing, MIDI I/O, ADAT and DC-coupled outputs handle complex stage routing with or without a computer attached. The interface serves electronic artists, keyboardists and touring engineers needing serious I/O inside a backpack. The trade-off is wall power: unlike compact two-channel rivals, high channel counts and conversion require the included DC adapter.",
-        "content_es": "<strong>Las cajas de dos canales se quedan cortas en cuanto entran sintes hardware, pistas de apoyo y clic en un rig en directo.</strong> La UltraLite mk5 mete 18 entradas y 22 salidas en una robusta carcasa de acero half-rack, con convertidores ESS Sabre32 Ultra, dos previos de +74 dB y conversión de 192 kHz a 24 bits por USB-C. La mezcla DSP CueMix 5 integrada, la E/S MIDI, el ADAT y las salidas con acoplamiento DC manejan el enrutamiento de escenario complejo con o sin ordenador conectado. Es la interfaz de artistas electrónicos, tecladistas e ingenieros de gira que necesitan E/S seria dentro de una mochila. El precio a pagar es el enchufe: a diferencia de las rivales compactas de dos canales, tantos canales y tanta conversión exigen el adaptador DC incluido.",
+        "heading_es": "UltraLite mk5: potencia multicanal lista para gira en medio rack",
+        "content": "<p><strong>Two channels fall short the moment synthesizers, backing tracks and a click enter a live set.</strong> This unit concentrates 18 inputs and 22 outputs in a half-rack steel case, adding ESS Sabre32 Ultra converters, two +74 dB preamps and 24-bit/192 kHz audio over USB-C. Its CueMix 5 mixer, along with MIDI, ADAT and DC-coupled outputs, solves complex stage configurations even without a computer. It is designed for electronic musicians, keyboardists and touring engineers who need many connections in a backpack. Its only drawback is depending on the mains, since so much connectivity requires its included transformer.</p>",
+        "content_es": "<p><strong>Dos canales se quedan cortos en cuanto entran sintetizadores, pistas de apoyo y claqueta en directo.</strong> Esta unidad concentra 18 entradas y 22 salidas en una carcasa de acero de medio rack, sumando convertidores ESS Sabre32 Ultra, dos previos de +74 dB y audio a 24 bits/192 kHz por USB-C. Su mezclador CueMix 5, junto a las conexiones MIDI, ADAT y salidas acopladas en continua, resuelve configuraciones de escenario complejas incluso sin ordenador. Está pensada para músicos electrónicos, teclistas y técnicos en gira que necesitan muchas conexiones en la mochila. Su única contrapartida es depender del enchufe, pues tanta conectividad requiere su transformador incluido.</p>",
         "products": [
           9015
         ],
@@ -85628,9 +85628,9 @@
       },
       {
         "heading": "Audient iD14 MkII: Class-A Console Preamps, Bus-Powered",
-        "heading_es": "Audient iD14 MkII: preamplificadores de consola, alimentado por USB",
-        "content": "<p><strong>Console-grade preamps in a backpack footprint.</strong> Two Class-A Audient console preamps with 58 dB of gain, JFET DI input and ADAT expandability for ten total inputs when sessions grow. ScrollControl turns the volume knob into a DAW controller, and dual headphone outputs cover artist plus engineer.</p><p>At 96 kHz maximum it concedes the numbers race to 192 kHz rivals, and bus power demands a solid USB port. For location recording where preamp quality decides the take, few portable boxes bring this much console DNA.</p>",
-        "content_es": "<p><strong>Previos de consola en formato mochila.</strong> Dos previos Audient Clase A con 58 dB de ganancia, entrada DI JFET y expansión ADAT hasta diez entradas totales cuando las sesiones crecen. ScrollControl convierte el mando de volumen en controlador DAW, y la doble salida de auriculares cubre artista e ingeniero.</p><p>Con 96 kHz máximos cede la carrera de números ante rivales de 192 kHz, y la alimentación por bus pide un puerto USB sólido. Para grabación en exteriores donde el previo decide la toma, pocas cajas portables traen tanto ADN de consola.</p>",
+        "heading_es": "iD14 MkII: sonido de consola alimentada por USB",
+        "content": "<p><strong>Studio quality in a compact format.</strong> It equips two Class A preamps with 58 dB of gain, a JFET instrument input and ADAT expansion to reach ten inputs as your gear grows. The ScrollControl function lets you use the main wheel to control music software, while the dual headphone outputs make it easy to work between musician and engineer.</p><p>Although its 96 kHz ceiling falls below 192 kHz models and it requires a USB port with good power delivery, few portable units offer this level of preamplification.</p>",
+        "content_es": "<p><strong>Calidad de estudio en formato compacto.</strong> Equipa dos previos Clase A con 58 dB de ganancia, entrada de instrumento JFET y expansión ADAT para alcanzar diez entradas cuando crece tu equipo. La función ScrollControl permite usar la rueda principal para controlar el software musical, mientras que la doble salida de auriculares facilita trabajar entre músico y técnico.</p><p>Aunque su tope de 96 kHz queda por debajo de modelos de 192 kHz y exige un puerto USB con buena entrega de corriente, pocas unidades portátiles ofrecen este nivel de preamplificación.</p>",
         "products": [
           53
         ],
@@ -85644,9 +85644,9 @@
       },
       {
         "heading": "SSL 2+ MKII: 4K Console Colour in a Backpack",
-        "heading_es": "SSL 2+ MKII: color de consola 4K en la mochila",
-        "content": "<strong>Console color usually lives behind racks, patchbays and studio rates.</strong> The SSL 2+ MKII relocates a slice of it to backpacks with two 4K preamps, Legacy 4K analog channel circuitry and 64 dB of gain in 2-in and 4-out form. Converters run 192 kHz at 32-bit float over USB-C, while loopback, MIDI and DC-coupled outputs stretch the box across streaming, keys and modular experiments. The interface draws producers wanting high-headroom takes with analog attitude baked at the source. The wrinkle is appetite: the feature spread and monitoring options reward reading manuals, and minimalists after two knobs and done may find the depth more studio than travel companion at first.",
-        "content_es": "<strong>El color de consola suele vivir tras racks, patchbays y tarifas de estudio.</strong> La SSL 2+ MKII traslada una parte a la mochila con dos previos 4K, circuitería analógica Legacy 4K y 64 dB de ganancia en formato de 2 entradas y 4 salidas. Los convertidores trabajan a 192 kHz en 32-bit float por USB-C, mientras loopback, MIDI y salidas DC-coupled extienden la caja hacia streaming, teclas y juegos modulares. La interfaz atrae a productores que buscan tomas con margen y actitud analógica desde el origen. El matiz es el apetito: la variedad de funciones y el monitoreo piden leer manuales, y los minimalistas de dos botones quizá sientan al principio más estudio que compañera de viaje.",
+        "heading_es": "SSL 2+ MKII: carácter analógico 4K en la mochila",
+        "content": "<p><strong>British console timbre usually stays in the studio, but here it travels with you.</strong> It incorporates two preamps with 64 dB of gain, the Legacy 4K circuit and 2 inputs by 4 outputs. Its conversion reaches 32-bit float at 192 kHz over USB-C, adding loopback, MIDI and DC-coupled outputs for live shows, keyboards and modular synthesizers. It is ideal for those looking for dynamic margin and punch from the take. That said, it requires dedicating some time to the manual to master its full routing and monitoring.</p>",
+        "content_es": "<p><strong>El timbre de consola británica suele quedarse en el estudio, pero aquí viaja contigo.</strong> Incorpora dos previos con 64 dB de ganancia, el circuito Legacy 4K y 2 entradas por 4 salidas. Su conversión alcanza los 32 bits flotantes a 192 kHz por USB-C, añadiendo loopback, MIDI y salidas acopladas en continua para directos, teclados y sintetizadores modulares. Resulta ideal para quienes buscan margen dinámico y pegada desde la toma. Eso sí, requiere dedicar un rato al manual para dominar su completo enrutamiento y monitorización.</p>",
         "products": [
           18
         ],
@@ -85660,9 +85660,9 @@
       },
       {
         "heading": "Neumann MT 48: Mastering-Grade Conversion and Touchscreen DSP on the Road",
-        "heading_es": "Neumann MT 48: Excelencia de mastering y DSP táctil en formato portátil",
-        "content": "<strong>Reference-studio sound rarely leaves the machine room, yet the MT 48 packs it into a notebook-sized metal chassis.</strong> Developed with Merging Technologies, it delivers 12 inputs and 16 outputs, two Neumann preamps with +78 dB of clean gain, and 32-bit/192 kHz conversion over USB-C — with 136 dB of dynamic range that outclasses everything else in this guide. The built-in touchscreen DSP mixer handles 4-band EQ, dynamics, reverb, and dual wet/dry capture without taxing your laptop, and power comes from the included USB-C adapter or a suitably hefty power bank when there is no wall outlet. The catches are flagship money and expansion: the price sits well above standard travel interfaces, and MIDI needs TRS-to-DIN5 adapter cables rather than full-size ports.",
-        "content_es": "<strong>La Neumann MT 48 traslada la calidad de estudio de referencia a entornos móviles.</strong> Ofrece 12 entradas y 16 salidas, preamplificadores con +78 dB de ganancia y conversión de hasta 32 bits/192 kHz vía USB-C. Creada junto a Merging Technologies, destaca por sus 136 dB de rango dinámico y un mezclador DSP integrado con pantalla táctil que gestiona EQ, dinámica, reverb y grabación dual (seca/húmeda) sin sobrecargar el ordenador. Como puntos en contra, su precio es considerablemente superior al de las interfaces móviles estándar y el MIDI requiere adaptadores opcionales.",
+        "heading_es": "Neumann MT 48: referencia de estudio y pantalla táctil",
+        "content": "<p><strong>This model brings the precision of a mastering studio to the backpack.</strong> It integrates 12 inputs and 16 outputs, +78 dB preamps, 136 dB of dynamic range and a touchscreen DSP mixer to apply equalisation, dynamics and record simultaneously tracks with and without effects. Its main drawbacks are its high price compared to standard alternatives and the need for adapters for MIDI connections.</p>",
+        "content_es": "<p><strong>Este modelo lleva la precisión de un estudio de masterización a la mochila.</strong> Integra 12 entradas y 16 salidas, previos de +78 dB, rango dinámico de 136 dB y un mezclador DSP táctil para aplicar ecualización, dinámica y grabar simultáneamente pistas con y sin efectos. Sus principales inconvenientes son su elevado precio frente a alternativas estándar y la necesidad de adaptadores para conexiones MIDI.</p>",
         "products": [
           512
         ],
@@ -85677,8 +85677,8 @@
       {
         "heading": "Focusrite Scarlett 2i2 4th Gen: 69 dB of Gain and Air Mode",
         "heading_es": "Focusrite Scarlett 2i2 4th Gen: 69 dB de ganancia y modo Air",
-        "content": "<strong>First interfaces often force a choice between forgiving gain and honest conversion.</strong> The Scarlett 2i2 4th Gen refuses the compromise with two preamps offering +69 dB, 120 dB dynamic range, Air mode and loopback for streaming over USB-C. Conversion runs at 192 kHz and 24-bit in 2-in and 2-out form, guided by Auto Gain, Clip Safe and full-color metering that steadies newcomers. The box suits singers, guitarists and podcasters assembling an all-around entry rig for home songs and streams. The ceiling arrives with growth: paired drums and hardware synths quickly exhaust two inputs, pushing expanding studios toward larger channel counts while the Scarlett remains a dependable spare.",
-        "content_es": "<strong>Las primeras interfaces suelen obligar a elegir entre ganancia permisiva y conversión honesta.</strong> La Scarlett 2i2 4th Gen rechaza el dilema con dos previos de +69 dB, 120 dB de rango dinámico, modo Air y loopback para streaming por USB-C. La conversión va a 192 kHz y 24-bit en formato de 2 entradas y 2 salidas, guiada por Auto Gain, Clip Safe y medidores a color que dan aplomo a principiantes. La caja conviene a cantantes, guitarristas y podcasters que arman un equipo versátil para canciones caseras y directos. El techo llega con el crecimiento: baterías completas y sintes hardware agotan pronto dos entradas, así que los estudios en expansión miran a más canales mientras la Scarlett queda como repuesto fiable.",
+        "content": "<p><strong>It combines plenty of power with clean and reliable conversion.</strong> It offers two +69 dB preamps, 120 dB of dynamic range, Air mode and loopback over USB-C. It records at 24-bit/192 kHz in 2x2 format, relying on Auto Gain, Clip Safe and luminous ring functions that give beginners confidence. It fits perfectly with singer-songwriters, guitarists and content creators looking for versatility. Its two channels fill up quickly if you record drums or several keyboards, but it remains a fail-safe travel companion.</p>",
+        "content_es": "<p><strong>Combina potencia de sobra con una conversión limpia y fiable.</strong> Ofrece dos previos de +69 dB, 120 dB de rango dinámico, modo Air y loopback por USB-C. Graba a 24 bits/192 kHz en formato 2x2, apoyándose en las funciones Auto Gain, Clip Safe y aros luminosos que dan seguridad a quienes empiezan. Encaja de maravilla con cantautores, guitarristas y creadores de contenido que buscan versatilidad. Sus dos canales se llenan rápido si grabas baterías o varios teclados, pero sigue siendo una compañera de viaje infalible.</p>",
         "products": [
           15
         ],
@@ -85691,10 +85691,10 @@
         "specs": {}
       }
     ],
-    "conclusion": "<p>The conclusion is clear: <span class=\"product-name\">RME Babyface Pro FS</span>. Legendary RME drivers, SteadyClock FS jitter suppression, and clean AD/DA conversion make it the most reliable studio interface you can fit in a backpack. If you want uncompromising mastering-grade conversion with touchscreen DSP, step up to the <span class=\"product-name\">Neumann MT 48</span>; if you need real-time UAD plugins on the road, grab the <span class=\"product-name\">Universal Audio Apollo Solo</span>; if carry-on space is tight, go with the <span class=\"product-name\">Apogee Duet 3</span>; and for live synth rigs or heavy multi-I/O touring, choose the <span class=\"product-name\">MOTU UltraLite mk5</span>.</p>",
-    "conclusion_es": "<p>La conclusión es clara: <span class=\"product-name\">RME Babyface Pro FS</span>. Los legendarios drivers de RME, la supresión de jitter SteadyClock FS y una conversión AD/DA cristalina lo convierten en la interfaz de estudio más fiable que cabe en una mochila. Si quieres una conversión de nivel mastering sin concesiones con DSP y pantalla táctil, el salto es la <span class=\"product-name\">Neumann MT 48</span>; si necesitas plugins UAD en tiempo real fuera del estudio, quédate con la <span class=\"product-name\">Universal Audio Apollo Solo</span>; si el espacio del equipaje de mano va justo, la <span class=\"product-name\">Apogee Duet 3</span> es tu interfaz; y para rigs de sintes en directo o giras con muchas entradas y salidas, la <span class=\"product-name\">MOTU UltraLite mk5</span>.</p>",
-    "verdict": "<p><strong>If I had to keep one, it would be <span class=\"product-name\">RME Babyface Pro FS</span>.</strong> The gold standard for portable recording, with legendary RME drivers, SteadyClock FS jitter suppression, and crystal-clean AD/DA conversion.</p><p><strong><span class=\"product-name\">Neumann MT 48</span></strong> — Reference-grade 136 dB conversion developed with Merging Technologies, +78 dB preamps, and a touchscreen DSP console in a backpack-size metal body.</p><p><strong><span class=\"product-name\">Universal Audio Apollo Solo</span></strong> — Realtime UAD-2 SOLO Core DSP and Unison preamps over USB 3, so you track through Neve, API or 1176 tone anywhere with near-zero latency.</p><p><strong><span class=\"product-name\">Apogee Duet 3</span></strong> — Mastering-grade 24-bit/192 kHz conversion in an ultra-slim aluminum chassis, with +65 dB preamps and built-in Symphony ECS DSP.</p><p><strong><span class=\"product-name\">MOTU UltraLite mk5</span></strong> — Tour-ready 18-in/22-out with ESS Sabre32 Ultra converters, +74 dB preamps, MIDI and CueMix 5 DSP mixing.</p><p><strong><span class=\"product-name\">Audient iD14 MkII</span></strong> — High-end console preamps in a compact metal build, with the same Class-A pres as Audient's ASP8024 console, dual headphone outputs and a JFET DI input.</p><p><strong><span class=\"product-name\">SSL 2+ MKII</span></strong> — Classic Solid State Logic sound in portable form, with 4K preamps, the Legacy 4K analog channel, 32-bit/192 kHz conversion and MIDI I/O.</p><p><strong><span class=\"product-name\">Focusrite Scarlett 2i2 4th Gen</span></strong> — The world's best-selling interface, renewed with 120 dB dynamic range, +69 dB of gain, Air mode and Loopback in an ultra-tough metal shell.</p>",
-    "verdict_es": "<p><strong>Si tuviera que quedarme con uno, sería <span class=\"product-name\">RME Babyface Pro FS</span>.</strong> El estándar de oro para grabación portátil, con legendarios drivers de RME, supresión de jitter SteadyClock FS y conversión AD/DA cristalina.</p><p><strong><span class=\"product-name\">Neumann MT 48</span></strong> — Conversión de referencia de 136 dB desarrollada junto a Merging Technologies, previos de +78 dB y consola DSP con pantalla táctil en un cuerpo metálico tamaño mochila.</p><p><strong><span class=\"product-name\">Universal Audio Apollo Solo</span></strong> — DSP UAD-2 SOLO en tiempo real y previos Unison sobre USB 3 para grabar con tono Neve, API o 1176 en cualquier sitio con latencia casi nula.</p><p><strong><span class=\"product-name\">Apogee Duet 3</span></strong> — Conversión de calidad de masterización a 24 bits/192 kHz en un chasis de aluminio ultradelgado, equipado con previos de +65 dB y DSP Symphony ECS integrado.</p><p><strong><span class=\"product-name\">MOTU UltraLite mk5</span></strong> — Interfaz portátil de 18 entradas y 22 salidas lista para giras, con convertidores ESS Sabre32 Ultra, previos de +74 dB, MIDI y mezclas DSP con CueMix 5.</p><p><strong><span class=\"product-name\">Audient iD14 MkII</span></strong> — Previos de consola de alta gama en un formato compacto de metal, con los mismos previos Class-A de la mesa Audient ASP8024, doble salida de auriculares y entrada JFET DI.</p><p><strong><span class=\"product-name\">SSL 2+ MKII</span></strong> — El sonido clásico de Solid State Logic en formato portátil, con previos 4K, canal analógico Legacy 4K, conversión a 32 bits/192 kHz y E/S MIDI.</p><p><strong><span class=\"product-name\">Focusrite Scarlett 2i2 4th Gen</span></strong> — La interfaz más vendida del mundo renovada con 120 dB de rango dinámico, +69 dB de ganancia, modo Air y Loopback en carcasa metálica ultrarresistente.</p>",
+    "conclusion": "<p>If you are looking for the most reliable portable interface on the market, the winner is the <span class=\"product-name\">RME Babyface Pro FS</span>. The stability of its drivers, its SteadyClock FS clock and impeccable AD/DA conversion make it a fail-safe studio tool that fits in any backpack. Even so, depending on how you work, there are excellent alternatives: if you are looking for uncompromising mastering quality with a touchscreen and built-in effects, step up to the <span class=\"product-name\">Neumann MT 48</span>; if you want to record with UAD emulations in real time in any hotel, choose the <span class=\"product-name\">Universal Audio Apollo Solo</span>; if you are short on space in your laptop sleeve, stay with the <span class=\"product-name\">Apogee Duet 3</span>; and if you need many connections for synthesizers and live shows, the <span class=\"product-name\">MOTU UltraLite mk5</span> is your best ally.</p>",
+    "conclusion_es": "<p>Si buscas la interfaz portátil más fiable del mercado, la ganadora es la <span class=\"product-name\">RME Babyface Pro FS</span>. La estabilidad de sus controladores, su reloj SteadyClock FS y una conversión AD/DA impecable la convierten en una herramienta de estudio infalible que cabe en cualquier mochila. Aun así, según tu forma de trabajar, hay alternativas excelentes: si buscas calidad de masterización sin concesiones con pantalla táctil y efectos integrados, da el salto a la <span class=\"product-name\">Neumann MT 48</span>; si quieres grabar con emulaciones UAD en tiempo real en cualquier hotel, elige la <span class=\"product-name\">Universal Audio Apollo Solo</span>; si vas justo de espacio en la funda del portátil, quédate con la <span class=\"product-name\">Apogee Duet 3</span>; y si necesitas muchas conexiones para sintetizadores y directos, la <span class=\"product-name\">MOTU UltraLite mk5</span> es tu mejor aliada.</p>",
+    "verdict": "<p><strong>Best overall: <span class=\"product-name\">RME Babyface Pro FS</span></strong> — If I had to keep just one interface for travel, it would be this. It is the absolute reference for portable recording thanks to the stability of its drivers, SteadyClock FS jitter suppression and crystal-clear AD/DA conversion.</p><ul><li><strong><span class=\"product-name\">Neumann MT 48</span></strong> — The highest studio quality in a portable format. It offers 136 dB reference conversion developed with Merging Technologies, +78 dB preamps and a touchscreen DSP console in a metal body that fits in any backpack.</li><li><strong><span class=\"product-name\">Universal Audio Apollo Solo</span></strong> — Ideal for recording with analogue emulations in real time. It integrates UAD-2 SOLO DSP processing and Unison preamps over USB 3 to capture with the character of Neve, API or 1176 anywhere and with near-zero latency.</li><li><strong><span class=\"product-name\">Apogee Duet 3</span></strong> — The slimmest and lightest for working with a laptop or iPad. It offers mastering-grade 24-bit/192 kHz conversion in an ultra-slim aluminium chassis, equipped with +65 dB preamps and built-in Symphony ECS DSP.</li><li><strong><span class=\"product-name\">MOTU UltraLite mk5</span></strong> — The best for live shows, tours and synthesizers. It gathers 18 inputs and 22 outputs in a compact metal case, with ESS Sabre32 Ultra converters, +74 dB preamps, MIDI connections and DSP mixing via CueMix 5.</li><li><strong><span class=\"product-name\">Audient iD14 MkII</span></strong> — The best console sound under $300. It incorporates the same Class A preamps as the professional Audient ASP8024 desk, dual headphone outputs and a JFET DI instrument input in a very sturdy metal body.</li><li><strong><span class=\"product-name\">SSL 2+ MKII</span></strong> — The classic Solid State Logic character ready to travel. It includes preamps with 64 dB of gain, the analogue Legacy 4K circuit for brightness and punch, 32-bit/192 kHz conversion and MIDI inputs/outputs.</li><li><strong><span class=\"product-name\">Focusrite Scarlett 2i2 4th Gen</span></strong> — The most versatile and rugged budget option. Renewed with 120 dB of dynamic range, +69 dB of gain, Air mode and loopback function in a metal case ready for daily use away from home.</li></ul>",
+    "verdict_es": "<p><strong>La mejor en general: <span class=\"product-name\">RME Babyface Pro FS</span></strong> — Si tuviera que quedarme con una sola interfaz para viajar, sería esta. Es la referencia absoluta en grabación portátil gracias a la estabilidad de sus controladores, la supresión de jitter SteadyClock FS y una conversión AD/DA cristalina.</p><ul><li><strong><span class=\"product-name\">Neumann MT 48</span></strong> — La máxima calidad de estudio en formato portátil. Ofrece conversión de referencia de 136 dB desarrollada junto a Merging Technologies, previos de +78 dB y consola DSP con pantalla táctil en un cuerpo metálico que cabe en cualquier mochila.</li><li><strong><span class=\"product-name\">Universal Audio Apollo Solo</span></strong> — Ideal para grabar con emulaciones analógicas en tiempo real. Integra procesamiento DSP UAD-2 SOLO y previos Unison sobre USB 3 para capturar con el carácter de Neve, API o 1176 en cualquier lugar y con latencia casi nula.</li><li><strong><span class=\"product-name\">Apogee Duet 3</span></strong> — La más fina y ligera para trabajar con portátil o iPad. Ofrece conversión de nivel masterización a 24 bits/192 kHz en un chasis de aluminio ultradelgado, equipado con previos de +65 dB y DSP Symphony ECS integrado.</li><li><strong><span class=\"product-name\">MOTU UltraLite mk5</span></strong> — La mejor para directos, giras y sintetizadores. Reúne 18 entradas y 22 salidas en una carcasa metálica compacta, con convertidores ESS Sabre32 Ultra, previos de +74 dB, conexiones MIDI y mezclas DSP mediante CueMix 5.</li><li><strong><span class=\"product-name\">Audient iD14 MkII</span></strong> — El mejor sonido de consola por menos de $300. Incorpora los mismos previos Clase A de la mesa profesional Audient ASP8024, doble salida de auriculares y entrada de instrumento DI JFET en un cuerpo metálico muy resistente.</li><li><strong><span class=\"product-name\">SSL 2+ MKII</span></strong> — El carácter clásico de Solid State Logic listo para viajar. Incluye previos con 64 dB de ganancia, el circuito analógico Legacy 4K para dar brillo y pegada, conversión a 32 bits/192 kHz y entradas/salidas MIDI.</li><li><strong><span class=\"product-name\">Focusrite Scarlett 2i2 4th Gen</span></strong> — La opción económica más versátil y resistente. Renovada con 120 dB de rango dinámico, +69 dB de ganancia, modo Air y función loopback en una carcasa metálica preparada para el uso diario fuera de casa.</li></ul>",
     "featuredProducts": [
       17,
       512,
@@ -85714,7 +85714,7 @@
       "rme-vs-motu",
       "scarlett-vs-motu"
     ],
-    "description": "RME Babyface Pro FS is my top pick. A portable audio interface needs to do one thing well: work reliably wherever you are. Full specs, prices and verdict.",
+    "description": "RME Babyface Pro FS is my top pick. A portable audio interface must work with total reliability wherever you are. We analyse the best current portable models.",
     "featuredSnippet": {
       "title_en": "Best Portable Audio Interfaces ",
       "text_en": "The Babyface Pro FS is one of the kings of portable interfaces. It fits in your hand but delivers conversion quality that matches rack-mount units costing twice as much. RME's TotalMix FX software gives you z...",
@@ -85741,36 +85741,36 @@
       "key1_es": "",
       "key2_es": "",
       "faq_q1_en": "Is the RME Babyface Pro FS the best portable interface?",
-      "faq_a1_en": "For high-quality mobile recording, yes. The RME Babyface Pro FS packs RME legendary driver stability, pro-grade conversion and TotalMix FX into a bus-powered unit that fits in your palm. It is the portable interface professionals trust when they need studio-quality I/O on the road. The price is high, but nothing this small matches its reliability and sound.",
-      "faq_q2_en": "Is the Scarlett 2i2 4th Gen portable enough for mobile recording?",
-      "faq_a2_en": "Yes, it is the best value portable interface. The Scarlett 2i2 4th Gen is bus-powered and compact, so it records anywhere with a laptop, and its 120dB dynamic range and Air mode deliver surprisingly clean results. For mobile recording on a budget, it is the most trusted option — you get the Focusrite sound and reliability in a format that travels well.",
-      "faq_q1_es": "¿Es el RME Babyface Pro FS la mejor interfaz portátil?",
-      "faq_a1_es": "Para grabación móvil de alta calidad, sí. El RME Babyface Pro FS junta la legendaria estabilidad de drivers de RME, conversión profesional y TotalMix FX en una unidad alimentada por bus que cabe en la palma de la mano. Es la interfaz portátil en la que los profesionales confían cuando necesitan I/O de calidad de estudio en la carretera. El precio es alto, pero nada tan pequeño iguala su fiabilidad y sonido.",
-      "faq_q2_es": "¿Es la Scarlett 2i2 de 4ª gen lo bastante portátil para grabación móvil?",
-      "faq_a2_es": "Sí, es la interfaz portátil con mejor relación calidad-precio. La Scarlett 2i2 de 4ª gen es compacta y alimentada por bus, así que grabas en cualquier sitio con un portátil, y su rango dinámico de 120dB y modo Air dan resultados sorprendentemente limpios. Para grabación móvil económica, es la opción más fiable — tienes el sonido y la fiabilidad Focusrite en un formato que viaja bien.",
+      "faq_a1_en": "For maximum-quality mobile recording, yes. The RME Babyface Pro FS combines RME’s legendary driver stability, professional conversion and the TotalMix FX mixer in a USB-powered unit that fits in the palm of your hand. It is the portable interface professionals trust when they need studio sound on tour. Its price is high, but no other equipment so compact matches its reliability.",
+      "faq_q2_en": "Is the Scarlett 2i2 4th generation portable enough to record outside?",
+      "faq_a2_en": "Yes, it is the alternative with the best balance between cost and features. Powered by USB in a lightweight chassis, it lets you work from anywhere with a laptop, delivering 120 dB of dynamic range and Air mode for clean, reliable takes.",
+      "faq_q1_es": "¿Es la RME Babyface Pro FS la mejor interfaz portátil?",
+      "faq_a1_es": "Para grabación móvil de máxima calidad, sí. La RME Babyface Pro FS combina la legendaria estabilidad de controladores de RME, conversión profesional y el mezclador TotalMix FX en una unidad alimentada por USB que cabe en la palma de la mano. Es la interfaz portátil en la que confían los profesionales cuando necesitan sonido de estudio en gira. Su precio es elevado, pero ningún equipo tan compacto iguala su fiabilidad.",
+      "faq_q2_es": "¿Es la Scarlett 2i2 de 4.ª generación lo bastante portátil para grabar fuera?",
+      "faq_a2_es": "Sí, es la alternativa con mejor equilibrio entre coste y prestaciones. Al alimentarse por USB en un chasis ligero, permite trabajar desde cualquier lugar con un portátil, entregando 120 dB de rango dinámico y modo Air para tomas limpias y fiables.",
       "specs": [],
-      "faq_q3_en": "Is the SSL 2+ MKII a good portable interface for vocals?",
-      "faq_a3_en": "Yes, if vocal character matters on the go. The SSL 2+ MKII is small and bus-powered, and its 4K button adds the console-grade presence and punch that makes vocals sit nicely in a mix right at the source. For podcasters, vocalists and mobile producers who want that SSL sound in a portable box, it is a great fit — just note it is slightly bulkier than a basic 2-in-2-out.",
-      "faq_q3_es": "¿Es la SSL 2+ MKII una buena interfaz portátil para voces?",
-      "faq_a3_es": "Sí, si el carácter vocal importa sobre la marcha. La SSL 2+ MKII es pequeña y alimentada por bus, y su botón 4K añade la presencia y el punch de consola que hacen que las voces se asienten bien en la mezcla directamente en la fuente. Para podcasters, vocalistas y productores móviles que quieren ese sonido SSL en una caja portátil, encaja genial — solo ten en cuenta que es algo más voluminosa que una 2-in-2-out básica.",
-      "faq_q4_en": "Can a portable interface run from battery?",
-      "faq_a4_en": "None of these run on internal batteries — the key is bus power. The RME Babyface Pro FS, Apogee Duet 3, Focusrite Scarlett 2i2 4th Gen, and SSL 2+ MKII all draw their power from your laptop's USB port, so there is no wall adapter to carry or lose. Two models need an external power supply: the MOTU UltraLite mk5, whose 18 inputs, 22 outputs, and studio-grade DACs exceed what USB can deliver, and the Universal Audio Apollo Solo USB edition for Windows (its Thunderbolt 3 sibling runs bus-powered on Mac).",
-      "faq_q4_es": "¿Una interfaz portátil puede funcionar con batería?",
-      "faq_a4_es": "Ninguna funciona con baterías internas — la clave es la alimentación por bus. La RME Babyface Pro FS, la Apogee Duet 3, la Focusrite Scarlett 2i2 4ª Gen y la SSL 2+ MKII toman toda su energía del puerto USB de tu portátil, así que no hay adaptador de pared que llevar ni perder. Dos modelos necesitan fuente externa: la MOTU UltraLite mk5, cuyas 18 entradas, 22 salidas y convertidores de nivel estudio superan lo que USB puede dar, y la Universal Audio Apollo Solo edición USB para Windows (su hermana Thunderbolt 3 funciona por bus en Mac).",
-      "faq_q5_en": "Is a 2-input portable interface enough for mobile recording?",
-      "faq_a5_en": "For most mobile recording — vocals plus one instrument, or stereo field recording — yes, 2 inputs is enough. The Scarlett 2i2, Babyface, Duet 3, and SSL 2+ all handle a single vocal mic plus an instrument input, and the Babyface expands to more channels via ADAT if you later add a rack. The moment hardware synths, click feeds, or multichannel routing enter the picture, step up to the MOTU UltraLite mk5: 18 inputs and 22 outputs in a half-rack box that still fits in a backpack.",
-      "faq_q5_es": "¿Una interfaz portátil de 2 entradas es suficiente para grabación móvil?",
-      "faq_a5_es": "Para la mayoría de grabación móvil — voz más un instrumento, o grabación de campo estéreo — sí, 2 entradas bastan. La Scarlett 2i2, el Babyface, la Duet 3 y la SSL 2+ manejan un micrófono vocal más una entrada de instrumento, y el Babyface se expande a más canales vía ADAT si más adelante añades un rack. En cuanto entran sintes hardware, clic o enrutamiento multicanal, el salto es la MOTU UltraLite mk5: 18 entradas y 22 salidas en una caja half-rack que aún cabe en una mochila.",
-      "faq_q6_en": "Which portable interface has the best preamps?",
-      "faq_a6_en": "The RME Babyface Pro FS and Apogee Duet 3 lead on transparency — converter quality and preamp clarity you can master through. The Universal Audio Apollo Solo plays a different card: Unison preamp modeling that mimics Neve and API input stages as you record. The Audient iD14 MkII brings Class-A console preamps from Audient's ASP8024, and the SSL 2+ MKII keeps its famous 4K button for British console color. Pick by flavor: transparent (RME, Apogee), modeled (Apollo), console (Audient, SSL).",
-      "faq_q6_es": "¿Qué interfaz portátil tiene los mejores previos?",
-      "faq_a6_es": "La RME Babyface Pro FS y la Apogee Duet 3 lideran en transparencia — calidad de conversores y claridad de previos para masterizar a través de ellas. La Universal Audio Apollo Solo juega otra carta: modelado de previos Unison que imita etapas de entrada Neve y API mientras grabas. La Audient iD14 MkII aporta previos Clase A de la consola ASP8024 de Audient, y la SSL 2+ MKII mantiene su famoso botón 4K para color de consola británica. Elige por sabor: transparentes (RME, Apogee), modeladas (Apollo), consola (Audient, SSL).",
-      "faq_q7_en": "Should I choose the RME Babyface Pro FS or Universal Audio Apollo Solo for travel?",
-      "faq_a7_en": "Pick the RME Babyface Pro FS if you want unbeatable driver stability, ADAT expansion, and full USB bus power on Mac and Windows. Choose the Universal Audio Apollo Solo if you prefer real-time UAD plugins and Unison preamps — keeping in mind the power difference between its versions: the Thunderbolt 3 model runs bus-powered on Mac, while the Windows USB edition uses the included wall adapter.",
-      "faq_q7_es": "¿RME Babyface Pro FS o Universal Audio Apollo Solo para viajar?",
-      "faq_a7_es": "Opta por la RME Babyface Pro FS si buscas una estabilidad de drivers imbatible, expansión ADAT y alimentación por bus USB total en Mac y Windows. Elige la Universal Audio Apollo Solo si prefieres plugins UAD en tiempo real y previos Unison, teniendo en cuenta las diferencias de alimentación entre sus versiones: la de Thunderbolt 3 funciona por bus en Mac y la de Windows usa el adaptador de pared incluido."
+      "faq_q3_en": "Is the SSL 2+ MKII good for recording vocals on the move?",
+      "faq_a3_en": "Yes, it is ideal if you are looking for analogue colour on the go. Its 4K button brings presence and direct punch from the take, helping the voice stand out with barely any mixing, although its size is slightly larger than a basic two-channel model.",
+      "faq_q3_es": "¿Sirve la SSL 2+ MKII para grabar voces en movimiento?",
+      "faq_a3_es": "Sí, resulta ideal si buscas color analógico sobre la marcha. Su botón 4K aporta presencia y pegada directa desde la toma, ayudando a que la voz destaque sin apenas mezcla, aunque su tamaño es algo mayor que el de un modelo básico de dos canales.",
+      "faq_q4_en": "Do they work with an internal battery?",
+      "faq_a4_en": "None include their own battery; they depend on direct USB power from the computer, avoiding carrying transformers. Only MOTU’s multi-channel unit (because of its 18 inputs and 22 outputs) and Universal Audio’s Windows USB version need the mains.",
+      "faq_q4_es": "¿Funcionan con batería interna?",
+      "faq_a4_es": "Ninguna incluye batería propia; dependen de la alimentación directa por USB desde el ordenador, evitando cargar con transformadores. Solo requieren enchufe la unidad multicanal de MOTU (por sus 18 entradas y 22 salidas) y la versión USB de Windows de Universal Audio.",
+      "faq_q5_en": "Are two inputs enough to record outside the studio?",
+      "faq_a5_en": "For voice, an instrument or simple stereo takes, yes. If you later need to expand tracks, the Babyface supports ADAT optical modules; for live shows with synthesizers and a click, it is better to go straight to the half-rack MOTU.",
+      "faq_q5_es": "¿Bastan dos entradas para grabar fuera del estudio?",
+      "faq_a5_es": "Para voz, un instrumento o tomas estéreo sencillas, sí. Si más adelante necesitas ampliar pistas, la Babyface admite módulos ópticos ADAT; para directos con sintetizadores y claqueta, conviene pasar directamente a la MOTU de medio rack.",
+      "faq_q6_en": "Which offers the best preamps?",
+      "faq_a6_en": "It depends on the character you are looking for: RME and Apogee stand out for their pure transparency; Universal Audio emulates classic preamps like Neve or API in real time; while Audient and SSL bring the warm timbre of their studio desks.",
+      "faq_q6_es": "¿Cuál ofrece mejores preamplificadores?",
+      "faq_a6_es": "Depende del carácter que busques: RME y Apogee destacan por su transparencia pura; Universal Audio emula previos clásicos como Neve o API en tiempo real; mientras que Audient y SSL aportan el timbre cálido de sus mesas de estudio.",
+      "faq_q7_en": "Is RME or Universal Audio better for travel?",
+      "faq_a7_en": "Choose the RME unit if you prioritise absolute stability on Mac and Windows, ADAT expansion and direct USB power. Opt for the Universal Audio option if you prefer to record with UAD effects in real time, keeping in mind that the USB version needs the mains.",
+      "faq_q7_es": "¿Conviene más RME o Universal Audio para viajar?",
+      "faq_a7_es": "Elige la unidad de RME si priorizas estabilidad absoluta en Mac y Windows, ampliación ADAT y alimentación directa por USB. Opta por la opción de Universal Audio si prefieres grabar con efectos UAD en tiempo real, teniendo en cuenta que la versión USB necesita enchufe."
     },
-    "description_es": "Mi elección: RME Babyface Pro FS. Una interfaz de audio portátil necesita hacer una cosa bien: funcionar de manera fiable donde sea que estés.",
+    "description_es": "Mi elección: RME Babyface Pro FS. Una interfaz portátil debe funcionar con total fiabilidad estés donde estés. Mejores modelos actuales.",
     "author": {
       "@type": "Person",
       "name": "Daniel Carnago",
@@ -85861,7 +85861,7 @@
             },
             {
               "value": "High-headroom recording and MIDI",
-              "value_es": "Grabación con mucho headroom y MIDI"
+              "value_es": "Grabación con mucho margen y MIDI"
             },
             {
               "value": "Reference-grade mobile tracking",
@@ -86008,12 +86008,12 @@
               "value_es": "192 kHz"
             },
             {
-              "value": "192 kHz",
-              "value_es": "192 kHz"
-            },
-            {
               "value": "96 kHz",
               "value_es": "96 kHz"
+            },
+            {
+              "value": "192 kHz",
+              "value_es": "192 kHz"
             },
             {
               "value": "192 kHz",
@@ -86034,10 +86034,6 @@
               "value_es": "24 bits"
             },
             {
-              "value": "32-bit",
-              "value_es": "32 bits"
-            },
-            {
               "value": "24-bit",
               "value_es": "24 bits"
             },
@@ -86052,6 +86048,10 @@
             {
               "value": "24-bit",
               "value_es": "24 bits"
+            },
+            {
+              "value": "32-bit float",
+              "value_es": "32 bits flotante"
             },
             {
               "value": "32-bit",
@@ -86073,11 +86073,11 @@
             },
             {
               "value": "USB 3 Type-C (Windows)",
-              "value_es": "USB 3 Type-C (Windows)"
+              "value_es": "USB 3 Tipo-C (Windows)"
             },
             {
               "value": "Dual USB-C, bus powered",
-              "value_es": "Doble USB-C, alimentación por bus"
+              "value_es": "Doble USB-C, alimentación por USB"
             },
             {
               "value": "USB-C, MIDI, ADAT",
@@ -86127,11 +86127,11 @@
             },
             {
               "value": "Legacy 4K analog circuit, DC-coupled outs, loopback",
-              "value_es": "Circuito analógico Legacy 4K, salidas con acoplamiento DC, loopback"
+              "value_es": "Circuito analógico Legacy 4K, salidas DC-coupled, loopback"
             },
             {
               "value": "136 dB dynamic range, touchscreen DSP mixer, dual wet/dry capture, dual headphone outs",
-              "value_es": "136 dB de rango dinámico, mezclador DSP táctil, grabación dual seca/húmeda, doble salida de auriculares"
+              "value_es": "136 dB de rango dinámico, mezclador DSP táctil, grabación dual seca/húmedo, doble salida de auriculares"
             },
             {
               "value": "Air mode, Auto Gain, Clip Safe, loopback",
@@ -86146,228 +86146,226 @@
         "name": "RME Babyface Pro FS",
         "name_es": "RME Babyface Pro FS",
         "pros": [
-          "Fits in your hand but delivers conversion matching rack-mount units costing twice as much",
-          "TotalMix FX gives zero-latency monitoring with EQ, reverb, and dynamics — a digital mixer in your laptop",
-          "Legendary driver stability for on-the-road reliability",
-          "Class-leading pocket portability in a solid aluminum block"
+          "Fits in the palm of your hand, but offers conversion on a par with rack units costing twice as much",
+          "TotalMix FX provides zero-latency monitoring with equalisation, reverb and dynamics, working like a digital desk inside your laptop",
+          "Legendary driver stability for recording with total reliability wherever you are",
+          "Ultra-compact design built in a solid aluminium chassis"
         ],
         "pros_es": [
-          "Cabe en la mano pero entrega una conversión que iguala unidades de rack que cuestan el doble",
-          "TotalMix FX da monitorización a latencia cero con EQ, reverb y dinámica — una mesa digital dentro de tu portátil",
-          "Estabilidad de drivers legendaria para grabar fiable allá donde vayas",
-          "Portabilidad de bolsillo líder en un bloque de aluminio macizo"
+          "Cabe en la palma de la mano, pero ofrece una conversión a la altura de equipos de rack que cuestan el doble",
+          "TotalMix FX brinda monitorización a latencia cero con ecualización, reverb y dinámica, funcionando como una mesa digital dentro del portátil",
+          "Estabilidad de controladores legendaria para grabar con total fiabilidad estés donde estés",
+          "Diseño ultracompacto fabricado en un chasis de aluminio macizo"
         ],
         "cons": [
-          "The premium price of pro portability",
-          "Minimal hands-on controls — most control lives in the TotalMix software",
-          "USB 2.0 connection rather than USB-C or Thunderbolt",
-          "TotalMix's deep routing demands setup time before every session",
-          "It costs more than four Scarlett 2i2s for the same two preamp inputs"
+          "High price in line with its professional level and portability",
+          "Minimal physical controls, since almost everything is managed from the TotalMix software",
+          "USB 2.0 connection instead of USB-C or Thunderbolt",
+          "The advanced routing of TotalMix requires learning time and prior configuration",
+          "It costs more than four Scarlett 2i2s while offering the same two microphone preamps"
         ],
         "cons_es": [
-          "El precio premium de la portabilidad profesional",
-          "Controles físicos mínimos — casi todo se maneja desde el software TotalMix",
-          "Conexión USB 2.0 en vez de USB-C o Thunderbolt",
-          "El enrutamiento profundo de TotalMix exige tiempo de configuración antes de cada sesión",
-          "Cuesta más que cuatro Scarlett 2i2 para las mismas dos entradas de previo"
+          "Precio elevado acorde a su nivel profesional y portabilidad",
+          "Controles físicos mínimos, ya que casi todo se gestiona desde el software TotalMix",
+          "Conexión USB 2.0 en lugar de USB-C o Thunderbolt",
+          "El enrutamiento avanzado de TotalMix requiere tiempo de aprendizaje y configuración previa",
+          "Cuesta más que cuatro Scarlett 2i2 ofreciendo los mismos dos previos de micrófono"
         ]
       },
       {
         "name": "Universal Audio Apollo Solo",
         "name_es": "Universal Audio Apollo Solo",
         "pros": [
-          "Unison preamps physically match the impedance of classic Neve, API and SSL consoles on the way in",
-          "Built-in UAD-2 SOLO Core DSP runs real-time compression, EQ and reverb with near-zero latency in hotel rooms",
-          "Heritage Edition bundles more than 20 classic UAD plug-ins — LA-2A, 1176, Pultec and UA 610 ready to track",
-          "Heavy all-metal chassis withstands constant backpack travel and stage-side sessions"
+          "Its Unison technology adapts the physical input impedance to imitate legendary gear like Neve, API or SSL",
+          "The internal processor runs dynamics, equalisation and reverb effects with no perceptible latency while you travel",
+          "It includes as standard a collection with more than twenty classic emulations ready to use from the first moment",
+          "Its entirely metal case easily withstands daily travel and live use"
         ],
         "pros_es": [
-          "Los previos Unison igualan físicamente la impedancia de consolas clásicas Neve, API y SSL a la entrada",
-          "El DSP UAD-2 SOLO Core integrado corre compresión, EQ y reverb en tiempo real con latencia casi nula en el hotel",
-          "La Heritage Edition trae más de 20 plugins UAD clásicos — LA-2A, 1176, Pultec y UA 610 listos para grabar",
-          "El chasis todo de metal aguanta viajes diarios en la mochila y sesiones junto al escenario"
+          "Su tecnología Unison adapta la impedancia física de entrada para imitar equipos legendarios como Neve, API o SSL",
+          "El procesador interno ejecuta efectos de dinámica, ecualización y reverberación sin retardo perceptible mientras viajas",
+          "Incluye de serie una colección con más de veinte emulaciones clásicas listas para usar desde el primer momento",
+          "Su carcasa íntegramente metálica soporta sin problemas los desplazamientos diarios y el uso en directo"
         ],
         "cons": [
-          "Single-core SOLO DSP chip hits its ceiling quickly when stacking heavy plug-ins across multiple tracks",
-          "The USB edition works on Windows only — Mac users need the Thunderbolt 3 version",
-          "No cable included in the box, so the USB-C or Thunderbolt lead adds to the upfront cost",
-          "Limited to 2 analog inputs with no ADAT optical expansion for growing sessions"
+          "The processing power of a single core can be tight when loading many demanding effects at once",
+          "The USB-port variant is exclusive to Windows computers, requiring the Thunderbolt edition on Apple machines",
+          "The connection cable to the computer is not included in the box and must be bought separately",
+          "It has only two analogue channels and lacks optical ports to expand inputs in the future"
         ],
         "cons_es": [
-          "El chip DSP SOLO de un solo núcleo se queda corto al apilar plugins pesados en varias pistas",
-          "La edición USB funciona solo en Windows — en Mac necesitas la versión Thunderbolt 3",
-          "No incluye cable, así que el USB-C o Thunderbolt se paga aparte",
-          "Solo 2 entradas analógicas y sin expansión ADAT óptica para sesiones que crecen"
+          "La potencia de procesamiento de un solo núcleo puede quedarse justa al cargar muchos efectos exigentes a la vez",
+          "La variante con puerto USB es exclusiva para ordenadores Windows, exigiendo la edición Thunderbolt en equipos Apple",
+          "El cable de conexión con el ordenador no viene incluido en la caja y debe comprarse por separado",
+          "Dispone de solo dos canales analógicos y carece de puertos ópticos para ampliar entradas en el futuro"
         ]
       },
       {
         "name": "Apogee Duet 3",
         "name_es": "Apogee Duet 3",
         "pros": [
-          "Ultra-slim aluminum body with a scratch-resistant glass top slides flat into any laptop sleeve for carry-on flights",
-          "Mastering-grade 24-bit/192 kHz conversion with 125 dB dynamic range on the outputs and +65 dB of clean preamp gain",
-          "Onboard hardware DSP runs the Symphony ECS channel strip while tracking without taxing your laptop CPU",
-          "Dual USB-C ports — one for data, one for extra power when the host port falls short"
+          "Extremely slim aluminium design with a resistant glass surface that fits without bulging in the computer sleeve",
+          "It offers audio quality found in mastering studios (24-bit / 192 kHz) with 125 dB of dynamic range and 65 dB of gain",
+          "Its internal chip processes the Symphony ECS effects chain during recording without consuming computer resources",
+          "It incorporates two USB-C ports to separate data transmission from additional electrical power when needed"
         ],
         "pros_es": [
-          "Cuerpo de aluminio ultraplano con tapa de cristal antirrayaduras que entra plano en cualquier funda de portátil",
-          "Conversión de nivel masterización a 24 bits/192 kHz con 125 dB de rango dinámico en las salidas y +65 dB de ganancia limpia",
-          "El DSP de hardware corre el channel strip Symphony ECS mientras grabas sin castigar la CPU del portátil",
-          "Doble puerto USB-C — uno para datos y otro para alimentación extra cuando el puerto del equipo no llega"
+          "Diseño extremadamente delgado en aluminio con superficie de cristal resistente que cabe sin abultar en la funda del ordenador",
+          "Ofrece calidad de audio propia de estudios de masterización (24 bits / 192 kHz) con 125 dB de rango dinámico y 65 dB de ganancia",
+          "Su chip interno procesa la cadena de efectos Symphony ECS durante la toma sin consumir recursos del ordenador",
+          "Incorpora dos tomas USB-C para separar la transmisión de datos de la alimentación eléctrica adicional cuando hace falta"
         ],
         "cons": [
-          "Breakout cable design keeps the body thin, but forgetting or losing that cable stops the session",
-          "The full Symphony ECS plug-in for mixing is sold separately — the bundled version only runs while tracking",
-          "One large backlit knob controls everything, which takes a few sessions to get fast with",
-          "Only two inputs with no MIDI I/O or ADAT expansion for larger touring setups"
+          "It depends on an external multi-connector cable; forgetting it during a trip prevents you from using the interface",
+          "The version of the effects package for use in mixing is sold separately, limiting what is included to the recording phase",
+          "All functions fall on a single central wheel, which requires a short adaptation period",
+          "Its only two channels do not allow digital expansion nor offer MIDI connectivity for external keyboards"
         ],
         "cons_es": [
-          "El diseño con cable breakout mantiene el cuerpo fino, pero olvidar o perder ese cable detiene la sesión",
-          "El plugin Symphony ECS completo para mezclar se vende aparte — el incluido solo funciona mientras grabas",
-          "Un único mando retroiluminado lo controla todo, y cuesta unas sesiones cogerle el truco",
-          "Solo dos entradas, sin MIDI ni expansión ADAT para setups de gira más grandes"
+          "Depende de un cable multiconector externo; olvidarlo durante un viaje impide utilizar la interfaz",
+          "La versión del paquete de efectos para usar en mezcla se comercializa aparte, limitando lo incluido a la fase de grabación",
+          "Todas las funciones recaen sobre una única rueda central, lo que requiere un breve periodo de adaptación",
+          "Sus dos únicos canales no permiten ampliación digital ni ofrecen conectividad MIDI para teclados externos"
         ]
       },
       {
         "name": "MOTU UltraLite mk5",
         "name_es": "MOTU UltraLite mk5",
         "pros": [
-          "Massive 18-in / 22-out channel count (8 analog inputs, 10 analog outputs) in a half-rack steel footprint",
-          "ESS Sabre32 Ultra DACs deliver 125 dB dynamic range on the outputs for touring playback and live synth rigs",
-          "Two mic/line/instrument preamps provide up to +74 dB of clean gain for quiet dynamic mics",
-          "Built-in CueMix 5 DSP mixer with EQ, compression and reverb runs standalone without a computer"
+          "Great connectivity with 18 inputs and 22 outputs (8 inputs and 10 analogue outputs) in a compact half-rack steel format",
+          "Its ESS Sabre32 Ultra converters offer 125 dB of dynamic range on the outputs, ideal for releasing tracks on tour and working with synthesizers",
+          "Two combo mic/line/instrument preamps with up to +74 dB of clean gain for moving demanding dynamic microphones",
+          "The built-in CueMix 5 DSP mixer (with equalisation, compression and reverb) allows it to work autonomously without a computer"
         ],
         "pros_es": [
-          "Gran cantidad de canales 18 entradas / 22 salidas (8 analógicas de entrada, 10 de salida) en un formato half-rack de acero",
-          "Los DAC ESS Sabre32 Ultra entregan 125 dB de rango dinámico en las salidas para reproducción en gira y rigs de sintes",
-          "Dos previos de micrófono/línea/instrumento entregan hasta +74 dB de ganancia limpia para micrófonos dinámicos",
-          "El mezclador DSP CueMix 5 integrado, con EQ, compresión y reverb, funciona sin ordenador"
+          "Gran capacidad de conexión con 18 entradas y 22 salidas (8 entradas y 10 salidas analógicas) en un formato compacto de medio rack en acero",
+          "Sus convertidores ESS Sabre32 Ultra ofrecen 125 dB de rango dinámico en las salidas, ideales para lanzar pistas en gira y trabajar con sintetizadores",
+          "Dos previos combo de micrófono, línea e instrumento con hasta +74 dB de ganancia limpia para mover micrófonos dinámicos exigentes",
+          "El mezclador DSP CueMix 5 integrado (con ecualización, compresión y reverb) permite funcionar de forma autónoma sin ordenador"
         ],
         "cons": [
-          "Requires the included external DC power supply rather than running purely off USB bus power",
-          "Only two dedicated mic preamps — the remaining six analog inputs are quarter-inch line-level",
-          "Half-rack steel chassis is heavier and wider than compact 2-channel travel interfaces",
-          "CueMix 5 routing matrix has a steeper learning curve than plug-and-play boxes"
+          "It requires using its included external power supply instead of being powered directly via USB",
+          "It only has two dedicated microphone preamps; the other six analogue inputs are line inputs via jack",
+          "Its half-rack steel chassis weighs and takes up more space than two-channel portable interfaces",
+          "The CueMix 5 routing matrix requires more learning than simple plug-and-play interfaces"
         ],
         "cons_es": [
-          "Necesita el adaptador de corriente DC incluido en vez de alimentarse solo por el bus USB",
-          "Solo dos previos dedicados de micrófono — las otras seis entradas analógicas son de línea jack",
-          "El chasis de acero half-rack pesa y ocupa más que las interfaces compactas de 2 canales",
-          "La matriz de enrutamiento de CueMix 5 tiene una curva de aprendizaje mayor que las cajas plug-and-play"
+          "Requiere usar su fuente de alimentación externa incluida en lugar de alimentarse directamente por USB",
+          "Solo cuenta con dos previos de micrófono dedicados; las otras seis entradas analógicas son de línea por jack",
+          "Su chasis de acero de medio rack pesa y ocupa más espacio que las interfaces portátiles de dos canales",
+          "La matriz de enrutamiento de CueMix 5 requiere más aprendizaje que las interfaces sencillas de conectar y usar"
         ]
       },
       {
         "name": "Audient iD14 MkII",
         "name_es": "Audient iD14 MkII",
         "pros": [
-          "Same Class-A mic preamps as Audient's ASP8024 console",
-          "JFET DI input gives guitar and bass a warm instrument front end",
-          "ADAT expansion lets you grow to more inputs later",
-          "Dual headphone outputs with independent level control"
+          "The same Class A microphone preamps as the professional Audient ASP8024 console",
+          "The JFET DI instrument input brings guitars and basses a warmth typical of a valve amplifier",
+          "Optical ADAT expansion allows adding more input channels if your gear grows in the future",
+          "Dual headphone outputs with independent volume control for musician and engineer"
         ],
         "cons": [
-          "Costs more than the Scarlett for the same two preamps",
-          "Onboard metering is minimal — a single LED ring around the volume knob instead of a full display",
-          "ScrollControl needs the supplied software to configure the volume knob",
-          "No MIDI I/O for hardware synths"
+          "It costs more than the Scarlett 2i2 while offering the same two microphone preamps",
+          "Basic visual metering: it only has an LED ring around the main knob, without a screen",
+          "The ScrollControl function requires installing Audient software to configure which parameters the wheel controls",
+          "It lacks physical MIDI ports for connecting external synthesizers"
         ],
         "pros_es": [
-          "Los mismos previos de micrófono Clase A que la consola ASP8024 de Audient",
-          "La entrada DI JFET da a guitarra y bajo un frontal cálido para instrumentos",
-          "La expansión ADAT permite crecer a más entradas después",
-          "Dos salidas de auriculares con control de nivel independiente"
+          "Los mismos previos de micrófono Clase A que la consola profesional ASP8024 de Audient",
+          "La entrada de instrumento DI JFET aporta a guitarras y bajos una calidez propia de amplificador a válvulas",
+          "La expansión óptica ADAT permite añadir más canales de entrada si tu equipo crece en el futuro",
+          "Doble salida de auriculares con control de volumen independiente para músico y técnico"
         ],
         "cons_es": [
-          "Cuesta más que la Scarlett por los mismos dos previos",
-          "La medición integrada es mínima — solo un anillo LED alrededor del mando de volumen, sin pantalla",
-          "ScrollControl necesita el software incluido para configurar el botón de volumen",
-          "Sin MIDI para sintes hardware"
+          "Cuesta más que la Scarlett 2i2 ofreciendo los mismos dos previos de micrófono",
+          "Medición visual básica: solo cuenta con un aro LED alrededor del mando principal, sin pantalla",
+          "La función ScrollControl exige instalar el software de Audient para configurar qué parámetros controla la rueda",
+          "Carece de puertos MIDI físicos para conectar sintetizadores externos"
         ]
       },
       {
         "name": "SSL 2+ MKII",
         "name_es": "SSL 2+ MKII",
         "pros": [
-          "The 4K Legacy button engages an analog enhancement circuit inspired by the SSL 4000 series",
-          "Adds presence, punch, and a little magic to anything you plug in",
-          "Dual headphone outputs and MIDI I/O make it a complete mobile production hub",
-          "Still easily portable despite being larger than the Babyface"
+          "The Legacy 4K button activates an analogue circuit inspired by the classic SSL 4000 series consoles",
+          "It brings immediate presence, punch and brightness to any voice or instrument you connect",
+          "Independent dual headphone outputs and MIDI ports that make it a complete mobile production centre",
+          "It is still easy to carry in a backpack despite having a slightly larger format than the Babyface"
         ],
         "pros_es": [
-          "El botón Legacy 4K activa un circuito de realce analógico inspirado en la serie SSL 4000",
-          "Añade presencia, punch y un poco de magia a todo lo que conectes",
-          "Doble salida de auriculares y E/S MIDI lo convierten en un hub completo de producción móvil",
-          "Sigue siendo fácil de transportar a pesar de ser más grande que el Babyface"
+          "El botón Legacy 4K activa un circuito analógico inspirado en las clásicas consolas SSL serie 4000",
+          "Aporta presencia, pegada y brillo inmediato a cualquier voz o instrumento que conectes",
+          "Doble salida de auriculares independiente y puertos MIDI que la convierten en un centro completo de producción móvil",
+          "Sigue siendo fácil de transportar en la mochila a pesar de tener un formato algo mayor que la Babyface"
         ],
         "cons": [
-          "Costs more than the Scarlett 2i2",
-          "4K is a single flavor of coloration — no multi-mode character",
-          "Larger than the Babyface, so it takes more bag space than the 2i2",
-          "No built-in compressor, so you can't tame a hot vocalist on the way in",
-          "Runs fully on bus power (5V/500mA) — a weak USB port or long cable can make it misbehave"
+          "Higher price than the Scarlett 2i2 with the same number of microphone inputs",
+          "The 4K circuit offers a single profile of analogue colour, without several selectable modes",
+          "No built-in analogue compressor for controlling vocal peaks directly at the input",
+          "It depends exclusively on USB power (5 V / 500 mA); a low-power port or a cable that is too long can cause operational cutouts"
         ],
         "cons_es": [
-          "Cuesta más que la Scarlett 2i2",
-          "El 4K es un único sabor de coloración — sin caracteres multimodo",
-          "Más grande que el Babyface, así que ocupa más sitio en la mochila que la 2i2",
-          "Sin compresor integrado, así que no puedes domar una voz que se dispara al grabar",
-          "Funciona solo con alimentación por bus (5V/500 mA) — un puerto USB flojo o un cable largo pueden hacer que se porte mal"
+          "Precio superior al de la Scarlett 2i2 con el mismo número de entradas de micrófono",
+          "El circuito 4K ofrece un único perfil de color analógico, sin varios modos seleccionables",
+          "Sin compresor analógico integrado para controlar picos vocales directamente en la entrada",
+          "Depende exclusivamente de la alimentación por USB (5 V / 500 mA); un puerto con poca potencia o un cable demasiado largo pueden provocar cortes de funcionamiento"
         ]
       },
       {
         "name": "Neumann MT 48",
         "name_es": "Neumann MT 48",
         "pros": [
-          "Class-leading 136 dB dynamic range AD conversion developed with Merging Technologies",
-          "Two ultra-clean mic preamps with +78 dB of gain drive any ribbon or dynamic mic without boosters",
-          "Built-in touchscreen DSP console runs 4-band EQ, dynamics, reverb, and dual wet/dry capture",
-          "Compact 200 x 128 mm metal body fits easily in a backpack and powers over USB-C from the mains or a beefy power bank"
+          "Reference AD conversion with 136 dB of dynamic range, developed with Merging Technologies",
+          "Two ultra-clean +78 dB preamps capable of moving any dynamic or ribbon microphone without the need for in-line preamplifiers",
+          "Built-in touchscreen DSP console that manages 4-band equalisation, dynamics, reverb and simultaneous recording with and without effects",
+          "Compact metal body (200 x 128 mm) that fits easily in a backpack and powers over USB-C from the mains or a powerful external battery"
         ],
         "pros_es": [
-          "Conversión AD con 136 dB de rango dinámico líder de clase, desarrollada junto a Merging Technologies",
-          "Dos previos ultra limpios de +78 dB mueven cualquier micrófono dinámico o de cinta sin elevadores de ganancia",
-          "La consola DSP con pantalla táctil integrada gestiona EQ de 4 bandas, dinámica, reverb y grabación dual seca/húmeda",
-          "Cuerpo metálico compacto de 200 x 128 mm cabe sin problemas en una mochila y se alimenta por USB-C de la red o de una power bank potente"
+          "Conversión AD de referencia con 136 dB de rango dinámico, desarrollada junto a Merging Technologies",
+          "Dos previos ultralimpios de +78 dB capaces de mover cualquier micrófono dinámico o de cinta sin necesidad de preamplificadores en línea",
+          "Consola DSP con pantalla táctil integrada que gestiona ecualización de 4 bandas, dinámica, reverb y grabación simultánea con y sin efectos",
+          "Cuerpo metálico compacto (200 x 128 mm) que cabe sin problemas en una mochila y se alimenta por USB-C desde la red o con una batería externa potente"
         ],
         "cons": [
-          "Flagship studio price tag puts it well above standard travel interfaces",
-          "Includes only two XLR mic preamps on the rear panel (inputs 3 and 4 are quarter-inch line/instrument)",
-          "MIDI connections require breakout adapter cables rather than full-size 5-pin DIN ports",
-          "Dante networking functionality requires purchasing a separate Audinate license"
+          "Cost of a professional studio, significantly higher than that of conventional portable interfaces",
+          "It only has two rear XLR inputs, while the other two are line or instrument inputs",
+          "It requires special adapter cables to use MIDI connections instead of classic 5-pin ports",
+          "Dante network compatibility requires purchasing an additional software licence"
         ],
         "cons_es": [
-          "Precio de gama alta de estudio, muy por encima de las interfaces de viaje estándar",
-          "Solo dos previos XLR en el panel trasero (las entradas 3 y 4 son de línea/instrumento jack)",
-          "El MIDI requiere cables adaptadores breakout en vez de puertos DIN de 5 pines",
-          "La conectividad Dante exige comprar una licencia Audinate aparte"
+          "Coste propio de estudio profesional, bastante superior al de las interfaces portátiles convencionales",
+          "Cuenta únicamente con dos entradas XLR traseras, mientras que las otras dos son tomas de línea o instrumento",
+          "Requiere cables adaptadores especiales para usar conexiones MIDI en lugar de clásicos puertos de 5 pines",
+          "La compatibilidad con redes Dante obliga a adquirir una licencia de software adicional"
         ]
       },
       {
         "name": "Focusrite Scarlett 2i2 4th Gen",
         "name_es": "Focusrite Scarlett 2i2 4th Gen",
         "pros": [
-          "Compact, USB bus-powered, and tough enough to throw in a backpack",
-          "120dB dynamic range and Air mode for professional-grade conversion",
-          "Driver updates arrive on schedule and survive Windows and macOS updates without hiccups",
-          "The sensible choice for songwriters and podcasters on the move"
+          "Compact, powered directly via USB and sturdy enough to carry daily in a backpack",
+          "120 dB of dynamic range and Air mode with professional conversion quality",
+          "Timely driver updates that maintain stability after every version change on Windows or macOS",
+          "The most balanced choice for songwriters, content creators and podcasts on the move"
         ],
         "pros_es": [
-          "Compacta, alimentada por bus USB y lo bastante dura para lanzarla a la mochila",
-          "120 dB de rango dinámico y modo Air para una conversión de nivel profesional",
-          "Las actualizaciones de drivers llegan puntualmente y sobreviven sin sustos a las actualizaciones de Windows y macOS",
-          "La elección sensata para compositores y podcasters en movimiento"
+          "Compacta, alimentada directamente por USB y lo bastante robusta para llevarla a diario en la mochila",
+          "120 dB de rango dinámico y modo Air con calidad de conversión profesional",
+          "Actualizaciones de controladores puntuales que mantienen la estabilidad tras cada cambio de versión en Windows o macOS",
+          "La elección más equilibrada para compositores, creadores de contenido y pódcasts en movimiento"
         ],
         "cons": [
-          "Only 2 inputs — multi-source mobile recording needs more",
-          "Clean and neutral — no analog character for field recordings",
-          "The SSL 2+ MKII adds British console character with 4K mode for users who want colour while tracking",
-          "Air mode's high-frequency lift needs re-checking between sessions"
+          "Limited to two simultaneous inputs, insufficient if you need to record several sources at once outside the studio",
+          "Clean and neutral sound, without the analogue character of other alternatives for creative recordings",
+          "The SSL 2+ MKII offers greater British console colour via its 4K mode if you are looking for character from the take",
+          "The high-frequency boost of Air mode is best reviewed according to the microphone or instrument to avoid excess brightness"
         ],
         "cons_es": [
-          "Solo 2 entradas — la grabación móvil con varias fuentes pide más",
-          "Limpia y neutra — sin carácter analógico para grabaciones de campo",
-          "La SSL 2+ MKII suma carácter de consola británica con el modo 4K para quien quiere color mientras graba",
-          "El realce de agudos del modo Air hay que revisarlo entre sesiones"
+          "Limitada a dos entradas simultáneas, insuficiente si necesitas grabar varias fuentes a la vez fuera del estudio",
+          "Sonido limpio y neutro, sin el carácter analógico de otras alternativas para grabaciones creativas",
+          "La SSL 2+ MKII ofrece mayor color de consola británica mediante su modo 4K si buscas carácter desde la toma",
+          "El realce de agudos del modo Air conviene revisarlo según el micrófono o instrumento para evitar excesos de brillo"
         ]
       }
     ],

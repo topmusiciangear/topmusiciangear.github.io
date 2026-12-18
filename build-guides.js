@@ -8816,6 +8816,88 @@ var onlyIds = process.env.ONLY_GUIDES ? process.env.ONLY_GUIDES.split(',') : nul
 // OVERRIDES POR GUIA: textos de tarjeta/facts especificos de UNA guia para productos que
 // aparecen en varias (REGLA: cada guia tiene su texto unico; products.json NUNCA cambia por esto).
 var GUIDE_PRODUCT_OVERRIDES = {
+  'portable-interfaces': {
+    17: {
+      desc: "The absolute reference for professional portable recording. Combines RME\u2019s legendary drivers with SteadyClock FS jitter suppression and pristine AD/DA conversion. Its TotalMix FX mixer offers effect sends and submixes at zero latency, maintaining an ultra-fast response both live and when playing demanding virtual instruments.",
+      desc_es: "La referencia absoluta en grabaci\u00f3n port\u00e1til profesional. Combina la estabilidad de los controladores de RME con la supresi\u00f3n de jitter SteadyClock FS y una conversi\u00f3n AD/DA impecable. Su mezclador TotalMix FX ofrece env\u00edos de efectos y submezclas a latencia cero, manteniendo una respuesta ultrarr\u00e1pida tanto en directo como al tocar instrumentos virtuales exigentes.",
+      bestFor: {en:"Pro mobile recording",es:"Grabaci\u00f3n m\u00f3vil profesional"},
+      facts: [
+        {"icon":"layers","value":"4-in / 4-out (12 total)","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2, +65 dB","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB 2.0","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    512: {
+      desc: "USB-C portable interface compatible with AES67 and Dante networks. Equips two Neumann preamps up to +78 dB, DSP processing with touchscreen (equalisation, dynamics and reverb), 136 dBA reference conversion up to 192 kHz and dual headphone amplifier with crossfeed function.",
+      desc_es: "Interfaz port\u00e1til USB-C compatible con redes AES67 y Dante. Equipa dos previos Neumann de hasta +78 dB, procesamiento DSP con pantalla t\u00e1ctil (ecualizaci\u00f3n, din\u00e1mica y reverb), conversi\u00f3n de referencia de 136 dBA hasta 192 kHz y doble amplificador de auriculares con funci\u00f3n crossfeed.",
+      bestFor: {en:"Reference conversion, 2 pres",es:"Conversi\u00f3n de referencia con 2 pres"},
+      facts: [
+        {"icon":"gauge","value":"A/D 136 dBA","label":{"en":"Conversion","es":"Conversi\u00f3n"},"tone":"good"},
+        {"icon":"microphone","value":"2\u00d7 Neumann, 78 dB","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C + AES67/RAVENNA","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    9013: {
+      desc: "Universal Audio studio sound in a backpack format for Windows: two Unison preamps, 24-bit/192 kHz audio and an internal DSP processor for recording with classic emulations almost without latency. Its Heritage edition adds more than twenty effects as standard.",
+      desc_es: "El sonido de estudio de Universal Audio en formato mochila para Windows: dos previos Unison, audio a 24 bits/192 kHz y procesador DSP interno para grabar con emulaciones cl\u00e1sicas casi sin retardo. Su edici\u00f3n Heritage suma m\u00e1s de veinte efectos de serie.",
+      bestFor: {en:"Pro tracking with UAD DSP",es:"Grabaci\u00f3n profesional con DSP UAD"},
+      facts: [
+        {"icon":"layers","value":"2-in / 4-out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2 Unison, +65 dB","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB 3 Tipo-C (Windows)","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    9014: {
+      desc: "Apogee\u2019s slimmest travel option: 2 inputs and 4 outputs with +65 dB preamps, 125 dB conversion and built-in DSP. Its aluminium chassis fits in any computer sleeve and powers directly via USB-C.",
+      desc_es: "La opci\u00f3n m\u00e1s delgada de Apogee para viajar: 2 entradas y 4 salidas con previos de +65 dB, conversi\u00f3n de 125 dB y DSP integrado. Su chasis de aluminio cabe en cualquier funda de ordenador y se alimenta directamente por USB-C.",
+      bestFor: {en:"Ultrathin Mac and iPad conversion",es:"Conversi\u00f3n ultrafina para Mac e iPad"},
+      facts: [
+        {"icon":"layers","value":"2-in / 4-out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2, +65 dB","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"Doble USB-C","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    9015: {
+      desc: "18 inputs and 22 outputs in a half-rack steel chassis: +74 dB preamps, ESS Sabre32 conversion, digital ports, MIDI and autonomous mixing via CueMix 5 without the need for a computer. Ideal for tours with keyboards and live shows.",
+      desc_es: "18 entradas y 22 salidas en una carcasa de acero de medio rack: previos de +74 dB, conversi\u00f3n ESS Sabre32, puertos digitales, MIDI y mezcla aut\u00f3noma mediante CueMix 5 sin necesidad de ordenador. Resulta ideal para giras con teclados y directos.",
+      bestFor: {en:"Live rigs, synths and multi-I/O",es:"Directos, sintes y muchas entradas/salidas"},
+      facts: [
+        {"icon":"layers","value":"18-in / 22-out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2, +74 dB","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C, MIDI, ADAT","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    53: {
+      desc: "Console-grade preamplifiers in a compact, rugged unit. It gathers two Class A preamps (58 dB), a JFET instrument input, dual headphone outputs and monitor control via ScrollControl, powered directly via USB-C.",
+      desc_es: "Preamplificadores de consola en un equipo compacto y resistente. Re\u00fane dos previos Clase A (58 dB), entrada de instrumento JFET, doble salida de auriculares y control de monitores mediante ScrollControl, aliment\u00e1ndose directamente por USB-C.",
+      bestFor: {en:"Warm console preamps on the road",es:"Previos c\u00e1lidos de consola para viajar"},
+      facts: [
+        {"icon":"layers","value":"2-in / 4-out (+ ADAT)","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2 Clase A, +58 dB","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    18: {
+      desc: "The British character of Solid State Logic ready to carry: preamps with 64 dB of gain, the analogue Legacy 4K circuit and 32-bit float / 192 kHz conversion. It adds MIDI ports, DC-coupled outputs and loopback function.",
+      desc_es: "El car\u00e1cter brit\u00e1nico de Solid State Logic listo para llevar: previos con 64 dB de ganancia, circuito anal\u00f3gico Legacy 4K y conversi\u00f3n a 32 bits flotante / 192 kHz. A\u00f1ade puertos MIDI, salidas acopladas en continua y funci\u00f3n loopback.",
+      bestFor: {en:"High-headroom recording and MIDI",es:"Grabaci\u00f3n con mucho margen y MIDI"},
+      facts: [
+        {"icon":"layers","value":"2-in / 4-out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2, +64 dB","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    15: {
+      desc: "The fourth generation of the most popular model on the market in a compact metal case powered via USB. It offers 120 dB of dynamic range, preamps with 69 dB of gain, Air mode to add vocal presence and loopback for recording outside the studio.",
+      desc_es: "La cuarta generaci\u00f3n del modelo m\u00e1s popular del mercado en una carcasa met\u00e1lica compacta y alimentada por USB. Ofrece 120 dB de rango din\u00e1mico, previos con 69 dB de ganancia, modo Air para dar presencia vocal y loopback para grabar fuera del estudio.",
+      bestFor: {en:"Best all-around entry interface",es:"La mejor interfaz de entrada vers\u00e1til"},
+      facts: [
+        {"icon":"layers","value":"2-in / 2-out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2, +69 dB","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    }
+  },
   'fix-clipping-scarlett': {
     15: {
       desc: "The fourth generation of the most popular interface for home studios stands out for incorporating Auto Gain and Clip Safe protection, which automatically adjusts levels to avoid accidental distortion. It also offers 120 dB of dynamic range, preamps with 69 dB of gain capable of moving any dynamic microphone, Air mode to add vocal presence and loopback function for live streams and podcasts.",
