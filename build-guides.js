@@ -8816,6 +8816,28 @@ var onlyIds = process.env.ONLY_GUIDES ? process.env.ONLY_GUIDES.split(',') : nul
 // OVERRIDES POR GUIA: textos de tarjeta/facts especificos de UNA guia para productos que
 // aparecen en varias (REGLA: cada guia tiene su texto unico; products.json NUNCA cambia por esto).
 var GUIDE_PRODUCT_OVERRIDES = {
+  'scarlett-vs-ssl': {
+    18: {
+      desc: "The classic sound of Solid State Logic on your work desk. It incorporates two preamps with 64 dB of gain, the analogue Legacy 4K circuit to give brightness and punch to vocals, 32-bit float / 192 kHz conversion, independent dual headphone outputs, MIDI ports, DC-coupled outputs and loopback function.",
+      desc_es: "El sonido clásico de Solid State Logic sobre tu mesa de trabajo. Incorpora dos previos con 64 dB de ganancia, el circuito analógico Legacy 4K para dar brillo y pegada a las voces, conversión a 32 bits flotante / 192 kHz, doble salida de auriculares independiente, puertos MIDI, salidas acopladas en continua y función loopback.",
+      bestFor: {en:"Home recording with analog character",es:"Estudio casero con carácter analógico y MIDI"},
+      facts: [
+        {"icon":"layers","value":"2-in / 4-out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2, 64 dB gain","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    15: {
+      desc: "The fourth generation of the most popular interface for home studios. It offers 120 dB of dynamic range, two clean preamps with 69 dB of gain capable of moving demanding microphones, automatic level adjustment with Clip Safe protection, Air mode to add vocal presence and loopback for live shows.",
+      desc_es: "La cuarta generación de la interfaz más popular para estudios caseros. Ofrece 120 dB de rango dinámico, dos previos limpios con 69 dB de ganancia capaces de mover micrófonos exigentes, ajuste automático de niveles con protección Clip Safe, modo Air para dar presencia vocal y loopback para directos.",
+      bestFor: {en:"Home studio recording",es:"Estudio casero, sencillez y voces limpias"},
+      facts: [
+        {"icon":"layers","value":"2-in / 2-out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2, +69 dB gain","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    }
+  },
   'scarlett-vs-motu': {
     15: {
       desc: "The fourth generation of the most popular interface on the market. It offers 120 dB of dynamic range, preamps with 69 dB of gain capable of moving any dynamic microphone, automatic level adjustment with Clip Safe protection, Air mode to add vocal presence and loopback routing for streaming and podcasts.",
