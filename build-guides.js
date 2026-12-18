@@ -8816,6 +8816,28 @@ var onlyIds = process.env.ONLY_GUIDES ? process.env.ONLY_GUIDES.split(',') : nul
 // OVERRIDES POR GUIA: textos de tarjeta/facts especificos de UNA guia para productos que
 // aparecen en varias (REGLA: cada guia tiene su texto unico; products.json NUNCA cambia por esto).
 var GUIDE_PRODUCT_OVERRIDES = {
+  'scarlett-vs-motu': {
+    15: {
+      desc: "The fourth generation of the most popular interface on the market. It offers 120 dB of dynamic range, preamps with 69 dB of gain capable of moving any dynamic microphone, automatic level adjustment with Clip Safe protection, Air mode to add vocal presence and loopback routing for streaming and podcasts.",
+      desc_es: "La cuarta generación de la interfaz más popular del mercado. Ofrece 120 dB de rango dinámico, previos con 69 dB de ganancia capaces de mover cualquier micrófono dinámico, ajuste automático de niveles con protección Clip Safe, modo Air para aportar presencia vocal y enrutamiento loopback para streaming y pódcasts.",
+      bestFor: {en:"Home studio, streaming",es:"Estudio casero, directos y pódcasts"},
+      facts: [
+        {"icon":"layers","value":"2-in / 2-out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2, +69 dB gain","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    54: {
+      desc: "One of the best value-for-money ratios in its category for home studios. It features ESS Sabre32 Ultra DAC converters, a built-in loopback function for live shows, 5-pin MIDI ports and a full-colour LCD with real-time level meters for all its inputs and outputs.",
+      desc_es: "Una de las mejores relaciones calidad-precio de su categoría para estudios caseros. Equipa convertidores DAC ESS Sabre32 Ultra, función loopback integrada para directos, puertos MIDI de 5 pines y una pantalla LCD a todo color con medidores de nivel en tiempo real para todas sus entradas y salidas.",
+      bestFor: {en:"Audio quality, headphone monitoring, metering",es:"Calidad de conversión, monitorización y medición visual"},
+      facts: [
+        {"icon":"layers","value":"2-in / 2-out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2 preamps, 60 dB gain","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C (USB 2.0)","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    }
+  },
   'rme-vs-motu': {
     54: {
       desc: "The best value for money in its category for home studios. It features ESS Sabre32 Ultra DAC converters, a built-in loopback function for streaming and a full-colour LCD with real-time level meters for all its inputs and outputs, something unique in its price range.",
@@ -9216,7 +9238,7 @@ guides.forEach((guide, idx) => {
   if (onlyIds && onlyIds.indexOf(guide.id) === -1) return;
   // AUTO: portada = foto del ganador (producto con mayor score de esta guia)
   // EXCEPCION manual: guias con portada propia (NUNCA sobrescrita por el ganador)
-  const GUIDE_COVER_OVERRIDES = { 'starter-studio': 'img/starter-studio.jpg' };
+  const GUIDE_COVER_OVERRIDES = { 'starter-studio': 'img/starter-studio.jpg', 'scarlett-vs-motu': 'img/products/f4a53a7544.webp' };
   (function(){
     if (GUIDE_COVER_OVERRIDES[guide.id]) { guide.image = GUIDE_COVER_OVERRIDES[guide.id]; return; }
     const ids = new Set();
