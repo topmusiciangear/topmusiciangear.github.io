@@ -8816,6 +8816,28 @@ var onlyIds = process.env.ONLY_GUIDES ? process.env.ONLY_GUIDES.split(',') : nul
 // OVERRIDES POR GUIA: textos de tarjeta/facts especificos de UNA guia para productos que
 // aparecen en varias (REGLA: cada guia tiene su texto unico; products.json NUNCA cambia por esto).
 var GUIDE_PRODUCT_OVERRIDES = {
+  'scarlett-vs-volt': {
+    15: {
+      desc: "The fourth generation of the most popular interface on the market. It offers 120 dB of dynamic range, two clean preamps with 69 dB of gain capable of moving demanding dynamic microphones, automatic level adjustment with Clip Safe protection, Air mode to add vocal presence and loopback for live shows.",
+      desc_es: "La cuarta generación de la interfaz más popular del mercado. Ofrece 120 dB de rango dinámico, dos previos limpios con 69 dB de ganancia capaces de mover micrófonos dinámicos exigentes, ajuste automático de niveles con protección Clip Safe, modo Air para dar presencia vocal y loopback para directos.",
+      bestFor: {en:"Home studio recording",es:"Estudio casero, sencillez y voces limpias"},
+      facts: [
+        {"icon":"layers","value":"2-in / 2-out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2, +69 dB gain","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    },
+    55: {
+      desc: "Universal Audio sound quality with simple, direct handling. It incorporates a Vintage mode that emulates the classic UA 610 valve preamp to bring warmth from the input, two preamps with 55 dB of clean gain, 24-bit/192 kHz conversion, 5-pin MIDI ports, direct monitoring and a metal chassis with a retro design.",
+      desc_es: "Calidad de sonido Universal Audio con un manejo sencillo y directo. Incorpora un modo Vintage que emula el clásico previo a válvulas UA 610 para dar calidez desde la entrada, dos previos con 55 dB de ganancia limpia, conversión a 24 bits/192 kHz, puertos MIDI de 5 pines, monitorización directa y un chasis metálico con diseño retro.",
+      bestFor: {en:"Home recording with analog character",es:"Estudio casero con carácter analógico y MIDI"},
+      facts: [
+        {"icon":"layers","value":"2-in / 2-out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2, 55 dB gain","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB-C","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    }
+  },
   'scarlett-vs-ssl': {
     18: {
       desc: "The classic sound of Solid State Logic on your work desk. It incorporates two preamps with 64 dB of gain, the analogue Legacy 4K circuit to give brightness and punch to vocals, 32-bit float / 192 kHz conversion, independent dual headphone outputs, MIDI ports, DC-coupled outputs and loopback function.",
