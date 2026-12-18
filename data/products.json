@@ -125,8 +125,8 @@
     "rating": 4.8,
     "reviews": 2345,
     "badge": "legend",
-    "desc": "One of the quietest condenser microphones in the world (4 dBA), now with a hybrid Dual Connect XLR/USB output. Ultra-low 4 dBA self-noise, 32-bit float, and pristine audio quality with a warm, smooth character. Includes shock mount and pop filter. The 32-bit float benefit applies to the USB path, not XLR.",
-    "desc_es": "Uno de los micrófonos de condensador más silenciosos del mundo (4 dBA), ahora con salida híbrida Dual Connect XLR/USB. Ruido propio ultrabajo de 4 dBA, coma flotante de 32 bits y calidad de audio impecable con un carácter cálido y suave. Incluye soporte antigolpes y filtro antipop.",
+    "desc": "One of the quietest condenser microphones in the world (4 dBA self-noise), now with a hybrid Dual Connect XLR/USB output. 32-bit float over USB and pristine audio quality with a warm, smooth character. Includes shock mount, pop filter and a USB-C cable. The 32-bit float benefit applies to the USB path, not XLR.",
+    "desc_es": "Uno de los micrófonos de condensador más silenciosos del mundo (4 dBA de ruido propio), ahora con salida híbrida Dual Connect XLR/USB. Coma flotante de 32 bits por USB y calidad de audio impecable con un carácter cálido y suave. Incluye suspensión, filtro antipop y cable USB-C.",
     "img": "img/products/1166136CC3.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FRecording-and-Computers%2FRode-NT1-5th-Gen-XLR-and-USB-C-Studio-Microphone-Silver%2F5CEM",
@@ -817,7 +817,7 @@
     "reviews": 8901,
     "badge": "recommended",
     "desc": "Solid State Logic in an interface. Legendary SSL 4K preamps, Legacy 4K analogue channel strip, and professional monitoring features. Updated MKII with 32-bit/192 kHz converters. SSL preamps offer 64 dB of gain, while MIDI I/O, DC-coupled outputs and loopback suit keyboards and streaming.",
-    "desc_es": "Solid State Logic en una interfaz. Legendarios preamplificadores SSL 4K, channel strip analógico Legacy 4K y funciones profesionales de monitoreo. MKII actualizado con convertidores 32-bit/192 kHz. Sus previos SSL dan 64 dB de ganancia, y MIDI, salidas DC-coupled y loopback sirven para teclados y streaming.",
+    "desc_es": "Solid State Logic en una interfaz. Legendarios preamplificadores SSL 4K, channel strip analógico Legacy 4K y funciones profesionales de monitoreo. Versión renovada con convertidores de 32 bits / 192 kHz. Sus previos SSL dan 64 dB de ganancia, y MIDI, salidas DC-coupled y loopback sirven para teclados y streaming.",
     "img": "img/products/e087527a2d.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FRecording-and-Computers%2FSSL-2and-MKII-2-Channel-USB-Audio-Interface%2F6OZA",
@@ -874,8 +874,8 @@
     "rating": 4.7,
     "reviews": 12345,
     "badge": "bestSeller",
-    "desc": "The industry standard for mixing. 8-inch cone woofer, 1-inch dome tweeter, and room control for accurate monitoring. Its Kevlar-coated woofer digs genuinely deep without a subwoofer, and mixes finished on it tend to survive car, phone and other playback checks.",
-    "desc_es": "El estándar de la industria para mezcla. Woofer de cono de 8 pulgadas, tweeter de domo de 1 pulgada y control de sala para monitoreo preciso. Su woofer de Kevlar baja con autoridad sin subwoofer, y las mezclas pasan bien la prueba del coche.",
+    "desc": "The industry standard for mixing. 8-inch cone woofer, 1-inch dome tweeter, and room control for accurate monitoring. Its white polypropylene cone digs genuinely deep without a subwoofer, and mixes finished on it tend to survive car, phone and other playback checks.",
+    "desc_es": "El estándar de la industria para mezcla. Woofer de cono de 8 pulgadas, tweeter de cúpula de 1 pulgada y control de sala para monitoreo preciso. Su cono de polipropileno blanco baja con autoridad sin subwoofer, y las mezclas se trasladan bien a otros equipos, incluido el coche.",
     "img": "img/products/0de2564d91.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FRecording-and-Computers%2FYamaha-HS8-Active-Studio-Monitor%2FQT5",
@@ -927,7 +927,7 @@
       },
       {
         "icon": "freq",
-        "value": "47 Hz – 20 kHz (±3 dB)",
+        "value": "47 Hz – 24 kHz (−3 dB)",
         "label": {
           "en": "Frequency response",
           "es": "Respuesta de frecuencia"
@@ -947,7 +947,7 @@
     "reviews": 18907,
     "badge": "recommended",
     "desc": "Professional bi-amped studio monitors with Kevlar drivers, DSP-driven EQ, and a front-firing bass port. G5 features 32-bit processing and enhanced room correction. Onboard DSP room correction adapts the speaker to desk placement, so setups inches from a bedroom wall still translate to larger systems.",
-    "desc_es": "Monitores de estudio bi-amplificados profesionales con drivers de Kevlar, ecualizador DSP y puerto de graves frontal. G5 con procesamiento 32-bit y corrección de sala mejorada. Su corrección de sala DSP adapta el altavoz a su colocación y se traslada bien a sistemas grandes.",
+    "desc_es": "Monitores de estudio bi-amplificados profesionales con drivers de Kevlar, ajuste de sala por DSP y puerto de graves frontal. G5 con procesamiento 32-bit y corrección de sala mejorada. Su corrección de sala DSP adapta el altavoz a su colocación y se traslada bien a sistemas grandes.",
     "img": "img/products/a3be9ea0be.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FRecording-and-Computers%2FKRK-ROKIT-RP7-G5-Studio-Monitor-Single%2F674T",
@@ -999,7 +999,7 @@
       },
       {
         "icon": "freq",
-        "value": "45 Hz – 36 kHz (±3 dB)",
+        "value": "45 Hz – 36 kHz (−3 dB)",
         "label": {
           "en": "Frequency response",
           "es": "Respuesta de frecuencia"
@@ -1266,8 +1266,8 @@
     "rating": 4.6,
     "reviews": 45678,
     "badge": "bestSeller",
-    "desc": "The most popular studio headphones in the world. Critically acclaimed clarity, deep bass, and collapsible design for portability. A slight low-end lift makes long sessions enjoyable, though the bass lift can mislead on speakers, and the secure clamp plus folding frame suits tracking and travel.",
-    "desc_es": "Los auriculares de estudio más populares del mundo. Claridad aclamada por la crítica, graves profundos y diseño plegable para portabilidad. Un realce de graves hace amenas las sesiones largas, aunque engaña en altavoces, y la sujeción firme sirve para grabar.",
+    "desc": "The most popular studio headphones in the world. Critically acclaimed clarity, deep bass, and collapsible design for portability. A balanced response with defined bass makes long sessions enjoyable without misleading on speakers, and the secure clamp plus folding frame suits tracking and travel.",
+    "desc_es": "Los auriculares de estudio más populares del mundo. Claridad aclamada por la crítica, graves profundos y diseño plegable para portabilidad. Una respuesta equilibrada con graves definidos hace amenas las sesiones largas sin engañar en los altavoces, y la sujeción firme sirve para grabar.",
     "img": "img/products/72986e335f.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FPA-DJ-and-Lighting%2FAudio-Technica-ATH-M50x-Headphones-Black%2FX9G",
@@ -1619,7 +1619,7 @@
     "reviews": 12,
     "badge": null,
     "desc": "Premium stainless steel pop filter with HexTech filter holes for ultimate plosive reduction. Deluxe gooseneck, ultra-fast mounting system. The perforated steel screen breaks up the air burst while letting the tone through, and the mount clamps to most desks and stands.",
-    "desc_es": "Filtro antipop de acero inoxidable premium con orificios HexTech para reducir al máximo los estallidos de las oclusivas. Cuello de ganso de lujo, sistema de montaje ultrarrápido. La pantalla de acero perforada rompe la ráfaga de aire sin apagar el tono.",
+    "desc_es": "Filtro antipop de acero inoxidable premium con orificios HexTech para reducir al máximo los estallidos de las oclusivas. Cuello de cisne reforzado, sistema de montaje ultrarrápido. La pantalla de acero perforada rompe la ráfaga de aire sin apagar el tono.",
     "img": "img/products/3ce8863801.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FRecording-and-Computers%2FAston-Microphones-Shield-GN-Pop-Filter%2F2AX0",
@@ -2200,8 +2200,8 @@
     "rating": 4.8,
     "reviews": 12345,
     "badge": "topQuality",
-    "desc": "German-engineered mic stand with zinc die-cast base. Telescopic boom arm extends smoothly and locks firmly. Built to last decades in studio and on stage. The zinc base is heavy enough to ignore the boom arm, and the telescopic arm holds position rather than creeping.",
-    "desc_es": "Soporte de micrófono con ingeniería alemana y base de zinc fundido a presión. El brazo telescópico se extiende suavemente y se bloquea firmemente. Construido para durar décadas en estudio y escenario. La base de zinc no cede y el brazo telescópico mantiene la posición.",
+    "desc": "German-engineered mic stand with cast-iron base. Telescopic boom arm extends smoothly and locks firmly. Built to last decades in studio and on stage. The cast-iron base is heavy enough to ignore the boom arm, and the telescopic arm holds position rather than creeping.",
+    "desc_es": "Soporte de micrófono con ingeniería alemana y base de hierro fundido. El brazo telescópico se extiende suavemente y se bloquea firmemente. Construido para durar décadas en estudio y escenario. La base de hierro fundido no cede y el brazo telescópico mantiene la posición.",
     "img": "img/products/b9f2e7a527.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FPA-DJ-and-Lighting%2FKandM-210-2-Boom-Microphone-Stand-Black%2F1Z4Y",
@@ -7280,7 +7280,7 @@
     "reviews": 1234,
     "badge": "bestSeller",
     "desc": "Professional acoustic foam panels that absorb mid and high frequencies, reducing flutter echo and standing waves. Easy to mount at first reflection points with included adhesive strips. 4 panels per pack. Rated from 200 Hz to 4 kHz, they target midrange smear, not bass.",
-    "desc_es": "Paneles de espuma acústica profesional que absorben frecuencias medias y altas, reduciendo el eco de aleteo y las ondas estacionarias. Fáciles de montar en los puntos de primera reflexión con tiras adhesivas incluidas. 4 paneles por paquete. Actúan de 200 Hz a 4 kHz.",
+    "desc_es": "Paneles de espuma acústica profesional que absorben frecuencias medias y altas, reduciendo el eco flotante y las ondas estacionarias. Fáciles de montar en los puntos de primera reflexión con tiras adhesivas incluidas. 4 paneles por paquete. Actúan de 200 Hz a 4 kHz.",
     "img": "img/products/8e51d27209.webp",
     "stores": {
       "gear4music": "https://www.gear4music.com/Recording-and-Computers/G4M-Acoustics-Squarewave-4-Pack/5KYU"
@@ -31439,8 +31439,8 @@
     "rating": 4.4,
     "reviews": 137,
     "badge": "recommended",
-    "desc": "5.25-inch woven composite woofer and 1-inch ultra-low-mass silk dome on 80W of Class AB bi-amplification. The EBM waveguide gives 120 degrees of horizontal and a narrow 60 degrees of vertical dispersion, so desk reflections drop out of the picture, and the front port reaches 48 Hz. Acoustic Space and Low Cut controls tune the response to the desk it sits on.",
-    "desc_es": "Woofer de 5.25 pulgadas de compuesto trenzado y cúpula de seda ultraligera de 1 pulgada, con 80 W en Clase AB bi-amplificados. La guía de onda EBM da 120 grados de dispersión horizontal y solo 60 verticales, así que las reflexiones del escritorio desaparecen de la ecuación, y el puerto frontal baja hasta 48 Hz. Los controles Acoustic Space y Low Cut ajustan la respuesta al escritorio donde lo pones.",
+    "desc": "5.25-inch woven composite woofer and 1-inch ultra-low-mass silk dome on 80W of Class AB bi-amplification. The EBM waveguide gives 120 degrees of horizontal and a narrow 60 degrees of vertical dispersion, so desk reflections are kept to a minimum, and the frequency response reaches down to 48 Hz. Acoustic Space and Low Cut controls tune the response to the desk it sits on.",
+    "desc_es": "Woofer de 5.25 pulgadas de compuesto trenzado y cúpula de seda ultraligera de 1 pulgada, con 80 W en Clase AB bi-amplificados. La guía de onda EBM da 120 grados de dispersión horizontal y solo 60 verticales, así que las reflexiones del escritorio se reducen al mínimo, y su respuesta en frecuencia baja hasta los 48 Hz. Los controles Acoustic Space y Low Cut ajustan la respuesta al escritorio donde lo pones.",
     "img": "img/products/f6c50416f1.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FRecording-and-Computers%2FPreSonus-Eris-Studio-5%2F5S8A",
