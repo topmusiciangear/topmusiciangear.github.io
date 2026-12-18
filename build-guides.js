@@ -8819,7 +8819,7 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "Interfaz de \u00e9lite 10x6 Thunderbolt 3 para Mac y Windows. Incorpora procesamiento UAD-2 DUO o QUAD Core, dos preamplificadores Unison con funci\u00f3n Auto-Gain, conversi\u00f3n de 24 bits/192 kHz y el paquete de plugins Essentials+ para grabar con latencia casi nula. Su tecnolog\u00eda Unison reconfigura la impedancia y ganancia de entrada para replicar previos cl\u00e1sicos como Neve o API.",
       facts: [
         {"icon":"layers","value":"2x6 analog in/out (10x6 ADAT)","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
-        {"icon":"microphone","value":"2 Unison","label":{"en":"Preamps","es":"Preamps"},"tone":"good"},
+        {"icon":"microphone","value":"2 Unison","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
         {"icon":"signal","value":"Thunderbolt 3","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
       ]
     }
