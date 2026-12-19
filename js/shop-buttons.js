@@ -4626,6 +4626,10 @@ const TEST_SHOP_BTN = {
     },
     oos: ["amazon"]
   },
+  9043: {
+    prices: { zzounds: "$109.00" },
+    urls: { zzounds: "https://www.zzounds.com/item--SENIE100PRO?siid=293791" }
+  },
   9042: {
     prices: { zzounds: "$439.00" },
     urls: { zzounds: "https://www.zzounds.com/item--AUTATHE70?siid=183377" }
