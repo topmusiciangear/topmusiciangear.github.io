@@ -84893,8 +84893,8 @@
     "featuredSnippet": {
       "title_en": "Yamaha P-225 vs Roland FP-30X ",
       "text_en": "The Roland FP-30X brings PHA-4 graded-hammer realism with escapement and SuperNATURAL modeling. The Yamaha P-225 answers with lighter GHC action, CFX sampling and one-cable USB audio.",
-      "name1_en": "Yamaha P-225",
-      "name2_en": "Roland FP-30X",
+      "name1_en": "Roland FP-30X",
+      "name2_en": "Yamaha P-225",
       "price1": "",
       "price2": "",
       "type1": "keyboards",
@@ -84909,8 +84909,8 @@
       "rating2": 4.7,
       "title_es": "Yamaha P-225 vs Roland FP-30X ",
       "text_es": "El Roland FP-30X aporta realismo graduado PHA-4 con escape y modelado SuperNATURAL. El Yamaha P-225 responde con acción GHC ligera, muestreo CFX y audio USB con un cable.",
-      "name1_es": "Yamaha P-225",
-      "name2_es": "Roland FP-30X",
+      "name1_es": "Roland FP-30X",
+      "name2_es": "Yamaha P-225",
       "best1_es": "Mejor para flujo, grabación y streaming",
       "best2_es": "Mejor para técnica de piano y realismo",
       "key1_es": "Acción GHC, muestreo CFX, interfaz de audio USB",
@@ -85135,18 +85135,18 @@
         {
           "label": "Weight",
           "label_es": "Peso",
-          "val1": "321 (56 panel)",
-          "val2": "24",
-          "val1_es": "321 (56 desde el panel)",
-          "val2_es": "24"
-        },
-        {
-          "label": "Voices",
-          "label_es": "Voces",
           "val1": "14.8 kg",
           "val2": "11.5 kg",
           "val1_es": "14,8 kg",
           "val2_es": "11,5 kg"
+        },
+        {
+          "label": "Voices",
+          "label_es": "Voces",
+          "val1": "321 (56 panel)",
+          "val2": "24",
+          "val1_es": "321 (56 desde el panel)",
+          "val2_es": "24"
         }
       ]
     },
