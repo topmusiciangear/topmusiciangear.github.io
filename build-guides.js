@@ -8842,7 +8842,7 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "El controlador DAW definitivo. Integraci\u00f3n profunda con Analog Lab, Ableton Live y Logic. 61 teclas sensibles a la velocidad sin aftertouch en el teclado (aftertouch polif\u00f3nico solo en los pads). Mapas DAW para transporte y faders, y Analog Lab con miles de sonidos.",
       bestFor: {en:"DAW production with Analog Lab",es:"Producir en DAW con Analog Lab"},
       facts: [
-        {"icon":"piano","value":"61 con tacto de sinte","label":{"en":"Keys","es":"Teclas"},"tone":"good"},
+        {"icon":"piano","value":"61 con tacto de sintetizador","label":{"en":"Keys","es":"Teclas"},"tone":"good"},
         {"icon":"signal","value":"USB-C","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"},
         {"icon":"weight","value":"3.1 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"}
       ]
