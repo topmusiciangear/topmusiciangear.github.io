@@ -3080,6 +3080,7 @@ main:has(.mobile-social) + footer {
 .guide-conclusion { margin: 0 0 40px; padding: 24px 26px; background: rgba(59,130,246,.06); border: 1px solid rgba(59,130,246,.18); border-radius: var(--radius); }
 .guide-conclusion-title { font-size: 20px; font-weight: 700; margin: 0 0 14px; color: var(--accent); }
 .guide-conclusion-content { color: var(--text); font-size: 15px; line-height: 1.75; }
+.guide-conclusion-content li { color: var(--text); }
 .guide-conclusion-content p { margin: 0 0 12px; }
 .guide-conclusion-content p:last-child { margin-bottom: 0; }
 .guide-conclusion-content a { display: inline-block; color: var(--accent); font-weight: 700; text-decoration: none; padding: 2px 8px; border: 1px solid rgba(59,130,246,.3); border-radius: 6px; background: rgba(59,130,246,.06); transition: background .2s; margin: 2px 0; }
