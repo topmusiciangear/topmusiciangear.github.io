@@ -29696,7 +29696,7 @@
     "badge": "recommended",
     "desc": "Front-ported 6.5-inch studio monitor with Slatefiber cone woofer and 1-inch aluminium inverted dome tweeter. Class D bi-amp (55 W LF + 30 W HF), 104 dB max SPL, 40 Hz–22 kHz. XLR + TRS + RCA. Ideal when the desk must sit against the wall.",
     "desc_es": "Monitor de estudio bass-reflex frontal de 6,5 pulgadas con woofer Slatefiber y tweeter de cúpula invertida de aluminio de 1 pulgada. Bi-amplificación Clase D (55 W graves + 30 W agudos), 104 dB SPL máximo, 40 Hz–22 kHz. XLR + TRS + RCA. Ideal cuando el escritorio va pegado a la pared.",
-    "img": "img/products/82d9bdf20f.webp",
+    "img": "img/products/ac335827e2.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FRecording-and-Computers%2FFocal-Alpha-65-Evo-Active-Studio-Monitor%2F3T37",
       "andertons": "https://www.andertons.co.uk/focal-alpha-65-evo-active-studio-monitor-each/",
@@ -37368,6 +37368,76 @@
         "label": {
           "en": "Impedance",
           "es": "Impedancia"
+        },
+        "tone": "good"
+      }
+    ]
+  },
+  {
+    "id": 9045,
+    "title": "ADAM Audio T7V",
+    "title_es": "ADAM Audio T7V",
+    "brand": "ADAM Audio",
+    "category": "monitors",
+    "price": 239,
+    "rating": 4.7,
+    "reviews": 320,
+    "badge": "",
+    "desc": "Two-way near-field monitor with a 7-inch polypropylene woofer and a U-ART folded-ribbon tweeter. Its 70 W of amplification and 39 Hz – 25 kHz (-6 dB) response deliver detailed, punchy sound with the fast transient response ADAM is known for.",
+    "desc_es": "Monitor de campo cercano de 2 vías con woofer de polipropileno de 7 pulgadas y tweeter de cinta plegada U-ART. Sus 70 W de amplificación y su respuesta de 39 Hz – 25 kHz (-6 dB) ofrecen un sonido detallado y con pegada con la rápida respuesta a los transitorios por la que ADAM es conocida.",
+    "img": "img/products/6a75fad40e.webp",
+    "stores": {
+      "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FRecording-and-Computers%2FADAM-Audio-T7V-Active-Studio-Monitor-Single%2F28TG",
+      "amazon": "https://www.amazon.com/dp/B079BBF66V",
+      "andertons": "https://andertonsmusiccompany.pxf.io/c/7292297/3326127/43829?u=https%3A%2F%2Fwww.andertons.co.uk%2Fadam-t-series-t7v-nearfield-monitor-2-way-7-woofer-each",
+      "musicstore": "https://www.awin1.com/cread.php?awinmid=63816&awinaffid=2891111&ued=https%3A%2F%2Fwww.musicstore.com%2Fen_OE%2FEUR%2FAdam-Audio-T7V%2Fart-REC0013517-000",
+      "zzounds": "https://www.zzounds.com/item--ADPT7V"
+    },
+    "unit": "each",
+    "unit_es": "cada uno",
+    "oos": [],
+    "score": 9,
+    "pros_es": [
+      "Tweeter de cinta plegada U-ART con la respuesta a los transitorios característica de ADAM.",
+      "Woofer de 7 pulgadas con graves extensos hasta 39 Hz (-6 dB).",
+      "70 W de amplificación en clase D que mantienen el sonido limpio a volúmenes altos.",
+      "Entradas XLR y RCA para conectar cualquier interfaz o mesa."
+    ],
+    "cons_es": [
+      "Su puerto bass-reflex trasero exige dejar espacio respecto a la pared.",
+      "Sin ecualización DSP ni corrección de sala integrada.",
+      "El diafragma de cinta queda expuesto y es delicado si se golpea.",
+      "Diseño clásico sin los ajustes modernos de calibración de la gama V6/V8."
+    ],
+    "bestFor": {
+      "en": "Punchy 7-inch near-field",
+      "es": "Campo cercano de 7 pulgadas con pegada"
+    },
+    "facts": [
+      {
+        "icon": "speaker",
+        "value": "7\"",
+        "label": {
+          "en": "Woofer",
+          "es": "Woofer"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "gauge",
+        "value": "70 W (50 W + 20 W)",
+        "label": {
+          "en": "Power",
+          "es": "Potencia"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "freq",
+        "value": "39 Hz – 25 kHz (-6 dB)",
+        "label": {
+          "en": "Frequency response",
+          "es": "Respuesta de frecuencia"
         },
         "tone": "good"
       }

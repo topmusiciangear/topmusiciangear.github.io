@@ -846,14 +846,18 @@ var GUIDE_SCORES = {
   "Samson C01 Studio Condenser Microphone": 8.8,
   "Audio-Technica AT2035": 9.3
  },
- "budget-monitors": {
-  "JBL 305P MkII": 9.2,
-  "Kali Audio LP-6 V2": 9.5,
-  "Kali Audio IN-8 V2": 9.5,
-  "Kali Audio LP-UNF": 9,
-  "KRK Rokit 7 G5": 9.3,
-  "Yamaha HS8": 9.8
- },
+   "budget-monitors": {
+    "Yamaha HS8": 9.8,
+    "Kali Audio IN-8 V2": 9.6,
+    "Focal Alpha 65 Evo": 9.5,
+    "Kali Audio LP-6 V2": 9.4,
+    "ADAM Audio T7V": 9.3,
+    "Genelec 8010A": 9.2,
+    "KRK Rokit 7 G5": 9.1,
+    "JBL 305P MkIII": 9,
+    "Kali Audio LP-UNF": 8,
+    "JBL 305P MkII": 8
+  },
  "budget-pa-systems": {
   "Altavoz Activo EV ZLX-12P-G2": 9.4,
   "EV ZLX-12P-G2 Active PA Speaker": 9.4,

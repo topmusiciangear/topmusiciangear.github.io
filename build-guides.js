@@ -9061,6 +9061,16 @@ var GUIDE_PRODUCT_OVERRIDES = {
         {"icon":"freq","value":"45 Hz – 21 kHz (±3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
       ]
     },
+    645: {
+      desc: "6.5-inch active monitor with a Slatefiber carbon-fibre cone and an inverted aluminium dome tweeter. Its 80 W of class D and double front bass-reflex port offer open mids and controlled bass under $500 per unit.",
+      desc_es: "Monitor activo de 6,5 pulgadas con cono de fibra de carbono Slatefiber y tweeter de cúpula invertida de aluminio. Sus 80 W en clase D y su doble puerto bass-reflex frontal ofrecen medios abiertos y graves controlados por debajo de 500 $ la unidad.",
+      bestFor: {en:"Natural mids and tonal balance",es:"Medios naturales y equilibrio tonal"},
+      facts: [
+        {"icon":"speaker","value":"6.5\" Slatefiber","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"80 W clase D (55 W + 25 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"40 Hz – 22 kHz (±3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
     117: {
       desc: "Studio speaker with a great balance between cost and performance, featuring a 6.5-inch cone and rear filters for wall or desk. It offers a quiet front output, deep bass and a natural tonal balance in any room.",
       desc_es: "Altavoz de estudio con gran equilibrio entre coste y rendimiento, dotado de cono de 6,5 pulgadas y filtros traseros para pared o mesa. Ofrece salida delantera silenciosa, graves profundos y un balance tonal natural en cualquier habitación.",
@@ -9069,6 +9079,26 @@ var GUIDE_PRODUCT_OVERRIDES = {
         {"icon":"speaker","value":"6.5\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
         {"icon":"gauge","value":"80 W (40 W + 40 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
         {"icon":"freq","value":"47 Hz – 21 kHz (±3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    9045: {
+      desc: "7-inch bi-amplified monitor that incorporates the brand's characteristic U-ART ribbon tweeter and HPS waveguide. It delivers 70 W of class D, deep bass down to 39 Hz (-6 dB) and great high-frequency definition without breaking the budget.",
+      desc_es: "Monitor biamplificado de 7 pulgadas que incorpora el característico tweeter de cinta U-ART de la marca y guía de ondas HPS. Entrega 70 W en clase D, graves profundos hasta 39 Hz (-6 dB) y gran definición en agudos sin superar el presupuesto.",
+      bestFor: {en:"High-frequency definition",es:"Definición en agudos"},
+      facts: [
+        {"icon":"speaker","value":"7\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"70 W clase D (50 W + 20 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"39 Hz – 25 kHz (-6 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    303: {
+      desc: "Ultracompact 3-inch monitor made in Finland with an edgeless cast aluminium chassis and a flat ±2.5 dB response. With 50 W of class D and automatic ISS power-on, it offers professional precision in just 19.5 cm of height.",
+      desc_es: "Monitor ultracompacto de 3 pulgadas fabricado en Finlandia con chasis de aluminio fundido sin bordes y respuesta plana de ±2,5 dB. Con 50 W en clase D y encendido automático ISS, ofrece precisión profesional en apenas 19,5 cm de altura.",
+      bestFor: {en:"Ultracompact precision",es:"Precisión ultracompacta"},
+      facts: [
+        {"icon":"speaker","value":"3\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"50 W clase D (25 W + 25 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"74 Hz – 20 kHz (±2.5 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
       ]
     },
     20: {
@@ -9089,16 +9119,6 @@ var GUIDE_PRODUCT_OVERRIDES = {
         {"icon":"speaker","value":"5\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
         {"icon":"gauge","value":"86 W clase D (43 W + 43 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
         {"icon":"freq","value":"55 Hz – 27 kHz (±3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
-      ]
-    },
-    307: {
-      desc: "Compact near-field pair designed to work against the wall and the computer. It mounts 4.5-inch cones, a front output, filters to avoid desk bounces and 160 W of class D with USB-C and Bluetooth inputs.",
-      desc_es: "Pareja compacta de campo cercano pensada para trabajar pegada a la pared y al ordenador. Monta conos de 4,5 pulgadas, salida delantera, filtros para evitar rebotes en la mesa y 160 W en clase D con entradas USB-C y Bluetooth.",
-      bestFor: {en:"Wall-adjacent near-field",es:"Campo cercano junto a pared"},
-      facts: [
-        {"icon":"speaker","value":"4.5\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
-        {"icon":"gauge","value":"160 W clase D (par)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
-        {"icon":"freq","value":"54 Hz – 21 kHz (±3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
       ]
     }
   },
