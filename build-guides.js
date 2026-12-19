@@ -8853,7 +8853,7 @@ var GUIDE_PRODUCT_OVERRIDES = {
       facts: [
         {"icon":"signal","value":"4 BA","label":{"en":"Drivers","es":"Drivers"},"tone":"good"},
         {"icon":"layers","value":"37 dB","label":{"en":"Isolation","es":"Aislamiento"},"tone":"good"},
-        {"icon":"bolt","value":"9 Ω","label":{"en":"Impedance","es":"Impedancia"},"tone":"good"}
+        {"icon":"gauge","value":"9 Ω","label":{"en":"Impedance","es":"Impedancia"},"tone":"good"}
       ]
     },
     9017: {
@@ -8863,7 +8863,7 @@ var GUIDE_PRODUCT_OVERRIDES = {
       facts: [
         {"icon":"signal","value":"TESLA.11","label":{"en":"Driver","es":"Driver"},"tone":"good"},
         {"icon":"layers","value":"39 dB","label":{"en":"Isolation","es":"Aislamiento"},"tone":"good"},
-        {"icon":"shield","value":"IP68","label":{"en":"Durability","es":"Durabilidad"},"tone":"good"}
+        {"icon":"lock","value":"IP68","label":{"en":"Durability","es":"Durabilidad"},"tone":"good"}
       ]
     },
     9018: {
@@ -8873,7 +8873,7 @@ var GUIDE_PRODUCT_OVERRIDES = {
       facts: [
         {"icon":"signal","value":"3 BA","label":{"en":"Drivers","es":"Drivers"},"tone":"good"},
         {"icon":"layers","value":"37 dB","label":{"en":"Isolation","es":"Aislamiento"},"tone":"good"},
-        {"icon":"bolt","value":"MMCX","label":{"en":"Cable","es":"Cable"},"tone":"good"}
+        {"icon":"wave","value":"MMCX","label":{"en":"Cable","es":"Cable"},"tone":"good"}
       ]
     },
     9042: {
@@ -8882,8 +8882,8 @@ var GUIDE_PRODUCT_OVERRIDES = {
       bestFor: {en:"Mixing and balanced monitoring",es:"Mezcla y monitoreo equilibrado"},
       facts: [
         {"icon":"signal","value":"3 BA","label":{"en":"Drivers","es":"Drivers"},"tone":"good"},
-        {"icon":"bolt","value":"A2DC","label":{"en":"Cable","es":"Cable"},"tone":"good"},
-        {"icon":"bolt","value":"39 Ω","label":{"en":"Impedance","es":"Impedancia"},"tone":"good"}
+        {"icon":"wave","value":"A2DC","label":{"en":"Cable","es":"Cable"},"tone":"good"},
+        {"icon":"gauge","value":"39 Ω","label":{"en":"Impedance","es":"Impedancia"},"tone":"good"}
       ]
     },
     9041: {
@@ -8893,7 +8893,7 @@ var GUIDE_PRODUCT_OVERRIDES = {
       facts: [
         {"icon":"signal","value":"2 BA","label":{"en":"Drivers","es":"Drivers"},"tone":"good"},
         {"icon":"layers","value":"37 dB","label":{"en":"Isolation","es":"Aislamiento"},"tone":"good"},
-        {"icon":"bolt","value":"Kevlar","label":{"en":"Cable","es":"Cable"},"tone":"good"}
+        {"icon":"wave","value":"Kevlar","label":{"en":"Cable","es":"Cable"},"tone":"good"}
       ]
     },
     9043: {
@@ -8903,7 +8903,7 @@ var GUIDE_PRODUCT_OVERRIDES = {
       facts: [
         {"icon":"signal","value":"10 mm","label":{"en":"Driver","es":"Driver"},"tone":"good"},
         {"icon":"layers","value":"26 dB","label":{"en":"Isolation","es":"Aislamiento"},"tone":"good"},
-        {"icon":"bolt","value":"20 Ω","label":{"en":"Impedance","es":"Impedancia"},"tone":"good"}
+        {"icon":"gauge","value":"20 Ω","label":{"en":"Impedance","es":"Impedancia"},"tone":"good"}
       ]
     },
     9044: {
@@ -8913,7 +8913,7 @@ var GUIDE_PRODUCT_OVERRIDES = {
       facts: [
         {"icon":"signal","value":"dynamic","label":{"en":"Driver","es":"Driver"},"tone":"good"},
         {"icon":"layers","value":"37 dB","label":{"en":"Isolation","es":"Aislamiento"},"tone":"good"},
-        {"icon":"bolt","value":"17 Ω","label":{"en":"Impedance","es":"Impedancia"},"tone":"good"}
+        {"icon":"gauge","value":"17 Ω","label":{"en":"Impedance","es":"Impedancia"},"tone":"good"}
       ]
     }
   },
