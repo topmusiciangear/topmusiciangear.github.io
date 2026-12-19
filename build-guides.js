@@ -8857,6 +8857,78 @@ var onlyIds = process.env.ONLY_GUIDES ? process.env.ONLY_GUIDES.split(',') : nul
 // OVERRIDES POR GUIA: textos de tarjeta/facts especificos de UNA guia para productos que
 // aparecen en varias (REGLA: cada guia tiene su texto unico; products.json NUNCA cambia por esto).
 var GUIDE_PRODUCT_OVERRIDES = {
+  'best-wireless-iems': {
+    349: {
+      desc: "Professional-grade UHF stereo IEM system with true diversity reception, 1680 adjustable frequencies, a metal rack-format transmitter and included IE 4 earphones. The receiver always selects the antenna with the cleanest signal to avoid dropouts on large stages and lets several systems coexist without interference.",
+      desc_es: "Sistema IEM estéreo UHF de nivel profesional con recepción true diversity, 1680 frecuencias ajustables, transmisor metálico en formato rack y auriculares IE 4 incluidos. El receptor selecciona siempre la antena con señal más limpia para evitar cortes en escenarios grandes y permite que varios sistemas convivan sin interferencias.",
+      bestFor: {en:"Live professionals",es:"Profesionales en directo"},
+      facts: [
+        {"icon":"signal","value":"90 m","label":{"en":"Range","es":"Alcance"},"tone":"good"},
+        {"icon":"clock","value":{"en":"< 1 ms (analog)","es":"< 1 ms (analógico)"},"label":{"en":"Latency","es":"Latencia"},"tone":"good"},
+        {"icon":"battery","value":{"en":"2 AA batteries","es":"2 pilas AA"},"label":{"en":"Battery","es":"Batería"},"tone":"good"}
+      ]
+    },
+    267: {
+      desc: "Professional stereo in-ear monitoring system with a single-channel P3T transmitter, metal P3RA bodypack and SE215 earphones. It transmits 24-bit digital audio over a stable analogue RF link of up to 90 m (300 ft), with a 38 Hz – 15 kHz response, a signal-to-noise ratio above 90 dB, harmonic distortion below 0.5 % and one-touch frequency scanning.",
+      desc_es: "Sistema profesional de monitoreo in-ear estéreo con transmisor P3T de un canal, petaca metálica P3RA y auriculares SE215. Transmite audio digital de 24 bits sobre un enlace RF analógico estable de hasta 90 m (300 ft), con respuesta de 38 Hz – 15 kHz, relación señal-ruido superior a 90 dB, distorsión armónica inferior al 0,5 % y escaneo de frecuencias con un solo toque.",
+      bestFor: {en:"Live bands",es:"Bandas en directo"},
+      facts: [
+        {"icon":"signal","value":"90 m","label":{"en":"Range","es":"Alcance"},"tone":"good"},
+        {"icon":"clock","value":{"en":"< 1 ms (analog)","es":"< 1 ms (analógico)"},"label":{"en":"Latency","es":"Latencia"},"tone":"good"},
+        {"icon":"battery","value":{"en":"2 AA batteries","es":"2 pilas AA"},"label":{"en":"Battery","es":"Batería"},"tone":"good"}
+      ]
+    },
+    266: {
+      desc: "Half-rack wireless stereo monitoring package made up of one SR IEM G4 transmitter, two EK IEM G4 bodypacks and two pairs of IE 4 earphones. It operates in the E band (823 – 865 MHz) with 42 MHz of tuning bandwidth and 1680 selectable frequencies.",
+      desc_es: "Equipo de monitoreo estéreo inalámbrico de medio rack compuesto por un transmisor SR IEM G4, dos petacas EK IEM G4 y dos pares de auriculares IE 4. Opera en la banda E (823 – 865 MHz) con 42 MHz de ancho de banda de sintonización y 1680 frecuencias seleccionables.",
+      bestFor: {en:"Duos and rehearsals",es:"Dúos y ensayos"},
+      facts: [
+        {"icon":"signal","value":"90 m","label":{"en":"Range","es":"Alcance"},"tone":"good"},
+        {"icon":"clock","value":{"en":"< 1 ms (analog)","es":"< 1 ms (analógico)"},"label":{"en":"Latency","es":"Latencia"},"tone":"good"},
+        {"icon":"battery","value":{"en":"2 AA batteries","es":"2 pilas AA"},"label":{"en":"Battery","es":"Batería"},"tone":"good"}
+      ]
+    },
+    348: {
+      desc: "The package designed for the whole band: a single transmitter sends the signal from any mix output to four receivers so everyone hears the same thing without investing in an expensive wireless rack. All units recharge via Micro-USB through the included Y-cable.",
+      desc_es: "El paquete pensado para toda la banda: un único transmisor envía la señal desde cualquier salida de mezcla a cuatro receptores para que todos escuchen lo mismo sin invertir en un rack inalámbrico costoso. Todas las unidades se recargan por Micro-USB mediante el cable en Y incluido.",
+      bestFor: {en:"Full bands",es:"Bandas completas"},
+      facts: [
+        {"icon":"signal","value":"27 m","label":{"en":"Range","es":"Alcance"},"tone":"good"},
+        {"icon":"clock","value":"< 5 ms","label":{"en":"Latency","es":"Latencia"},"tone":"good"},
+        {"icon":"battery","value":{"en":"Micro-USB rechargeable","es":"Recargable Micro-USB"},"label":{"en":"Battery","es":"Batería"},"tone":"good"}
+      ]
+    },
+    362: {
+      desc: "Sennheiser's entry-level UHF model, with a half-rack metal transmitter, Focus mode, equalisation and a limiter on the bodypack, and infrared sync for an unlimited number of receivers. Includes IE 4 earphones, a rack kit and two combo inputs (the A band is legal in the US and the E band in Europe).",
+      desc_es: "El modelo UHF de entrada de Sennheiser, con transmisor metálico de medio rack, modo Focus, ecualización y limitador en la petaca, y sincronización por infrarrojos para un número ilimitado de receptores. Incluye auriculares IE 4, kit de rack y dos entradas combo (la banda A es legal en EE. UU. y la banda E en Europa).",
+      bestFor: {en:"Live bands",es:"Bandas en directo"},
+      facts: [
+        {"icon":"signal","value":"50 m","label":{"en":"Range","es":"Alcance"},"tone":"good"},
+        {"icon":"clock","value":{"en":"< 1 ms (analog)","es":"< 1 ms (analógico)"},"label":{"en":"Latency","es":"Latencia"},"tone":"good"},
+        {"icon":"battery","value":{"en":"2 AA batteries","es":"2 pilas AA"},"label":{"en":"Battery","es":"Batería"},"tone":"good"}
+      ]
+    },
+    347: {
+      desc: "2.4 GHz digital IEM system with sub-5 ms latency, 27-metre range and USB-rechargeable batteries in both the transmitter and the receiver. It is the plug-and-play alternative to floor monitors, since it works without needing to coordinate frequencies (earphones not included).",
+      desc_es: "Sistema IEM digital de 2,4 GHz con latencia inferior a 5 ms, alcance de 27 metros y baterías recargables por USB tanto en el transmisor como en el receptor. Es la alternativa plug and play a los monitores de suelo, ya que funciona sin necesidad de coordinar frecuencias (no incluye auriculares).",
+      bestFor: {en:"Getting started without cables",es:"Empezar sin cables"},
+      facts: [
+        {"icon":"signal","value":"27 m","label":{"en":"Range","es":"Alcance"},"tone":"good"},
+        {"icon":"clock","value":"< 5 ms","label":{"en":"Latency","es":"Latencia"},"tone":"good"},
+        {"icon":"battery","value":{"en":"Micro-USB rechargeable","es":"Recargable Micro-USB"},"label":{"en":"Battery","es":"Batería"},"tone":"good"}
+      ]
+    },
+    350: {
+      desc: "Budget stereo IEM system with a metal rack-format transmitter, selectable UHF frequencies to dodge local interference, and balance, equalisation and limiter controls on the bodypack itself to adjust the mix without depending on the desk.",
+      desc_es: "Sistema IEM estéreo económico con transmisor metálico en formato rack, frecuencias UHF seleccionables para esquivar interferencias locales y controles de balance, ecualización y limitador en la propia petaca para ajustar la mezcla sin depender de la mesa.",
+      bestFor: {en:"Stereo monitoring in rehearsals",es:"Monitoreo estéreo en ensayos"},
+      facts: [
+        {"icon":"signal","value":"50 m","label":{"en":"Range","es":"Alcance"},"tone":"good"},
+        {"icon":"clock","value":{"en":"< 1 ms (analog)","es":"< 1 ms (analógico)"},"label":{"en":"Latency","es":"Latencia"},"tone":"good"},
+        {"icon":"battery","value":{"en":"2 AA batteries","es":"2 pilas AA"},"label":{"en":"Battery","es":"Batería"},"tone":"good"}
+      ]
+    }
+  },
   'best-in-ear-monitors': {
     9040: {
       desc: "The professional reference standard for live and studio. It mounts four balanced armature drivers with a real low-pass filter to deliver deep sub-bass without smearing the vocals, plus interchangeable acoustic nozzles to customise the tonal response. Offers up to 37 dB of passive isolation and a reinforced detachable MMCX cable.",
