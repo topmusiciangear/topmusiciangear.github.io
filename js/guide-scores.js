@@ -517,21 +517,22 @@ var GUIDE_SCORES = {
   "Audiomodern Riffer 4": 9,
   "Zynaptiq PitchMap": 8.9
  },
- "best-monitors": {
-  "JBL 305P MkII": 9.2,
-  "Kali Audio LP-6 V2": 9.5,
-  "KRK Rokit 7 G5": 9.3,
-  "Yamaha HS8": 9.8,
-  "Adam Audio A7V": 9.6,
-  "Kali Audio IN-8 V2": 9.5,
-  "Genelec 8010A": 9.5,
-  "Neumann KH 80 DSP": 9.6,
-  "Kali Audio WS-6.2": 9.1,
-  "Kali Audio IN-UNF": 8.8,
-  "Kali Audio LP-UNF": 9,
-  "Genelec 8351B SAM Monitor de Estudio Coaxial de 3 Vías": 9.9,
-  "Genelec 8351B SAM 3-Way Coaxial Studio Monitor": 9.9
- },
+   "best-monitors": {
+    "Genelec 8351B": 9.8,
+    "Focal Twin6 ST6": 9.6,
+    "Adam Audio A7V": 9.5,
+    "Neumann KH 80 DSP": 9.4,
+    "Focal Shape 65": 9.3,
+    "Yamaha HS8": 9.2,
+    "Kali Audio LP-6 V2": 9.1,
+    "Genelec 8010A": 9,
+    "KRK Rokit 7 G5": 8.9,
+    "JBL 305P MkII": 8.8,
+    "Kali Audio IN-UNF": 8.7,
+    "Genelec 8351B SAM Monitor de Estudio Coaxial de 3 Vías": 9.8,
+    "Genelec 8351B SAM 3-Way Coaxial Studio Monitor": 9.8,
+    "Genelec 8351B SAM": 9.8
+  },
  "best-monitors-for-small-rooms": {
   "JBL 305P MkII": 8.7,
   "Yamaha HS5": 8.5,
