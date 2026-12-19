@@ -8852,7 +8852,7 @@ var GUIDE_PRODUCT_OVERRIDES = {
       bestFor: {en:"Professional touring and studio",es:"Giras y estudio profesional"},
       facts: [
         {"icon":"signal","value":"4 BA","label":{"en":"Drivers","es":"Drivers"},"tone":"good"},
-        {"icon":"layers","value":"37 dB","label":{"en":"Isolation","es":"Aislamiento"},"tone":"good"},
+        {"icon":"layers","value":{"en":"Up to 37 dB","es":"Hasta 37 dB"},"label":{"en":"Isolation","es":"Aislamiento"},"tone":"good"},
         {"icon":"gauge","value":"9 Ω","label":{"en":"Impedance","es":"Impedancia"},"tone":"good"}
       ]
     },
@@ -8861,9 +8861,9 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "Monitor in-ear de referencia diseñado para mezcla crítica y escenarios exigentes. Incorpora un driver dinámico TESLA.11 con una respuesta equilibrada y detallada, un aislamiento pasivo extremo de hasta 39 dB y certificación IP68 contra el polvo y el sudor. Incluye cable desmontable MMCX y almohadillas de silicona y espuma viscoelástica.",
       bestFor: {en:"Mixing and critical listening",es:"Mezcla y escucha crítica"},
       facts: [
-        {"icon":"signal","value":"TESLA.11","label":{"en":"Driver","es":"Driver"},"tone":"good"},
-        {"icon":"layers","value":"39 dB","label":{"en":"Isolation","es":"Aislamiento"},"tone":"good"},
-        {"icon":"lock","value":"IP68","label":{"en":"Durability","es":"Durabilidad"},"tone":"good"}
+        {"icon":"signal","value":{"en":"1 TESLA.11 dynamic","es":"1 dinámico TESLA.11"},"label":{"en":"Drivers","es":"Drivers"},"tone":"good"},
+        {"icon":"layers","value":{"en":"Up to 39 dB","es":"Hasta 39 dB"},"label":{"en":"Isolation","es":"Aislamiento"},"tone":"good"},
+        {"icon":"gauge","value":"16 Ω","label":{"en":"Impedance","es":"Impedancia"},"tone":"good"}
       ]
     },
     9018: {
@@ -8872,8 +8872,8 @@ var GUIDE_PRODUCT_OVERRIDES = {
       bestFor: {en:"Live vocals and stage classics",es:"Voces en directo y clásicos de escenario"},
       facts: [
         {"icon":"signal","value":"3 BA","label":{"en":"Drivers","es":"Drivers"},"tone":"good"},
-        {"icon":"layers","value":"37 dB","label":{"en":"Isolation","es":"Aislamiento"},"tone":"good"},
-        {"icon":"wave","value":"MMCX","label":{"en":"Cable","es":"Cable"},"tone":"good"}
+        {"icon":"layers","value":{"en":"Up to 37 dB","es":"Hasta 37 dB"},"label":{"en":"Isolation","es":"Aislamiento"},"tone":"good"},
+        {"icon":"gauge","value":"36 Ω","label":{"en":"Impedance","es":"Impedancia"},"tone":"good"}
       ]
     },
     9042: {
@@ -8882,7 +8882,7 @@ var GUIDE_PRODUCT_OVERRIDES = {
       bestFor: {en:"Mixing and balanced monitoring",es:"Mezcla y monitoreo equilibrado"},
       facts: [
         {"icon":"signal","value":"3 BA","label":{"en":"Drivers","es":"Drivers"},"tone":"good"},
-        {"icon":"wave","value":"A2DC","label":{"en":"Cable","es":"Cable"},"tone":"good"},
+        {"icon":"layers","value":{"en":"High (Comply)","es":"Alto (Comply)"},"label":{"en":"Isolation","es":"Aislamiento"},"tone":"good"},
         {"icon":"gauge","value":"39 Ω","label":{"en":"Impedance","es":"Impedancia"},"tone":"good"}
       ]
     },
@@ -8892,8 +8892,8 @@ var GUIDE_PRODUCT_OVERRIDES = {
       bestFor: {en:"Stage monitoring with dual drivers",es:"Monitoreo de escenario con doble driver"},
       facts: [
         {"icon":"signal","value":"2 BA","label":{"en":"Drivers","es":"Drivers"},"tone":"good"},
-        {"icon":"layers","value":"37 dB","label":{"en":"Isolation","es":"Aislamiento"},"tone":"good"},
-        {"icon":"wave","value":"Kevlar","label":{"en":"Cable","es":"Cable"},"tone":"good"}
+        {"icon":"layers","value":{"en":"Up to 37 dB","es":"Hasta 37 dB"},"label":{"en":"Isolation","es":"Aislamiento"},"tone":"good"},
+        {"icon":"gauge","value":"22 Ω","label":{"en":"Impedance","es":"Impedancia"},"tone":"good"}
       ]
     },
     9043: {
@@ -8901,8 +8901,8 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "La mejor opción de gama de entrada por claridad y comodidad. Su driver dinámico de 10 mm ofrece una reproducción limpia y sin distorsión incluso a volúmenes altos, mientras que su cápsula ergonómica y ultraplana se adapta con facilidad durante horas tanto en ensayos como en el estudio.",
       bestFor: {en:"Best value to start with clean sound",es:"Mejor relación calidad-precio para empezar"},
       facts: [
-        {"icon":"signal","value":"10 mm","label":{"en":"Driver","es":"Driver"},"tone":"good"},
-        {"icon":"layers","value":"26 dB","label":{"en":"Isolation","es":"Aislamiento"},"tone":"good"},
+        {"icon":"signal","value":{"en":"1 10 mm dynamic","es":"1 dinámico 10 mm"},"label":{"en":"Drivers","es":"Drivers"},"tone":"good"},
+        {"icon":"layers","value":{"en":"Up to 26 dB","es":"Hasta 26 dB"},"label":{"en":"Isolation","es":"Aislamiento"},"tone":"good"},
         {"icon":"gauge","value":"20 Ω","label":{"en":"Impedance","es":"Impedancia"},"tone":"good"}
       ]
     },
@@ -8911,8 +8911,8 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "El monitor in-ear económico más utilizado en escenarios y salas de ensayo. Combina un driver dinámico con un sonido cálido y buen refuerzo en graves, hasta 37 dB de aislamiento pasivo y un cable desmontable MMCX blindado capaz de aguantar el uso diario más exigente.",
       bestFor: {en:"Budget stage standard",es:"Estándar económico de escenario"},
       facts: [
-        {"icon":"signal","value":"dynamic","label":{"en":"Driver","es":"Driver"},"tone":"good"},
-        {"icon":"layers","value":"37 dB","label":{"en":"Isolation","es":"Aislamiento"},"tone":"good"},
+        {"icon":"signal","value":{"en":"1 dynamic","es":"1 dinámico"},"label":{"en":"Drivers","es":"Drivers"},"tone":"good"},
+        {"icon":"layers","value":{"en":"Up to 37 dB","es":"Hasta 37 dB"},"label":{"en":"Isolation","es":"Aislamiento"},"tone":"good"},
         {"icon":"gauge","value":"17 Ω","label":{"en":"Impedance","es":"Impedancia"},"tone":"good"}
       ]
     }
