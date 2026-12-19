@@ -528,7 +528,7 @@ var GUIDE_SCORES = {
     "Kali Audio LP-6 V2": 9.1,
     "Genelec 8010A": 9,
     "KRK Rokit 7 G5": 8.9,
-    "JBL 305P MkII": 8.8,
+    "JBL 305P MkIII": 9.0,
     "Kali Audio IN-UNF": 8.7,
     "Yamaha HS8S": 8.0,
     "Genelec 8351B SAM Monitor de Estudio Coaxial de 3 Vías": 9.8,
