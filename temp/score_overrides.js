@@ -846,13 +846,13 @@ var GUIDE_SCORES = {
   "Samson C01 Studio Condenser Microphone": 8.8,
   "Audio-Technica AT2035": 9.3
  },
-   "budget-monitors": {
+     "budget-monitors": {
     "Yamaha HS8": 9.8,
     "Kali Audio IN-8 V2": 9.6,
     "Focal Alpha 65 Evo": 9.5,
-    "Kali Audio LP-6 V2": 9.4,
-    "ADAM Audio T7V": 9.3,
-    "Genelec 8010A": 9.2,
+    "ADAM Audio T7V": 9.4,
+    "Genelec 8010A": 9.3,
+    "Kali Audio LP-6 V2": 9.2,
     "KRK Rokit 7 G5": 9.1,
     "JBL 305P MkIII": 9,
     "Kali Audio LP-UNF": 8,
