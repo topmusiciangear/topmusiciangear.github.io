@@ -1201,7 +1201,7 @@ var GUIDE_SCORES = {
  },
  "p225-vs-fp30x": {
   "Roland FP-30X": 9.5,
-  "Yamaha P-225": 9.2
+  "Yamaha P-225": 9.3
  },
  "player-strat-vs-pacifica": {
   "Fender Player II Stratocaster HSS": 9.6,

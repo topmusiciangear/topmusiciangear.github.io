@@ -8816,6 +8816,28 @@ var onlyIds = process.env.ONLY_GUIDES ? process.env.ONLY_GUIDES.split(',') : nul
 // OVERRIDES POR GUIA: textos de tarjeta/facts especificos de UNA guia para productos que
 // aparecen en varias (REGLA: cada guia tiene su texto unico; products.json NUNCA cambia por esto).
 var GUIDE_PRODUCT_OVERRIDES = {
+  'p225-vs-fp30x': {
+    141: {
+      desc: "The affordable digital piano with the best touch on the market. It features 88 weighted keys with the PHA-4 Standard mechanism, SuperNATURAL Piano sound engine, built-in speakers and Bluetooth connection for both audio and MIDI. It offers a very faithful response to an acoustic grand piano in a portable format.",
+      desc_es: "El piano digital econ\\u00f3mico con mejor tacto del mercado. Cuenta con 88 teclas contrapesadas con mecanismo PHA-4 Standard, motor de sonido SuperNATURAL Piano, altavoces integrados y conexi\\u00f3n Bluetooth tanto para audio como para MIDI. Ofrece una respuesta muy fiel a un piano de cola ac\\u00fastico en un formato port\\u00e1til.",
+      bestFor: {en:"Piano technique and realism",es:"T\\u00e9cnica de piano y tacto realista"},
+      facts: [
+        {"icon":"piano","value":"PHA-4 Standard (escapement)","label":{"en":"Keyboard action","es":"Acci\\u00f3n del teclado"},"tone":"good"},
+        {"icon":"layers","value":"256","label":{"en":"Polyphony","es":"Polifon\\u00eda"},"tone":"good"},
+        {"icon":"weight","value":"14.8 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"}
+      ]
+    },
+    140: {
+      desc: "The successor to the mythical P-125. It incorporates 88 weighted keys with Yamaha\\u2019s Graded Hammer Compact (GHC) mechanism, the sound of the CFX concert grand piano with virtual resonance modelling (VRM Lite), Bluetooth audio and USB audio interface. Thinner, lighter and more compact than the previous model.",
+      desc_es: "El sucesor del m\\u00edtico P-125. Incorpora 88 teclas contrapesadas con el mecanismo Graded Hammer Compact (GHC) de Yamaha, el sonido del piano de cola de concierto CFX con modelado de resonancia virtual (VRM Lite), audio por Bluetooth e interfaz de audio por USB. M\\u00e1s fino, ligero y compacto que el modelo anterior.",
+      bestFor: {en:"Portability, studio and direct recording",es:"Portabilidad, estudio y grabaci\\u00f3n directa"},
+      facts: [
+        {"icon":"piano","value":"GHC (Graded Hammer Compact)","label":{"en":"Keyboard action","es":"Acci\\u00f3n del teclado"},"tone":"good"},
+        {"icon":"layers","value":"192","label":{"en":"Polyphony","es":"Polifon\\u00eda"},"tone":"good"},
+        {"icon":"weight","value":"11.5 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"}
+      ]
+    }
+  },
   'nord-stage-4-vs-montage-m8x': {
     11: {
       desc: "The reference stage piano. Triple Sensor weighted keyboard, seamless transitions and Nord\\u2019s mythical piano, organ and synthesizer engines in one single instrument. Its four gigabytes of piano sample memory accompany independent sections with physical controls to adjust everything instantly.",
