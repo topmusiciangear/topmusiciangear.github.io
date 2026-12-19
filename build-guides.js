@@ -5997,6 +5997,10 @@ const TEST_SHOP_BTN = {
     prices: { zzounds: "$109.00" },
     urls: { zzounds: "https://www.zzounds.com/item--SENIE100PRO?siid=293791" }
   },
+  9040: {
+    prices: { zzounds: "$849.00" },
+    urls: { zzounds: "https://www.zzounds.com/item--SHUSE846G2?siid=322922" }
+  },
   9042: {
     prices: { zzounds: "$439.00" },
     urls: { zzounds: "https://www.zzounds.com/item--AUTATHE70?siid=183377" }
