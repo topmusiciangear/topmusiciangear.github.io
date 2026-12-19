@@ -8923,6 +8923,128 @@ var GUIDE_PRODUCT_OVERRIDES = {
       ]
     }
   },
+  'best-monitors': {
+    19: {
+      desc: "Reference mixing standard with an 8-inch mineralised polypropylene woofer, 1-inch dome tweeter and rear room controls. It offers a flat, honest response that goes low with authority and makes your mixes translate well to any system.",
+      desc_es: "Estándar de referencia para mezcla con woofer de 8 pulgadas en polipropileno mineralizado, tweeter de cúpula de 1 pulgada y controles traseros de sala. Ofrece una respuesta plana y honesta que baja con autoridad y facilita que tus mezclas se trasladen bien a cualquier equipo.",
+      bestFor: {en:"Flat reference mixing",es:"Mezcla plana de referencia"},
+      facts: [
+        {"icon":"speaker","value":"8\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"120 W (75 W + 45 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":{"en":"47 Hz – 24 kHz (-3 dB)","es":"47 Hz – 24 kHz (-3 dB)"},"label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    331: {
+      desc: "Finnish 3-way point-source coaxial monitor with hidden woofers, minimal diffraction and 550 W of class D power. It reaches a maximum SPL of 113 dB and lets you adapt its acoustic response to any room via the GLM AutoCal DSP calibration system.",
+      desc_es: "Monitor coaxial finlandés de 3 vías y fuente puntual con woofers ocultos, mínima difracción y 550 W de potencia en clase D. Alcanza un SPL máximo de 113 dB y permite adaptar su respuesta acústica a cualquier sala mediante el sistema de calibración DSP GLM AutoCal.",
+      bestFor: {en:"Critical pro-studio mixing",es:"Mezcla crítica en estudio"},
+      facts: [
+        {"icon":"speaker","value":{"en":"Dual 8.6\" x 4\" obround","es":"Doble ovalado 8,6\" x 4\""},"label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"550 W (250 W + 150 W + 150 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"38 Hz – 20 kHz (±1.5 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    1072: {
+      desc: "2.5-way active monitor for professional studios with two 6.5-inch W-cone woofers and a pure beryllium inverted-dome tweeter. It delivers 250 W RMS, huge dynamic headroom and Focus mode to instantly check how your mixes translate on small systems.",
+      desc_es: "Monitor activo de 2,5 vías para estudios profesionales con dos woofers W-cone de 6,5 pulgadas y tweeter de cúpula invertida de berilio puro. Entrega 250 W RMS, gran margen dinámico y modo Focus para comprobar al instante la traslación de tus mezclas en sistemas pequeños.",
+      bestFor: {en:"High-end mixing & mastering",es:"Mezcla y masterización de gama alta"},
+      facts: [
+        {"icon":"speaker","value":{"en":"Dual 6.5\" W-cone woofers","es":"Doble woofer W-cone 6,5\""},"label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"250 W RMS (2x 100 W + 50 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"40 Hz – 40 kHz (±3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    21: {
+      desc: "Latest-generation 2-way monitor with a 7-inch woofer and folded X-ART ribbon tweeter. It offers ultra-fast transient response, a 3D image, three Voicing equalisation profiles and a front bass-reflex port to place it close to the wall.",
+      desc_es: "Monitor de 2 vías de última generación con woofer de 7 pulgadas y tweeter de cinta plegada X-ART. Ofrece respuesta a los transitorios ultrarrápida, imagen 3D, tres perfiles Voicing de ecualización y puerto bass-reflex frontal para colocarlo cerca de la pared.",
+      bestFor: {en:"Detailed near-field mixing",es:"Campo cercano con detalle"},
+      facts: [
+        {"icon":"speaker","value":"7\" MLM","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"130 W RMS (110 W + 20 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"44 Hz – 41 kHz (-3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    305: {
+      desc: "4-inch near-field active monitor with Neumann's 800-series MMD waveguide and an internal DSP engine. Compatible with the MA 1 measurement microphone, it lets you automatically calibrate frequency and phase response to achieve absolute precision in small rooms.",
+      desc_es: "Monitor activo de campo cercano de 4 pulgadas con la guía de ondas MMD de la serie 800 de Neumann y motor DSP interno. Compatible con el micrófono de medición MA 1, permite calibrar automáticamente la respuesta de frecuencia y fase para lograr precisión absoluta en salas pequeñas.",
+      bestFor: {en:"Precision with DSP calibration",es:"Precisión con calibración DSP"},
+      facts: [
+        {"icon":"speaker","value":"4\" (100 mm)","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"120 W cont. / 150 W pico","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"57 Hz – 21 kHz (±3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    117: {
+      desc: "Studio monitor with excellent value for money, equipped with a 6.5-inch woofer and Boundary EQ equalisation via rear switches. It easily compensates for its placement on desks, walls or corners, offering deep bass and a very balanced sound.",
+      desc_es: "Monitor de estudio con excelente relación calidad-precio, equipado con woofer de 6,5 pulgadas y ecualización Boundary EQ mediante interruptores traseros. Compensa fácilmente su ubicación en escritorios, paredes o esquinas, ofreciendo graves profundos y sonido muy equilibrado.",
+      bestFor: {en:"Accurate on a budget",es:"Preciso y económico"},
+      facts: [
+        {"icon":"speaker","value":"6.5\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"80 W (40 W + 40 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"47 Hz – 21 kHz (±3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    199: {
+      desc: "3-way coaxial monitor with a point-source image that combines an 8-inch woofer with a central 4-inch midrange and 1-inch tweeter assembly. Its 140 W tri-amplified system offers flat response, low distortion and great definition for demanding home studios.",
+      desc_es: "Monitor coaxial de 3 vías con imagen de fuente puntual que combina un woofer de 8 pulgadas con un conjunto central de medio de 4\" y tweeter de 1\". Su sistema triamplificado de 140 W ofrece respuesta plana, baja distorsión y gran definición para home studios exigentes.",
+      bestFor: {en:"Project-studio detail",es:"Detalle en home studio"},
+      facts: [
+        {"icon":"speaker","value":"8\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"140 W (60 W + 40 W + 40 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"45 Hz – 21 kHz (±3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    303: {
+      desc: "Ultracompact 3-inch monitor that keeps the cast aluminium enclosure, ±2.5 dB precision and ISS saving mode of its bigger siblings. With 50 W of total power in a format of just 19.5 cm, it is the ideal portable reference for mobile studios and tiny rooms.",
+      desc_es: "Monitor ultracompacto de 3 pulgadas que conserva el recinto de aluminio fundido, la precisión de ±2,5 dB y el modo de ahorro ISS de sus hermanos mayores. Con 50 W totales en un formato de solo 19,5 cm, es la referencia portátil ideal para estudios móviles y salas diminutas.",
+      bestFor: {en:"Ultracompact reference",es:"Referencia ultracompacta"},
+      facts: [
+        {"icon":"speaker","value":"3\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"50 W (25 W + 25 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"74 Hz – 20 kHz (±2.5 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    1054: {
+      desc: "Near-field monitor designed for small rooms thanks to its two side passive radiators instead of a bass-reflex port. It combines a 6.5-inch flax-cone woofer, inverted-dome tweeter and class AB amplification to mix without fatigue.",
+      desc_es: "Monitor de campo cercano diseñado para salas pequeñas gracias a sus dos radiadores pasivos laterales en lugar de puerto bass-reflex. Combina un woofer de 6,5 pulgadas con cono de lino (Flax), tweeter de cúpula invertida y amplificación en clase AB para mezclar sin fatiga.",
+      bestFor: {en:"Flax-cone near-field mixing",es:"Campo cercano con cono Flax"},
+      facts: [
+        {"icon":"speaker","value":{"en":"6.5\" flax cone","es":"6,5\" cono Flax"},"label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"105 W (80 W + 25 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"40 Hz – 35 kHz (±3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    20: {
+      desc: "7-inch bi-amplified monitor with Kevlar transducers, a front bass-reflex port and an LCD screen with DSP equalisation. Its graphic profiles let you adapt the response to untreated rooms, offering punchy bass and good drive for modern production.",
+      desc_es: "Monitor biamplificado de 7 pulgadas con transductores de Kevlar, puerto bass-reflex frontal y pantalla LCD con ecualización DSP. Sus perfiles gráficos permiten adaptar la respuesta a habitaciones sin tratar, ofreciendo graves contundentes y buena pegada para producción moderna.",
+      bestFor: {en:"Punchy rock & hip-hop",es:"Rock y hip-hop con pegada"},
+      facts: [
+        {"icon":"speaker","value":"7\" Kevlar","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"145 W RMS (97 W + 48 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"45 Hz – 36 kHz (-3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    116: {
+      desc: "Classic budget near-field monitor with a 5-inch woofer, rear Slip Stream port and JBL's Image Control waveguide. It stands out for offering a precise stereo image and a very wide optimal listening point at a hard-to-beat price.",
+      desc_es: "Clásico monitor económico de campo cercano con woofer de 5 pulgadas, puerto trasero Slip Stream y la guía de ondas Image Control de JBL. Destaca por ofrecer una imagen estéreo precisa y un punto de escucha óptimo muy amplio a un precio difícil de superar.",
+      bestFor: {en:"Compact near-field mixing",es:"Campo cercano compacto"},
+      facts: [
+        {"icon":"speaker","value":"5\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"82 W (41 W + 41 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"49 Hz – 20 kHz (±3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    304: {
+      desc: "3-piece system designed for ultrashort desk listening: a bass unit with two opposed 4.5-inch woofers cancels desk vibrations, while two coaxial satellites place mids and highs at ear height without early reflections.",
+      desc_es: "Sistema de 3 piezas diseñado para escucha ultracercana en escritorio: una unidad de graves con dos woofers opuestos de 4,5 pulgadas cancela las vibraciones de la mesa, mientras dos satélites coaxiales sitúan medios y agudos a la altura del oído sin reflexiones tempranas.",
+      bestFor: {en:"Ultrashort desk pair",es:"Par de escritorio ultracercano"},
+      facts: [
+        {"icon":"speaker","value":{"en":"2 x 4.5\" (sub) + 4\" mids","es":"2 x 4,5\" (sub) + 4\" medios"},"label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"100 W (sub) + 2 x 30 W","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"54 Hz – 21 kHz (±3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    }
+  },
   'dt70-ie-vs-se535': {
     9017: {
       desc: "Professional in-ear monitors with a low-distortion TESLA.11 dynamic driver: linear Fletcher-Munson-style response for mixing and critical listening, 16-ohm impedance suitable for any source, 39 dBA of isolation and IP68 certification. Handmade in Germany.",

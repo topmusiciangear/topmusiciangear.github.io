@@ -1,26 +1,16 @@
-const fs = require('fs');
-const BASE = 'C:/Users/Daniel/projects/topmusiciangear/';
-const g = JSON.parse(fs.readFileSync(BASE + 'data/guides.json', 'utf8')).find(x => x.id === 'best-microphone');
-// Overviews completos
-['Condenser Microphones: Studio Detail and Clarity', 'USB Microphones: Plug-and-Play for Creators', 'Live & Stage Microphones: Built for the Road', 'Ribbon Microphones: Vintage Warmth for the Modern Studio'].forEach(h => {
-  const s = (g.sections || []).find(x => x && x.heading === h);
-  console.log('=== ' + h + ' products=' + JSON.stringify(s ? s.products : null) + ' ===');
-  console.log('EN: ' + (s ? s.content : 'FALTA'));
-  console.log('ES: ' + (s ? s.content_es : 'FALTA'));
-  console.log('');
-});
-// Tabla completa con formatos
-console.log('=== TABLA (formato por fila, col SM7B) ===');
-g.productTable.rows.forEach(r => {
-  console.log('[' + r.label + ' / ' + r.label_es + ']');
-  console.log('   EN: ' + r.values.map(v => v.value).join(' | '));
-  console.log('   ES: ' + r.values.map(v => v.value_es).join(' | '));
-});
-// Precios catalogo
-const P = JSON.parse(fs.readFileSync(BASE + 'data/products.json', 'utf8'));
-const arr = Array.isArray(P) ? P : P.products;
-console.log('\n=== PRECIOS ===');
-[366, 196, 672, 297, 3, 673, 652, 1, 321, 674, 4].forEach(id => {
-  const p = arr.find(x => x.id === id);
-  console.log(id + ' ' + (p ? p.title + ' $' + p.price : 'FALTA'));
+const fs=require('fs');
+let G=JSON.parse(fs.readFileSync('data/guides.json','utf8'));
+const gl=Array.isArray(G)?G:(G.guides||G);
+const x=gl.find(v=>v.id==='best-monitors');
+console.log('=== SECTIONS content_es ===');
+x.sections.forEach((s,i)=>console.log('\n--- S'+i+' ['+(s.products||[]).join(',')+'] H:'+s.heading_es+'\n'+(s.content_es||'').replace(/<[^>]+>/g,' ')));
+const f=x.featuredSnippet||{};
+console.log('\n=== FAQ (faq array x.faq) ===');
+(x.faq||[]).forEach((item,i)=>console.log('q'+(i+1)+': '+JSON.stringify(item.q_es||item.q)+'\n  a: '+JSON.stringify((item.a_es||item.a||'').slice(0,140))));
+console.log('\n=== CONCLUSION_es ===');
+console.log(x.conclusion_es);
+console.log('\n=== TABLE col8 (8351B) y col4 (A7V) ===');
+x.productTable.rows.forEach((r,i)=>{
+  const a=r.values[4],g=r.values[8];
+  console.log('row'+i+' ['+r.label+'] A7V:'+JSON.stringify(a&&a.value)+' | 8351B:'+JSON.stringify(g&&g.value));
 });

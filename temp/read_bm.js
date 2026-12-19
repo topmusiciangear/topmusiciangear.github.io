@@ -1,18 +1,15 @@
-const fs = require('fs');
-const BASE = 'C:/Users/Daniel/projects/topmusiciangear/';
-const g = JSON.parse(fs.readFileSync(BASE + 'data/guides.json', 'utf8')).find(x => x.id === 'best-microphone');
-console.log('=== INTRO ==='); console.log(g.intro);
-console.log('\n=== INTRO_ES ==='); console.log(g.intro_es);
-console.log('\n=== CONCLUSION ==='); console.log(g.conclusion);
-console.log('\n=== CONCLUSION_ES ==='); console.log(g.conclusion_es);
-console.log('\n=== featuredSnippet keys ==='); console.log(Object.keys(g.featuredSnippet || {}));
-// Secciones a eliminar: contenido para ver si hay texto reutilizable
-['Shure SM58: A Closer Look', 'Shure MV7+: A Closer Look', 'Audio-Technica AT2020USB-X: A Closer Look', 'Royer R-121: A Closer Look'].forEach(h => {
-  const s = (g.sections || []).find(x => x && x.heading === h);
-  console.log('\n=== SEC ' + h + ' products=' + JSON.stringify(s ? s.products : null) + ' ===');
-});
-// Overviews que mencionan salientes
-console.log('\n=== OVERVIEW Dynamic [1,50,3,194,196,321] ===');
-let s0 = (g.sections || []).find(x => x && JSON.stringify(x.products) === '[1,50,3,194,196,321]');
-console.log('heading:', s0.heading);
-console.log('content:', s0.content.slice(0, 900));
+const fs=require('fs');
+let G=JSON.parse(fs.readFileSync('data/guides.json','utf8'));
+const gl=Array.isArray(G)?G:(G.guides||G);
+const x=gl.find(v=>v.id==='best-monitors');
+console.log('=== INTRO ===');
+console.log('intro_es:',x.intro_es);
+console.log('\n=== VERDICT ===');
+console.log(x.verdict_es);
+console.log('\n=== VPC pros/cons_es ===');
+x.verdictProsCons.forEach(v=>{console.log('### '+v.name);console.log('pros_es:',JSON.stringify(v.pros_es));console.log('cons_es:',JSON.stringify(v.cons_es));});
+console.log('\n=== PRODUCTTABLE ===');
+console.log('title:',x.productTable.title,'| title_es:',x.productTable.title_es);
+console.log('columns:',JSON.stringify(x.productTable.columns));
+console.log('rows labels:',JSON.stringify(x.productTable.rows.map(r=>r.label)));
+x.productTable.rows.forEach((r,i)=>console.log('row'+i+' ['+r.label+']:',JSON.stringify(r.values).slice(0,300)));
