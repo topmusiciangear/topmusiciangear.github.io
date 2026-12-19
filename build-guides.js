@@ -8902,7 +8902,7 @@ var GUIDE_PRODUCT_OVERRIDES = {
     11: {
       desc: "The reference stage piano. Triple Sensor weighted keyboard, seamless transitions and Nord\u2019s mythical piano, organ and synthesizer engines in one single instrument. Four gigabytes of piano sample memory accompany independent sections with physical controls to adjust everything instantly.",
       desc_es: "El piano de escenario de referencia. Teclado contrapesado de triple sensor, transiciones sin cortes y los míticos motores de piano, \u00f3rgano y sintetizador de Nord en un mismo instrumento. Sus 4 GB de memoria para muestras de piano acompa\u00f1an a secciones independientes con controles f\u00edsicos para ajustarlo todo al instante.",
-      bestFor: {en:"Pro touring & versatility",es:"Uso profesional todoterreno"},
+      bestFor: {en:"Pro touring & versatility",es:"Uso profesional completo"},
       facts: [
         {"icon":"keyboard","value":"88 contrapesadas (Triple Sensor)","label":{"en":"Keys & action","es":"Teclas y acci\u00f3n"},"tone":"good"},
         {"icon":"weight","value":"19.6 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"},
