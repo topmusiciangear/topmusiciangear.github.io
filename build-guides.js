@@ -8919,8 +8919,9 @@ var GUIDE_PRODUCT_OVERRIDES = {
   },
   'best-monitors-for-small-rooms': {
     305: {
+      desc: "4-inch near-field active monitor with an MMD waveguide and internal DSP engine. Compatible with the MA 1 measurement microphone, it automatically calibrates the response to your room to offer maximum precision on small desks.",
+      desc_es: "Monitor activo de campo cercano de 4 pulgadas con guía de ondas MMD y motor DSP interno. Compatible con el micrófono de medición MA 1, calibra automáticamente la respuesta a tu habitación para ofrecer máxima precisión en escritorios pequeños.",
       bestFor: {en:"DSP-calibrated precision",es:"Precisión con calibración DSP"},
-      desc_es: "El Neumann KH 80 DSP es el monitor más inteligente de esta guía — un campo cercano de 4 pulgadas con la misma guía de ondas MMD de los monitores de la serie 800 de Neumann, más un DSP que permite ajustar la respuesta a tu sala.",
       facts: [
         {"icon":"speaker","value":"4\" (100 mm)","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
         {"icon":"gauge","value":"120 W cont. / 150 W peak","label":{"en":"Power","es":"Potencia"},"tone":"good"},
@@ -8928,6 +8929,8 @@ var GUIDE_PRODUCT_OVERRIDES = {
       ]
     },
     302: {
+      desc: "Ultracompact 2-way pair that fits in any backpack. Its 3-inch woofers reach 107.3 dB of peak and go down to 42 Hz (-10 dB), adding the microphone and ARC 4 calibration software to tame untreated rooms.",
+      desc_es: "Pareja ultracompacta de 2 vías que cabe en cualquier mochila. Sus woofers de 3 pulgadas alcanzan 107,3 dB de pico y bajan hasta 42 Hz (-10 dB), sumando el micrófono y el software de calibración ARC 4 para domar habitaciones sin tratar.",
       bestFor: {en:"Untreated desks",es:"Escritorios sin tratar"},
       facts: [
         {"icon":"speaker","value":"3\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
@@ -8936,8 +8939,9 @@ var GUIDE_PRODUCT_OVERRIDES = {
       ]
     },
     372: {
+      desc: "5-inch bi-amplified near-field monitor with an MDE cast aluminium enclosure and DCW waveguide. It offers 100 W of class D, an Iso-Pod mount and rear room switches, achieving ±2 dB linearity in compact studios.",
+      desc_es: "Monitor de campo cercano biamplificado de 5 pulgadas con recinto de aluminio fundido MDE y guía de ondas DCW. Ofrece 100 W en clase D, soporte Iso-Pod e interruptores traseros de sala, logrando una linealidad de ±2 dB en estudios compactos.",
       bestFor: {en:"Pro reference monitoring",es:"Referencia profesional"},
-      desc_es: "Un monitor de campo cercano biamplificado compacto con la caja de aluminio fundido MDE de Genelec y la guía de ondas DCW, ofreciendo una referencia de estudio fiable con precisión de ±2 dB.",
       facts: [
         {"icon":"speaker","value":"5\" (130 mm)","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
         {"icon":"gauge","value":"100 W Class D (50 W + 50 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
@@ -8945,6 +8949,8 @@ var GUIDE_PRODUCT_OVERRIDES = {
       ]
     },
     633: {
+      desc: "5-inch bi-amplified monitor with a Kevlar cone, 55 W of class D and a slotted front port to place it against the wall. It includes a rear LCD screen with 25 equalisation profiles and three sound modes (Mix, Focus and Create).",
+      desc_es: "Monitor biamplificado de 5 pulgadas con cono de Kevlar, 55 W en clase D y puerto ranurado frontal para pegarlo a la pared. Incorpora pantalla LCD trasera con 25 perfiles de ecualización y tres modos sonoros (Mix, Focus y Create).",
       bestFor: {en:"Budget DSP controls",es:"Controles DSP económicos"},
       facts: [
         {"icon":"speaker","value":"5\" Kevlar","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
@@ -8953,6 +8959,8 @@ var GUIDE_PRODUCT_OVERRIDES = {
       ]
     },
     303: {
+      desc: "Ultracompact 3-inch monitor that keeps the cast aluminium enclosure, ±2.5 dB precision and ISS saving mode of its bigger siblings. With 50 W of total power in just 19.5 cm, it is the ideal reference for minimal spaces.",
+      desc_es: "Monitor ultracompacto de 3 pulgadas que conserva el recinto de aluminio fundido, la precisión de ±2,5 dB y el modo de ahorro ISS de sus hermanos mayores. Con 50 W totales en solo 19,5 cm, es la referencia ideal para espacios mínimos.",
       bestFor: {en:"Ultracompact reference",es:"Referencia ultracompacta"},
       facts: [
         {"icon":"speaker","value":"3\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
@@ -8961,6 +8969,8 @@ var GUIDE_PRODUCT_OVERRIDES = {
       ]
     },
     306: {
+      desc: "Ultracompact desktop system that integrates the D-ART ribbon tweeter and 3.5-inch aluminium woofers with a double passive radiator. It delivers 240 W of peak per pair with direct USB-C connection and fits next to any laptop.",
+      desc_es: "Sistema de escritorio ultracompacto que integra el tweeter de cinta D-ART y woofers de aluminio de 3,5 pulgadas con doble radiador pasivo. Entrega 240 W pico por pareja con conexión USB-C directa y cabe junto a cualquier portátil.",
       bestFor: {en:"Desk next to a bare wall",es:"Escritorio junto a pared"},
       facts: [
         {"icon":"speaker","value":"3.5\" aluminum","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
@@ -8969,8 +8979,9 @@ var GUIDE_PRODUCT_OVERRIDES = {
       ]
     },
     307: {
+      desc: "Near-field monitor designed to work against the wall and the computer screen. It features 4.5-inch woofers, a front port, Boundary EQ filters against desk bounces and 160 W of class D with USB-C and Bluetooth connection.",
+      desc_es: "Monitor de campo cercano diseñado para trabajar pegado a la pared y a la pantalla del ordenador. Equipa woofers de 4,5 pulgadas, puerto frontal, filtros Boundary EQ contra rebotes de mesa y 160 W en clase D con conexión USB-C y Bluetooth.",
       bestFor: {en:"Wall-adjacent near-field",es:"Campo cercano junto a pared"},
-      desc_es: "El Kali Audio LP-UNF es un monitor de campo cercano compacto diseñado para colocarse cerca de paredes y pantallas, con un woofer de 4,5 pulgadas y un tweeter textil de 1 pulgada.",
       facts: [
         {"icon":"speaker","value":"4.5\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
         {"icon":"gauge","value":"160 W Class D (pair)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
@@ -8978,6 +8989,8 @@ var GUIDE_PRODUCT_OVERRIDES = {
       ]
     },
     684: {
+      desc: "5.25-inch bi-amplified monitor with 80 W of class AB, a front port and an EBM waveguide. Its narrow 60-degree vertical dispersion avoids desk bounces without relying on apps, going down to 48 Hz.",
+      desc_es: "Monitor biamplificado de 5,25 pulgadas y 80 W en clase AB con puerto frontal y guía de ondas EBM. Su dispersión vertical estrecha de 60 grados evita los rebotes en el escritorio sin depender de apps, bajando hasta los 48 Hz.",
       bestFor: {en:"Wide budget sweet spot",es:"Punto ideal amplio"},
       facts: [
         {"icon":"speaker","value":"5.25\" woven composite","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
@@ -8986,6 +8999,8 @@ var GUIDE_PRODUCT_OVERRIDES = {
       ]
     },
     116: {
+      desc: "Renewed version of the classic 5-inch monitor with a silk-dome tweeter, front Slip Stream port and Image Control waveguide. Its 86 W of class D and 81 DSP room adjustments make it easy to adapt to small desks.",
+      desc_es: "Versión renovada del clásico monitor de 5 pulgadas con tweeter de cúpula de seda, puerto frontal Slip Stream y guía de ondas Image Control. Sus 86 W en clase D y sus 81 ajustes DSP de sala permiten adaptarlo fácilmente a escritorios pequeños.",
       bestFor: {en:"Compact near-field mixing",es:"Campo cercano compacto"},
       facts: [
         {"icon":"speaker","value":"5\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
@@ -8994,11 +9009,34 @@ var GUIDE_PRODUCT_OVERRIDES = {
       ]
     },
     632: {
+      desc: "5-inch reference standard with direct, revealing mids that help your mixes translate well to any system. Its 70 W of bi-amplification and the Room Control and High Trim controls trim the bass next to the wall.",
+      desc_es: "Estándar de referencia de 5 pulgadas con medios directos y reveladores que ayudan a que tus mezclas se trasladen bien a cualquier equipo. Sus 70 W biamplificados y los controles Room Control y High Trim recortan los graves junto a la pared.",
       bestFor: {en:"Mix translation standard",es:"Estándar de traslación"},
       facts: [
         {"icon":"speaker","value":"5\" cone","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
         {"icon":"gauge","value":"70 W (45 W + 25 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
         {"icon":"freq","value":"54 Hz – 30 kHz (-10 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    }
+,
+    117: {
+      desc: "6.5-inch monitor with excellent value for money, a front bass-reflex port and rear Boundary EQ switches. It avoids bass build-up next to the wall and offers a neutral 47 Hz to 21 kHz (±3 dB) response.",
+      desc_es: "Monitor de 6,5 pulgadas con excelente relación calidad-precio, puerto bass-reflex frontal e interruptores traseros Boundary EQ. Evita la acumulación de graves junto a la pared y ofrece una respuesta neutra de 47 Hz a 21 kHz (±3 dB).",
+      bestFor: {en:"Best value with front port",es:"Mejor calidad-precio con puerto frontal"},
+      facts: [
+        {"icon":"speaker","value":"6.5\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"80 W (40 W + 40 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"47 Hz – 21 kHz (±3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    308: {
+      desc: "Compact reference monitor with two 3.5-inch woofers and a 1-inch tweeter in a D'Appolito design. It reduces desk and ceiling bounces at close distance, delivering 200 W RMS per pair with series ARC automatic calibration included.",
+      desc_es: "Monitor de referencia compacto con dos woofers de 3,5 pulgadas y tweeter de 1 pulgada en diseño D'Appolito. Reduce los rebotes en mesa y techo a corta distancia, entregando 200 W RMS por pareja con calibración automática ARC incluida de serie.",
+      bestFor: {en:"Desk and ceiling bounce control",es:"Control de rebotes en mesa y techo"},
+      facts: [
+        {"icon":"speaker","value":"2 x 3.5\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"200 W RMS (pair)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"36 Hz – 32 kHz (-10 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
       ]
     }
   },
