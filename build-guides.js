@@ -8879,6 +8879,28 @@ var GUIDE_PRODUCT_OVERRIDES = {
       ]
     }
   },
+  'atc-vs-genelec': {
+    222: {
+      desc: "3-way active monitor handbuilt in England with the legendary SM75-150 soft-dome midrange transducer. Its sealed enclosure with a 6.5-inch woofer and dual-suspension tweeter offers the utmost mid-frequency precision for mixing and mastering.",
+      desc_es: "Monitor activo de 3 vías fabricado a mano en Inglaterra con el legendario transductor de medios de cúpula blanda SM75-150. Su recinto sellado con woofer de 6,5\" y tweeter de doble suspensión ofrece la máxima precisión en frecuencias medias para mezcla y masterización.",
+      bestFor: {en:"Mixing and mastering reference",es:"Referencia de mezcla y masterización"},
+      facts: [
+        {"icon":"speaker","value":{"en":"6.5\" / 164 mm","es":"6,5\" / 164 mm"},"label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":{"en":"242 W total","es":"242 W en total"},"label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":{"en":"47 Hz – 25 kHz","es":"47 Hz – 25 kHz"},"label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    331: {
+      desc: "Finnish 3-way point-source coaxial monitor with hidden woofers, minimal diffraction and 550 W of class D power. It reaches a maximum SPL of 113 dB and lets you adapt its acoustic response to any room via the GLM AutoCal DSP calibration system.",
+      desc_es: "Monitor coaxial finlandés de 3 vías y fuente puntual con woofers ocultos, mínima difracción y 550 W de potencia en clase D. Alcanza un SPL máximo de 113 dB y permite adaptar su respuesta acústica a cualquier sala mediante el sistema de calibración DSP GLM AutoCal.",
+      bestFor: {en:"Room-calibrated reference mixing",es:"Mezcla de referencia calibrada a la sala"},
+      facts: [
+        {"icon":"speaker","value":{"en":"Dual 8.6\" x 4\" obround","es":"Doble ovalado 8,6\" x 4\""},"label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":{"en":"550 W (250 W + 150 W + 150 W)","es":"550 W (250 W + 150 W + 150 W)"},"label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":{"en":"38 Hz – 20 kHz (±1.5 dB)","es":"38 Hz – 20 kHz (±1,5 dB)"},"label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    }
+  },
   'adam-vs-genelec': {
     21: {
       desc: "Latest-generation 2-way monitor with a 7-inch woofer and folded X-ART ribbon tweeter. It offers ultra-fast transient response, a 3D image, three Voicing equalisation profiles and a front bass-reflex port to place it close to the wall.",
