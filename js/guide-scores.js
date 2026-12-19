@@ -529,6 +529,7 @@ var GUIDE_SCORES = {
     "KRK Rokit 7 G5": 8.9,
     "JBL 305P MkII": 8.8,
     "Kali Audio IN-UNF": 8.7,
+    "Yamaha HS8S": 8.0,
     "Genelec 8351B SAM Monitor de Estudio Coaxial de 3 Vías": 9.8,
     "Genelec 8351B SAM 3-Way Coaxial Studio Monitor": 9.8,
     "Genelec 8351B SAM": 9.8
