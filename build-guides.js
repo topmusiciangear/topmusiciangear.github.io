@@ -6707,10 +6707,7 @@ const TEST_SHOP_BTN = {
       amazon: "https://www.amazon.com/Focal-Professional-Alpha-Studio-Monitors/dp/B0989ZV9BH",
       musicstore: "https://www.musicstore.com/en_OE/EUR/Focal-Alpha-65-Evo/art-REC0015459-000",
       zzounds: "https://www.zzounds.com/item--FOLALPHA65EVO"
-    },
-    oos: [
-      "andertons"
-    ]
+    }
   },
   646: {
     prices: {
@@ -9063,7 +9060,7 @@ var GUIDE_PRODUCT_OVERRIDES = {
     },
     645: {
       desc: "6.5-inch active monitor with a Slatefiber carbon-fibre cone and an inverted aluminium dome tweeter. Its 80 W of class D and double front bass-reflex port offer open mids and controlled bass under $500 per unit.",
-      desc_es: "Monitor activo de 6,5 pulgadas con cono de fibra de carbono Slatefiber y tweeter de cúpula invertida de aluminio. Sus 80 W en clase D y su doble puerto bass-reflex frontal ofrecen medios abiertos y graves controlados por debajo de 500 $ la unidad.",
+      desc_es: "Monitor activo de 6,5 pulgadas con cono de fibra de carbono Slatefiber y tweeter de cúpula invertida de aluminio. Sus 80 W en clase D y su doble puerto bass-reflex frontal ofrecen medios abiertos y graves controlados por debajo de $500 la unidad.",
       bestFor: {en:"Natural mids and tonal balance",es:"Medios naturales y equilibrio tonal"},
       facts: [
         {"icon":"speaker","value":"6.5\" Slatefiber","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},

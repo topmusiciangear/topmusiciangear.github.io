@@ -5340,10 +5340,7 @@ const TEST_SHOP_BTN = {
       amazon: "https://www.amazon.com/Focal-Professional-Alpha-Studio-Monitors/dp/B0989ZV9BH",
       musicstore: "https://www.musicstore.com/en_OE/EUR/Focal-Alpha-65-Evo/art-REC0015459-000",
       zzounds: "https://www.zzounds.com/item--FOLALPHA65EVO"
-    },
-    oos: [
-      "andertons"
-    ]
+    }
   },
   646: {
     prices: {
