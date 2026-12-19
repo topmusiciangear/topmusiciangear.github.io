@@ -8879,6 +8879,28 @@ var GUIDE_PRODUCT_OVERRIDES = {
       ]
     }
   },
+  'adam-vs-genelec': {
+    21: {
+      desc: "Latest-generation 2-way monitor with a 7-inch woofer and folded X-ART ribbon tweeter. It offers ultra-fast transient response, a 3D image, three Voicing equalisation profiles and a front bass-reflex port to place it close to the wall.",
+      desc_es: "Monitor de 2 vías de última generación con woofer de 7 pulgadas y tweeter de cinta plegada X-ART. Ofrece respuesta a los transitorios ultrarrápida, imagen 3D, tres perfiles Voicing de ecualización y puerto bass-reflex frontal para colocarlo cerca de la pared.",
+      bestFor: {en:"Detailed nearfield mixing",es:"Campo cercano con detalle"},
+      facts: [
+        {"icon":"speaker","value":"7\" MLM","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":{"en":"130 W RMS (110 W + 20 W)","es":"130 W RMS (110 W + 20 W)"},"label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":{"en":"44 Hz – 41 kHz","es":"44 Hz – 41 kHz"},"label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    22: {
+      desc: "Reference studio monitor with a cast aluminium enclosure, 6.5-inch woofer and metal dome tweeter. Its Directivity Control waveguide orders the dispersion off the central axis, while the rear controls adjust bass and treble to your room.",
+      desc_es: "Monitor de estudio de referencia con recinto de aluminio fundido, woofer de 6,5 pulgadas y tweeter de cúpula metálica. Su guía de ondas Directivity Control ordena la dispersión fuera del eje central, mientras que los controles traseros ajustan graves y agudos a tu sala.",
+      bestFor: {en:"Small-room reference mixing",es:"Referencia en salas pequeñas"},
+      facts: [
+        {"icon":"speaker","value":{"en":"6.5\" / 165 mm","es":"6,5\" / 165 mm"},"label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":{"en":"90 W bass + 90 W treble","es":"90 W graves + 90 W agudos"},"label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":{"en":"48 Hz – 20 kHz (±2 dB)","es":"48 Hz – 20 kHz (±2 dB)"},"label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    }
+  },
   'dt70-ie-vs-se535': {
     9017: {
       desc: "Professional in-ear monitors with a low-distortion TESLA.11 dynamic driver: linear Fletcher-Munson-style response for mixing and critical listening, 16-ohm impedance suitable for any source, 39 dBA of isolation and IP68 certification. Handmade in Germany.",
