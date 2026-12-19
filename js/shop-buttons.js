@@ -771,19 +771,13 @@ const TEST_SHOP_BTN = {
     },
   },
   116: {
-    prices: {
-      amazon: "$129.00",
-      andertons: "£112.00",
-      gear4music: "£163.00",
-      musicstore: "€155.00"
-    },
-    urls: {
-      zzounds: "https://www.zzounds.com/a--925521/item--JBLLSR305PMKII"
-    },
-    oos: [
-      "zzounds"
-    ]
-  },
+     prices: {
+       amazon: "$199.00",
+       andertons: "£165.00",
+       gear4music: "£165.00",
+       musicstore: "€195.00"
+     }
+   },
   117: {
     prices: {
       amazon: "$249.00",
