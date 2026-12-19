@@ -1177,8 +1177,8 @@ var GUIDE_SCORES = {
   "Ultimate Support MS-100 Studio Monitor Stands (Pair)": 8.7
  },
  "nord-stage-4-vs-montage-m8x": {
-  "Nord Stage 4 88": 9.7,
-  "Yamaha Montage M8x": 9.6
+  "Nord Stage 4 88": 9.8,
+  "Yamaha Montage M8x": 9.7
  },
  "nx912-vs-pxm12mp": {
   "RCF NX 912-SMA": 9.5,

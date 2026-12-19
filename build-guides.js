@@ -8816,6 +8816,28 @@ var onlyIds = process.env.ONLY_GUIDES ? process.env.ONLY_GUIDES.split(',') : nul
 // OVERRIDES POR GUIA: textos de tarjeta/facts especificos de UNA guia para productos que
 // aparecen en varias (REGLA: cada guia tiene su texto unico; products.json NUNCA cambia por esto).
 var GUIDE_PRODUCT_OVERRIDES = {
+  'nord-stage-4-vs-montage-m8x': {
+    11: {
+      desc: "The reference stage piano. Triple Sensor weighted keyboard, seamless transitions and Nord\\u2019s mythical piano, organ and synthesizer engines in one single instrument. Its four gigabytes of piano sample memory accompany independent sections with physical controls to adjust everything instantly.",
+      desc_es: "El piano de escenario de referencia. Teclado contrapesado de triple sensor, transiciones sin cortes y los m\u00edticos motores de piano, \u00f3rgano y sintetizador de Nord en un mismo instrumento. Sus 4 GB de memoria para muestras de piano acompa\u00f1an a secciones independientes con controles f\u00edsicos para ajustarlo todo al instante.",
+      bestFor: {en:"Stage Performance",es:"Tocar en vivo y escenario"},
+      facts: [
+        {"icon":"keyboard","value":"88 contrapesadas (Triple Sensor)","label":{"en":"Keys & action","es":"Teclas y acci\u00f3n"},"tone":"good"},
+        {"icon":"weight","value":"19.6 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"},
+        {"icon":"wave","value":"Piano + Organ + Wave 2 Synth","label":{"en":"Sound engines","es":"Motores de sonido"},"tone":"good"}
+      ]
+    },
+    639: {
+      desc: "Yamaha\\u2019s most powerful workstation for complex live and studio arrangements: 88 GEX weighted keys with polyphonic aftertouch, triple AN-X, AWM2 and FM-X engine, Super Knob control and balanced outputs with assignable auxiliary sends. Its 28.1 kg require a flight case and help to move it.",
+      desc_es: "La workstation m\u00e1s potente de Yamaha para arreglos complejos en vivo y en estudio: 88 teclas contrapesadas GEX con aftertouch polif\u00f3nico, triple motor AN-X, AWM2 y FM-X, control Super Knob y salidas balanceadas con env\u00edos auxiliares asignables. Sus 28,1 kg piden flight case y ayuda para moverlo.",
+      bestFor: {en:"Production & Sound Design",es:"Producci\u00f3n en estudio y dise\u00f1o sonoro"},
+      facts: [
+        {"icon":"keyboard","value":"88 contrapesadas GEX","label":{"en":"Keys & action","es":"Teclas y acci\u00f3n"},"tone":"good"},
+        {"icon":"weight","value":"28.1 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"},
+        {"icon":"wave","value":"AN-X + AWM2 + FM-X","label":{"en":"Sound engines","es":"Motores de sonido"},"tone":"good"}
+      ]
+    }
+  },
   'best-synthesizers': {
     143: {
       desc: "The reference monophonic and paraphonic analog synthesizer. It mounts 37 standard-size keys with the classic Moog ladder filter, two oscillators with mixer and the characteristic sound that defined electronic music. This version incorporates the Multidrive saturation circuit, greater dynamic headroom and a more expressive keyboard than its predecessor.",
