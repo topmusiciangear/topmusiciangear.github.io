@@ -546,8 +546,8 @@ var GUIDE_SCORES = {
     "JBL 305P MkIII": 9,
     "ADAM Audio D3V": 8.9,
     "Kali Audio LP-UNF": 8.9,
-    "PreSonus Eris Studio 5": 8.8,
-    "Yamaha HS5": 8.7,
+    "PreSonus Eris Studio 5": 8.7,
+    "Yamaha HS5": 8.8,
     "ADAM Audio T5V": 8
   },
  "best-multi-effects-pedals": {
