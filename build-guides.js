@@ -8931,7 +8931,7 @@ var GUIDE_PRODUCT_OVERRIDES = {
     },
     637: {
       desc: "Roland\u2019s high-end stage piano, with a hybrid wood and plastic PHA-50 keyboard, independent V-Piano and SuperNATURAL engines, 8 assignable zones to combine it with a computer and balanced XLR outputs; designed for pianists looking for the most faithful touch live.",
-      desc_es: "El piano de escenario de gama alta de Roland, con teclado h\u00edbrido de madera y pl\u00e1stico PHA-50, motores independientes V-Piano y SuperNATURAL, 8 zonas asignables para combinarlo con un ordenador y salidas XLR balanceadas; pensado para pianistas que buscan el tacto m\u00e1s fiel en directo.",
+      desc_es: "El piano de escenario de gama alta de Roland, con teclado h\u00edbrido de madera y pl\u00e1stico PHA-50, motores independientes V-Piano y SuperNATURAL, 8 zonas asignables para combinarlo con un ordenador y salidas XLR balanceadas; pensado para pianistas que buscan el tacto m\u00e1s fiel en vivo.",
       bestFor: {en:"Piano realism & hybrid rigs",es:"Tacto de piano y uso con port\u00e1til"},
       facts: [
         {"icon":"keyboard","value":"88 h\u00edbridas de madera PHA-50","label":{"en":"Keys & action","es":"Teclas y acci\u00f3n"},"tone":"good"},

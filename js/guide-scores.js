@@ -719,14 +719,14 @@ var GUIDE_SCORES = {
  },
  "best-stage-keyboards": {
   "Nord Stage 4 88": 9.8,
-  "Roland RD-2000 EX": 9.3,
-  "Yamaha YC88": 9.2,
-  "Yamaha Montage M8x": 9.8,
-  "Roland Fantom 8 EX": 9.4,
-  "Nord Electro 7 61": 9.1,
-  "Korg Grandstage X": 9,
-  "Arturia AstroLab 61": 8.9,
-  "Yamaha CK88": 8.7
+  "Roland RD-2000 EX": 9.4,
+  "Yamaha YC88": 9.3,
+  "Yamaha Montage M8x": 9.7,
+  "Roland Fantom 8 EX": 9.5,
+  "Nord Electro 7 61": 9.2,
+  "Korg Grandstage X": 9.1,
+  "Arturia AstroLab 61": 9,
+  "Yamaha CK88": 8.9
  },
  "best-synth-vsts": {
   "Arturia Pigments 7": 9.8,
