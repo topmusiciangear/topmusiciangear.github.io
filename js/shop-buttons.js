@@ -4626,6 +4626,10 @@ const TEST_SHOP_BTN = {
     },
     oos: ["amazon"]
   },
+  9042: {
+    prices: { zzounds: "$439.00" },
+    urls: { zzounds: "https://www.zzounds.com/item--AUTATHE70?siid=183377" }
+  },
   9018: {
     prices: { gear4music: "£377.00", zzounds: "$419.00", andertons: "£407.00", musicstore: "€448.00" },
     urls: {
