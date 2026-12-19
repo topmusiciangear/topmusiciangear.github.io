@@ -398,18 +398,12 @@ var GUIDE_SCORES = {
  },
  "best-in-ear-monitors": {
   "Shure SE846 Gen 2": 9.8,
-  "Sennheiser IE 900": 9.7,
-  "Sennheiser ew IEM G4-TWIN-E": 9.6,
-  "Sistema In-Ear Inalámbrico Xvive U4": 9.1,
-  "Xvive U4 Wireless In-Ear Monitor System": 9.1,
-  "Sistema In-Ear Inalámbrico Xvive U4R4 (4 Receptores)": 9.2,
-  "Xvive U4R4 Wireless IEM System (4 Receivers)": 9.2,
-  "Sistema Estéreo Inalámbrico Sennheiser EW IEM G4": 9.8,
-  "Sennheiser EW IEM G4 Stereo Wireless System": 9.8,
-  "Sistema Estéreo UHF Phenyx Pro PTM-10": 8.9,
-  "Phenyx Pro PTM-10 UHF Stereo IEM System": 8.9,
-  "Sistema Inalámbrico Sennheiser XSW IEM": 9.4,
-  "Sennheiser XSW IEM Wireless System": 9.4
+  "Beyerdynamic DT 70 IE": 9.6,
+  "Shure SE535": 9.4,
+  "Audio-Technica ATH-E70": 9.3,
+  "Shure SE425": 9.1,
+  "Sennheiser IE 100 Pro": 9,
+  "Shure SE215": 8.9
  },
  "best-instrument-mics": {
   "Shure SM57": 9.8,

@@ -37097,5 +37097,277 @@
       "en": "Classic passive Jazz",
       "es": "Jazz pasivo de corte clásico"
     }
+  },
+  {
+    "id": 9040,
+    "title": "Shure SE846 Gen 2",
+    "title_es": "Shure SE846 Gen 2",
+    "brand": "Shure",
+    "category": "in_ear_monitors",
+    "price": 999,
+    "rating": 4.8,
+    "reviews": 120,
+    "badge": "topQuality",
+    "desc": "The undisputed king of professional in-ear monitors: four balanced armature drivers with a real low-pass filter that works like an internal subwoofer, plus interchangeable nozzles to swap the sound signature (balanced, warm, bright or extended). Up to 37 dB of isolation, reinforced detachable MMCX cable and 9-ohm impedance.",
+    "desc_es": "El rey indiscutible de los monitores in-ear profesionales: cuatro drivers de armadura balanceada con un filtro paso bajo real que funciona como un subwoofer interno, ademas boquillas intercambiables para cambiar el perfil sonoro (equilibrado, calido, brillante o extendido). Aislamiento de hasta 37 dB, cable MMCX desmontable reforzado e impedancia de 9 ohmios.",
+    "img": "img/products/144a689ca2.webp",
+    "stores": {
+      "gear4music": "https://www.gear4music.com/PA-DJ-and-Lighting/Shure-SE846-Professional-Sound-Isolating-Earphones-Gen-2/51TZ",
+      "zzounds": "https://www.zzounds.com/item--SHUSE846G2",
+      "amazon": "https://www.amazon.com/dp/B0B9CJ9JR3",
+      "andertons": "https://www.andertons.co.uk/shure-se846-generation-2-professional-sound-isolating-earphones-clear",
+      "musicstore": "https://musicstore.com/en_US/USD/Shure-SE846/art-PAH0020299-000"
+    },
+    "oos": [
+      "andertons"
+    ],
+    "score": 9.8,
+    "bestFor": {
+      "en": "Professional touring and studio",
+      "es": "Giras y estudio profesional"
+    },
+    "facts": [
+      {
+        "icon": "signal",
+        "value": "4 BA drivers",
+        "label": {
+          "en": "Drivers",
+          "es": "Drivers"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "layers",
+        "value": "37 dB",
+        "label": {
+          "en": "Isolation",
+          "es": "Aislamiento"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "bolt",
+        "value": "9 Ω",
+        "label": {
+          "en": "Impedance",
+          "es": "Impedancia"
+        },
+        "tone": "good"
+      }
+    ]
+  },
+  {
+    "id": 9041,
+    "title": "Shure SE425",
+    "title_es": "Shure SE425",
+    "brand": "Shure",
+    "category": "in_ear_monitors",
+    "price": 269,
+    "rating": 4.5,
+    "reviews": 85,
+    "badge": null,
+    "desc": "Dual high-definition microdrivers with an internal crossover: a dedicated tweeter and woofer per side deliver accurate, natural sound with deep bass. Up to 37 dB of isolation, detachable Kevlar-reinforced cable and 22-ohm impedance. The perfect choice for stage monitoring and everyday listening.",
+    "desc_es": "Doble driver de alta definicion con cruce interno: un tweeter y un woofer dedicados por lado ofrecen un sonido preciso y natural con graves profundos. Aislamiento de hasta 37 dB, cable desmontable reforzado con Kevlar e impedancia de 22 ohmios. La opcion perfecta para monitoreo en escenario y escucha diaria.",
+    "img": "img/products/a73cf2cbfc.webp",
+    "stores": {
+      "gear4music": "https://www.gear4music.com/PA-DJ-and-Lighting/Shure-SE425-Sound-Isolating-Earphones-Clear/J35",
+      "zzounds": "https://www.zzounds.com/item--SHUSE425",
+      "amazon": "https://www.amazon.com/dp/B003NSBKSC",
+      "musicstore": "https://musicstore.com/en_US/USD/Shure-SE425/art-PAH0020297-000"
+    },
+    "score": 9.1,
+    "bestFor": {
+      "en": "Stage monitoring with dual drivers",
+      "es": "Monitoreo de escenario con doble driver"
+    },
+    "facts": [
+      {
+        "icon": "signal",
+        "value": "2 BA drivers",
+        "label": {
+          "en": "Drivers",
+          "es": "Drivers"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "layers",
+        "value": "37 dB",
+        "label": {
+          "en": "Isolation",
+          "es": "Aislamiento"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "bolt",
+        "value": "22 Ω",
+        "label": {
+          "en": "Impedance",
+          "es": "Impedancia"
+        },
+        "tone": "good"
+      }
+    ]
+  },
+  {
+    "id": 9042,
+    "title": "Audio-Technica ATH-E70",
+    "title_es": "Audio-Technica ATH-E70",
+    "brand": "Audio-Technica",
+    "category": "in_ear_monitors",
+    "price": 439,
+    "rating": 4.5,
+    "reviews": 65,
+    "badge": null,
+    "desc": "Audio-Technica's flagship in-ear monitor with three balanced armature drivers and a much flatter, more analytical response than similarly priced Shure models. Highly sought after by producers and live sound engineers looking for neutrality. Detachable A2DC cable and 39-ohm impedance.",
+    "desc_es": "El modelo estrella de Audio-Technica con tres drivers de armadura balanceada y una respuesta mucho mas plana y analitica que los Shure de precio similar. Muy buscado por productores e ingenieros de directo que buscan neutralidad. Cable desmontable A2DC e impedancia de 39 ohmios.",
+    "img": "img/products/9798512ff9.webp",
+    "stores": {
+      "gear4music": "https://www.gear4music.com/PA-DJ-and-Lighting/Audio-Technica-ATH-E70-Professional-In-Ear-Monitor-Earphones/1GWS",
+      "zzounds": "https://www.zzounds.com/a--3998326/sid--bestinearmonitorsmusicians/item--AUTATHE70",
+      "amazon": "https://www.amazon.com/dp/B01AXSYIVA",
+      "andertons": "https://www.andertons.co.uk/recording/headphones/earphones/audio-technica-ath-e70-in-ear-monitor-headphones"
+    },
+    "score": 9.3,
+    "bestFor": {
+      "en": "Mixing and balanced monitoring",
+      "es": "Mezcla y monitoreo equilibrado"
+    },
+    "facts": [
+      {
+        "icon": "signal",
+        "value": "3 BA drivers",
+        "label": {
+          "en": "Drivers",
+          "es": "Drivers"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "layers",
+        "value": "A2DC cable",
+        "label": {
+          "en": "Cable",
+          "es": "Cable"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "bolt",
+        "value": "39 Ω",
+        "label": {
+          "en": "Impedance",
+          "es": "Impedancia"
+        },
+        "tone": "good"
+      }
+    ]
+  },
+  {
+    "id": 9043,
+    "title": "Sennheiser IE 100 Pro",
+    "title_es": "Sennheiser IE 100 Pro",
+    "brand": "Sennheiser",
+    "category": "in_ear_monitors",
+    "price": 109,
+    "rating": 4.2,
+    "reviews": 200,
+    "badge": null,
+    "desc": "For around 100 euros it offers clarity, comfort and tonal balance superior to the classic entry-level models, making it ideal both for live musicians and for producing at home without listening fatigue. Its innovative 10 mm broadband dynamic transducer delivers powerful, precise monitoring.",
+    "desc_es": "Por unos 100 euros ofrece una claridad, comodidad y equilibrio tonal superiores a los clasicos de entrada, siendo ideal tanto para musicos en vivo como para producir en casa sin fatiga auditiva. Su innovador transductor dinamico de banda ancha de 10 mm ofrece una monitorizacion potente y precisa.",
+    "img": "img/products/a06278feff.webp",
+    "stores": {
+      "gear4music": "https://www.gear4music.com/PA-DJ-and-Lighting/Sennheiser-IE-100-Pro-In-Ear-Monitors-Black/3Q6H",
+      "amazon": "https://www.amazon.com/dp/B08TCKRRMD"
+    },
+    "score": 9,
+    "bestFor": {
+      "en": "Best value to start with clean sound",
+      "es": "Mejor relacion calidad-precio para empezar"
+    },
+    "facts": [
+      {
+        "icon": "signal",
+        "value": "10 mm dynamic",
+        "label": {
+          "en": "Driver",
+          "es": "Driver"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "layers",
+        "value": "26 dB",
+        "label": {
+          "en": "Isolation",
+          "es": "Aislamiento"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "bolt",
+        "value": "20 Ω",
+        "label": {
+          "en": "Impedance",
+          "es": "Impedancia"
+        },
+        "tone": "good"
+      }
+    ]
+  },
+  {
+    "id": 9044,
+    "title": "Shure SE215",
+    "title_es": "Shure SE215",
+    "brand": "Shure",
+    "category": "in_ear_monitors",
+    "price": 119,
+    "rating": 4.4,
+    "reviews": 500,
+    "badge": null,
+    "desc": "The best-selling in-ear earphone in history for musicians switching from floor monitors on a tight budget. Up to 37 dB of isolation and its shielded MMCX cable make it nearly indestructible for rehearsals and weekend gigs. Single dynamic MicroDriver with deep, clear bass.",
+    "desc_es": "El auricular in-ear mas vendido de la historia para musicos que abandonan los monitores de suelo con presupuesto ajustado. Su aislamiento de hasta 37 dB y su cable MMCX blindado lo hacen casi indestructible en ensayos y bolos de fin de semana. Driver dinamico MicroDriver unico con graves profundos y claros.",
+    "img": "img/products/b5313eaf24.webp",
+    "stores": {
+      "gear4music": "https://www.gear4music.com/PA-DJ-and-Lighting/Shure-SE215-Sound-Isolating-Earphones-Clear/PD2",
+      "zzounds": "https://www.zzounds.com/item--SHUSE215",
+      "amazon": "https://www.amazon.com/dp/B004PO10E2",
+      "andertons": "https://www.andertons.co.uk/shure-se215-sound-isolating-earphones-in-clear"
+    },
+    "score": 8.9,
+    "bestFor": {
+      "en": "Budget stage standard",
+      "es": "Estándar económico de escenario"
+    },
+    "facts": [
+      {
+        "icon": "signal",
+        "value": "1 dynamic",
+        "label": {
+          "en": "Driver",
+          "es": "Driver"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "layers",
+        "value": "37 dB",
+        "label": {
+          "en": "Isolation",
+          "es": "Aislamiento"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "bolt",
+        "value": "17 Ω",
+        "label": {
+          "en": "Impedance",
+          "es": "Impedancia"
+        },
+        "tone": "good"
+      }
+    ]
   }
 ]
