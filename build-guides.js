@@ -8879,6 +8879,28 @@ var GUIDE_PRODUCT_OVERRIDES = {
       ]
     }
   },
+  'dt70-ie-vs-se535': {
+    9017: {
+      desc: "Professional in-ear monitors with a low-distortion TESLA.11 dynamic driver: linear Fletcher-Munson-style response for mixing and critical listening, 16-ohm impedance suitable for any source, 39 dBA of isolation and IP68 certification. Handmade in Germany.",
+      desc_es: "Monitores intrauriculares profesionales con driver dinámico TESLA.11 de baja distorsión: respuesta lineal tipo Fletcher-Munson para mezcla y escucha crítica, 16 ohmios de impedancia aptos para cualquier fuente, 39 dBA de aislamiento y certificación IP68. Fabricados a mano en Alemania.",
+      bestFor: {en:"Mixing and critical listening",es:"Mezcla y escucha crítica"},
+      facts: [
+        {"icon":"signal","value":"16 Ω","label":{"en":"Impedance","es":"Impedancia"},"tone":"good"},
+        {"icon":"layers","value":{"en":"113 dB SPL","es":"113 dB SPL"},"label":{"en":"Sensitivity","es":"Sensibilidad"},"tone":"good"},
+        {"icon":"microphone","value":{"en":"IP68, 39 dBA","es":"IP68, 39 dBA"},"label":{"en":"Durability & Isolation","es":"Durabilidad y aislamiento"},"tone":"good"}
+      ]
+    },
+    9018: {
+      desc: "Acoustic-isolating earphones with a triple driver: two woofers and a dedicated tweeter to deliver a spacious sound with deep bass, 119 dB of sensitivity, 36-ohm impedance and a Kevlar-reinforced detachable MMCX cable. A stage standard with up to 37 dB of attenuation.",
+      desc_es: "Auriculares con aislamiento acústico de triple driver: dos woofers y un tweeter dedicado para lograr un sonido amplio con graves profundos, 119 dB de sensibilidad, 36 ohmios de impedancia y cable MMCX desmontable reforzado con Kevlar. Un estándar sobre el escenario con hasta 37 dB de atenuación.",
+      bestFor: {en:"Stage monitoring with deep bass",es:"Monitoreo de escenario con graves profundos"},
+      facts: [
+        {"icon":"layers","value":{"en":"Triple armature","es":"Triple armadura"},"label":{"en":"Drivers","es":"Drivers"},"tone":"good"},
+        {"icon":"signal","value":"36 Ω","label":{"en":"Impedance","es":"Impedancia"},"tone":"good"},
+        {"icon":"microphone","value":{"en":"Up to 37 dB","es":"Hasta 37 dB"},"label":{"en":"Isolation","es":"Aislamiento"},"tone":"good"}
+      ]
+    }
+  },
   'best-wireless-iems': {
     349: {
       desc: "Professional-grade UHF stereo IEM system with true diversity reception, 1680 adjustable frequencies, a metal rack-format transmitter and included IE 4 earphones. The receiver always selects the antenna with the cleanest signal to avoid dropouts on large stages and lets several systems coexist without interference.",
