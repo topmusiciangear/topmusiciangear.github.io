@@ -8917,6 +8917,91 @@ var GUIDE_PRODUCT_OVERRIDES = {
       ]
     }
   },
+  'best-monitors-for-small-rooms': {
+    305: {
+      bestFor: {en:"DSP-calibrated precision",es:"Precisión con calibración DSP"},
+      desc_es: "El Neumann KH 80 DSP es el monitor más inteligente de esta guía — un campo cercano de 4 pulgadas con la misma guía de ondas MMD de los monitores de la serie 800 de Neumann, más un DSP que permite ajustar la respuesta a tu sala.",
+      facts: [
+        {"icon":"speaker","value":"4\" (100 mm)","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"120 W cont. / 150 W peak","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"57 Hz – 21 kHz (±3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    302: {
+      bestFor: {en:"Untreated desks",es:"Escritorios sin tratar"},
+      facts: [
+        {"icon":"speaker","value":"3\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"50 W RMS per speaker","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"42 Hz – 22 kHz (-10 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    372: {
+      bestFor: {en:"Pro reference monitoring",es:"Referencia profesional"},
+      desc_es: "Un monitor de campo cercano biamplificado compacto con la caja de aluminio fundido MDE de Genelec y la guía de ondas DCW, ofreciendo una referencia de estudio fiable con precisión de ±2 dB.",
+      facts: [
+        {"icon":"speaker","value":"5\" (130 mm)","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"100 W Class D (50 W + 50 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"47 Hz – 25 kHz (-6 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    633: {
+      bestFor: {en:"Budget DSP controls",es:"Controles DSP económicos"},
+      facts: [
+        {"icon":"speaker","value":"5\" Kevlar","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"55 W RMS (35 W + 20 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"54 Hz – 30 kHz (±3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    303: {
+      bestFor: {en:"Ultracompact reference",es:"Referencia ultracompacta"},
+      facts: [
+        {"icon":"speaker","value":"3\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"50 W (25 W + 25 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"74 Hz – 20 kHz (±2.5 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    306: {
+      bestFor: {en:"Desk next to a bare wall",es:"Escritorio junto a pared"},
+      facts: [
+        {"icon":"speaker","value":"3.5\" aluminum","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"240 W peak (pair)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"45 Hz – 23.2 kHz (-6 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    307: {
+      bestFor: {en:"Wall-adjacent near-field",es:"Campo cercano junto a pared"},
+      desc_es: "El Kali Audio LP-UNF es un monitor de campo cercano compacto diseñado para colocarse cerca de paredes y pantallas, con un woofer de 4,5 pulgadas y un tweeter textil de 1 pulgada.",
+      facts: [
+        {"icon":"speaker","value":"4.5\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"160 W Class D (pair)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"39 Hz – 25 kHz (-10 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    684: {
+      bestFor: {en:"Wide budget sweet spot",es:"Punto ideal amplio"},
+      facts: [
+        {"icon":"speaker","value":"5.25\" woven composite","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"80 W (45 W + 35 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"48 Hz – 20 kHz (-3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    116: {
+      bestFor: {en:"Compact near-field mixing",es:"Campo cercano compacto"},
+      facts: [
+        {"icon":"speaker","value":"5\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"86 W Class D (43 W + 43 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"55 Hz – 27 kHz (±3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    632: {
+      bestFor: {en:"Mix translation standard",es:"Estándar de traslación"},
+      facts: [
+        {"icon":"speaker","value":"5\" cone","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"70 W (45 W + 25 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"54 Hz – 30 kHz (-10 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    }
+  },
   'best-monitors': {
     19: {
       desc: "Reference mixing standard with an 8-inch mineralised polypropylene woofer, 1-inch dome tweeter and rear room controls. It offers a flat, honest response that goes low with authority and makes your mixes translate well to any system.",
