@@ -4349,45 +4349,41 @@
   },
   {
     "id": 116,
-    "title": "JBL 305P MkII",
-    "title_es": "JBL 305P MkII",
+    "title": "JBL 305P MkIII",
+    "title_es": "JBL 305P MkIII",
     "brand": "JBL",
     "category": "monitors",
-    "price": 149,
+    "price": 199,
     "rating": 4.6,
     "reviews": 12340,
     "badge": "bestSeller",
-    "desc": "The legendary budget monitor with JBL's Image Control Waveguide for a massive sweet spot and stunning stereo imaging. 5-inch woofer with patented Slip Stream port delivers tight, accurate bass in any room. Bass rolls off near 49 Hz, so bass-heavy genres may want a subwoofer.",
-    "desc_es": "El legendario monitor económico con la guía de onda Image Control de JBL para una zona de escucha amplísima y una imagen estéreo impresionante. Woofer de 5 pulgadas con puerto Slip Stream patentado ofrece graves ajustados y precisos.",
-    "img": "img/products/1e8b2aff76.webp",
+    "desc": "Renewed version of the classic 5-inch monitor with a redesigned silk-dome tweeter, front-firing Slip Stream port and JBL Image Control Waveguide. Its 86 W of Class D power and 81 DSP room-EQ combinations make it easy to adapt to desks and small rooms.",
+    "desc_es": "Versión renovada del clásico monitor de 5 pulgadas con tweeter de cúpula de seda rediseñado, puerto Slip Stream frontal y guía de ondas Image Control de JBL. Sus 86 W en clase D y sus 81 ajustes DSP de sala permiten adaptarlo fácilmente a escritorios y habitaciones pequeñas.",
+    "img": "img/products/e881076cbc.webp",
     "stores": {
-      "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FRecording-and-Computers%2FJBL-305P-MKII-Studio-Monitor%2F29WJ",
-      "musicstore": "https://www.awin1.com/cread.php?awinmid=63816&awinaffid=2891111&ued=https%3A%2F%2Fwww.musicstore.com%2Fen_OE%2FEUR%2FJBL-305P-MKII%2Fart-REC0013911-000",
-      "amazon": "https://www.amazon.com/dp/B077N2GQXC",
-      "andertons": "https://www.andertons.co.uk/jbl-305p-mkii-5-studio-monitor/",
-      "zzounds": "https://www.zzounds.com/a--925521/item--JBLLSR305PMKII"
+      "musicstore": "https://www.awin1.com/cread.php?awinmid=63816&awinaffid=2891111&ued=https%3A%2F%2Fwww.musicstore.com%2Fen_OE%2FEUR%2FJBL-305P-MkIII%2Fart-REC0017306-000",
+      "amazon": "https://www.amazon.com/dp/B0HK4QWXZX",
+      "andertons": "https://www.andertons.co.uk/jbl-305p-mkiii-5-powered-studio-monitor/"
     },
     "unit": "each",
     "unit_es": "cada uno",
-    "oos": [
-      "zzounds"
-    ],
+    "oos": [],
     "score": 9.2,
     "pros_es": [
-      "Image Control Waveguide brinda zona de escucha amplia y tolerante",
-      "Imagen estereo precisa y tridimensional",
-      "Precio muy accesible para home studios",
-      "Diseño compacto para escritorios pequeños"
+      "Guía de ondas Image Control con zona de escucha amplia y tolerante",
+      "81 combinaciones DSP de sala para adaptarlo a escritorio, pared o esquinas",
+      "Puerto Slip Stream frontal que facilita colocarlo cerca de la pared",
+      "Precio muy accesible para home studios"
     ],
     "cons_es": [
-      "Respuesta de graves limitada a 49 Hz",
-      "Puede sonar brillante en habitaciones sin tratar",
-      "Construccion de plastico menos robusta que gamas superiores",
-      "Sin calibracion de sala ni DSP"
+      "Respuesta de graves limitada a 55 Hz (±3 dB); revisa los subgraves con auriculares",
+      "Construcción de plástico menos robusta que gamas superiores",
+      "Cono de 5 pulgadas con menor pegada que monitores de 6,5 pulgadas",
+      "El ajuste DSP es manual por interruptores, sin calibración con micrófono"
     ],
     "bestFor": {
-      "en": "Compact nearfield mixing",
-      "es": "Nearfield compacto"
+      "en": "Compact near-field mixing",
+      "es": "Campo cercano compacto"
     },
     "facts": [
       {
@@ -4401,7 +4397,7 @@
       },
       {
         "icon": "gauge",
-        "value": "82W (41W + 41W)",
+        "value": "86 W Class D (43 W + 43 W)",
         "label": {
           "en": "Power",
           "es": "Potencia"
@@ -4410,7 +4406,7 @@
       },
       {
         "icon": "freq",
-        "value": "49 Hz – 20 kHz (±3 dB)",
+        "value": "55 Hz – 27 kHz (±3 dB)",
         "label": {
           "en": "Frequency response",
           "es": "Respuesta de frecuencia"

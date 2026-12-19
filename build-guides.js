@@ -9025,12 +9025,12 @@ var GUIDE_PRODUCT_OVERRIDES = {
       ]
     },
     116: {
-      desc: "Classic budget near-field monitor with a 5-inch woofer, rear Slip Stream port and JBL's Image Control waveguide. It stands out for offering a precise stereo image and a very wide optimal listening point at a hard-to-beat price.",
-      desc_es: "Clásico monitor económico de campo cercano con woofer de 5 pulgadas, puerto trasero Slip Stream y la guía de ondas Image Control de JBL. Destaca por ofrecer una imagen estéreo precisa y un punto de escucha óptimo muy amplio a un precio difícil de superar.",
+      desc: "Renewed version of the classic budget near-field monitor with a 5-inch woofer, front-firing Slip Stream port, JBL Image Control waveguide and 81 DSP room-EQ combinations. It stands out for offering a precise stereo image and a very wide optimal listening point at a hard-to-beat price.",
+      desc_es: "Versión renovada del clásico monitor económico de campo cercano con woofer de 5 pulgadas, puerto Slip Stream frontal, guía de ondas Image Control de JBL y 81 combinaciones DSP de sala. Destaca por ofrecer una imagen estéreo precisa y un punto de escucha óptimo muy amplio a un precio difícil de superar.",
       bestFor: {en:"Compact near-field mixing",es:"Campo cercano compacto"},
       facts: [
         {"icon":"speaker","value":"5\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
-        {"icon":"gauge","value":"82 W (41 W + 41 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"gauge","value":"86 W clase D (43 W + 43 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
         {"icon":"freq","value":"49 Hz – 20 kHz (±3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
       ]
     },
