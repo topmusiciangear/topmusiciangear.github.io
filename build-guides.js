@@ -8816,6 +8816,98 @@ var onlyIds = process.env.ONLY_GUIDES ? process.env.ONLY_GUIDES.split(',') : nul
 // OVERRIDES POR GUIA: textos de tarjeta/facts especificos de UNA guia para productos que
 // aparecen en varias (REGLA: cada guia tiene su texto unico; products.json NUNCA cambia por esto).
 var GUIDE_PRODUCT_OVERRIDES = {
+  'best-stage-keyboards': {
+    11: {
+      desc: "The reference stage piano. Triple Sensor weighted keyboard, seamless transitions and Nord\\u2019s mythical piano, organ and synthesizer engines in one single instrument. Four gigabytes of piano sample memory accompany independent sections with physical controls to adjust everything instantly.",
+      desc_es: "El piano de escenario de referencia. Teclado contrapesado de triple sensor, transiciones sin cortes y los míticos motores de piano, \u00f3rgano y sintetizador de Nord en un mismo instrumento. Sus 4 GB de memoria para muestras de piano acompa\u00f1an a secciones independientes con controles f\u00edsicos para ajustarlo todo al instante.",
+      bestFor: {en:"Pro touring & versatility",es:"Uso profesional todoterreno"},
+      facts: [
+        {"icon":"keyboard","value":"88 contrapesadas (Triple Sensor)","label":{"en":"Keys & action","es":"Teclas y acci\u00f3n"},"tone":"good"},
+        {"icon":"weight","value":"19.6 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"},
+        {"icon":"wave","value":"Piano + Organ + Wave 2 Synth","label":{"en":"Sound engines","es":"Motores de sonido"},"tone":"good"}
+      ]
+    },
+    639: {
+      desc: "Yamaha\\u2019s most powerful workstation for complex live arrangements: 88 GEX weighted keys with polyphonic aftertouch, triple AN-X, AWM2 and FM-X engine, Super Knob control and balanced outputs with assignable auxiliary sends. Its 28.1 kg require a flight case and help to move it.",
+      desc_es: "La workstation m\u00e1s potente de Yamaha para arreglos complejos en vivo: 88 teclas contrapesadas GEX con aftertouch polif\u00f3nico, triple motor AN-X, AWM2 y FM-X, control Super Knob y salidas balanceadas con env\u00edos auxiliares asignables. Sus 28,1 kg piden flight case y ayuda para moverlo.",
+      bestFor: {en:"Massive live orchestrations",es:"Orquestaciones y capas complejas"},
+      facts: [
+        {"icon":"keyboard","value":"88 contrapesadas GEX","label":{"en":"Keys & action","es":"Teclas y acci\u00f3n"},"tone":"good"},
+        {"icon":"weight","value":"28.1 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"},
+        {"icon":"wave","value":"AN-X + AWM2 + FM-X","label":{"en":"Sound engines","es":"Motores de sonido"},"tone":"good"}
+      ]
+    },
+    640: {
+      desc: "Roland\\u2019s most agile workstation for the stage: 88 PHA-50 hybrid keys, 7-inch touchscreen, ZEN-Core, V-Piano and SuperNATURAL engines, 16 RGB pads to launch clips, TR-REC sequencer and direct XLR outputs for the mixing desk.",
+      desc_es: "La workstation m\u00e1s \u00e1gil de Roland para el escenario: 88 teclas h\u00edbridas PHA-50, pantalla t\u00e1ctil de 7 pulgadas, motores ZEN-Core, V-Piano y SuperNATURAL, 16 pads RGB para lanzar clips, secuenciador TR-REC y salidas XLR directas para la mesa de mezclas.",
+      bestFor: {en:"Live sequencing & setlists",es:"Secuencias y disparo de clips"},
+      facts: [
+        {"icon":"keyboard","value":"88 h\u00edbridas PHA-50","label":{"en":"Keys & action","es":"Teclas y acci\u00f3n"},"tone":"good"},
+        {"icon":"weight","value":"27.7 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"},
+        {"icon":"wave","value":"ZEN-Core + V-Piano + SuperNATURAL","label":{"en":"Sound engines","es":"Motores de sonido"},"tone":"good"}
+      ]
+    },
+    637: {
+      desc: "Roland\\u2019s high-end stage piano, with a hybrid wood and plastic PHA-50 keyboard, independent V-Piano and SuperNATURAL engines, 8 assignable zones to combine it with a computer and balanced XLR outputs; designed for pianists looking for the most faithful touch live.",
+      desc_es: "El piano de escenario de gama alta de Roland, con teclado h\u00edbrido de madera y pl\u00e1stico PHA-50, motores independientes V-Piano y SuperNATURAL, 8 zonas asignables para combinarlo con un ordenador y salidas XLR balanceadas; pensado para pianistas que buscan el tacto m\u00e1s fiel en directo.",
+      bestFor: {en:"Piano realism & hybrid rigs",es:"Tacto de piano y uso con port\u00e1til"},
+      facts: [
+        {"icon":"keyboard","value":"88 h\u00edbridas de madera PHA-50","label":{"en":"Keys & action","es":"Teclas y acci\u00f3n"},"tone":"good"},
+        {"icon":"weight","value":"21.7 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"},
+        {"icon":"wave","value":"V-Piano + SuperNATURAL","label":{"en":"Sound engines","es":"Motores de sonido"},"tone":"good"}
+      ]
+    },
+    638: {
+      desc: "Yamaha\\u2019s stage piano centred on the organ: 88 weighted wood keys, 9 physical drawbars with LED, VCM organ engine combined with the CFX grand piano and balanced XLR outputs in a robust 18.6 kg body.",
+      desc_es: "El piano de escenario de Yamaha centrado en el \u00f3rgano: 88 teclas contrapesadas de madera, 9 tiradores f\u00edsicos (drawbars) con LED, motor de \u00f3rgano VCM combinado con el piano de cola CFX y salidas XLR balanceadas en un cuerpo robusto de 18,6 kg.",
+      bestFor: {en:"Organ & rock stages",es:"\u00d3rgano y rock en escenario"},
+      facts: [
+        {"icon":"keyboard","value":"88 contrapesadas de madera NW-GH3","label":{"en":"Keys & action","es":"Teclas y acci\u00f3n"},"tone":"good"},
+        {"icon":"weight","value":"18.6 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"},
+        {"icon":"wave","value":"VCM Organ + AWM2 + FM","label":{"en":"Sound engines","es":"Motores de sonido"},"tone":"good"}
+      ]
+    },
+    641: {
+      desc: "The lightweight Nord ideal for funk, blues and rock stages: it weighs barely 8.3 kg and mounts 61 waterfall-style semi-weighted keys, physical drawbars with LED, Organ 3 engine, piano library and a new analog and FM synthesizer section with seamless transitions.",
+      desc_es: "El Nord ligero ideal para escenarios de funk, blues y rock: pesa apenas 8,3 kg y monta 61 teclas semicontrapesadas estilo waterfall, tiradores f\u00edsicos con LED, motor Organ 3, librer\u00eda de pianos y una nueva secci\u00f3n de sintetizador anal\u00f3gico y FM con transiciones sin cortes.",
+      bestFor: {en:"Lightweight vintage tone",es:"Sonido cl\u00e1sico y m\u00e1xima ligereza"},
+      facts: [
+        {"icon":"keyboard","value":"61 semicontrapesadas estilo waterfall","label":{"en":"Keys & action","es":"Teclas y acci\u00f3n"},"tone":"good"},
+        {"icon":"weight","value":"8.3 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"},
+        {"icon":"wave","value":"Organ 3 + Piano + Synth","label":{"en":"Sound engines","es":"Motores de sonido"},"tone":"good"}
+      ]
+    },
+    642: {
+      desc: "Seven Korg sound engines over an RH3 weighted keyboard manufactured in Japan: it includes the SGX-2 and EP-1 pianos, the CX-3 and VOX organs, 100 favorite memories, 3-zone splits and balanced XLR outputs to send a clean signal to the desk.",
+      desc_es: "Siete motores de sonido de Korg sobre un teclado contrapesado RH3 fabricado en Jap\u00f3n: incluye los pianos SGX-2 y EP-1, los \u00f3rganos CX-3 y VOX, 100 memorias favoritas, divisiones en 3 zonas y salidas XLR balanceadas para enviar una se\u00f1al limpia a mesa.",
+      bestFor: {en:"Multi-engine stage piano",es:"Variedad de sonidos sin men\u00fas"},
+      facts: [
+        {"icon":"keyboard","value":"88 contrapesadas de martillo RH3","label":{"en":"Keys & action","es":"Teclas y acci\u00f3n"},"tone":"good"},
+        {"icon":"weight","value":"25.0 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"},
+        {"icon":"wave","value":"7 engines (SGX-2 to HD-1)","label":{"en":"Sound engines","es":"Motores de sonido"},"tone":"good"}
+      ]
+    },
+    643: {
+      desc: "Take your computer sounds directly to the stage: 61 semi-weighted keys with aftertouch, more than 40 internal engines and more than 1,800 Analog Lab presets, with song lists (setlists), splits and USB-C to play without a laptop. Includes macro controls, arpeggiator and chord modes.",
+      desc_es: "Lleva tus sonidos del ordenador directamente al escenario: 61 teclas semicontrapesadas con aftertouch, m\u00e1s de 40 motores internos y m\u00e1s de 1.800 presets de Analog Lab, con listas de canciones (setlists), divisiones y USB-C para tocar sin port\u00e1til. Incluye controles macro, arpegiador y modos de acordes.",
+      bestFor: {en:"Software-to-stage rigs",es:"Llevar tus plugins sin ordenador"},
+      facts: [
+        {"icon":"keyboard","value":"61 semicontrapesadas","label":{"en":"Keys & action","es":"Teclas y acci\u00f3n"},"tone":"good"},
+        {"icon":"weight","value":"9.9 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"},
+        {"icon":"wave","value":"40+ engines, 1,800+ presets","label":{"en":"Sound engines","es":"Motores de sonido"},"tone":"good"}
+      ]
+    },
+    644: {
+      desc: "A very complete option for tight budgets: 88 GHS weighted keys, CP and CFX grand pianos, organ section with 9 physical drawbars, 3-zone splits, Live Sets memories, built-in speakers and AA battery operation to rehearse wherever you want. Weighs only 13.1 kg (without batteries).",
+      desc_es: "Una opci\u00f3n muy completa para presupuestos ajustados: 88 teclas contrapesadas GHS, pianos de cola CP y CFX, secci\u00f3n de \u00f3rgano con 9 tiradores f\u00edsicos, divisiones en 3 zonas, memorias Live Sets, altavoces integrados y funcionamiento con pilas AA para ensayar donde quieras. Pesa solo 13,1 kg (sin pilas).",
+      bestFor: {en:"Budget battery gigging",es:"Presupuesto ajustado y portabilidad"},
+      facts: [
+        {"icon":"keyboard","value":"88 contrapesadas GHS","label":{"en":"Keys & action","es":"Teclas y acci\u00f3n"},"tone":"good"},
+        {"icon":"weight","value":"13.1 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"},
+        {"icon":"wave","value":"AWM2 + organ, 363 voices","label":{"en":"Sound engines","es":"Motores de sonido"},"tone":"good"}
+      ]
+    }
+  },
   'best-keyboard': {
     11: {
       desc: "The ultimate stage piano. Triple Sensor keybed, seamless transitions and Nord\\u2019s legendary piano, organ and synth engines in one instrument. Four gigabytes of piano sample memory sit behind dedicated organ, piano and synth sections that give instant control without menu diving.",
