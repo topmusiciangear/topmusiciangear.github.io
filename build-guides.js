@@ -8857,6 +8857,28 @@ var onlyIds = process.env.ONLY_GUIDES ? process.env.ONLY_GUIDES.split(',') : nul
 // OVERRIDES POR GUIA: textos de tarjeta/facts especificos de UNA guia para productos que
 // aparecen en varias (REGLA: cada guia tiene su texto unico; products.json NUNCA cambia por esto).
 var GUIDE_PRODUCT_OVERRIDES = {
+  'ew-iem-g4-twin-vs-psm300': {
+    266: {
+      desc: "Half-rack wireless stereo monitoring double pack made up of one SR IEM G4 transmitter, two EK IEM G4 bodypacks and two pairs of IE 4 earphones. It operates in the E band (823–865 MHz) with 42 MHz of tuning bandwidth and 1680 selectable frequencies.",
+      desc_es: "Pack doble de monitoreo estéreo inalámbrico de medio rack compuesto por un transmisor SR IEM G4, dos petacas EK IEM G4 y dos pares de auriculares IE 4. Opera en la banda E (823–865 MHz) con 42 MHz de ancho de banda de sintonización y 1680 frecuencias seleccionables.",
+      bestFor: {en:"Duos & rehearsals",es:"Dúos y ensayos"},
+      facts: [
+        {"icon":"signal","value":"90 m","label":{"en":"Range","es":"Alcance"},"tone":"good"},
+        {"icon":"clock","value":{"en":"< 1 ms (analog)","es":"< 1 ms (analógico)"},"label":{"en":"Latency","es":"Latencia"},"tone":"good"},
+        {"icon":"battery","value":{"en":"2 AA batteries","es":"2 pilas AA"},"label":{"en":"Battery","es":"Batería"},"tone":"good"}
+      ]
+    },
+    267: {
+      desc: "Professional stereo in-ear monitoring system with a single-channel P3T transmitter, metal P3RA bodypack and SE215 earphones. It transmits 24-bit digital audio over a stable analogue RF link of up to 90 m (300 ft), with a 38 Hz – 15 kHz frequency response, a signal-to-noise ratio above 90 dB, harmonic distortion below 0.5 % thanks to Audio Reference Companding and one-touch frequency scanning.",
+      desc_es: "Sistema profesional de monitoreo in-ear estéreo con transmisor P3T de un canal, petaca metálica P3RA y auriculares SE215. Transmite audio digital de 24 bits sobre un enlace RF analógico estable de hasta 90 m (300 ft), con respuesta en frecuencia de 38 Hz – 15 kHz, relación señal-ruido superior a 90 dB, menos del 0,5 % de distorsión armónica (THD) gracias a Audio Reference Companding y escaneo de frecuencias con un solo toque.",
+      bestFor: {en:"Start small, scale up",es:"Empezar y ampliar"},
+      facts: [
+        {"icon":"signal","value":"90 m","label":{"en":"Range","es":"Alcance"},"tone":"good"},
+        {"icon":"clock","value":{"en":"< 1 ms (analog)","es":"< 1 ms (analógico)"},"label":{"en":"Latency","es":"Latencia"},"tone":"good"},
+        {"icon":"battery","value":{"en":"2 AA batteries","es":"2 pilas AA"},"label":{"en":"Battery","es":"Batería"},"tone":"good"}
+      ]
+    }
+  },
   'best-wireless-iems': {
     349: {
       desc: "Professional-grade UHF stereo IEM system with true diversity reception, 1680 adjustable frequencies, a metal rack-format transmitter and included IE 4 earphones. The receiver always selects the antenna with the cleanest signal to avoid dropouts on large stages and lets several systems coexist without interference.",
