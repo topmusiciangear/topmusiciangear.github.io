@@ -738,14 +738,14 @@ var GUIDE_SCORES = {
  },
  "best-synthesizers": {
   "Yamaha Montage M8x": 9.8,
-  "Korg Minilogue XD": 9.4,
+  "Korg Minilogue XD": 9.5,
   "Moog Subsequent 37": 9.9,
-  "Arturia MicroFreak": 9.1,
+  "Arturia MicroFreak": 9.2,
   "Behringer DeepMind 12": 8.9,
-  "ASM Hydrasynth": 9,
-  "Sequential Take 5": 8.7,
-  "Teclado Sequential OB-6": 9.2,
-  "Sequential OB-6 Keyboard": 9.2
+  "ASM Hydrasynth": 9.1,
+  "Sequential Take 5": 9,
+  "Teclado Sequential OB-6": 9.3,
+  "Sequential OB-6 Keyboard": 9.3
  },
  "best-wireless-iems": {
   "Sistema Estéreo Inalámbrico Sennheiser EW IEM G4": 9.8,
