@@ -8816,9 +8816,91 @@ var onlyIds = process.env.ONLY_GUIDES ? process.env.ONLY_GUIDES.split(',') : nul
 // OVERRIDES POR GUIA: textos de tarjeta/facts especificos de UNA guia para productos que
 // aparecen en varias (REGLA: cada guia tiene su texto unico; products.json NUNCA cambia por esto).
 var GUIDE_PRODUCT_OVERRIDES = {
+  'best-synthesizers': {
+    143: {
+      desc: "The reference monophonic and paraphonic analog synthesizer. It mounts 37 standard-size keys with the classic Moog ladder filter, two oscillators with mixer and the characteristic sound that defined electronic music. This version incorporates the Multidrive saturation circuit, greater dynamic headroom and a more expressive keyboard than its predecessor.",
+      desc_es: "El sintetizador analógico monofónico y parafónico de referencia. Monta 37 teclas de tamaño estándar con el clásico filtro ladder de Moog, dos osciladores con mezclador y el sonido característico que definió la música electrónica. Esta versión incorpora el circuito de saturación Multidrive, mayor margen dinámico (headroom) y un teclado más expresivo que su predecesor.",
+      bestFor: {en:"Fat mono analog bass & leads",es:"Bajos y solos analógicos con pegada"},
+      facts: [
+        {"icon":"chip","value":"Analog synth (mono/paraphonic)","label":{"en":"Type","es":"Tipo"},"tone":"good"},
+        {"icon":"piano","value":"37 semicontrapesadas con aftertouch","label":{"en":"Keys","es":"Teclas"},"tone":"good"},
+        {"icon":"layers","value":"Mono/paraphonic (2 notes)","label":{"en":"Polyphony","es":"Polifonía"},"tone":"good"}
+      ]
+    },
+    639: {
+      desc: "Yamaha\u2019s most powerful workstation for complex live and studio arrangements: 88 GEX weighted keys with polyphonic aftertouch, triple AN-X, AWM2 and FM-X engine, Super Knob control and balanced outputs with assignable auxiliary sends. Its 28.1 kg require a flight case and help to move it.",
+      desc_es: "La workstation m\u00e1s potente de Yamaha para arreglos complejos en vivo y en estudio: 88 teclas contrapesadas GEX con aftertouch polif\u00f3nico, triple motor AN-X, AWM2 y FM-X, control Super Knob y salidas balanceadas con env\u00edos auxiliares asignables. Sus 28,1 kg piden flight case y ayuda para moverlo.",
+      bestFor: {en:"Stage keys for gigging pros",es:"Producci\u00f3n total y escenario profesional"},
+      facts: [
+        {"icon":"keyboard","value":"88 contrapesadas GEX","label":{"en":"Keys & action","es":"Teclas y acci\u00f3n"},"tone":"good"},
+        {"icon":"weight","value":"28.1 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"},
+        {"icon":"wave","value":"AN-X + AWM2 + FM-X","label":{"en":"Sound engines","es":"Motores de sonido"},"tone":"good"}
+      ]
+    },
+    142: {
+      desc: "The most versatile affordable polyphonic analog synthesizer on the market. It combines a 4-voice analog architecture with a third digital oscillator for wavetables, noise and custom engines. Includes programmable digital effects, a 16-step sequencer and an open platform (SDK) to load user-created oscillators and effects.",
+      desc_es: "El sintetizador analógico polifónico económico más versátil del mercado. Combina una arquitectura analógica de 4 voces con un tercer oscilador digital para tablas de ondas (wavetables), ruido y motores personalizados. Incluye efectos digitales programables, secuenciador de 16 pasos y plataforma abierta (SDK) para cargar osciladores y efectos creados por usuarios.",
+      bestFor: {en:"Analog poly synth on a budget",es:"Primer polifónico analógico versátil"},
+      facts: [
+        {"icon":"chip","value":"Hybrid synth (analog + digital)","label":{"en":"Type","es":"Tipo"},"tone":"good"},
+        {"icon":"piano","value":"37 teclas estrechas (slim)","label":{"en":"Keys","es":"Teclas"},"tone":"good"},
+        {"icon":"layers","value":"4 voices","label":{"en":"Polyphony","es":"Polifonía"},"tone":"good"}
+      ]
+    },
+    174: {
+      desc: "6-voice polyphonic analog synthesizer created by Dave Smith and Tom Oberheim that unites the classic SEM sound with modern features: two real VCOs per voice, 2-pole variable state filter, dual digital effects, 64-step polyphonic sequencer, arpeggiator and direct panel with one control per function. 49-key semi-weighted keyboard with velocity sensitivity and aftertouch.",
+      desc_es: "Sintetizador anal\u00f3gico polif\u00f3nico de 6 voces creado por Dave Smith y Tom Oberheim que une el sonido SEM cl\u00e1sico con prestaciones modernas: dos VCO reales por voz, filtro variable de estado de 2 polos, efectos digitales duales, secuenciador polif\u00f3nico de 64 pasos, arpegiador y panel directo con un control por funci\u00f3n. Teclado semicontrapesado de 49 teclas con sensibilidad a la velocidad y aftertouch.",
+      bestFor: {en:"Huge analog poly for pads & leads",es:"Acordes amplios y car\u00e1cter anal\u00f3gico cl\u00e1sico"},
+      facts: [
+        {"icon":"chip","value":"Analog synth","label":{"en":"Type","es":"Tipo"},"tone":"good"},
+        {"icon":"piano","value":"49 semicontrapesadas con aftertouch","label":{"en":"Keys","es":"Teclas"},"tone":"good"},
+        {"icon":"layers","value":"6 voices","label":{"en":"Polyphony","es":"Polifon\u00eda"},"tone":"good"}
+      ]
+    },
+    475: {
+      desc: "Paraphonic hybrid synthesizer that combines an analog SEM-style variable filter with 21 digital oscillator modes, including the Mutable Instruments engines. Its 25-key capacitive touch keyboard with polyphonic aftertouch, the 64-step sequencer, the arpeggiator and its CV/Gate connections make it a very portable and creative tool for any desk or live set.",
+      desc_es: "Sintetizador parafónico híbrido que combina un filtro analógico variable estilo SEM con 21 modos de oscilador digital, incluyendo los motores de Mutable Instruments. Su teclado táctil capacitivo de 25 teclas con aftertouch polifónico, el secuenciador de 64 pasos, el arpegiador y sus conexiones CV/Gate lo convierten en una herramienta muy portátil y creativa para cualquier escritorio o directo.",
+      bestFor: {en:"Budget hybrid with endless digital tones",es:"Experimentación y diseño sonoro económico"},
+      facts: [
+        {"icon":"chip","value":"Hybrid paraphonic synth","label":{"en":"Type","es":"Tipo"},"tone":"good"},
+        {"icon":"piano","value":"25 teclas capacitivas (aftertouch polifónico)","label":{"en":"Keys","es":"Teclas"},"tone":"good"},
+        {"icon":"layers","value":"4 voices (paraphonic)","label":{"en":"Polyphony","es":"Polifon\u00eda"},"tone":"good"}
+      ]
+    },
+    477: {
+      desc: "49-key model with PolyTouch keyboard (polyphonic aftertouch), 8 voices and a deep digital engine based on the BioTone oscillator with 219 wavetables and wave morphing. Includes three oscillators per voice, dual multimode filter, Mutators modulators (FM, PWM, hard-sync), five LFO, five envelopes, ribbon touch controller, CV/Gate connections and 1,024 memories.",
+      desc_es: "Modelo de 49 teclas con teclado PolyTouch (aftertouch polifónico), 8 voces y un profundo motor digital basado en el oscilador BioTone con 219 tablas de ondas y metamorfosis (wave morphing). Incluye tres osciladores por voz, doble filtro multimodo, moduladores Mutators (FM, PWM, hard-sync), cinco LFO, cinco envolventes, controlador táctil de cinta (ribbon), conexiones CV/Gate y 1.024 memorias.",
+      bestFor: {en:"Deep sound design & PolyTouch playability",es:"Diseño sonoro moderno y expresividad"},
+      facts: [
+        {"icon":"chip","value":"Digital synth (wave morphing)","label":{"en":"Type","es":"Tipo"},"tone":"good"},
+        {"icon":"piano","value":"49 semicontrapesadas PolyTouch","label":{"en":"Keys","es":"Teclas"},"tone":"good"},
+        {"icon":"layers","value":"8 voices","label":{"en":"Polyphony","es":"Polifon\u00eda"},"tone":"good"}
+      ]
+    },
+    476: {
+      desc: "12-voice real analog polyphonic synthesizer with two oscillators (DCO) per voice, 2/4-pole switchable filter, three envelopes, two LFO and 8-path modulation matrix. It incorporates four TC Electronic and Klark Teknik studio effects engines, 32-step sequencer, arpeggiator and wireless editing from a tablet via Wi-Fi.",
+      desc_es: "Sintetizador analógico polifónico de 12 voces reales con dos osciladores (DCO) por voz, filtro conmutable de 2/4 polos, tres envolventes, dos LFO y matriz de modulación de 8 rutas. Incorpora cuatro motores de efectos de estudio de TC Electronic y Klark Teknik, secuenciador de 32 pasos, arpegiador y edición inalámbrica desde tableta por Wi-Fi.",
+      bestFor: {en:"Warm pads for studio and stage",es:"Colchones (pads) cálidos con muchas voces"},
+      facts: [
+        {"icon":"chip","value":"Analog synth (12 voices)","label":{"en":"Type","es":"Tipo"},"tone":"good"},
+        {"icon":"piano","value":"49 semicontrapesadas con aftertouch","label":{"en":"Keys","es":"Teclas"},"tone":"good"},
+        {"icon":"layers","value":"12 voices","label":{"en":"Polyphony","es":"Polifon\u00eda"},"tone":"good"}
+      ]
+    },
+    478: {
+      desc: "5-voice polyphonic analog synthesizer inspired by the classic Prophet-5: it mounts two VCOs plus sub-oscillator and noise per voice, the mythical 24 dB/oct Curtis filter, Vintage control to recreate the warmth of old models, two envelopes, two LFO per voice and a 44-key Fatar semi-weighted keyboard with division in two zones.",
+      desc_es: "Sintetizador analógico polifónico de 5 voces inspirado en el clásico Prophet-5: monta dos VCO más suboscilador y ruido por voz, el mítico filtro Curtis de 24 dB/octava, el control Vintage para recrear la calidez de los modelos antiguos, dos envolventes, dos LFO por voz y un teclado Fatar de 44 teclas semicontrapesadas con división en dos zonas.",
+      bestFor: {en:"Compact professional poly with key-split",es:"Polifónico analógico compacto con división de teclado"},
+      facts: [
+        {"icon":"chip","value":"Analog synth","label":{"en":"Type","es":"Tipo"},"tone":"good"},
+        {"icon":"piano","value":"44 semicontrapesadas con aftertouch","label":{"en":"Keys","es":"Teclas"},"tone":"good"},
+        {"icon":"layers","value":"5 voices","label":{"en":"Polyphony","es":"Polifon\u00eda"},"tone":"good"}
+      ]
+    }
+  },
   'best-stage-keyboards': {
     11: {
-      desc: "The reference stage piano. Triple Sensor weighted keyboard, seamless transitions and Nord\\u2019s mythical piano, organ and synthesizer engines in one single instrument. Four gigabytes of piano sample memory accompany independent sections with physical controls to adjust everything instantly.",
+      desc: "The reference stage piano. Triple Sensor weighted keyboard, seamless transitions and Nord\u2019s mythical piano, organ and synthesizer engines in one single instrument. Four gigabytes of piano sample memory accompany independent sections with physical controls to adjust everything instantly.",
       desc_es: "El piano de escenario de referencia. Teclado contrapesado de triple sensor, transiciones sin cortes y los míticos motores de piano, \u00f3rgano y sintetizador de Nord en un mismo instrumento. Sus 4 GB de memoria para muestras de piano acompa\u00f1an a secciones independientes con controles f\u00edsicos para ajustarlo todo al instante.",
       bestFor: {en:"Pro touring & versatility",es:"Uso profesional todoterreno"},
       facts: [
@@ -8828,7 +8910,7 @@ var GUIDE_PRODUCT_OVERRIDES = {
       ]
     },
     639: {
-      desc: "Yamaha\\u2019s most powerful workstation for complex live arrangements: 88 GEX weighted keys with polyphonic aftertouch, triple AN-X, AWM2 and FM-X engine, Super Knob control and balanced outputs with assignable auxiliary sends. Its 28.1 kg require a flight case and help to move it.",
+      desc: "Yamaha\u2019s most powerful workstation for complex live arrangements: 88 GEX weighted keys with polyphonic aftertouch, triple AN-X, AWM2 and FM-X engine, Super Knob control and balanced outputs with assignable auxiliary sends. Its 28.1 kg require a flight case and help to move it.",
       desc_es: "La workstation m\u00e1s potente de Yamaha para arreglos complejos en vivo: 88 teclas contrapesadas GEX con aftertouch polif\u00f3nico, triple motor AN-X, AWM2 y FM-X, control Super Knob y salidas balanceadas con env\u00edos auxiliares asignables. Sus 28,1 kg piden flight case y ayuda para moverlo.",
       bestFor: {en:"Massive live orchestrations",es:"Orquestaciones y capas complejas"},
       facts: [
@@ -8838,7 +8920,7 @@ var GUIDE_PRODUCT_OVERRIDES = {
       ]
     },
     640: {
-      desc: "Roland\\u2019s most agile workstation for the stage: 88 PHA-50 hybrid keys, 7-inch touchscreen, ZEN-Core, V-Piano and SuperNATURAL engines, 16 RGB pads to launch clips, TR-REC sequencer and direct XLR outputs for the mixing desk.",
+      desc: "Roland\u2019s most agile workstation for the stage: 88 PHA-50 hybrid keys, 7-inch touchscreen, ZEN-Core, V-Piano and SuperNATURAL engines, 16 RGB pads to launch clips, TR-REC sequencer and direct XLR outputs for the mixing desk.",
       desc_es: "La workstation m\u00e1s \u00e1gil de Roland para el escenario: 88 teclas h\u00edbridas PHA-50, pantalla t\u00e1ctil de 7 pulgadas, motores ZEN-Core, V-Piano y SuperNATURAL, 16 pads RGB para lanzar clips, secuenciador TR-REC y salidas XLR directas para la mesa de mezclas.",
       bestFor: {en:"Live sequencing & setlists",es:"Secuencias y disparo de clips"},
       facts: [
@@ -8848,7 +8930,7 @@ var GUIDE_PRODUCT_OVERRIDES = {
       ]
     },
     637: {
-      desc: "Roland\\u2019s high-end stage piano, with a hybrid wood and plastic PHA-50 keyboard, independent V-Piano and SuperNATURAL engines, 8 assignable zones to combine it with a computer and balanced XLR outputs; designed for pianists looking for the most faithful touch live.",
+      desc: "Roland\u2019s high-end stage piano, with a hybrid wood and plastic PHA-50 keyboard, independent V-Piano and SuperNATURAL engines, 8 assignable zones to combine it with a computer and balanced XLR outputs; designed for pianists looking for the most faithful touch live.",
       desc_es: "El piano de escenario de gama alta de Roland, con teclado h\u00edbrido de madera y pl\u00e1stico PHA-50, motores independientes V-Piano y SuperNATURAL, 8 zonas asignables para combinarlo con un ordenador y salidas XLR balanceadas; pensado para pianistas que buscan el tacto m\u00e1s fiel en directo.",
       bestFor: {en:"Piano realism & hybrid rigs",es:"Tacto de piano y uso con port\u00e1til"},
       facts: [
@@ -8858,7 +8940,7 @@ var GUIDE_PRODUCT_OVERRIDES = {
       ]
     },
     638: {
-      desc: "Yamaha\\u2019s stage piano centred on the organ: 88 weighted wood keys, 9 physical drawbars with LED, VCM organ engine combined with the CFX grand piano and balanced XLR outputs in a robust 18.6 kg body.",
+      desc: "Yamaha\u2019s stage piano centred on the organ: 88 weighted wood keys, 9 physical drawbars with LED, VCM organ engine combined with the CFX grand piano and balanced XLR outputs in a robust 18.6 kg body.",
       desc_es: "El piano de escenario de Yamaha centrado en el \u00f3rgano: 88 teclas contrapesadas de madera, 9 tiradores f\u00edsicos (drawbars) con LED, motor de \u00f3rgano VCM combinado con el piano de cola CFX y salidas XLR balanceadas en un cuerpo robusto de 18,6 kg.",
       bestFor: {en:"Organ & rock stages",es:"\u00d3rgano y rock en escenario"},
       facts: [
