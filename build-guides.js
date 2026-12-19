@@ -8816,6 +8816,108 @@ var onlyIds = process.env.ONLY_GUIDES ? process.env.ONLY_GUIDES.split(',') : nul
 // OVERRIDES POR GUIA: textos de tarjeta/facts especificos de UNA guia para productos que
 // aparecen en varias (REGLA: cada guia tiene su texto unico; products.json NUNCA cambia por esto).
 var GUIDE_PRODUCT_OVERRIDES = {
+  'best-keyboard': {
+    11: {
+      desc: "The ultimate stage piano. Triple Sensor keybed, seamless transitions and Nord\\u2019s legendary piano, organ and synth engines in one instrument. Four gigabytes of piano sample memory sit behind dedicated organ, piano and synth sections that give instant control without menu diving.",
+      desc_es: "El piano de escenario definitivo. Teclado Triple Sensor, transiciones sin cortes y los legendarios motores de piano, \u00f3rgano y sintetizador de Nord en un solo instrumento. Cuatro gigabytes de memoria para muestras de piano acompa\u00f1an secciones dedicadas de \u00f3rgano, piano y sintetizador con control instant\u00e1neo.",
+      bestFor: {en:"Professional stage performance",es:"Tocar en vivo a nivel profesional"},
+      facts: [
+        {"icon":"keyboard","value":"88 contrapesadas (Triple Sensor)","label":{"en":"Keys & action","es":"Teclas y acci\u00f3n"},"tone":"good"},
+        {"icon":"weight","value":"19.6 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"},
+        {"icon":"wave","value":"Piano + Organ + Wave 2 Synth","label":{"en":"Sound engines","es":"Motores de sonido"},"tone":"good"}
+      ]
+    },
+    141: {
+      desc: "The best-feeling digital piano in its class. 88 keys with Roland\\u2019s PHA-4 Standard keyboard action, SuperNATURAL piano sound engine, and Bluetooth audio/MIDI connectivity. Built-in speakers and rich resonance make it a self-contained piano.",
+      desc_es: "El piano digital con el mejor tacto de su gama. 88 teclas con la acci\u00f3n PHA-4 Standard de Roland, motor de sonido de piano SuperNATURAL y conectividad Bluetooth audio/MIDI. Altavoces integrados y rica resonancia lo convierten en un piano aut\u00f3nomo.",
+      bestFor: {en:"Piano practice for beginners",es:"Aprender piano con tacto realista"},
+      facts: [
+        {"icon":"piano","value":"PHA-4 Standard (escapement)","label":{"en":"Keyboard action","es":"Acci\u00f3n del teclado"},"tone":"good"},
+        {"icon":"layers","value":"256","label":{"en":"Polyphony","es":"Polifon\u00eda"},"tone":"good"},
+        {"icon":"weight","value":"14.8 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"}
+      ]
+    },
+    13: {
+      desc: "The ultimate DAW controller. Deep integration with Analog Lab, Ableton Live, and Logic. 61 velocity-sensitive keys with no key aftertouch (polyphonic aftertouch on the pads only). DAW maps keep transport and faders close, while Analog Lab offers thousands of synth sounds.",
+      desc_es: "El controlador DAW definitivo. Integraci\u00f3n profunda con Analog Lab, Ableton Live y Logic. 61 teclas sensibles a la velocidad sin aftertouch en el teclado (aftertouch polif\u00f3nico solo en los pads). Mapas DAW para transporte y faders, y Analog Lab con miles de sonidos.",
+      bestFor: {en:"DAW production with Analog Lab",es:"Producir en DAW con Analog Lab"},
+      facts: [
+        {"icon":"piano","value":"61 con tacto de sinte","label":{"en":"Keys","es":"Teclas"},"tone":"good"},
+        {"icon":"signal","value":"USB-C","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"},
+        {"icon":"weight","value":"3.1 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"}
+      ]
+    },
+    140: {
+      desc: "The successor to the legendary P-125. 88 weighted keys with Yamaha\\u2019s new Graded Hammer Compact (GHC) action, CFX concert grand sound engine with Virtual Resonance Modeling, and Bluetooth audio. Slimmer, lighter, and more expressive than ever.",
+      desc_es: "El sucesor del legendario P-125. 88 teclas contrapesadas con la nueva acci\u00f3n Graded Hammer Compact (GHC) de Yamaha, motor de sonido del piano de concierto CFX con Virtual Resonance Modeling y audio por Bluetooth. M\u00e1s delgado, m\u00e1s ligero y m\u00e1s expresivo que nunca.",
+      bestFor: {en:"Home piano practice",es:"Estudiar piano en casa"},
+      facts: [
+        {"icon":"piano","value":"GHC (Graded Hammer Compact)","label":{"en":"Keyboard action","es":"Acci\u00f3n del teclado"},"tone":"good"},
+        {"icon":"layers","value":"192","label":{"en":"Polyphony","es":"Polifon\u00eda"},"tone":"good"},
+        {"icon":"weight","value":"11.5 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"}
+      ]
+    },
+    14: {
+      desc: "A 61-key smart controller built around the Native Instruments ecosystem. Fatar semi-weighted keybed with polyphonic aftertouch, RGB Light Guide, NKS browsing and Smart Play functions. USB-C with MIDI In/Out and four pedal inputs.",
+      desc_es: "Un controlador inteligente de 61 teclas dise\u00f1ado para el ecosistema Native Instruments. Teclado Fatar semicontrapesado con aftertouch polif\u00f3nico, gu\u00eda de luces RGB, navegaci\u00f3n NKS y funciones Smart Play. USB-C con MIDI In/Out y cuatro entradas de pedal.",
+      bestFor: {en:"Komplete-based composing",es:"Componer con Komplete"},
+      facts: [
+        {"icon":"piano","value":"61 semicontrapesadas","label":{"en":"Keys","es":"Teclas"},"tone":"good"},
+        {"icon":"signal","value":"USB-C, MIDI In/Out","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"},
+        {"icon":"weight","value":"6.0 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"}
+      ]
+    },
+    363: {
+      desc: "The complete creative controller for your DAW. 49 semi-weighted keys, 16 polyphonic aftertouch pads, 8 endless encoders, 9 faders, OLED display and chord/scale modes. Deep integration with Ableton Live, Logic, Cubase and FL Studio.",
+      desc_es: "El controlador creativo completo para tu DAW. 49 teclas semicontrapesadas, 16 pads con aftertouch polif\u00f3nico, 8 controles giratorios sin fin, 9 faders, pantalla OLED y modos de acordes y escalas. Integraci\u00f3n profunda con Ableton Live, Logic, Cubase y FL Studio.",
+      bestFor: {en:"Ableton Live production",es:"Producir en Ableton Live"},
+      facts: [
+        {"icon":"piano","value":"49 semicontrapesadas","label":{"en":"Keys","es":"Teclas"},"tone":"good"},
+        {"icon":"signal","value":"USB-C, MIDI Out","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"},
+        {"icon":"weight","value":"4.1 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"}
+      ]
+    },
+    370: {
+      desc: "A portable all-in-one keyboard with built-in speakers, more than 1,100 sounds, auto-accompaniment styles, and Bluetooth audio/MIDI. It works standalone without a computer.",
+      desc_es: "Un teclado port\u00e1til todo en uno con altavoces integrados, m\u00e1s de 1.100 sonidos, estilos de acompa\u00f1amiento autom\u00e1tico y Bluetooth audio/MIDI. Funciona de forma independiente sin ordenador.",
+      bestFor: {en:"Standalone practice & jamming",es:"Tocar e improvisar sin ordenador"},
+      facts: [
+        {"icon":"piano","value":"61 sensibles al tacto","label":{"en":"Keys","es":"Teclas"},"tone":"good"},
+        {"icon":"signal","value":"Bluetooth, USB","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"},
+        {"icon":"weight","value":"4.5 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"}
+      ]
+    },
+    323: {
+      desc: "The best-selling compact MIDI controller. 25 velocity-sensitive mini keys, 8 MPC-style RGB pads, real pitch and mod wheels, a colour screen and 1,000+ bundled sounds (AIR, Akai Pro, Moog). USB-C with a 5-pin MIDI output.",
+      desc_es: "El controlador MIDI compacto m\u00e1s vendido. 25 miniteclas sensibles a la velocidad, 8 pads RGB estilo MPC, ruedas f\u00edsicas de tono y modulaci\u00f3n, pantalla a color y m\u00e1s de 1.000 sonidos incluidos (AIR, Akai Pro, Moog). USB-C con salida MIDI de 5 pines.",
+      bestFor: {en:"Portable beat-making",es:"Hacer beats en cualquier parte"},
+      facts: [
+        {"icon":"piano","value":"25 miniteclas","label":{"en":"Keys","es":"Teclas"},"tone":"good"},
+        {"icon":"signal","value":"USB-C, MIDI Out","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"},
+        {"icon":"weight","value":"1.05 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"}
+      ]
+    },
+    324: {
+      desc: "The portable DAW controller for Ableton Live and beyond. 25 velocity-sensitive mini keys, 16 polyphonic aftertouch pads, 8 encoders, OLED display and chord/scale modes. Works out of the box with all the major DAWs.",
+      desc_es: "El controlador DAW port\u00e1til para Ableton Live y m\u00e1s. 25 miniteclas sensibles a la velocidad, 16 pads con aftertouch polif\u00f3nico, 8 controles giratorios, pantalla OLED y modos de acordes y escalas. Funciona sin configuraciones previas con todos los DAW importantes.",
+      bestFor: {en:"Ultra-portable DAW control",es:"Controlar el DAW en movilidad"},
+      facts: [
+        {"icon":"piano","value":"25 miniteclas","label":{"en":"Keys","es":"Teclas"},"tone":"good"},
+        {"icon":"signal","value":"USB-C","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"},
+        {"icon":"weight","value":"0.78 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"}
+      ]
+    },
+    325: {
+      desc: "The affordable way to get a real piano feel in your studio. 88 fully-weighted hammer-action keys, USB bus power with class-compliant operation, 5-pin MIDI output, pitch and mod wheels, and sustain, soft and expression pedal inputs.",
+      desc_es: "La forma asequible de conseguir un tacto de piano real en tu estudio. 88 teclas contrapesadas de acci\u00f3n de martillo, alimentaci\u00f3n por USB con funci\u00f3n class-compliant, salida MIDI de 5 pines, ruedas de tono y modulaci\u00f3n y entradas de pedal de sustain, sordina y expresi\u00f3n.",
+      bestFor: {en:"Piano practice in the DAW",es:"Grabar piano en el ordenador"},
+      facts: [
+        {"icon":"piano","value":"88 contrapesadas","label":{"en":"Keys","es":"Teclas"},"tone":"good"},
+        {"icon":"signal","value":"USB, MIDI Out, 3 pedales","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"},
+        {"icon":"weight","value":"17.5 kg","label":{"en":"Weight","es":"Peso"},"tone":"good"}
+      ]
+    }
+  },
   'best-digital-pianos': {
     570: {
       desc: "The reference console model for demanding pianists at home. Combines the GrandTouch-S mechanics with escapement, CFX and Bösendorfer piano samples with Grand Expression Modeling, immersive 30 W × 2 speakers, Bluetooth audio and MIDI, USB audio interface (44.1 kHz / 24-bit) and a tall cabinet with the presence of an upright piano.",
