@@ -8845,6 +8845,68 @@ var onlyIds = process.env.ONLY_GUIDES ? process.env.ONLY_GUIDES.split(',') : nul
 // OVERRIDES POR GUIA: textos de tarjeta/facts especificos de UNA guia para productos que
 // aparecen en varias (REGLA: cada guia tiene su texto unico; products.json NUNCA cambia por esto).
 var GUIDE_PRODUCT_OVERRIDES = {
+  'best-in-ear-monitors': {
+    349: {
+      desc: "Professional-grade UHF stereo in-ear system with true diversity reception, 1,680 selectable frequencies and rack-mountable metal transmitter. Includes IE 4 earphones. Since the receiver always selects the antenna with the best signal, it avoids dropouts even on large stages and allows operating several systems at once.",
+      desc_es: "Sistema in-ear est\u00e9reo UHF de nivel profesional con recepci\u00f3n true diversity, 1.680 frecuencias seleccionables y transmisor met\u00e1lico montable en rack. Incluye auriculares IE 4. Como el receptor selecciona siempre la antena con mejor se\u00f1al, evita cortes incluso en escenarios grandes y permite operar varios sistemas a la vez.",
+      bestFor: {en:"Professional touring use",es:"Uso profesional en giras"},
+      facts: [
+        {"icon":"signal","value":"100 m","label":{"en":"Range","es":"Alcance"},"tone":"good"},
+        {"icon":"clock","value":"< 1 ms (analog)","label":{"en":"Latency","es":"Latencia"},"tone":"good"},
+        {"icon":"battery","value":"2x AA","label":{"en":"Battery","es":"Bater\u00eda"},"tone":"good"}
+      ]
+    },
+    266: {
+      desc: "Half-rack wireless stereo monitoring pack designed for duos or bands: it includes one SR IEM G4 transmitter, two EK IEM G4 receiver bodypacks and two pairs of IE 4 earphones. It works in the UHF E band (823\u2013865 MHz) with a bandwidth of 42 MHz and 1,680 selectable frequencies.",
+      desc_es: "Pack de monitoreo est\u00e9reo inal\u00e1mbrico de media unidad de rack pensado para d\u00faos o bandas: incluye un transmisor SR IEM G4, dos petacas receptoras EK IEM G4 y dos pares de auriculares IE 4. Trabaja en la banda UHF E (823\u2013865 MHz) con un ancho de banda de 42 MHz y 1.680 frecuencias seleccionables.",
+      bestFor: {en:"Duos or sharing transmitter",es:"D\u00faos o compartir transmisor"},
+      facts: [
+        {"icon":"signal","value":"100 m","label":{"en":"Range","es":"Alcance"},"tone":"good"},
+        {"icon":"clock","value":"< 1 ms (analog)","label":{"en":"Latency","es":"Latencia"},"tone":"good"},
+        {"icon":"battery","value":"2 pilas AA por petaca","label":{"en":"Battery","es":"Bater\u00eda"},"tone":"good"}
+      ]
+    },
+    348: {
+      desc: "The ideal package to equip the whole band at once: a compact transmitter sends the same mono mix to four receiver bodypacks from any auxiliary output of the desk, avoiding investing in a complex UHF rack. It works on 2.4 GHz with an internal USB-rechargeable battery via its included multi-cable.",
+      desc_es: "El paquete ideal para equipar a toda la banda de golpe: un transmisor compacto env\u00eda la misma mezcla en mono a cuatro petacas receptoras desde cualquier salida auxiliar de la mesa, evitando invertir en un rack UHF complejo. Funciona en 2,4 GHz con bater\u00eda interna recargable por USB mediante su cable m\u00faltiple incluido.",
+      bestFor: {en:"Equip the whole band cheap",es:"Equipar a toda la banda barato"},
+      facts: [
+        {"icon":"signal","value":"27 m","label":{"en":"Range","es":"Alcance"},"tone":"good"},
+        {"icon":"clock","value":"< 5 ms (digital)","label":{"en":"Latency","es":"Latencia"},"tone":"good"},
+        {"icon":"battery","value":"Internal (USB)","label":{"en":"Battery","es":"Bater\u00eda"},"tone":"good"}
+      ]
+    },
+    362: {
+      desc: "The entry point to Sennheiser\\u2019s UHF range: half-rack metal transmitter with two inputs, Focus mode, equalizer and limiter integrated in the bodypack, and fast infrared synchronisation for multiple receivers. Includes IE 4 earphones and rack mount kit.",
+      desc_es: "La puerta de entrada a la gama UHF de Sennheiser: transmisor met\u00e1lico de medio rack con dos entradas, modo Focus, ecualizador y limitador integrados en la petaca, y sincronizaci\u00f3n r\u00e1pida por infrarrojos para m\u00faltiples receptores. Incluye auriculares IE 4 y kit de montaje en rack.",
+      bestFor: {en:"First branded UHF system",es:"Primer sistema UHF de marca"},
+      facts: [
+        {"icon":"signal","value":"75\u2013100 m","label":{"en":"Range","es":"Alcance"},"tone":"good"},
+        {"icon":"clock","value":"< 1 ms (analog)","label":{"en":"Latency","es":"Latencia"},"tone":"good"},
+        {"icon":"battery","value":"2x AA","label":{"en":"Battery","es":"Bater\u00eda"},"tone":"good"}
+      ]
+    },
+    347: {
+      desc: "2.4 GHz digital system with latency under 5 ms, range of up to 27 metres and USB-rechargeable batteries in both the transmitter and the bodypack. It is the simplest alternative to leave floor monitors behind without having to configure frequencies. Does not include earphones.",
+      desc_es: "Sistema digital de 2,4 GHz con latencia inferior a 5 ms, alcance de hasta 27 metros y bater\u00edas recargables por USB tanto en el transmisor como en la petaca. Es la alternativa m\u00e1s sencilla para dejar atr\u00e1s los monitores de suelo sin tener que configurar frecuencias. No incluye auriculares.",
+      bestFor: {en:"Rehearsals and small rooms",es:"Ensayos y salas peque\u00f1as"},
+      facts: [
+        {"icon":"signal","value":"27 m","label":{"en":"Range","es":"Alcance"},"tone":"good"},
+        {"icon":"clock","value":"< 5 ms (digital)","label":{"en":"Latency","es":"Latencia"},"tone":"good"},
+        {"icon":"battery","value":"Internal (USB)","label":{"en":"Battery","es":"Bater\u00eda"},"tone":"good"}
+      ]
+    },
+    350: {
+      desc: "Affordable stereo in-ear system with rack-mountable metal transmitter and selectable UHF frequencies to dodge Wi-Fi interference. Its receiver bodypack incorporates physical balance, equalisation and limiter controls to adjust your own mix from the waist without depending on the desk.",
+      desc_es: "Sistema in-ear est\u00e9reo econ\u00f3mico con transmisor met\u00e1lico montable en rack y frecuencias UHF seleccionables para esquivar las interferencias del Wi-Fi. Su petaca receptora incorpora controles f\u00edsicos de balance, ecualizaci\u00f3n y limitador para ajustar tu propia mezcla desde la cintura sin depender de la mesa.",
+      bestFor: {en:"Tight budget in UHF",es:"Presupuesto ajustado en UHF"},
+      facts: [
+        {"icon":"signal","value":"50 m","label":{"en":"Range","es":"Alcance"},"tone":"good"},
+        {"icon":"clock","value":"< 1 ms (analog)","label":{"en":"Latency","es":"Latencia"},"tone":"good"},
+        {"icon":"battery","value":"2x AA","label":{"en":"Battery","es":"Bater\u00eda"},"tone":"good"}
+      ]
+    }
+  },
   'p225-vs-fp30x': {
     141: {
       desc: "The affordable digital piano with the best touch on the market. It features 88 weighted keys with the PHA-4 Standard mechanism, SuperNATURAL Piano sound engine, built-in speakers and Bluetooth connection for both audio and MIDI. It offers a very faithful response to an acoustic grand piano in a portable format.",

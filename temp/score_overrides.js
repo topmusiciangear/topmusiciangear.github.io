@@ -403,14 +403,14 @@ var GUIDE_SCORES = {
   "Sennheiser ew IEM G4-TWIN-E": 9.6,
   "Sistema In-Ear Inalámbrico Xvive U4": 9.1,
   "Xvive U4 Wireless In-Ear Monitor System": 9.1,
-  "Sistema In-Ear Inalámbrico Xvive U4R4 (4 Receptores)": 9.3,
-  "Xvive U4R4 Wireless IEM System (4 Receivers)": 9.3,
+  "Sistema In-Ear Inalámbrico Xvive U4R4 (4 Receptores)": 9.2,
+  "Xvive U4R4 Wireless IEM System (4 Receivers)": 9.2,
   "Sistema Estéreo Inalámbrico Sennheiser EW IEM G4": 9.8,
   "Sennheiser EW IEM G4 Stereo Wireless System": 9.8,
   "Sistema Estéreo UHF Phenyx Pro PTM-10": 8.9,
   "Phenyx Pro PTM-10 UHF Stereo IEM System": 8.9,
-  "Sistema Inalámbrico Sennheiser XSW IEM": 9.2,
-  "Sennheiser XSW IEM Wireless System": 9.2
+  "Sistema Inalámbrico Sennheiser XSW IEM": 9.4,
+  "Sennheiser XSW IEM Wireless System": 9.4
  },
  "best-instrument-mics": {
   "Shure SM57": 9.8,
