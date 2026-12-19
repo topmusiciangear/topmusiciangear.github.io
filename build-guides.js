@@ -9040,6 +9040,68 @@ var GUIDE_PRODUCT_OVERRIDES = {
       ]
     }
   },
+  'budget-monitors': {
+    19: {
+      desc: "Reference mixing standard with an 8-inch mineralised polypropylene woofer, 1-inch dome tweeter and rear room controls. It offers a flat, honest response that goes low with authority and makes your mixes work on any system.",
+      desc_es: "Estándar de referencia para mezcla con woofer de 8 pulgadas en polipropileno mineralizado, tweeter de cúpula de 1 pulgada y controles traseros de sala. Ofrece una respuesta plana y honesta que baja con autoridad y facilita que tus mezclas funcionen en cualquier equipo.",
+      bestFor: {en:"Flat reference mixing",es:"Mezcla plana de referencia"},
+      facts: [
+        {"icon":"speaker","value":"8\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"120 W (75 W + 45 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"47 Hz – 24 kHz (-3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    199: {
+      desc: "3-way coaxial monitor with a point-source soundstage that combines an 8-inch cone with a 4-inch midrange and 1-inch tweeter. Its 140 W tri-amplified system delivers linearity, low distortion and great definition for demanding home studios.",
+      desc_es: "Monitor coaxial de 3 vías con escena de fuente puntual que une un cono de 8 pulgadas con un medio de 4\" y agudo de 1\". Su sistema triamplificado de 140 W brinda linealidad, baja distorsión y gran definición para estudios domésticos exigentes.",
+      bestFor: {en:"Project-studio detail",es:"Detalle en home studio"},
+      facts: [
+        {"icon":"speaker","value":"8\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"140 W (60 W + 40 W + 40 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"45 Hz – 21 kHz (±3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    117: {
+      desc: "Studio speaker with a great balance between cost and performance, featuring a 6.5-inch cone and rear filters for wall or desk. It offers a quiet front output, deep bass and a natural tonal balance in any room.",
+      desc_es: "Altavoz de estudio con gran equilibrio entre coste y rendimiento, dotado de cono de 6,5 pulgadas y filtros traseros para pared o mesa. Ofrece salida delantera silenciosa, graves profundos y un balance tonal natural en cualquier habitación.",
+      bestFor: {en:"Accurate on a budget",es:"Preciso y económico"},
+      facts: [
+        {"icon":"speaker","value":"6.5\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"80 W (40 W + 40 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"47 Hz – 21 kHz (±3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    20: {
+      desc: "7-inch bi-amplified monitor with Kevlar cones, a front output and a rear screen with DSP adjustment. Its graphic profiles let you adapt the sound to untreated rooms, delivering firm bass and punch for modern production.",
+      desc_es: "Monitor biamplificado de 7 pulgadas con conos de Kevlar, salida delantera y pantalla trasera con ajuste DSP. Sus perfiles gráficos permiten adaptar el sonido a cuartos sin tratar, entregando graves firmes y pegada para producción actual.",
+      bestFor: {en:"Punchy rock & hip-hop",es:"Rock y hip-hop con pegada"},
+      facts: [
+        {"icon":"speaker","value":"7\" Kevlar","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"145 W RMS (97 W + 48 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"45 Hz – 36 kHz (-3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    116: {
+      desc: "Updated edition of the classic 5-inch speaker with a silk dome, a front output and a wide waveguide. Its 86 W of class D and 81 DSP presets make it easy to set up on desks and in small rooms.",
+      desc_es: "Edición actualizada del clásico altavoz de 5 pulgadas con cúpula de seda, salida delantera y guía de ondas amplia. Sus 86 W en clase D y sus 81 preajustes DSP permiten configurarlo con facilidad en escritorios y cuartos pequeños.",
+      bestFor: {en:"Compact near-field mixing",es:"Campo cercano compacto"},
+      facts: [
+        {"icon":"speaker","value":"5\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"86 W clase D (43 W + 43 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"55 Hz – 27 kHz (±3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    307: {
+      desc: "Compact near-field pair designed to work against the wall and the computer. It mounts 4.5-inch cones, a front output, filters to avoid desk bounces and 160 W of class D with USB-C and Bluetooth inputs.",
+      desc_es: "Pareja compacta de campo cercano pensada para trabajar pegada a la pared y al ordenador. Monta conos de 4,5 pulgadas, salida delantera, filtros para evitar rebotes en la mesa y 160 W en clase D con entradas USB-C y Bluetooth.",
+      bestFor: {en:"Wall-adjacent near-field",es:"Campo cercano junto a pared"},
+      facts: [
+        {"icon":"speaker","value":"4.5\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"160 W clase D (par)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"54 Hz – 21 kHz (±3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    }
+  },
   'best-monitors': {
     19: {
       desc: "Reference mixing standard with an 8-inch mineralised polypropylene woofer, 1-inch dome tweeter and rear room controls. It offers a flat, honest response that goes low with authority and makes your mixes translate well to any system.",
