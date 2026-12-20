@@ -103560,14 +103560,14 @@
     "category": "monitors",
     "image": "img/products/cd5647866e.webp",
     "badge": "premium",
-    "intro": "Adding a subwoofer to a professional monitoring chain is easy — making it blend with your monitors is not. Position, crossover and phase turn a powerful bass cabinet into an invisible extension of your main pair, and missing any of the three shows up as a muddy, lumpy low end that ruins mix translation. This guide walks through the setup process — the crawl, the crossover and the phase flip — and the six subwoofers that earn a place in serious control rooms.",
-    "intro_es": "Añadir un subwoofer a una cadena de monitoreo profesional es fácil; lograr que se integre bien con tus monitores es la parte difícil. La posición, el cruce y la fase convierten una potente caja de graves en una extensión invisible de tus monitores principales. Si fallas en cualquiera de los tres, los graves suenan embarrados e irregulares y tus mezclas no suenan igual en otros sistemas. En esta guía repasamos el proceso completo — el crawl, el cruce y el cambio de fase — y presentamos los seis subwoofers que merecen un lugar en una sala de control seria.",
+    "intro": "Adding a subwoofer to a monitoring system is easy; getting it to integrate naturally with your monitors is the hard part. Placement, crossover frequency and phase alignment are what turn a simple bass box into a transparent extension of your main monitors. If you fail on any of those three points, the bass will sound confusing and uneven and your mixes won't sound the same on other systems. In this guide we review the whole process step by step —finding the optimal spot in the room, crossover adjustment and phase alignment— and we analyse the six subwoofers that really make the difference in a professional studio.",
+    "intro_es": "Añadir un subwoofer a un sistema de monitorización es fácil; lograr que se integre de forma natural con tus monitores es lo complicado. La ubicación, la frecuencia de cruce y el ajuste de fase son lo que convierte una simple caja de graves en una extensión transparente de tus monitores principales. Si fallas en cualquiera de esos tres puntos, los graves sonarán confusos e irregulares y tus mezclas no sonarán igual en otros equipos. En esta guía repasamos todo el proceso paso a paso —la búsqueda del punto óptimo en la sala, el ajuste de cruce y la alineación de fase— y analizamos los seis subwoofers que realmente marcan la diferencia en un estudio profesional.",
     "sections": [
       {
-        "heading": "How to Position a Studio Subwoofer: The Crawl",
-        "heading_es": "Cómo posicionar un subwoofer de estudio: el crawl",
-        "content": "<p><strong>Your room decides where the sub can go — you don't.</strong> Below about 80 Hz every room has pressure peaks and nulls that shift the response by 10 dB or more depending on where the sub sits. That is why placement comes before calibration.</p><p><strong>Run the crawl.</strong> Set the sub to its typical crossover (80 Hz), place it at your listening position on a chair or table, and play a continuous bass loop between 40 and 80 Hz. Crawl along the walls and floor listening for where the low end sounds fullest, most even and least boomy. That spot — not the one that looks good — is where the sub delivers the flattest response to your ears.</p><p><strong>Stay away from symmetrical spots.</strong> Centered cabinets, identical side walls and dead-center corners excite the same room modes and exaggerate one frequency. The crawl usually lands you slightly off-axis — that asymmetry is the point.</p>",
-        "content_es": "<p><strong>Tu sala decide dónde puede ir el sub — no tú.</strong> Por debajo de unos 80 Hz, la presión del sonido de la sala forma picos y valles que pueden cambiar la respuesta 10 dB o más según dónde coloques el sub. Por eso primero se coloca y luego se calibra.</p><p><strong>Haz el crawl.</strong> Pon el sub en su cruce habitual (80 Hz), colócalo en tu punto de escucha — sobre una silla o una mesa — y reproduce un bucle de graves continuo entre 40 y 80 Hz. Recorre las paredes y el suelo escuchando dónde el grave suena más lleno, más parejo y menos retumbante. Ese punto, no el que quede mejor visualmente, es donde el sub entrega la respuesta más plana a tus oídos.</p><p><strong>Evita los puntos simétricos.</strong> Los cajas centrados, las paredes laterales idénticas y las esquinas en el centro exacto excitan los mismos modos de sala y exageran una sola frecuencia. Lo normal es que el crawl termine con el sub un poco descentrado — y esa asimetría es justo lo que buscas.</p>",
+        "heading": "How to place a subwoofer: the crawl test",
+        "heading_es": "Cómo ubicar un subwoofer: la prueba del recorrido",
+        "content": "<strong>Your room dictates where the subwoofer should go, not your aesthetic preferences.</strong> Below 80 Hz standing waves are generated that alter the response by more than 10 dB depending on the corner chosen, so first you have to find the right spot and then calibrate.<p><strong>Do the crawl around the room.</strong> Set the sub's cutoff to 80 Hz, place it temporarily right where you sit to mix and play a bass loop between 40 and 80 Hz. Crawl near the walls listening at which point the bass sounds most balanced and least boomy; that place will be its optimal position.</p><p><strong>Avoid symmetry.</strong> Putting the sub right in the centre of a wall or in equidistant corners triggers the same resonances and exaggerates specific notes. It usually ends up slightly offset to one side, and that asymmetry works in your favour.</p>",
+        "content_es": "<strong>Tu habitación manda sobre dónde debe ir el subwoofer, no tus preferencias estéticas.</strong> Por debajo de los 80 Hz se generan ondas estacionarias que alteran la respuesta más de 10 dB según el rincón elegido, así que primero hay que encontrar el sitio adecuado y después calibrar.<p><strong>Haz el recorrido por la sala.</strong> Ajusta el corte del sub a 80 Hz, colócalo temporalmente justo donde te sientas a mezclar y pon un bucle de graves entre 40 y 80 Hz. Camina agachado cerca de las paredes escuchando en qué punto los graves suenan más equilibrados y menos retumbantes; ese lugar será su posición óptima.</p><p><strong>Huye de la simetría.</strong> Poner el sub justo en el centro de una pared o en esquinas equidistantes dispara las mismas resonancias y exagera notas concretas. Lo habitual es que termine ligeramente desplazado hacia un lado, y esa asimetría juega a tu favor.</p>",
         "products": [],
         "verdict": "",
         "verdict_es": "",
@@ -103578,10 +103578,10 @@
         "specs": {}
       },
       {
-        "heading": "Neumann KH 810 II: The Best Premium Subwoofer for Immersive Audio",
-        "heading_es": "Neumann KH 810 II: el mejor subwoofer premium para audio inmersivo",
-        "content": "<p><strong>The KH 810 II is the sub you build a Dolby Atmos room around.</strong> Its long-throw 10-inch ELFF woofer and 180W amplifier reach 16 Hz and deliver roughly twice the output of the KH 750 DSP, with free-field response from 18 Hz (±3 dB). Multichannel bass management handles stereo, surround and immersive formats up to 7.1.4, and MA 1 automatic alignment corrects level, delay and phase across every channel — not just the sub.</p><p><strong>digital inputs make it a system hub.</strong> AES3 and BNC connections keep the chain bit-perfect, while the bass-reflex cab with a protective metal grille and intelligent protection limiters keep it musical under pressure. At 25.5 kg it is built like the control-room furniture it is meant to be.</p>",
-        "content_es": "<p><strong>El KH 810 II es el sub en torno al que se construye una sala Dolby Atmos.</strong> Su woofer ELFF de 10 pulgadas de gran excursión y su amplificador de 180 W llegan hasta 16 Hz y entregan aproximadamente el doble de salida que el KH 750 DSP, con respuesta en campo libre desde 18 Hz (±3 dB). La gestión de graves multicanal cubre formatos estéreo, envolventes e inmersivos hasta 7.1.4, y la alineación automática MA 1 corrige nivel, retardo y fase en todos los canales — no solo en el sub.</p><p><strong>Las entradas digitales lo convierten en el centro del sistema.</strong> Las conexiones AES3 y BNC mantienen la señal intacta, bit a bit, mientras el caja bass-reflex con rejilla metálica protectora y sus limitadores inteligentes mantienen el sonido limpio incluso al límite. Con 25,5 kg está tan bien construido que parece un mueble de sala de control.</p>",
+        "heading": "Neumann KH 810 II: reference for immersive audio",
+        "heading_es": "Neumann KH 810 II: referencia para audio inmersivo",
+        "content": "<strong>The KH 810 II is the ideal base for setting up a Dolby Atmos room.</strong> Its 10-inch long-throw driver and 180 W stage go down to 16 Hz, offering almost twice the sound pressure of the KH 750 DSP. Its multichannel manager supports everything from stereo up to 7.1.4, while the MA 1 system aligns level, delay and phase across all speakers.<p>Its digital connectivity makes it the axis of the studio. It includes AES3 and BNC inputs and outputs that preserve audio intact, and its bass-reflex enclosure with metal grille and limiters keeps things clean at high volume. At 25.5 kg, it offers structural solidity designed for demanding control rooms.</p>",
+        "content_es": "<strong>El KH 810 II es la base ideal para montar una sala Dolby Atmos.</strong> Su altavoz de 10 pulgadas de largo recorrido y su etapa de 180 W bajan hasta 16 Hz, ofreciendo casi el doble de presión sonora que el KH 750 DSP. Su gestor multicanal soporta desde estéreo hasta 7.1.4, mientras que el sistema MA 1 alinea nivel, retardo y fase en todos los altavoces.<p>Su conectividad digital lo convierte en el eje del estudio. Incluye entradas y salidas AES3 y BNC que preservan el audio intacto, y su recinto bass-reflex con rejilla metálica y limitadores mantiene la limpieza a alto volumen. Con 25,5 kg, ofrece una solidez estructural pensada para salas de control exigentes.</p>",
         "products": [
           468
         ],
@@ -103594,10 +103594,10 @@
         "specs": {}
       },
       {
-        "heading": "ATC SCS120 Pro: The Best Subwoofer for Pure Analog Low End",
-        "heading_es": "ATC SCS120 Pro: el mejor subwoofer para graves puramente analógicos",
-        "content": "<p><strong>Some of the best bottom end in monitoring has no DSP anywhere in the signal path.</strong> The SCS120 Pro loads a hand-built 15-inch (375 mm) SS75-375SC driver in a 120-litre sealed cabinet, driven by a convection-cooled 300W MOSFET Class AB amplifier with 113 dB of continuous output. Low-cut is 20 Hz (−6 dB), distortion stays under 0.003%, and there is no user interface to hide behind — just gain, level, low-pass (50/65/80/320 Hz), phase and polarity on the rear panel.</p><p><strong>It plays loud enough for main-monitor duty.</strong> Built to partner SCM45A-to-SCM300A monitors in stereo, surround and immersive rooms, it is the analogue answer for engineers who want every bass-management decision made by hand.</p>",
-        "content_es": "<p><strong>Algunos de los mejores graves del monitoreo no pasan por ningún DSP.</strong> El SCS120 Pro carga un driver SS75-375SC de 15 pulgadas (375 mm) construido a mano en un caja sellado de 120 litros, impulsado por un amplificador MOSFET en Clase AB de 300 W enfriado por convección con 113 dB de salida continua. El corte de graves llega a 20 Hz (−6 dB), la distorsión queda por debajo del 0,003% y no hay interfaces ni menús donde esconderse: solo ganancia, nivel, paso bajo (50/65/80/320 Hz), fase y polaridad en el panel trasero.</p><p><strong>Tiene potencia de sobra para funcionar como monitor principal.</strong> Diseñado para acompañar a los monitores SCM45A-SCM300A en salas estéreo, envolventes e inmersivas, es la respuesta analógica para ingenieros que prefieren tomar cada decisión de gestión de graves a mano.</p>",
+        "heading": "ATC SCS120 Pro: pure analogue bass without digital processing",
+        "heading_es": "ATC SCS120 Pro: graves analógicos puros sin procesamiento digital",
+        "content": "<strong>Some of the best bass in a professional studio doesn't go through any DSP chip.</strong> The SCS120 Pro mounts a 15-inch (375 mm) driver handbuilt inside a 120-litre sealed box, driven by a 300 W Class AB MOSFET amplifier convection-cooled capable of delivering 113 dB continuous. Its extension goes down to 20 Hz (−6 dB) with distortion below 0.003 %, completely dispensing with menus or screens: on its rear panel you'll only find physical controls for gain, level, low-pass filter (50/65/80/320 Hz), phase and polarity.<p>It has plenty of power to accompany large-format main monitors. Designed to integrate with the SCM45A–SCM300A series in stereo or surround rooms, it's the definitive bet for engineers who prefer to adjust all bass management manually and purely analytically.</p>",
+        "content_es": "<strong>Algunos de los mejores graves en un estudio profesional no pasan por ningún chip DSP.</strong> El SCS120 Pro monta un altavoz de 15 pulgadas (375 mm) fabricado a mano dentro de una caja sellada de 120 litros, movido por un amplificador MOSFET en Clase AB de 300 W refrigerado por convección capaz de entregar 113 dB continuos. Su extensión baja hasta los 20 Hz (−6 dB) con una distorsión inferior al 0,003 %, prescindiendo por completo de menús o pantallas: en su panel trasero solo encontrarás controles físicos de ganancia, nivel, filtro paso bajo (50/65/80/320 Hz), fase y polaridad.<p>Tiene potencia de sobra para acompañar a monitores principales de gran formato. Diseñado para integrarse con la serie SCM45A–SCM300A en salas estéreo o envolventes, es la apuesta definitiva para ingenieros que prefieren ajustar toda la gestión de graves de forma manual y puramente analógica.</p>",
         "products": [
           470
         ],
@@ -103610,10 +103610,10 @@
         "specs": {}
       },
       {
-        "heading": "Focal Sub12: The Best Subwoofer for Brutal Analogue Power With a French Finish",
-        "heading_es": "Focal Sub12: el mejor subwoofer para una potencia analógica brutal con acabado francés",
-        "content": "<p><strong>Focal builds the Sub12 around a 13-inch \"W\" cone that is genuinely hand-assembled in France, and it shows in the speed of the low end.</strong> The composite sandwich membrane keeps the driver light and stiff, which is exactly what you need for sub-bass that attacks hard and stops on a dime. A 600W RMS / 1000W peak BASH Class G amplifier gives it far more headroom than any compact rival, and the front-firing laminar port — borrowed from the Trio11 midfield monitors — keeps port turbulence and distortion nearly inaudible right up to a 125 dB peak.</p><p><strong>This is the sub for engineers who want the weight and slam of a big analogue system without leaving the nearfield world.</strong> The variable low-pass and high-pass filters, continuous phase control and footswitch bypass let you flip between \"with sub\" and \"without sub\" instantly to check the translation of your lows — a mastering-grade workflow you will not find on smaller premium subs.</p>",
-        "content_es": "<p><strong>Focal monta el Sub12 en torno a un cono \"W\" de 13 pulgadas ensamblado realmente a mano en Francia, y se nota en la rapidez de los graves.</strong> La membrana compuesta tipo sándwich mantiene el driver ligero y rígido, que es exactamente lo que necesitas para un sub-graves que ataca con fuerza y frena en seco. El amplificador BASH en Clase G de 600 W RMS / 1.000 W de pico le da mucho más margen que cualquier rival compacto, y el puerto laminar frontal — heredado de los monitores de campo medio Trio11 — mantiene la turbulencia y la distorsión casi imperceptibles incluso a 125 dB de pico.</p><p><strong>Es el sub para ingenieros que quieren el peso y el golpe de un sistema analógico grande sin abandonar el mundo del campo cercano.</strong> Los filtros de paso bajo y paso alto variables, el control de fase continuo y el bypass con pedal te permiten alternar entre \"con sub\" y \"sin sub\" al instante para comprobar cómo se traducen tus graves — un flujo de trabajo digno de masterización que no encontrarás en subs premium más pequeños.</p>",
+        "heading": "Focal Sub12: massive analogue power with French design",
+        "heading_es": "Focal Sub12: potencia analógica masiva con diseño francés",
+        "content": "<strong>Focal builds the Sub12 around a 13-inch \"W\" cone handbuilt in France, and that lightness is immediately noticeable in the response speed.</strong> Its sandwich-type composite membrane combines rigidity and low weight, just what a subwoofer that strikes with authority and stops dead without dragging. The 600 W RMS BASH Class G stage (1,000 W peak) offers dynamic headroom far superior to any compact rival, while its front laminar port —inherited from the Trio11 monitors— keeps distortion and air noise to a minimum even when reaching its 125 dB of peak.<p>It's the ideal subwoofer for engineers seeking the physical punch of a large system in near-field or mid-field environments. Its variable low-pass and high-pass filters, continuous phase adjustment and bypass pedal input let you switch the sub on or off instantly to check how the mix's bass responds on its own, a working tool proper to mastering rooms.</p>",
+        "content_es": "<strong>Focal construye el Sub12 alrededor de un cono \"W\" de 13 pulgadas ensamblado a mano en Francia, y esa ligereza se nota de inmediato en la velocidad de respuesta.</strong> Su membrana compuesta tipo sándwich combina rigidez y bajo peso, justo lo necesario para un subwoofer que golpea con autoridad y frena en seco sin arrastres. La etapa BASH en Clase G de 600 W RMS (1.000 W de pico) ofrece un margen dinámico muy superior al de cualquier rival compacto, mientras que su puerto laminar frontal —heredado de los monitores Trio11— mantiene la distorsión y el ruido de aire al mínimo incluso al alcanzar sus 125 dB de pico.<p>Es el subwoofer ideal para ingenieros que buscan la pegada física de un sistema grande en entornos de campo cercano o medio. Sus filtros paso bajo y paso alto variables, el ajuste continuo de fase y la entrada para pedal de bypass permiten activar o desactivar el sub al instante para comprobar cómo responden los graves de la mezcla por sí solos, una herramienta de trabajo propia de salas de masterización.</p>",
         "products": [
           479
         ],
@@ -103626,10 +103626,10 @@
         "specs": {}
       },
       {
-        "heading": "Genelec 7370A SAM: The Best Subwoofer for Intelligent Immersive Bass Management",
-        "heading_es": "Genelec 7370A SAM: el mejor subwoofer para una gestión de graves inmersiva e inteligente",
-        "content": "<p><strong>Where smaller Genelec subs turn knobs, the 7370A measures, calculates and corrects.</strong> Its 12-inch (305 mm) driver and 400W Class D amp reach 19 Hz, but the real story is the smart control. Built-in distributed bass management routes low-frequency content from all 7.1 channels to the sub without external hardware, while GLM AutoCal measures your room and automatically aligns level, delay, phase and frequency response — not just for the sub, but for every SAM monitor on the network.</p><p><strong>For Atmos, large commercial rooms and post houses, this is the reference-grade brain of a full system.</strong> It is not a turn-it-and-forget box; it is a networked instrument that keeps the whole monitoring chain phase-coherent as you scale from stereo to 7.1.4. If you want the low end to adapt to the room instead of the other way around, the 7370A is the definitive choice.</p>",
-        "content_es": "<p><strong>Donde los subs Genelec más pequeños se ajustan con mandos, el 7370A mide, calcula y corrige.</strong> Su driver de 12 pulgadas (305 mm) y su amplificador en Clase D de 400 W llegan hasta 19 Hz, pero lo realmente importante es el control inteligente. La gestión distribuida de graves integrada enruta el contenido de baja frecuencia de los 7.1 canales al sub sin hardware externo, mientras que GLM AutoCal mide tu sala y alinea automáticamente nivel, retardo, fase y respuesta en frecuencia — no solo del sub, sino de cada monitor SAM conectado a la red.</p><p><strong>Para Atmos, grandes salas comerciales y estudios de postproducción, este es el cerebro de nivel referencia de todo un sistema.</strong> No es una caja de \"ajústalo y olvídate\"; es un instrumento en red que mantiene toda la cadena de monitoreo con coherencia de fase mientras escalas de estéreo a 7.1.4. Si quieres que los graves se adapten a la sala y no al revés, el 7370A es la elección definitiva.</p>",
+        "heading": "Genelec 7370A SAM: intelligent bass management for networked studios",
+        "heading_es": "Genelec 7370A SAM: gestión inteligente de graves para estudios en red",
+        "content": "<strong>While Genelec's simpler models adjust via physical switches, the 7370A measures, calculates and corrects the room by itself.</strong> Its 12-inch (305 mm) driver and 400 W Class D stage go down to 19 Hz, but its true value lies in its integrated intelligence. Its distributed bass manager automatically routes low frequencies of up to 7.1 channels without external processors, while the GLM AutoCal system analyses the room and aligns level, delay, phase and frequency response of both the sub and all connected SAM monitors.<p>In Dolby Atmos rooms, commercial studios and post-production, it acts as the nerve centre of the whole system. It's not a conventional connect-and-forget subwoofer, but a network-calibrated tool that maintains phase coherence as you expand your studio from stereo up to 7.1.4 configurations. If you want the system to adapt to your room's acoustics with surgical precision, the 7370A is the reference.</p>",
+        "content_es": "<strong>Mientras que los modelos más sencillos de Genelec se ajustan mediante interruptores físicos, el 7370A mide, calcula y corrige la sala por sí mismo.</strong> Su altavoz de 12 pulgadas (305 mm) y su etapa en Clase D de 400 W bajan hasta 19 Hz, pero su verdadero valor reside en su inteligencia integrada. Su gestor distribuido de graves enruta automáticamente las frecuencias bajas de hasta 7.1 canales sin procesadores externos, mientras que el sistema GLM AutoCal analiza la habitación y alinea nivel, retardo, fase y respuesta de frecuencia tanto del sub como de todos los monitores SAM conectados.<p>En salas Dolby Atmos, estudios comerciales y postproducción, actúa como el centro neurálgico de todo el sistema. No es un subwoofer convencional de conectar y listo, sino una herramienta calibrada en red que mantiene la coherencia de fase al ampliar tu estudio desde estéreo hasta configuraciones 7.1.4. Si buscas que el sistema se adapte a la acústica de tu sala con precisión quirúrgica, el 7370A es la referencia.</p>",
         "products": [
           480
         ],
@@ -103642,10 +103642,10 @@
         "specs": {}
       },
       {
-        "heading": "Barefoot Sound MicroSub45: The Best Subwoofer for Distortion-Free High-End Monitoring",
-        "heading_es": "Barefoot Sound MicroSub45: el mejor subwoofer para un monitoreo de alta gama sin distorsión",
-        "content": "<p><strong>Barefoot's Dual-Force technology is a genuinely different way to build a sub, and the MicroSub45 is the proof.</strong> Two opposing 8-inch drivers sit inside a sealed 18-litre cabinet with their motors mechanically locked together. As the cones push and pull in opposite directions, the equal-and-opposite forces cancel at the motor before they can reach the cabinet walls — which is why this box stays completely still while it plays. No cabinet resonance, no coloration; just fast, clean transient response.</p><p><strong>Each cabinet carries 500W (1000W for the pair) and reaches 25 Hz (-3 dB) with a fixed 80 Hz analogue high-pass.</strong> Because the filter is analogue and the low end radiates as a single point source on axis with the MicroMain45's tweeter, the MicroSub45 simply disappears — you hear the mains get bigger and deeper, not a subwoofer playing. For elite mastering rooms chasing the last few percent of bass accuracy, nothing else stacks up.</p>",
-        "content_es": "<p><strong>La tecnología Dual-Force de Barefoot es una forma realmente distinta de construir un sub, y el MicroSub45 es la prueba.</strong> Dos drivers de 8 pulgadas opuestos se alojan dentro de un caja sellado de 18 litros con sus motores bloqueados mecánicamente entre sí. Conforme los conos empujan y tiran en direcciones opuestas, las fuerzas iguales y opuestas se cancelan en el motor antes de llegar a las paredes de la caja — por eso esta caja permanece completamente quieta mientras suena. Sin resonancia de caja ni coloración; solo respuesta transitoria rápida y limpia.</p><p><strong>Cada caja entrega 500 W (1.000 W el par) y alcanza los 25 Hz (-3 dB) con un paso alto analógico fijo de 80 Hz.</strong> Como el filtro es analógico y los graves se irradian como una fuente puntual alineada con el tweeter del MicroMain45, el MicroSub45 simplemente desaparece: oyes que los monitores principales crecen y se vuelven más profundos, no un subwoofer sonando. Para salas de masterización de élite que persiguen el último porcentaje de precisión en graves, nada más está a la altura.</p>",
+        "heading": "Barefoot Sound MicroSub45: extreme precision without enclosure vibrations",
+        "heading_es": "Barefoot Sound MicroSub45: precisión extrema sin vibraciones en el recinto",
+        "content": "<strong>Barefoot's Dual-Force technology presents an architecture very different from any conventional subwoofer, and the MicroSub45 proves it.</strong> It houses two opposed 8-inch drivers inside an 18-litre sealed box with their motors mechanically joined to each other. By pushing and pulling in opposite directions at the same time, the forces cancel in the chassis itself before being transmitted to the enclosure walls, making the box remain completely motionless and free of resonances even at high volume.<p>Each unit delivers 500 W (1,000 W as a pair) and goes down to 25 Hz (-3 dB) with a fixed analogue 80 Hz high-pass filter. Thanks to its analogue filtering and acoustic alignment with MicroMain45 monitors, the subwoofer completely disappears in the listening: you feel the main monitors gain depth naturally, without perceiving a separate bass source. For mastering rooms that demand maximum transient definition, it plays in another league.</p>",
+        "content_es": "<strong>La tecnología Dual-Force de Barefoot plantea una arquitectura muy distinta a la de cualquier subwoofer convencional, y el MicroSub45 lo demuestra.</strong> Aloja dos altavoces de 8 pulgadas enfrentados dentro de una caja sellada de 18 litros con sus motores unidos mecánicamente entre sí. Al empujar y tirar en direcciones opuestas al mismo tiempo, las fuerzas se cancelan en el propio chasis antes de transmitirse a las paredes del recinto, logrando que la caja permanezca completamente inmóvil y libre de resonancias incluso a alto volumen.<p>Cada unidad entrega 500 W (1.000 W en pareja) y desciende hasta 25 Hz (-3 dB) con un filtro paso alto analógico fijo a 80 Hz. Gracias a su filtrado analógico y a la alineación acústica con los monitores MicroMain45, el subwoofer desaparece por completo en la escucha: sientes que los monitores principales ganan profundidad de forma natural, sin percibir una fuente de graves separada. Para salas de masterización que exigen máxima definición transitoria, juega en otra liga.</p>",
         "products": [
           481
         ],
@@ -103658,10 +103658,10 @@
         "specs": {}
       },
       {
-        "heading": "Neumann KH 750 DSP: The Best Subwoofer for Automatic Room Correction",
-        "heading_es": "Neumann KH 750 DSP: el mejor subwoofer para corrección automática de sala",
-        "content": "<p><strong>If you want a flawless low end without fighting your room, the KH 750 DSP is the closest thing to a shortcut.</strong> Its sealed 10-inch long-throw driver and 256W Class-D amp reach 16 Hz with tight, port-free transients, and the 2.0/0.1 Bass Manager with four routing modes makes it the control centre of a stereo or 5.1 Neumann system.</p><p><strong>MA 1 does the calibration a room that has never been measured deserves.</strong> The measurement mic and software align level, delay and phase across the whole monitoring chain in minutes — the reason this sub keeps winning in projects where engineers would never tune a room by hand.</p>",
-        "content_es": "<p><strong>Si quieres un grave impecable sin pelearte con tu sala, el KH 750 DSP es la opción más rápida.</strong> Su driver sellado de 10 pulgadas de gran excursión y su amplificador en Clase D de 256 W llegan hasta 16 Hz con transitorios definidos, sin puerto, y el Bass Manager 2.0/0.1 con cuatro modos de enrutamiento lo convierte en el centro de control de un sistema Neumann estéreo o 5.1.</p><p><strong>MA 1 hace por ti la calibración que esa sala nunca ha tenido.</strong> El micrófono de medición y el software alinean nivel, retardo y fase de toda la cadena de monitoreo en minutos — por eso este sub triunfa en proyectos donde nadie va a corregir la sala a mano.</p>",
+        "heading": "Neumann KH 750 DSP: automatic correction without complications",
+        "heading_es": "Neumann KH 750 DSP: corrección automática sin complicaciones",
+        "content": "<strong>If you want precise bass without fighting your room's acoustics, the KH 750 DSP is the most direct route.</strong> Its 10-inch sealed enclosure and 256 W in Class D go down to 16 Hz with fast punch and no air noise. Also, its internal manager with four routing modes handles stereo or 5.1 systems without problems.<p>The MA 1 system solves acoustic calibration in a few minutes. Via its microphone and software it adjusts level, delay and phase of the whole setup, being the perfect solution for studios where no bespoke acoustic treatment has been done.</p>",
+        "content_es": "<strong>Si buscas graves precisos sin pelear con la acústica de tu cuarto, el KH 750 DSP es la vía más directa.</strong> Su recinto sellado de 10 pulgadas y 256 W en Clase D baja hasta 16 Hz con una pegada rápida y sin ruidos de aire. Además, su gestor interno con cuatro modos de enrutamiento controla sin problemas sistemas estéreo o 5.1.<p>El sistema MA 1 resuelve la calibración acústica en pocos minutos. Mediante su micrófono y software ajusta nivel, retardo y fase de todo el equipo, siendo la solución perfecta para estudios donde no se ha realizado tratamiento acústico a medida.</p>",
         "products": [
           337
         ],
@@ -103674,10 +103674,10 @@
         "specs": {}
       },
       {
-        "heading": "Crossover Frequency: Where to Set the Low-Pass Filter",
-        "heading_es": "Frecuencia de cruce: dónde ajustar el filtro de paso bajo",
-        "content": "<p><strong>The crossover hands the low end from your monitors to the sub — and both need to be strong where they pass the baton.</strong> Set the sub's low-pass one small step above your monitor's low-frequency limit so the driver does the low-frequency work in its most linear region, typically 80 Hz for desktop mains and 80–100 Hz for small nearfields.</p><p><strong>Match it with a high-pass if you have one.</strong> Subs like the Focal Sub12 and the Barefoot MicroSub45 feed a high-passed output back to your satellites, so your mains stop reproducing the bass the sub already handles — less excursion, lower distortion, more headroom. If your sub has no high-pass, let the monitors run full range and let the sub's overlap do the work.</p><p><strong>Listen for the seam.</strong> On a full-range sweep the level should stay even across the crossover region. If the bass dips, lower the crossover or move the sub; if it bumps, blend with level, not with EQ.</p>",
-        "content_es": "<p><strong>El cruce entrega el grave de tus monitores al sub — y ambos deben sonar bien donde se cruzan.</strong> Ajusta el paso bajo del sub justo por encima del límite de graves de tus monitores, para que el driver trabaje los graves en su región más lineal: normalmente 80 Hz para monitores principales de escritorio y 80–100 Hz para nearfields pequeños.</p><p><strong>Acompáñalo con un paso alto si dispones de uno.</strong> Subs como el Focal Sub12 y el Barefoot MicroSub45 devuelven a tus satélites una salida con paso alto, así tus monitores dejan de reproducir el grave que el sub ya maneja — menos excursión, menos distorsión, más margen. Si tu sub no tiene paso alto, deja los monitores a rango completo y deja que la superposición del sub haga el trabajo.</p><p><strong>Escucha la zona de unión.</strong> En un barrido de rango completo el nivel debe mantenerse uniforme a través de la región del cruce. Si el grave baja, reduce el cruce o mueve el sub; si sube, empareja con nivel, no con ecualización.</p>",
+        "heading": "Crossover frequency: where to set the low-pass filter",
+        "heading_es": "Frecuencia de cruce: dónde ajustar el filtro paso bajo",
+        "content": "<strong>The crossover point splits the work between your monitors and the subwoofer, and both must link up without jumps or gaps.</strong> Set the sub's low-pass filter just above the lower limit where your monitors start to lose strength: it's usual to place it at 80 Hz for medium studio monitors and between 80 and 100 Hz for more compact near-field boxes.<p>Activate the high-pass filter if your subwoofer includes it. Models like the Focal Sub12 or the Barefoot MicroSub45 filter low frequencies before sending the signal to the main monitors, freeing their cones from reproducing unnecessary sub-bass; this reduces distortion and increases clean volume headroom. If your sub lacks a filtered output, let the monitors work at full range and adjust the crossover so both complement each other naturally.</p><p>Check the transition between the two. When playing a continuous frequency sweep, the volume should remain stable as it passes from the monitors to the subwoofer. If you notice a gap in the joining zone, raise the cutoff frequency slightly or relocate the sub; if you perceive excess energy, reduce the subwoofer's output level instead of correcting with equalisation.</p>",
+        "content_es": "<strong>El punto de cruce reparte el trabajo entre tus monitores y el subwoofer, y ambos deben enlazarse sin saltos ni huecos.</strong> Ajusta el filtro paso bajo del sub justo por encima del límite inferior donde tus monitores empiezan a perder fuerza: lo habitual es situarlo en 80 Hz para monitores medianos de estudio y entre 80 y 100 Hz para cajas más compactas de campo cercano.<p>Activa el filtro paso alto si tu subwoofer lo incluye. Modelos como el Focal Sub12 o el Barefoot MicroSub45 filtran las frecuencias graves antes de enviar la señal hacia los monitores principales, liberando a sus conos de reproducir subgraves innecesarios; esto reduce la distorsión y aumenta el margen de volumen limpio. Si tu sub carece de salida filtrada, deja los monitores trabajando a rango completo y ajusta el cruce para que ambos se complementen de forma natural.</p><p>Comprueba la transición entre ambos. Al reproducir un barrido continuo de frecuencias, el volumen debe mantenerse estable al pasar de los monitores al subwoofer. Si notas un vacío en la zona de unión, sube ligeramente la frecuencia de corte o reubica el sub; si percibes un exceso de energía, reduce el nivel de salida del subwoofer en lugar de corregir con ecualización.</p>",
         "products": [],
         "verdict": "",
         "verdict_es": "",
@@ -103688,10 +103688,10 @@
         "specs": {}
       },
       {
-        "heading": "Phase Alignment: Flip the Polarity, Not Your Head",
-        "heading_es": "Alineación de fase: invierte la polaridad, no la cabeza",
-        "content": "<p><strong>If the sub and the monitors move out of step at the crossover, the frequencies cancel and the bass vanishes where they meet.</strong> Most subs have a 0/180° polarity switch and many now offer stepped phase — start with monitors and sub in phase at the crossover frequency, then flip or sweep phase while listening at the crossover point.</p><p><strong>You are listening for a fuller argument.</strong> Choose the version where the low end sounds more solid right where the crossover sits. The physics: correct phase adds, wrong phase cancels, so the fuller version is the correct one. Polarity gets you 80% of the way; phase-delay alignment (or MA 1 on a Neumann system) handles the rest.</p><p><strong>Fine-tune with a 40–80 Hz loop.</strong> Play a bass loop at the crossover and rock the phase control while walking between the monitors. When the bass locks in with no smear, you are done.</p>",
-        "content_es": "<p><strong>Si el sub y los monitores se desfasan en el cruce, las frecuencias se cancelan y el grave desaparece donde se encuentran.</strong> La mayoría de los subs tienen un interruptor de polaridad 0/180° y muchos ofrecen ajuste de fase por pasos — empieza con monitores y sub en fase en la frecuencia de cruce y luego invierte o recorre la fase escuchando en el punto del cruce.</p><p><strong>Estás buscando el punto en el que el grave suena más sólido.</strong> Elige la versión en la que los graves suenan más llenos justo en la zona del cruce. La física: la fase correcta suma, la fase incorrecta cancela, así que la versión más llena es la correcta. La polaridad resuelve el 80% del trabajo; la alineación por retardo (o MA 1 en un sistema Neumann) se encarga del resto.</p><p><strong>Afina con un bucle de 40–80 Hz.</strong> Reproduce un bucle de graves en el cruce y ajusta el control de fase mientras caminas entre los monitores. Cuando el grave encaje y se asiente sin embarrarse, has terminado.</p>",
+        "heading": "Phase alignment: set the polarity without complicating things",
+        "heading_es": "Alineación de fase: ajusta la polaridad sin complicarte",
+        "content": "<strong>If the subwoofer and monitors are out of phase in the crossover zone, their waves cancel each other out and you lose punch right where they should add up.</strong> Most subwoofers include a polarity switch (0° / 180°) or a continuous phase control. Start with the selector at 0° and keep alternating or turning the dial while listening from your mixing position.<p>Look for the setting where the bass sounds with more body and solidity. Stay with the position where the low-mid zone has greater presence and definition. The acoustics is direct: when the waves are in phase they add up; when inverted they cancel. A simple polarity change usually solves 80 % of the problem, while fine delay adjustment (or automatic systems like MA 1 and GLM) finishes matching the arrival time.</p><p>Verify the result with a loop between 40 and 80 Hz. Put a constant bass line in that range and move the phase control slightly until you notice the bass integrates with the main monitors as a single source, firm and without smearing.</p>",
+        "content_es": "<strong>Si el subwoofer y los monitores quedan desfasados en la zona de cruce, sus ondas se cancelan entre sí y pierdes pegada justo donde deberían sumarse.</strong> La mayoría de subwoofers incluyen un conmutador de polaridad (0° / 180°) o un control continuo de fase. Empieza con el selector en 0° y ve alternando o girando el dial mientras escuchas desde tu posición de mezcla.<p>Busca el ajuste donde los graves suenen con más cuerpo y solidez. Quédate con la posición en la que la zona media-baja tenga mayor presencia y definición. La física acústica es directa: cuando las ondas están en fase se suman; cuando están invertidas se anulan. Un simple cambio de polaridad suele resolver el 80 % del problema, mientras que el ajuste fino de retardo (o sistemas automáticos como MA 1 y GLM) termina de cuadrar el tiempo de llegada.</p><p>Verifica el resultado con un bucle entre 40 y 80 Hz. Pon una línea de bajo constante en ese rango y mueve ligeramente el control de fase hasta notar que el grave se integra con los monitores principales como una sola fuente, firme y sin emborronarse.</p>",
         "products": [],
         "verdict": "",
         "verdict_es": "",
@@ -103702,10 +103702,10 @@
         "specs": {}
       }
     ],
-    "conclusion": "<p>In the end, everything points to <span class=\"product-name\">Neumann KH 810 II 10\" Powered Studio Subwoofer</span>. Multichannel bass management covers stereo, surround and immersive formats up to 7.1.4, with MA 1 automatic alignment.</p>",
-    "conclusion_es": "<p>Al final, todo apunta a <span class=\"product-name\">Neumann KH 810 II Subwoofer de Estudio Activo de 10\"</span>. La gestión de graves multicanal cubre formatos estéreo, envolventes e inmersivos hasta 7.1.4, y la alineación automática MA 1.</p>",
-    "verdict": "<p><strong>In the end, everything points to <span class=\"product-name\">Neumann KH 810 II 10\" Powered Studio Subwoofer</span>.</strong> German DSP-controlled reference subwoofer built around a long-throw 10-inch ELFF woofer and a 180W amplifier that extends to 18 Hz (±3 dB) — about twice the output of the KH 750 DSP.</p><p><strong><span class=\"product-name\">Neumann KH 750 DSP 10\" Powered Studio Subwoofer</span></strong> — German DSP-controlled sealed subwoofer with a long-throw 10-inch driver, 256W Class D amplification and response down to 16 Hz.</p><p><strong><span class=\"product-name\">ATC SCS120 Pro Active Studio Subwoofer</span></strong> — Hand-built in England, the SCS120 Pro is a sealed reference subwoofer driving a 15-inch (375 mm) SS75-375SC driver with 300W of convection-cooled MOSFET Class AB power.</p><p><strong><span class=\"product-name\">Barefoot Sound MicroSub45 Dual-Force 8\" Active Studio Subwoofer (Pair)</span></strong> — American reference subwoofer using Barefoot's patented Dual-Force technology: two opposing 8-inch drivers in a sealed 18-litre cabinet whose motors are mechanically.</p><p><strong><span class=\"product-name\">Genelec 7370A SAM 12\" Smart Active Studio Subwoofer</span></strong> — Finnish 12-inch (305 mm) smart subwoofer with 400W of Class D power reaching 19 Hz.</p><p><strong><span class=\"product-name\">Focal Sub12 13\" Professional Studio Subwoofer</span></strong> — French reference subwoofer built around a handmade 13-inch (33 cm) ultra-high-excursion \"W\" composite sandwich cone.</p>",
-    "verdict_es": "<p><strong>Al final, todo apunta a <span class=\"product-name\">Neumann KH 810 II Subwoofer de Estudio Activo de 10\"</span>.</strong> Subwoofer de referencia alemán controlado por DSP construido en torno a un woofer ELFF de 10 pulgadas de gran excursión y un amplificador de 180W que llega hasta 18 Hz (±3 dB).</p><p><strong><span class=\"product-name\">ATC SCS120 Pro Subwoofer de Estudio Activo</span></strong> — Construido a mano en Inglaterra, el SCS120 Pro es un subwoofer de referencia sellado que mueve un driver SS75-375SC de 15 pulgadas (375 mm) con 300W de potencia MOSFET.</p><p><strong><span class=\"product-name\">Focal Sub12 Subwoofer de Estudio Profesional de 13\"</span></strong> — Subwoofer de referencia francés construido en torno a un cono compuesto sandwich \"W\" de 13 pulgadas (33 cm) de ultra alta excursión, fabricado a mano.</p><p><strong><span class=\"product-name\">Genelec 7370A SAM Subwoofer de Estudio Activo Inteligente de 12\"</span></strong> — Subwoofer inteligente finlandés de 12 pulgadas (305 mm) con 400W de potencia Clase D que llega hasta 19 Hz.</p><p><strong><span class=\"product-name\">Barefoot Sound MicroSub45 Subwoofer Activo de Estudio Dual-Force de 8\" (Par)</span></strong> — Subwoofer de referencia estadounidense que usa la tecnología patentada Dual-Force de Barefoot.</p><p><strong><span class=\"product-name\">Neumann KH 750 DSP Subwoofer de Estudio Activo de 10\"</span></strong> — Subwoofer alemán sellado con control DSP, driver ELFF de 10 pulgadas de gran excursión, 256W clase D y respuesta hasta 16 Hz.</p>",
+    "conclusion": "<p>If you're looking for the most complete and versatile subwoofer for a professional studio, the <span class=\"product-name\">Neumann KH 810 II</span> is the safest bet: its multichannel management covers everything from stereo to Dolby Atmos 7.1.4, it goes down to 16 Hz with great dynamic headroom and the automatic MA 1 calibration adjusts level, delay and phase across the whole system without complications.</p><p>Beyond that, the rest of the models cover very specific needs: if you work in a more compact studio with Neumann monitors, the <span class=\"product-name\">KH 750 DSP</span> offers that same sealed precision in a smaller size; if you already use Genelec SAM monitors and want network calibration, the <span class=\"product-name\">7370A SAM</span> fits natively. On the other hand, if you prefer a purely analogue route without digital processing, the <span class=\"product-name\">Focal Sub12</span> brings enormous punch with pedal bypass for mastering, the <span class=\"product-name\">ATC SCS120 Pro</span> delivers large-format bass for wide rooms and the <span class=\"product-name\">Barefoot MicroSub45</span> pair stands out for its fast, vibration-free response.</p><p>Whichever model you choose, remember that the subwoofer is only half the result: spend time finding its best location in the room, set the crossover frequency well and verify the polarity from your seat so the bass integrates with your monitors as a single source.</p>",
+    "conclusion_es": "<p>Si buscas el subwoofer más completo y versátil para un estudio profesional, el <span class=\"product-name\">Neumann KH 810 II</span> es la apuesta más segura: su gestión multicanal cubre desde estéreo hasta Dolby Atmos 7.1.4, baja hasta 16 Hz con gran margen dinámico y la calibración automática MA 1 ajusta nivel, retardo y fase en todo el sistema sin complicaciones.</p><p>A partir de ahí, el resto de modelos cubren necesidades muy concretas: si trabajas en un estudio más compacto con monitores Neumann, el <span class=\"product-name\">KH 750 DSP</span> ofrece esa misma precisión sellada en menor tamaño; si ya usas monitores Genelec SAM y quieres calibración en red, el <span class=\"product-name\">7370A SAM</span> encaja de forma nativa. En cambio, si prefieres una ruta puramente analógica sin procesamiento digital, el <span class=\"product-name\">Focal Sub12</span> aporta una pegada enorme con bypass por pedal para masterización, el <span class=\"product-name\">ATC SCS120 Pro</span> entrega graves de gran formato para salas amplias y la pareja <span class=\"product-name\">Barefoot MicroSub45</span> destaca por su respuesta rápida y libre de vibraciones.</p><p>Elijas el modelo que elijas, recuerda que el subwoofer es solo la mitad del resultado: dedica tiempo a encontrar su mejor ubicación en la sala, ajusta bien la frecuencia de cruce y verifica la polaridad desde tu silla para que los graves se integren con tus monitores como una sola fuente.</p>",
+    "verdict": "<p>If you want flawless integration in any room, the <span class=\"product-name\">Neumann KH 810 II</span> is the most complete option. This DSP-controlled German subwoofer mounts a 10-inch long-throw woofer and 180 W of power, going down to 18 Hz (±3 dB) with multichannel management up to 7.1.4.</p><ul><li><span class=\"product-name\">ATC SCS120 Pro</span> — Handbuilt in England, it uses a sealed enclosure with a 15-inch driver and 300 W in Class AB to deliver precise analogue bass without relying on digital processing.</li><li><span class=\"product-name\">Focal Sub12</span> — French model equipped with a 13-inch high-excursion composite cone and 600 W RMS in Class G, capable of offering enormous punch with a front laminar port.</li><li><span class=\"product-name\">Genelec 7370A SAM</span> — Smart 12-inch subwoofer with 400 W in Class D that goes down to 19 Hz and automatically adjusts its phase and response via the GLM calibration system.</li><li><span class=\"product-name\">Barefoot MicroSub45</span> (Pair) — Sealed stereo system with a double opposed 8-inch driver and 500 W per box that cancels enclosure vibrations and goes down to 25 Hz.</li><li><span class=\"product-name\">Neumann KH 750 DSP</span> — Compact, sealed 10-inch alternative with 256 W in Class D, response down to 16 Hz and automatic MA 1 calibration for stereo or 5.1 studios.</li></ul>",
+    "verdict_es": "<p>Si buscas una integración impecable en cualquier sala, el <span class=\"product-name\">Neumann KH 810 II</span> es la opción más completa. Este subwoofer alemán controlado por DSP monta un woofer de 10 pulgadas de largo recorrido y 180 W de potencia, bajando hasta los 18 Hz (±3 dB) con gestión multicanal hasta 7.1.4.</p><ul><li><span class=\"product-name\">ATC SCS120 Pro</span> — Fabricado a mano en Inglaterra, utiliza un recinto sellado con un altavoz de 15 pulgadas y 300 W en Clase AB para entregar graves analógicos precisos sin depender de procesamiento digital.</li><li><span class=\"product-name\">Focal Sub12</span> — Modelo francés equipado con un cono compuesto de 13 pulgadas de gran excursión y 600 W RMS en Clase G, capaz de ofrecer una pegada enorme con puerto laminar frontal.</li><li><span class=\"product-name\">Genelec 7370A SAM</span> — Subwoofer inteligente de 12 pulgadas y 400 W en Clase D que desciende hasta 19 Hz y ajusta automáticamente su fase y respuesta mediante el sistema de calibración GLM.</li><li><span class=\"product-name\">Barefoot MicroSub45</span> (Par) — Sistema estéreo sellado con doble altavoz opuesto de 8 pulgadas y 500 W por caja que cancela las vibraciones del recinto y baja hasta 25 Hz.</li><li><span class=\"product-name\">Neumann KH 750 DSP</span> — Alternativa compacta y sellada de 10 pulgadas con 256 W en Clase D, respuesta hasta 16 Hz y calibración automática MA 1 para estudios estéreo o 5.1.</li></ul>",
     "featuredProducts": [
       468,
       337,
@@ -103832,175 +103832,207 @@
         "name": "Neumann KH 810 II",
         "name_es": "Neumann KH 810 II",
         "pros": [
-          "About twice the output of the KH 750 DSP",
-          "16 Hz extension with free-field response from 18 Hz (±3 dB)",
-          "Multichannel bass management to 7.1.4 with DSP-controlled routing",
-          "AES3/BNC digital I/O keeps the chain bit-perfect",
-          "MA 1 automatic alignment when paired with Neumann monitors"
+          "Delivers approximately twice the sound pressure of the KH 750 DSP.",
+          "Extends the bass down to 16 Hz with a flat free-field response from 18 Hz (±3 dB).",
+          "Multichannel management up to 7.1.4 formats with DSP-controlled routing.",
+          "Digital AES3/BNC inputs and outputs that keep the signal intact bit by bit.",
+          "Automatic MA 1 calibration when paired with KH-series monitors."
         ],
         "pros_es": [
-          "Aproximadamente el doble de salida que el KH 750 DSP",
-          "Extensión hasta 16 Hz con respuesta en campo libre desde 18 Hz (±3 dB)",
-          "Gestión de graves multicanal hasta 7.1.4 con enrutamiento controlado por DSP",
-          "La E/S digital AES3/BNC mantiene la señal intacta, bit a bit",
-          "Alineación automática MA 1 emparejado con monitores Neumann"
+          "Entrega aproximadamente el doble de presión sonora que el KH 750 DSP.",
+          "Extiende los graves hasta 16 Hz con respuesta plana en campo libre desde 18 Hz (±3 dB).",
+          "Gestión multicanal hasta formatos 7.1.4 con enrutamiento controlado por DSP.",
+          "Entradas y salidas digitales AES3/BNC que mantienen intacta la señal bit a bit.",
+          "Calibración automática MA 1 al combinarlo con monitores de la serie KH."
         ],
         "cons": [
-          "Heavy at 25.5 kg — moving it for a new crawl is a two-person job",
-          "Full features require the Neumann.Control app and a network connection",
-          "Costs far more than a stereo KH 750 DSP setup",
-          "Bass-reflex tuning needs careful placement near walls"
+          "Its 25.5 kg weight means moving it between two people when finding its location in the room.",
+          "To squeeze out all its functions you need a network connection and the Neumann.Control app.",
+          "Its cost is high compared with more compact stereo configurations.",
+          "The bass-reflex design requires leaving margin from the walls to avoid resonances."
         ],
         "cons_es": [
-          "Pesado (25,5 kg) — moverlo para un nuevo crawl requiere dos personas",
-          "Las funciones completas requieren la app Neumann.Control y conexión de red",
-          "Cuesta mucho más que un montaje estéreo con KH 750 DSP",
-          "La afinación bass-reflex exige cuidado al colocarlo cerca de paredes"
+          "Su peso de 25,5 kg obliga a moverlo entre dos personas al buscar su ubicación en la sala.",
+          "Para exprimir todas sus funciones necesitas conexión de red y la aplicación Neumann.Control.",
+          "Su coste es elevado frente a configuraciones estéreo más compactas.",
+          "El diseño bass-reflex exige dejar margen respecto a las paredes para evitar resonancias."
         ]
       },
       {
         "name": "Neumann KH 750 DSP",
         "name_es": "Neumann KH 750 DSP",
         "pros": [
-          "MA 1 automatic calibration aligns sub and monitors in minutes",
-          "Sealed cabinet delivers fast, tight bass with no port noise",
-          "Extends to 16 Hz — deeper than any rival at this size",
-          "2.0/0.1 Bass Manager with four routing modes makes it a true system hub"
+          "Automatic MA 1 calibration aligns the subwoofer and monitors in a matter of minutes.",
+          "Sealed enclosure that offers fast, dry bass with no air turbulence.",
+          "Goes down to 16 Hz, lower than any other model of its size.",
+          "Its bass manager (Bass Manager 2.0/0.1) with four modes makes it the centre of the system."
         ],
         "pros_es": [
-          "La calibración automática MA 1 alinea subwoofer y monitores en minutos",
-          "Carcasa sellada que entrega graves rápidos y definidos sin ruido de puerto",
-          "Llega hasta 16 Hz — más profundo que cualquier rival de su tamaño",
-          "El Bass Manager 2.0/0.1 con cuatro modos de enrutamiento lo convierte en un centro de sistema"
+          "La calibración automática MA 1 alinea el subwoofer y los monitores en cuestión de minutos.",
+          "Recinto sellado que ofrece graves rápidos, secos y sin turbulencias de aire.",
+          "Desciende hasta 16 Hz, más abajo que cualquier otro modelo de su tamaño.",
+          "Su gestor de graves (Bass Manager 2.0/0.1) con cuatro modos lo convierte en el centro del sistema."
         ],
         "cons": [
-          "Full features require the Neumann.Control app and a network connection",
-          "Calibration workflow is locked into the Neumann ecosystem",
-          "Premium price for a compact, single-sub role",
-          "Compact driver compresses at cinema levels"
+          "Full access to its settings depends on the Neumann.Control app and a wired network connection.",
+          "The integrated calibration is designed exclusively to work within the Neumann ecosystem.",
+          "High investment if you only want a simple bass reinforcement for a home studio.",
+          "At very high cinema-room or large-room volumes it reaches its compression limit sooner."
         ],
         "cons_es": [
-          "Las funciones completas requieren la app Neumann.Control y conexión de red",
-          "El flujo de calibración está encerrado en el ecosistema Neumann",
-          "Precio premium para el rol de un sub compacto único",
-          "El driver compacto comprime a niveles de cine"
+          "El acceso completo a sus ajustes depende de la aplicación Neumann.Control y conexión por cable de red.",
+          "La calibración integrada está pensada exclusivamente para trabajar dentro del ecosistema Neumann.",
+          "Inversión alta si solo buscas un refuerzo de graves sencillo para un estudio doméstico.",
+          "A volúmenes muy altos de sala de cine o salas grandes llega antes a su límite de compresión."
         ]
       },
       {
         "name": "ATC SCS120 Pro",
         "name_es": "ATC SCS120 Pro",
         "pros": [
-          "Hand-built 15-inch (375 mm) SS75-375SC driver in a 120-litre sealed cabinet",
-          "300W MOSFET Class AB with 113 dB continuous output",
-          "Ultra-low distortion (<0.003%) with zero DSP in the audio path",
-          "20 Hz (-6 dB) low-cut suits main-monitor duty"
+          "15-inch (375 mm) driver handbuilt inside a 120-litre sealed box.",
+          "300 W Class AB MOSFET amplification capable of delivering 113 dB continuous.",
+          "Extremely low distortion (<0.003 %) with a purely analogue signal path and no DSP.",
+          "20 Hz (-6 dB) low cutoff designed to accompany large-format main monitors."
         ],
         "pros_es": [
-          "Driver SS75-375SC de 15 pulgadas (375 mm) construido a mano en un caja sellado de 120 litros",
-          "300W MOSFET Clase AB con 113 dB de salida continua",
-          "Distorsión ultrabaja (<0,003%) sin DSP en la ruta de audio",
-          "Corte grave a 20 Hz (-6 dB) apto para monitor principal"
+          "Altavoz de 15 pulgadas (375 mm) fabricado a mano dentro de una caja sellada de 120 litros.",
+          "Amplificación MOSFET en Clase AB de 300 W capaz de entregar 113 dB continuos.",
+          "Distorsión extremadamente baja (<0,003 %) con ruta de señal puramente analógica y sin DSP.",
+          "Corte inferior en 20 Hz (-6 dB) diseñado para acompañar a monitores principales de gran formato."
         ],
         "cons": [
-          "No room correction possible — placement, crossover and phase do all the work",
-          "300W output stage at full level is not an energy-saver",
-          "Best in large control rooms, not desktop setups",
-          "Premium pricing at the top of this category"
+          "It includes no digital acoustic correction: everything depends on placement, crossover and phase.",
+          "Its 300 W Class AB stage has considerable power consumption at full performance.",
+          "It is designed for large control rooms and proves excessive next to a desk.",
+          "It is the most expensive model in this whole comparison."
         ],
         "cons_es": [
-          "Sin corrección de sala posible — la colocación, el cruce y la fase hacen todo el trabajo",
-          "El amplificador de 300W a plena potencia no ahorra energía",
-          "Brilla en salas de control grandes, no en escritorios",
-          "Precio premium: es la opción más cara de su categoría"
+          "No incluye corrección acústica digital: todo depende de la colocación, el cruce y la fase.",
+          "Su etapa en Clase AB de 300 W tiene un consumo eléctrico considerable a pleno rendimiento.",
+          "Está pensado para salas de control amplias y resulta excesivo junto a un escritorio.",
+          "Es el modelo más costoso de toda esta comparativa."
         ]
       },
       {
         "name": "Focal Sub12",
         "name_es": "Focal Sub12",
         "pros": [
-          "Hand-assembled 13-inch \"W\" composite cone built in France",
-          "600W RMS / 1000W peak BASH Class G amp — double the headroom of most premium subs",
-          "125 dB peak SPL with front-firing laminar port and near-zero distortion",
-          "Variable low-pass/high-pass, continuous phase and footswitch bypass for mastering checks"
+          "13-inch \"W\"-type composite cone handbuilt in France.",
+          "600 W RMS BASH Class G stage (1,000 W peak) with enormous dynamic headroom.",
+          "Reaches 125 dB of peak with a front laminar port free of air noise.",
+          "Includes variable low/high-pass filters, continuous phase and a bypass pedal ideal for mastering."
         ],
         "pros_es": [
-          "Cono compuesto \"W\" de 13 pulgadas ensamblado a mano en Francia",
-          "Amplificador BASH Clase G de 600W RMS / 1000W de pico — el doble de margen que la mayoría de los subs premium",
-          "125 dB de SPL de pico con puerto laminar frontal y distorsión casi nula",
-          "Paso bajo/alto variable, fase continua y bypass con pedal para comprobaciones de masterización"
+          "Cono compuesto tipo \"W\" de 13 pulgadas ensamblado a mano en Francia.",
+          "Etapa BASH en Clase G de 600 W RMS (1.000 W de pico) con enorme margen dinámico.",
+          "Alcanza 125 dB de pico con un puerto laminar frontal libre de ruidos de aire.",
+          "Incluye filtros paso bajo/alto variables, fase continua y pedal de bypass ideal para masterización."
         ],
         "cons": [
-          "58 kg — moving it for the crawl test is a two-person job",
-          "BASH Class G amp draws serious power at full output",
-          "No DSP room correction or network calibration included",
-          "Front port chuffs when pushed near the wall"
+          "Its 58 kg weight makes it essential to move it between two people during installation.",
+          "Class G amplification demands a fair amount of energy when working at high demand.",
+          "It lacks DSP room correction or automatic network calibration.",
+          "Although the port is front-firing, placing it too close to the wall alters the bass response."
         ],
         "cons_es": [
-          "Pesa 58 kg — moverlo para la prueba del crawl requiere dos personas",
-          "El amplificador BASH Clase G consume mucha energía a plena potencia",
-          "No incluye corrección de sala por DSP ni calibración en red",
-          "El puerto frontal sopla si lo pegas a la pared"
+          "Sus 58 kg de peso hacen imprescindible moverlo entre dos personas durante la instalación.",
+          "La amplificación en Clase G demanda bastante energía cuando trabaja a alta exigencia.",
+          "Carece de corrección de sala por DSP o calibración automática en red.",
+          "Aunque el puerto es frontal, pegarlo demasiado a la pared altera la respuesta en graves."
         ]
       },
       {
         "name": "Genelec 7370A SAM",
         "name_es": "Genelec 7370A SAM",
         "pros": [
-          "12-inch driver with 400W Class D reaching 19 Hz",
-          "GLM AutoCal automatically corrects level, delay, phase and response across the whole network",
-          "Built-in distributed bass management routes all 7.1 channels to the sub",
-          "Scales seamlessly from stereo to 7.1.4 for Atmos work"
+          "12-inch driver with 400 W in Class D that comfortably goes down to 19 Hz.",
+          "The GLM AutoCal system automatically adjusts level, delay, phase and equalisation over the network.",
+          "Integrated distributed bass management that centralises up to 7.1 channels without external gear.",
+          "It lets you easily expand a stereo system up to 7.1.4 configurations for Dolby Atmos."
         ],
         "pros_es": [
-          "Driver de 12 pulgadas con 400W Clase D que llega hasta 19 Hz",
-          "GLM AutoCal corrige automáticamente nivel, retardo, fase y respuesta en toda la red",
-          "La gestión distribuida de graves integrada enruta los 7.1 canales al sub",
-          "Escala sin fricciones de estéreo a 7.1.4 para trabajo en Atmos"
+          "Altavoz de 12 pulgadas con 400 W en Clase D que baja con solvencia hasta 19 Hz.",
+          "El sistema GLM AutoCal ajusta automáticamente nivel, retardo, fase y ecualización en red.",
+          "Gestión distribuida de graves integrada que centraliza hasta 7.1 canales sin equipos externos.",
+          "Permite ampliar fácilmente un sistema estéreo hasta configuraciones 7.1.4 para Dolby Atmos."
         ],
         "cons": [
-          "GLM calibration kit or SAM controller sold separately",
-          "Full smart features lock you into the Genelec ecosystem",
-          "Deeper and more capable than you need for a simple stereo desk setup",
-          "Rear ports demand space behind the cabinet"
+          "The GLM microphone kit and SAM volume controller are bought separately.",
+          "Its smart functions are tied to the Genelec SAM active-monitor ecosystem.",
+          "Too powerful and deep for a small near-field studio.",
+          "The rear bass-reflex ports require separating it from the rear wall."
         ],
         "cons_es": [
-          "El kit de calibración GLM o el controlador SAM se venden por separado",
-          "Las funciones inteligentes te encierran en el ecosistema Genelec",
-          "Más profundo y potente de lo que necesitas para un simple escritorio estéreo",
-          "Los puertos traseros exigen espacio detrás"
+          "El kit de micrófono GLM y el controlador de volumen SAM se adquieren por separado.",
+          "Sus funciones inteligentes están vinculadas al ecosistema de monitores activos Genelec SAM.",
+          "Demasiado potente y profundo para un estudio pequeño de campo cercano.",
+          "Los puertos bass-reflex traseros obligan a separarlo de la pared trasera."
         ]
       },
       {
         "name": "Barefoot Sound MicroSub45",
         "name_es": "Barefoot Sound MicroSub45",
         "pros": [
-          "Dual-Force opposing-driver design cancels force at the source for zero cabinet vibration",
-          "Sealed 18-litre cabinet delivers fast, clean transient response",
-          "Reaches 25 Hz (-3 dB) with a fixed 80 Hz analogue high-pass",
-          "1000W across the stereo pair with a completely analogue, transparent signal path"
+          "Its Dual-Force architecture with opposed drivers cancels vibrations at the source.",
+          "The 18-litre sealed box offers a very fast, precise transient response.",
+          "Goes down to 25 Hz (-3 dB) and includes a fixed analogue 80 Hz high-pass filter.",
+          "Delivers 1,000 W total between both units via a 100 % analogue signal path."
         ],
         "pros_es": [
-          "El diseño de drivers opuestos Dual-Force cancela la fuerza en el origen para cero vibración de caja",
-          "El caja sellado de 18 litros entrega una respuesta transitoria rápida y limpia",
-          "Alcanza los 25 Hz (-3 dB) con un paso alto analógico fijo de 80 Hz",
-          "1000W en el par estéreo con una ruta de señal completamente analógica y transparente"
+          "Su arquitectura Dual-Force con altavoces opuestos cancela las vibraciones en el origen.",
+          "La caja sellada de 18 litros ofrece una respuesta transitoria muy rápida y precisa.",
+          "Baja hasta 25 Hz (-3 dB) e incorpora un filtro paso alto analógico fijo a 80 Hz.",
+          "Entrega 1.000 W totales entre ambas unidades mediante una ruta de señal 100 % analógica."
         ],
         "cons": [
-          "Sold only as a stereo pair at a premium price",
-          "Designed to pair with the MicroMain45 — not a standalone generic sub",
-          "Niche availability: limited to specialist dealers rather than the big online retailers",
-          "Fixed 80 Hz crossover suits only Barefoot mains"
+          "It is marketed only in stereo pairs, which raises the initial investment.",
+          "It is designed specifically to integrate with MicroMain45 monitors, not as a universal sub.",
+          "Limited availability outside specialist professional-audio distributors.",
+          "Its fixed 80 Hz cutoff reduces flexibility if you try to combine it with other brands' monitors."
         ],
         "cons_es": [
-          "Solo se vende como par estéreo a un precio premium",
-          "Diseñado para acompañar al MicroMain45 — no es un sub genérico independiente",
-          "Disponibilidad reducida: se encuentra en distribuidores especializados más que en las grandes tiendas online",
-          "El corte fijo en 80 Hz solo encaja con Barefoot"
+          "Se comercializa únicamente por parejas estéreo, lo que eleva la inversión inicial.",
+          "Está diseñado específicamente para integrarse con los monitores MicroMain45, no como sub universal.",
+          "Disponibilidad limitada fuera de distribuidores especializados de audio profesional.",
+          "Su corte fijo a 80 Hz reduce la flexibilidad si intentas combinarlo con monitores de otras marcas."
         ]
       }
     ],
     "verdictSideBySide": true,
-    "datePublished": "2026-09-05"
+    "datePublished": "2026-09-05",
+    "faq": [
+      {
+        "q_es": "¿Qué subwoofer de estudio es mejor para Dolby Atmos?",
+        "a_es": "El Neumann KH 810 II está diseñado específicamente para formatos inmersivos: su gestor de graves multicanal cubre configuraciones hasta 7.1.4, la calibración automática MA 1 alinea nivel, retardo y fase en todos los canales, y su extensión hasta 16 Hz —con casi el doble de salida que el KH 750 DSP— ofrece el margen dinámico que exige la mezcla en Atmos.",
+        "q_en": "Which studio subwoofer is best for Dolby Atmos?",
+        "a_en": "The Neumann KH 810 II is designed specifically for immersive formats: its multichannel bass manager covers configurations up to 7.1.4, the automatic MA 1 calibration aligns level, delay and phase across all channels, and its extension down to 16 Hz —with almost twice the output of the KH 750 DSP— offers the dynamic headroom that Atmos mixing demands."
+      },
+      {
+        "q_es": "¿Necesito corrección digital de sala en un subwoofer de gama alta?",
+        "a_es": "No necesariamente. Modelos como el Neumann KH 750 DSP, el KH 810 II o el Genelec 7370A SAM integran calibración automática en red (MA 1 y GLM AutoCal) para corregir la acústica del cuarto. En cambio, propuestas como el ATC SCS120 Pro o el Barefoot MicroSub45 apuestan por una ruta puramente analógica donde todo se ajusta mediante ubicación, cruce y fase, algo ideal para ingenieros que prefieren medir la sala y calibrar a mano.",
+        "q_en": "Do I need digital room correction in a high-end subwoofer?",
+        "a_en": "Not necessarily. Models like the Neumann KH 750 DSP, the KH 810 II or the Genelec 7370A SAM integrate automatic network calibration (MA 1 and GLM AutoCal) to correct the room's acoustics. On the other hand, propositions like the ATC SCS120 Pro or the Barefoot MicroSub45 bet on a purely analogue route where everything is adjusted via placement, crossover and phase, something ideal for engineers who prefer to measure the room and calibrate by hand."
+      },
+      {
+        "q_es": "¿Puedo combinar un subwoofer y monitores de distintas marcas?",
+        "a_es": "Sí, sin problema. Cualquier subwoofer acepta señal de línea balanceada: modelos analógicos como el Focal Sub12, el ATC SCS120 Pro o el Barefoot MicroSub45 funcionan con monitores de cualquier fabricante usando sus filtros de cruce y ajustes de fase. Los modelos con DSP de Neumann y Genelec solo despliegan su calibración automática completa dentro de sus propios ecosistemas, pero también pueden integrarse manualmente con otras marcas.",
+        "q_en": "Can I combine a subwoofer and monitors from different brands?",
+        "a_en": "Yes, no problem. Any subwoofer accepts balanced line signal: analogue models like the Focal Sub12, the ATC SCS120 Pro or the Barefoot MicroSub45 work with monitors from any manufacturer using their crossover filters and phase adjustments. Neumann and Genelec DSP models only deploy their full automatic calibration within their own ecosystems, but they can also be integrated manually with other brands."
+      },
+      {
+        "q_es": "¿Cómo alineo la fase entre el subwoofer y mis monitores?",
+        "a_es": "Reproduce un barrido de frecuencias entre 30 Hz y 200 Hz, identifica en qué punto ambos sistemas se suman en lugar de cancelarse y ajusta el retardo o el control de fase hasta lograr la máxima solidez. Un método aún más rápido consiste en emitir un tono continuo de 60 Hz a volumen moderado, activar tus monitores principales y comprobar desde tu silla en qué posición del selector de fase los graves suenan más llenos y definidos. Hacer esta comprobación a oído antes de usar sistemas automáticos como MA 1 te ayuda a verificar que la calibración trabaja en la dirección correcta.",
+        "q_en": "How do I align the phase between the subwoofer and my monitors?",
+        "a_en": "Play a frequency sweep between 30 Hz and 200 Hz, identify at which point both systems add up instead of cancelling, and adjust the delay or phase control until you achieve maximum solidity. An even faster method is to emit a continuous 60 Hz tone at moderate volume, turn on your main monitors and check from your seat at which position of the phase selector the bass sounds fullest and most defined. Doing this by ear before using automatic systems like MA 1 helps you verify that the calibration is working in the right direction."
+      },
+      {
+        "q_es": "¿Merece la pena añadir un subwoofer en una habitación pequeña tratada?",
+        "a_es": "Por lo general no, y conviene decirlo con claridad. Un par de monitores de dos vías con conos de 6,5 pulgadas en una sala pequeña bien acondicionada ya ofrece suficiente extensión en graves, por lo que añadir un subwoofer suele introducir más complicaciones acústicas (resonancias, ajuste de nivel y alineación de fase) que beneficios. Solo tiene sentido si tus monitores dejan un vacío evidente por debajo de los 50 Hz; si ya bajan con limpieza hasta unos 45 Hz, invertirás mucho mejor tu dinero en unos buenos auriculares de referencia o en mejorar el tratamiento acústico.",
+        "q_en": "Is it worth adding a subwoofer in a small treated room?",
+        "a_en": "Generally not, and it's worth saying clearly. A pair of two-way monitors with 6.5-inch cones in a small, well-treated room already offers enough bass extension, so adding a subwoofer usually introduces more acoustic complications (resonances, level adjustment and phase alignment) than benefits. It only makes sense if your monitors leave an obvious gap below 50 Hz; if they already go down cleanly to about 45 Hz, you'll invest your money much better in good reference headphones or in improving the acoustic treatment."
+      }
+    ]
   },
   {
     "id": "tracking-headphones",

@@ -9254,6 +9254,32 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "Woofer de 4 pulgadas y cúpula de seda de 1 pulgada con 50 W RMS en Clase AB (68 Hz – 20 kHz) en caja de MDF denso. Ofrece guía de ondas elíptica, salida dedicada para subwoofer, toma de auriculares y refuerzo de graves."
     }
   },
+  'studio-subwoofers-setup': {
+    468: {
+      desc: "German DSP-controlled subwoofer with a 10-inch ELFF woofer and 180 W amplifier that goes down to 18 Hz (±3 dB). Doubles the sound pressure of the KH 750 DSP, manages multichannel systems up to 7.1.4 and includes automatic MA 1 calibration.",
+      desc_es: "Subwoofer alemán controlado por DSP con woofer ELFF de 10 pulgadas y amplificador de 180 W que baja hasta 18 Hz (±3 dB). Duplica la presión sonora del KH 750 DSP, gestiona sistemas multicanal hasta 7.1.4 e incluye calibración automática MA 1."
+    },
+    337: {
+      desc: "German sealed-enclosure subwoofer with a 10-inch ELFF driver, 256 W in Class D and extension down to 16 Hz. Its bass manager with four routing modes and the automatic MA 1 calibration centralise any Neumann system.",
+      desc_es: "Subwoofer alemán de recinto sellado con altavoz ELFF de 10 pulgadas, 256 W en Clase D y extensión hasta 16 Hz. Su gestor de graves con cuatro modos de enrutamiento y la calibración automática MA 1 centralizan cualquier sistema Neumann."
+    },
+    470: {
+      desc: "Handbuilt in England, it mounts a 15-inch driver in a 120-litre sealed box with 300 W MOSFET in Class AB. Without DSP or digital menus, it delivers fast analogue bass down to 20 Hz (-6 dB) and 113 dB continuous for wide rooms.",
+      desc_es: "Fabricado a mano en Inglaterra, monta un altavoz de 15 pulgadas en caja sellada de 120 litros con 300 W MOSFET en Clase AB. Sin DSP ni menús digitales, entrega graves analógicos rápidos hasta 20 Hz (-6 dB) y 113 dB continuos para salas amplias."
+    },
+    481: {
+      desc: "Sealed stereo system with two opposed 8-inch drivers mechanically joined to cancel vibrations in the box. Offers 500 W per unit (1,000 W total), goes down to 25 Hz (-3 dB) and includes a fixed analogue 80 Hz high-pass filter.",
+      desc_es: "Sistema estéreo sellado con dos altavoces opuestos de 8 pulgadas unidos mecánicamente para cancelar vibraciones en la caja. Ofrece 500 W por unidad (1.000 W en total), baja hasta 25 Hz (-3 dB) e incluye filtro paso alto analógico fijo a 80 Hz."
+    },
+    480: {
+      desc: "Smart 12-inch subwoofer with 400 W in Class D that goes down to 19 Hz. Integrates distributed bass management for 7.1 systems and automatic GLM AutoCal network calibration, ideal for commercial rooms and Dolby Atmos post-production.",
+      desc_es: "Subwoofer inteligente de 12 pulgadas con 400 W en Clase D que baja hasta 19 Hz. Integra gestión distribuida de graves para sistemas 7.1 y calibración automática GLM AutoCal en red, ideal para salas comerciales y postproducción en Dolby Atmos."
+    },
+    479: {
+      desc: "French model with a 13-inch handbuilt \"W\" composite cone and 600 W RMS BASH Class G stage. Reaches 125 dB of peak without air noise thanks to its front laminar port and includes a bypass pedal for mastering.",
+      desc_es: "Modelo francés con cono compuesto \"W\" de 13 pulgadas ensamblado a mano y etapa BASH en Clase G de 600 W RMS. Alcanza 125 dB de pico sin ruidos de aire gracias a su puerto laminar frontal e incluye pedal de bypass para masterización."
+    }
+  },
   'budget-monitors': {
     19: {
       desc: "Reference mixing standard with an 8-inch mineralised polypropylene woofer, 1-inch dome tweeter and rear room controls. It offers a flat, honest response that goes low with authority and makes your mixes work on any system.",
