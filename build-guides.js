@@ -9111,6 +9111,36 @@ var GUIDE_PRODUCT_OVERRIDES = {
       ]
     }
   },
+  'acoustic-guitars-guide': {
+    104: {
+      desc: "The acoustic guitar that defined modern music. Solid Sitka spruce top, Indian rosewood back and sides. The standard by which all other acoustic guitars are measured. Fills a room without amplification and cuts through a band without needing a mic.",
+      desc_es: "La guitarra acústica que definió la música moderna. Tapa maciza de abeto Sitka, fondo y aros de palo rosa de la India. El estándar con el que se miden todas las demás guitarras acústicas. Llena una sala sin amplificación y se oye por encima de una banda sin necesidad de micro."
+    },
+    452: {
+      desc: "The elite of traditional tone. VTS torrefied Sitka spruce top, Liquidmetal tuners and hide glue construction. The aged tint and cream binding offer a vintage feel with modern playability. Delivers volume and bass that impress instantly.",
+      desc_es: "La élite del tono tradicional. Tapa de abeto Sitka termotratada VTS, clavijas de Liquidmetal y ensamblada con cola animal. El tinte envejecido y el ribete color hueso ofrecen aire vintage con tacto moderno. Entrega un volumen y unos graves que impresionan al instante."
+    },
+    453: {
+      desc: "The 42 style in its most balanced version. Orchestra-body with Sitka spruce top and Indian rosewood. Includes mother-of-pearl adornments, gold tuners and a very comfortable neck. Stands out for its clarity in the studio and when fingerpicking.",
+      desc_es: "El estilo 42 en su versión más equilibrada. Caja tipo Orchestra con tapa de abeto Sitka y palosanto de la India. Incluye adornos de nácar, clavijeros dorados y un mástil muy cómodo. Destaca por su nitidez en estudio y al tocar con dedos."
+    },
+    454: {
+      desc: "The most advanced in current acoustic design. Combines a redwood top with Hondurian rosewood and V-Class bracing. Its armrest bevel and lower cutaway offer great ergonomics. It carries an ES2 pickup to sound faithful when plugged in.",
+      desc_es: "Lo más avanzado en diseño acústico actual. Combina tapa de secuoya con palosanto hondureño y refuerzos internos V-Class. Su rebaje para el brazo y el corte inferior aportan gran ergonomía. Lleva pastilla ES2 para sonar fiel al enchufarse."
+    },
+    456: {
+      desc: "A historic icon made in Bozeman. Pairs a torrefied Adirondack spruce top with a mahogany body and hide glue. Recovers that warm, round, classic sound of the nineteen forties. Hand-built, it is ideal for accompanying the voice.",
+      desc_es: "Un icono histórico fabricado en Bozeman. Une tapa de abeto Adirondack tostado con cuerpo de caoba y cola animal. Recupera ese sonido cálido, redondo y clásico de los años cuarenta. Construida artesanalmente, resulta ideal para acompañar la voz."
+    },
+    457: {
+      desc: "The undisputed queen of large acoustics. Jumbo body of figured maple with Sitka spruce top and hand-carved bracing. Its classic bridge and decorated pickguard define a legendary aesthetic. Delivers a powerful, crystal-clear sound on stage.",
+      desc_es: "La reina indiscutible de las acústicas grandes. Cuerpo jumbo de arce rizado con tapa de abeto Sitka y varetaje tallado a mano. Su puente clásico y golpeador decorado definen una estética mítica. Entrega un sonido potente y cristalino en el escenario."
+    },
+    455: {
+      desc: "Maximum exclusivity caring for every detail. Uses top-grade selected redwood and Hondurian rosewood. Integrates V-Class architecture along with the ES2 amplification system. A lutherie masterpiece with great resonance for collectors.",
+      desc_es: "Exclusividad máxima cuidando cada detalle. Emplea maderas seleccionadas de secuoya y palosanto hondureño de primer nivel. Integra arquitectura V-Class junto con el sistema de amplificación ES2. Una obra de lutería con gran resonancia para coleccionistas."
+    }
+  },
   'budget-monitors': {
     19: {
       desc: "Reference mixing standard with an 8-inch mineralised polypropylene woofer, 1-inch dome tweeter and rear room controls. It offers a flat, honest response that goes low with authority and makes your mixes work on any system.",
