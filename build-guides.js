@@ -9037,6 +9037,28 @@ var GUIDE_PRODUCT_OVERRIDES = {
       ]
     }
   },
+  'hs8-vs-rokit-7': {
+    19: {
+      desc: "A true reference for mixing with precision. It mounts an 8-inch woofer, a 1-inch dome tweeter and rear controls to adapt it to your room. Its white cone goes low with firmness without needing a subwoofer, giving you a flat, uncoloured response so your mixes work well on any system, including the car.",
+      desc_es: "Toda una referencia para mezclar con precisión. Monta un woofer de 8 pulgadas, tweeter de cúpula de 1 pulgada y controles traseros para adaptarlo a tu sala. Su cono blanco baja en graves con firmeza sin necesidad de subwoofer, ofreciéndote una respuesta plana y sin coloración para que tus mezclas funcionen bien en cualquier equipo, incluido el coche.",
+      bestFor: {en:"Flat reference mixing",es:"Mezcla plana de referencia"},
+      facts: [
+        {"icon":"speaker","value":"8\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"120 W (75 W + 45 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"47 Hz – 24 kHz (-3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    20: {
+      desc: "Active two-way studio monitor with a Kevlar cone, DSP equalisation and a front bass output. This fifth generation incorporates 32-bit processing with voicing modes and improved acoustic adjustment to compensate for placement problems in the room and achieve balanced mixes on any system.",
+      desc_es: "Monitor de estudio activo de dos vías con cono de Kevlar, ecualización por DSP y salida de graves frontal. Esta quinta generación incorpora procesamiento de 32 bits con modos de sonoridad (Voicings) y ajuste acústico mejorado para compensar los problemas de colocación en sala y lograr mezclas equilibradas en cualquier sistema.",
+      bestFor: {en:"Punchy rock & hip-hop",es:"Rock y hip-hop con pegada"},
+      facts: [
+        {"icon":"speaker","value":"7\" Kevlar","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"145 W RMS (97 W + 48 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"45 Hz – 36 kHz (-3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    }
+  },
   'budget-monitors': {
     19: {
       desc: "Reference mixing standard with an 8-inch mineralised polypropylene woofer, 1-inch dome tweeter and rear room controls. It offers a flat, honest response that goes low with authority and makes your mixes work on any system.",
