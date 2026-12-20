@@ -1894,6 +1894,7 @@ footer ul li a:hover { color: var(--accent); }
   letter-spacing: -.3px;
   max-width: 100%;
   overflow-wrap: anywhere;
+  scroll-margin-top: 100px;
   word-break: break-word;
 }
 
