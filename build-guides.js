@@ -9227,6 +9227,33 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "Una electroclásica de caja estrecha con corte cutaway pensada para el directo. Su tapa de abeto, fondo de sapeli y cejuela de 46 mm resultan muy cómodos para guitarristas eléctricos. El perfil delgado evita acoples y se conecta directo a cualquier equipo."
     }
   },
+  'best-studio-monitors-under-150': {
+    1048: {
+      desc: "4.5-inch woven-fibre woofer and silk dome with 50 W RMS in Class AB. Goes down to 65 Hz (-3 dB), the deepest bass in its range, and includes a front tone control and placement switch in an MDF cabinet.",
+      desc_es: "Woofer de fibra tejida de 4,5 pulgadas y cúpula de seda con 50 W RMS en Clase AB. Baja hasta 65 Hz (-3 dB), el grave más profundo de su gama, e incluye control de tono frontal y selector de ubicación en recinto de MDF."
+    },
+    1043: {
+      desc: "4.5-inch black Kevlar woofer and 1-inch silk tweeter (69 Hz – 22 kHz) with 50 W RMS total. Incorporates rear bass and treble controls, a precise waveguide and foam isolation bases in the box.",
+      desc_es: "Woofer de Kevlar negro de 4,5 pulgadas y tweeter de seda de 1 pulgada (69 Hz – 22 kHz) con 50 W RMS totales. Incorpora controles traseros de graves y agudos, guía de ondas precisa y bases aislantes de espuma en la caja."
+    },
+    1049: {
+      desc: "3.5-inch fibreglass woofer and 1-inch silk dome with 64 W in Class D. Includes an advanced waveguide to stabilise the stereo image, rear equalisation (70 Hz / 12 kHz) and Bluetooth 5.3.",
+      desc_es: "Woofer de fibra de vidrio de 3,5 pulgadas y cúpula de seda de 1 pulgada con 64 W en Clase D. Incluye guía de ondas avanzada para estabilizar la imagen estéreo, ecualización trasera (70 Hz / 12 kHz) y Bluetooth 5.3."
+    },
+    1042: {
+      desc: "3.5-inch woven-composite woofer and 1-inch silk tweeter with 50 W in Class AB (80 Hz – 20 kHz). Stands out for its rear ±6 dB controls centred at 100 Hz and 10 kHz, plus its foam bases.",
+      desc_es: "Woofer de compuesto tejido de 3,5 pulgadas y tweeter de seda de 1 pulgada con 50 W en Clase AB (80 Hz – 20 kHz). Destaca por sus controles traseros de ±6 dB centrados a 100 Hz y 10 kHz, además de sus bases de espuma.",
+      bestFor: {en:"Cheapest true near-field",es:"Campo cercano económico"}
+    },
+    1046: {
+      desc: "3.5-inch woven-fibre woofer and silk tweeter with 50 W RMS in Class AB. Combines a front tone dial, rear placement switch, standard isolation pads, headphone jack and TRS and RCA inputs.",
+      desc_es: "Woofer de fibra tejida de 3,5 pulgadas y tweeter de seda con 50 W RMS en Clase AB. Combina dial de tono frontal, selector trasero de ubicación, almohadillas aislantes de serie, toma de auriculares y entradas TRS y RCA."
+    },
+    1052: {
+      desc: "4-inch woofer and 1-inch silk dome with 50 W RMS in Class AB (68 Hz – 20 kHz) in a dense MDF box. Offers an elliptical waveguide, dedicated subwoofer output, headphone jack and bass boost.",
+      desc_es: "Woofer de 4 pulgadas y cúpula de seda de 1 pulgada con 50 W RMS en Clase AB (68 Hz – 20 kHz) en caja de MDF denso. Ofrece guía de ondas elíptica, salida dedicada para subwoofer, toma de auriculares y refuerzo de graves."
+    }
+  },
   'budget-monitors': {
     19: {
       desc: "Reference mixing standard with an 8-inch mineralised polypropylene woofer, 1-inch dome tweeter and rear room controls. It offers a flat, honest response that goes low with authority and makes your mixes work on any system.",
