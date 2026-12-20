@@ -9346,8 +9346,8 @@ var GUIDE_PRODUCT_OVERRIDES = {
   },
   'budget-monitors': {
     19: {
-      desc: "Reference mixing standard with an 8-inch mineralised polypropylene woofer, 1-inch dome tweeter and rear room controls. It offers a flat, honest response that goes low with authority and makes your mixes work on any system.",
-      desc_es: "Estándar de referencia para mezcla con woofer de 8 pulgadas en polipropileno mineralizado, tweeter de cúpula de 1 pulgada y controles traseros de sala. Ofrece una respuesta plana y honesta que baja con autoridad y facilita que tus mezclas funcionen en cualquier equipo.",
+      desc: "8-inch active monitor with a 1-inch dome tweeter, 120 W bi-amplified and rear Room Control and High Trim selectors. It delivers a transparent, reliable response for mixing with confidence in any home studio.",
+      desc_es: "Monitor activo de 8 pulgadas con tweeter de cúpula de 1 pulgada, 120 W biamplificados y selectores traseros Room Control y High Trim. Entrega una respuesta transparente y fiable para mezclar con seguridad en cualquier estudio doméstico.",
       bestFor: {en:"Flat reference mixing",es:"Mezcla plana de referencia"},
       facts: [
         {"icon":"speaker","value":"8\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
