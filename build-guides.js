@@ -9059,6 +9059,28 @@ var GUIDE_PRODUCT_OVERRIDES = {
       ]
     }
   },
+  'jbl-vs-kali': {
+    116: {
+      desc: "Renewed version of the classic compact 5-inch monitor, now with a front air output and Image Control waveguide. Its 86 W of power and 81 DSP adjustments make it easy to place close to the wall or on small desks without losing clarity.",
+      desc_es: "Versión renovada del clásico monitor compacto de 5 pulgadas, ahora con salida de aire frontal y guía de ondas Image Control. Sus 86 W de potencia y sus 81 ajustes DSP facilitan colocarlo cerca de la pared o sobre escritorios pequeños sin perder claridad.",
+      bestFor: {en:"Compact near-field mixing",es:"Campo cercano compacto"},
+      facts: [
+        {"icon":"speaker","value":"5\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"86 W clase D (43 W + 43 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"55 Hz – 27 kHz (±3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    },
+    117: {
+      desc: "Active studio monitor with a value-for-money ratio that is hard to beat. Its 6.5-inch woofer offers deep, defined bass, while its waveguide provides a very wide stereo image and its rear switches let you adapt it easily to any room.",
+      desc_es: "Monitor de estudio activo con una relación calidad-precio difícil de superar. Su woofer de 6,5 pulgadas ofrece unos graves profundos y definidos, mientras que su guía de ondas proporciona una imagen estéreo muy amplia y sus interruptores traseros permiten adaptarlo fácilmente a cualquier habitación.",
+      bestFor: {en:"Accurate on a budget",es:"Preciso y económico"},
+      facts: [
+        {"icon":"speaker","value":"6.5\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
+        {"icon":"gauge","value":"80 W (40 W + 40 W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},
+        {"icon":"freq","value":"47 Hz – 21 kHz (±3 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}
+      ]
+    }
+  },
   'budget-monitors': {
     19: {
       desc: "Reference mixing standard with an 8-inch mineralised polypropylene woofer, 1-inch dome tweeter and rear room controls. It offers a flat, honest response that goes low with authority and makes your mixes work on any system.",
