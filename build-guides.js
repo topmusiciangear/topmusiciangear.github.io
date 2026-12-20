@@ -9344,6 +9344,16 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "Columnas robustas de altura fija (96,5 cm) diseñadas para sostener monitores pesados de campo medio de hasta 34 kg. Incorporan tres canales internos para cables y lastre, además de base con almohadillas y patas de goma."
     }
   },
+  'kh750-vs-7050c': {
+    337: {
+      desc: "German sealed-enclosure subwoofer with a 10-inch ELFF driver, 256 W in Class D and extension down to 16 Hz. Its bass manager with four routing modes and automatic MA 1 calibration centralise any Neumann system.",
+      desc_es: "Subwoofer alemán de recinto sellado con altavoz ELFF de 10 pulgadas, 256 W en Clase D y extensión hasta 16 Hz. Su gestor de graves con cuatro modos de enrutamiento y la calibración automática MA 1 centralizan cualquier sistema Neumann."
+    },
+    338: {
+      desc: "Compact Finnish subwoofer that combines an 8-inch driver with Genelec's spiral bass-reflex enclosure (LSE) to reach down to 24 Hz without distortion. Its 130 W in Class D and analogue 5.1 management pair with 8010, 8020 and 8030 monitors.",
+      desc_es: "Subwoofer finlandés compacto que combina un altavoz de 8 pulgadas con el recinto bass-reflex en espiral (LSE) de Genelec para bajar hasta 24 Hz sin distorsión. Sus 130 W en Clase D y gestión analógica 5.1 encajan con monitores 8010, 8020 y 8030."
+    }
+  },
   'budget-monitors': {
     19: {
       desc: "8-inch active monitor with a 1-inch dome tweeter, 120 W bi-amplified and rear Room Control and High Trim selectors. It delivers a transparent, reliable response for mixing with confidence in any home studio.",

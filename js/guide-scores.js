@@ -1050,8 +1050,8 @@ var GUIDE_SCORES = {
  "kh750-vs-7050c": {
   "Neumann KH 750 DSP Subwoofer de Estudio Activo de 10\"": 9.6,
   "Neumann KH 750 DSP 10\" Powered Studio Subwoofer": 9.6,
-  "Genelec 7050C Subwoofer de Estudio Activo": 9.3,
-  "Genelec 7050C Studio Subwoofer": 9.3
+  "Genelec 7050C Subwoofer de Estudio Activo": 9.4,
+  "Genelec 7050C Studio Subwoofer": 9.4
  },
  "live-sound-pa": {
   "Altavoz Activo EV ZLX-12P-G2": 9.4,
