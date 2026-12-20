@@ -1337,7 +1337,7 @@ function fixIconPath(html) {
 function productRatingLine(p, lang) {
   const st = reviewStats(p.id);
   const word = st ? (lang === 'es' ? (st.reviewCount === 1 ? 'reseña' : 'reseñas') : (st.reviewCount === 1 ? 'review' : 'reviews')) : '';
-  const ratingHtml = st ? `<span class="guide-product-card-rating">${reviewStars(st.ratingValue)} <strong class="guide-product-card-rating-num">${st.ratingValue.toFixed(1)}</strong> <span class="guide-product-card-rating-count">(${st.reviewCount} ${word})</span></span>` : '<span class="guide-product-card-rating"></span>';
+  const ratingHtml = st ? `<span class="guide-product-card-rating">${reviewStars(st.ratingValue)} <strong class="guide-product-card-rating-num">${st.ratingValue.toFixed(1)}</strong> <a href="#reviews" class="guide-product-card-rating-count" onclick="var r=document.getElementById('reviews');if(r){r.scrollIntoView({behavior:'smooth',block:'start'});}return false;">(${st.reviewCount} ${word})</a></span>` : '<span class="guide-product-card-rating"></span>';
   return `<div class="guide-product-card-rating-row">${ratingHtml}</div>`;
 }
 
