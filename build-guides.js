@@ -9428,8 +9428,8 @@ var GUIDE_PRODUCT_OVERRIDES = {
   },
   'best-monitors': {
     19: {
-      desc: "Reference mixing standard with an 8-inch mineralised polypropylene woofer, 1-inch dome tweeter and rear room controls. It offers a flat, honest response that goes low with authority and makes your mixes translate well to any system.",
-      desc_es: "Estándar de referencia para mezcla con woofer de 8 pulgadas en polipropileno mineralizado, tweeter de cúpula de 1 pulgada y controles traseros de sala. Ofrece una respuesta plana y honesta que baja con autoridad y facilita que tus mezclas se trasladen bien a cualquier equipo.",
+      desc: "Reference mixing standard with an 8-inch white-cone woofer, 1-inch dome tweeter and rear room controls. It offers a flat, honest response that goes low with authority and helps your mixes sound good on any system.",
+      desc_es: "Estándar de referencia para mezcla con woofer de cono blanco de 8 pulgadas, tweeter de cúpula de 1 pulgada y controles traseros de sala. Ofrece una respuesta plana y honesta que baja con autoridad y facilita que tus mezclas suenen bien en cualquier equipo.",
       bestFor: {en:"Flat reference mixing",es:"Mezcla plana de referencia"},
       facts: [
         {"icon":"speaker","value":"8\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},
