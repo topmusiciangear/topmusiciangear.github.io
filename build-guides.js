@@ -9280,6 +9280,28 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "Modelo francés con cono compuesto \"W\" de 13 pulgadas ensamblado a mano y etapa BASH en Clase G de 600 W RMS. Alcanza 125 dB de pico sin ruidos de aire gracias a su puerto laminar frontal e incluye pedal de bypass para masterización."
     }
   },
+  'studio-subwoofers': {
+    192: {
+      desc: "8-inch active subwoofer designed to integrate with HS-series monitors. It mounts a 150 W amplifier, goes down to 22 Hz with great precision and includes rear crossover and phase-inversion controls.",
+      desc_es: "Subwoofer activo de 8 pulgadas diseñado para integrarse con monitores de la serie HS. Monta un amplificador de 150 W, desciende hasta los 22 Hz con gran precisión e incluye controles traseros de cruce e inversión de fase."
+    },
+    191: {
+      desc: "10-inch active subwoofer with a glass and aramid cone, 160 W Class D stage and a four-position crossover switch. Reaches 27 Hz with 117 dB of peak and a front port to integrate with any nearby monitor.",
+      desc_es: "Subwoofer activo de 10 pulgadas con cono de vidrio y aramida, etapa en Clase D de 160 W y selector de cruce de cuatro posiciones. Alcanza los 27 Hz con 117 dB de pico y puerto frontal para integrarse con cualquier monitor cercano."
+    },
+    301: {
+      desc: "The most compact model in the guide: combines a 6.5-inch driver with two passive radiators to go down to 25 Hz. Includes automatic ARC X acoustic calibration and USB and Bluetooth connectivity for small desks.",
+      desc_es: "El modelo más compacto de la guía: combina un altavoz de 6,5 pulgadas con dos radiadores pasivos para bajar hasta 25 Hz. Incluye calibración acústica automática ARC X y conectividad USB y Bluetooth para escritorios pequeños."
+    },
+    300: {
+      desc: "Compact subwoofer with two opposed 6.5-inch drivers that cancel box vibrations and offer the push of a 10-inch cone. Its 400 W in Class D go down to 27 Hz with a selectable crossover and 120 dB of peak.",
+      desc_es: "Subwoofer compacto con dos altavoces opuestos de 6,5 pulgadas que cancelan las vibraciones de la caja y ofrecen el empuje de un cono de 10 pulgadas. Sus 400 W en Clase D bajan hasta 27 Hz con cruce seleccionable y 120 dB de pico."
+    },
+    193: {
+      desc: "Compact 10-inch alternative with a floor-firing driver and 130 W Class D stage. Offers a 28 Hz to 120 Hz response, adjustable crossover filter, XLR and RCA connections and a narrow format that fits under the desk.",
+      desc_es: "Alternativa compacta de 10 pulgadas con altavoz orientado hacia el suelo y etapa en Clase D de 130 W. Ofrece respuesta de 28 Hz a 120 Hz, filtro de cruce ajustable, conexiones XLR y RCA y un formato estrecho que cabe bajo la mesa."
+    }
+  },
   'budget-monitors': {
     19: {
       desc: "Reference mixing standard with an 8-inch mineralised polypropylene woofer, 1-inch dome tweeter and rear room controls. It offers a flat, honest response that goes low with authority and makes your mixes work on any system.",
