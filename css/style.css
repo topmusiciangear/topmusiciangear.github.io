@@ -2338,7 +2338,8 @@ footer ul li a:hover { color: var(--accent); }
 }
 .guide-product-card-rating .guide-product-card-rating-count {
   color: var(--white);
-  font-weight: 400;
+  font-size: 12px;
+  font-weight: 700;
   text-decoration: none;
   cursor: pointer;
   border-bottom: 1px dotted rgba(255,255,255,.4);
