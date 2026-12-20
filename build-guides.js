@@ -6,6 +6,9 @@ const { icon } = require('./js/icons.js');
 // Traducción ES de los valores de quickfacts (solo se aplica cuando isEs y el valor es string plano).
 // Claves = valores EXACTOS de data/products.json facts[].value. Lo que no está en el mapa se muestra tal cual.
 var QF_ES_MAP = {
+  'Up to 6.5°': 'Hasta 6,5°',
+  '12 x 8.75 in': '30,5 × 22,2 cm',
+  'Up to 100 lb': 'Hasta 45 kg',
   '4-in / 4-out (12x12 with ADAT)': '4 analógicas / 4 salidas (12x12 con ADAT)',
   '2 preamps, up to 76 dB': '2 previos, hasta 76 dB',
   '2-in / 2-out': '2 entradas / 2 salidas',
@@ -9300,6 +9303,45 @@ var GUIDE_PRODUCT_OVERRIDES = {
     193: {
       desc: "Compact 10-inch alternative with a floor-firing driver and 130 W Class D stage. Offers a 28 Hz to 120 Hz response, adjustable crossover filter, XLR and RCA connections and a narrow format that fits under the desk.",
       desc_es: "Alternativa compacta de 10 pulgadas con altavoz orientado hacia el suelo y etapa en Clase D de 130 W. Ofrece respuesta de 28 Hz a 120 Hz, filtro de cruce ajustable, conexiones XLR y RCA y un formato estrecho que cabe bajo la mesa."
+    }
+  },
+  'monitor-setup': {
+    647: {
+      desc: "Calibration software that adjusts the sound to ±0.5 dB at your listening position. Includes a calibrated microphone, over 500 headphone profiles and works with any speaker brand without needing closed hardware.",
+      desc_es: "Programa de calibración que ajusta el sonido a ±0,5 dB en tu punto de escucha. Incluye micrófono calibrado, más de 500 perfiles de auriculares y funciona con cualquier marca de altavoces sin necesidad de hardware cerrado."
+    },
+    19: {
+      desc: "A true standard for mixing with precision. It mounts an 8-inch driver, a 1-inch tweeter and rear controls to adapt the bass to the room. Its white cone drops with firmness and helps your mixes sound good on any system.",
+      desc_es: "Todo un estándar para mezclar con precisión. Monta un altavoz de 8 pulgadas, tweeter de 1 pulgada y controles traseros para adaptar los graves a la habitación. Su cono blanco baja con firmeza y ayuda a que tus mezclas suenen bien en cualquier equipo.",
+      facts: [{"icon":"speaker","value":"8\"","label":{"en":"Woofer","es":"Woofer"},"tone":"good"},{"icon":"gauge","value":"120W (75W + 45W)","label":{"en":"Power","es":"Potencia"},"tone":"good"},{"icon":"freq","value":"38 Hz – 30 kHz (−10 dB)","label":{"en":"Frequency response","es":"Respuesta de frecuencia"},"tone":"good"}]
+    },
+    59: {
+      desc: "Height-adjustable steel columns (677–1,132 mm) that support up to 35 kg, with insulating rubber feet and an internal guide to hide cables. They place the tweeters at ear height taking up very little floor space.",
+      desc_es: "Columnas de acero regulables en altura (677–1.132 mm) que soportan hasta 35 kg, con patas de goma aislantes y guía interna para ocultar los cables. Sitúan los tweeters a la altura de tus oídos ocupando muy poco espacio en el suelo."
+    },
+    645: {
+      desc: "6.5-inch active monitor with a front bass-reflex port, aluminium tweeter and Class D bi-amplification (55 W + 30 W). It offers XLR, TRS and RCA inputs and is the ideal option when you have to put the desk against the wall.",
+      desc_es: "Monitor activo de 6,5 pulgadas con puerto bass-reflex delantero, tweeter de aluminio y biamplificación en Clase D (55 W + 30 W). Ofrece entradas XLR, TRS y RCA y es la opción ideal cuando tienes que pegar la mesa a la pared."
+    },
+    646: {
+      desc: "A pair of desk isolation stands that cut desk vibrations and let you tilt the speakers up to 6.5 degrees towards your ears. They support up to 34 kg per side and combine ABS frames with steel tubes.",
+      desc_es: "Pareja de soportes de aislamiento para escritorio que cortan las vibraciones de la mesa y permiten inclinar los altavoces hasta 6,5 grados hacia tus oídos. Soportan hasta 34 kg por lado y combinan marcos de ABS con tubos de acero."
+    },
+    648: {
+      desc: "Plug-and-play USB measurement microphone with its own individual calibration file. 20 Hz to 20 kHz capture (±1 dB) at 24-bit and 48 kHz without needing an interface or phantom power, working with REW, Sonarworks and Dirac.",
+      desc_es: "Micrófono USB de medición plug-and-play con su propio archivo de calibración individual. Captura de 20 Hz a 20 kHz (±1 dB) a 24 bits y 48 kHz sin necesitar interfaz ni alimentación phantom, funcionando con REW, Sonarworks y Dirac."
+    },
+    649: {
+      desc: "Acoustic calibration package designed exclusively for Genelec SAM monitors. Includes a network adapter, reference microphone, stand, USB cable and GLM software with more than 20 filters and phase adjustment for subwoofers.",
+      desc_es: "Paquete de calibración acústica diseñado exclusivamente para monitores Genelec SAM. Incluye adaptador de red, micrófono de referencia, soporte, cable USB y software GLM con más de 20 filtros y ajuste de fase para subwoofers."
+    },
+    650: {
+      desc: "High-density foam pads (30.5 × 22.2 cm) designed to isolate large monitors on the desk. They offer five tilt angles between -8° and +8° to point at your ears and support up to 45 kg per box.",
+      desc_es: "Almohadillas de espuma de alta densidad (30,5 × 22,2 cm) pensadas para aislar monitores grandes sobre la mesa. Ofrecen cinco ángulos de inclinación entre -8° y +8° para apuntar a tus oídos y soportan hasta 45 kg por caja."
+    },
+    651: {
+      desc: "Robust fixed-height columns (96.5 cm) designed to hold heavy mid-field monitors of up to 34 kg. They incorporate three internal channels for cables and ballast, plus a base with pads and rubber feet.",
+      desc_es: "Columnas robustas de altura fija (96,5 cm) diseñadas para sostener monitores pesados de campo medio de hasta 34 kg. Incorporan tres canales internos para cables y lastre, además de base con almohadillas y patas de goma."
     }
   },
   'budget-monitors': {
