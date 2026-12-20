@@ -9199,6 +9199,16 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "El referente de la serie 300 con tapa de abeto Sitka y cuerpo de sapeli macizo. Su refuerzo V-Class festoneado mejora los graves y el volumen, mientras el mástil Action Control facilita los ajustes. Incluye el sistema Claria para sonar natural al enchufarse."
     }
   },
+  'slg200s-vs-gs-mini': {
+    272: {
+      desc: "The steel-string Silent Guitar with a full 634 mm scale and removable frame for playing with headphones. Its SRT preamp offers tuner, reverb, chorus and aux input. Runs on two AA batteries and lets you practise at night without disturbing anyone.",
+      desc_es: "La Silent Guitar de cuerdas de acero con escala completa de 634 mm y marco desmontable para tocar con auriculares. Su previo SRT ofrece afinador, reverb, chorus y entrada auxiliar. Funciona con dos pilas AA y permite practicar de noche sin molestar a nadie."
+    },
+    271: {
+      desc: "A compact acoustic that keeps Taylor's full voice in a reduced size. Combines a solid Sitka spruce top with laminated sapele back and sides and a comfortable 597 mm scale. Includes a padded gig bag and needs no batteries or cables to play.",
+      desc_es: "Una acústica compacta que conserva la voz completa de Taylor en un tamaño reducido. Combina tapa maciza de abeto Sitka con fondo y aros de sapeli laminado y una cómoda escala de 597 mm. Incluye funda acolchada y no necesita pilas ni cables para tocar."
+    }
+  },
   'budget-monitors': {
     19: {
       desc: "Reference mixing standard with an 8-inch mineralised polypropylene woofer, 1-inch dome tweeter and rear room controls. It offers a flat, honest response that goes low with authority and makes your mixes work on any system.",
