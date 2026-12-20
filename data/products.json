@@ -37445,5 +37445,70 @@
         "tone": "good"
       }
     ]
+  },
+  {
+    "id": 9046,
+    "title": "Shure SRH840A",
+    "title_es": "Shure SRH840A",
+    "brand": "Shure",
+    "category": "headphones",
+    "price": 169,
+    "rating": 4.5,
+    "reviews": 420,
+    "badge": "recommended",
+    "desc": "Closed-back studio headphones optimised for critical monitoring and vocal tracking. 40 mm neodymium drivers, 40-ohm impedance, a detachable locking cable and well-sealing circumaural pads. The rich-midrange tuning keeps the voice up front without bleeding into the microphone, with a padded headband for long sessions.",
+    "desc_es": "Auriculares cerrados de estudio optimizados para monitoreo crítico y grabación vocal. Drivers de neodimio de 40 mm, impedancia de 40 ohmios, cable desmontable con bloqueo y almohadillas circumaurales de gran sellado. La afinación de medios ricos mantiene la voz al frente sin fugas al micrófono, con diadema acolchada para sesiones largas.",
+    "img": "img/products/bc403888da.webp",
+    "stores": {
+      "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FPA-DJ-and-Lighting%2FShure-SRH840A-Professional-Headphones%2F47SQ",
+      "amazon": "https://www.amazon.com/dp/B00OP93VI0",
+      "zzounds": "https://www.zzounds.com/item--SHUSRH840AII",
+      "musicstore": "https://www.musicstore.com/en_OE/EUR/Shure-SRH-840A/art-DJE0007916-000"
+    },
+    "score": 9.3,
+    "bestFor": {
+      "en": "Vocal tracking with airtight seal",
+      "es": "Grabación vocal con gran sellado"
+    },
+    "unit": "each",
+    "unit_es": "Unidad",
+    "facts": [
+      {
+        "icon": "headphones",
+        "value": "Closed-back",
+        "label": {
+          "en": "Type",
+          "es": "Tipo"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "gauge",
+        "value": "40 Ω",
+        "label": {
+          "en": "Impedance",
+          "es": "Impedancia"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "cone",
+        "value": "40 mm",
+        "label": {
+          "en": "Driver size",
+          "es": "Tamaño del driver"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "freq",
+        "value": "5 Hz – 25 kHz",
+        "label": {
+          "en": "Frequency response",
+          "es": "Respuesta de frecuencia"
+        },
+        "tone": "good"
+      }
+    ]
   }
 ]

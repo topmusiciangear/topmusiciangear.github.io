@@ -3612,6 +3612,14 @@ const TEST_SHOP_BTN = {
       andertons: "£90.00"
     }
   },
+  9046: {
+    prices: {
+      amazon: "$169.00",
+      gear4music: "£137.00",
+      musicstore: "€125.20",
+      zzounds: "$169.00"
+    }
+  },
   421: {
     prices: {
       amazon: "$249.00",

@@ -1443,19 +1443,19 @@ var GUIDE_SCORES = {
   "Neumann KH 750 DSP Subwoofer de Estudio Activo de 10\"": 9.6,
   "Neumann KH 750 DSP 10\" Powered Studio Subwoofer": 9.6
  },
- "tracking-headphones": {
-  "Beyerdynamic DT 770 Pro": 9.8,
-  "Sennheiser HD 280 PRO II": 9.2,
-  "Shure SRH440A": 9.3,
-  "Focal Listen Professional": 9.2,
-  "Audio-Technica ATH-M50x": 9.5,
-  "Sony MDR-7506": 9.4,
-  "Audio-Technica ATH-M40x": 9.1,
-  "Neumann NDH 20": 9.9,
-  "Sennheiser HD 300 Pro": 8.9,
-  "Audio-Technica ATH-M70x": 9.6,
-  "AKG K371": 9.4
- },
+   "tracking-headphones": {
+    "Neumann NDH 20": 9.9,
+    "Beyerdynamic DT 770 Pro": 9.8,
+    "Focal Listen Professional": 9.6,
+    "Sennheiser HD 300 Pro": 9.5,
+    "Audio-Technica ATH-M50x": 9.4,
+    "Shure SRH840A": 9.3,
+    "Sennheiser HD 280 PRO II": 9.2,
+    "Sony MDR-7506": 9.1,
+    "AKG K371": 9,
+    "Audio-Technica ATH-M40x": 8.9
+
+   },
  "ts9-vs-bd2": {
   "Ibanez TS9 Tube Screamer": 9.6,
   "Boss BD-2 Blues Driver": 9.8

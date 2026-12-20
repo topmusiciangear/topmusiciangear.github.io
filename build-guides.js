@@ -4982,6 +4982,14 @@ const TEST_SHOP_BTN = {
       andertons: "£90.00"
     }
   },
+  9046: {
+    prices: {
+      amazon: "$169.00",
+      gear4music: "£137.00",
+      musicstore: "€125.20",
+      zzounds: "$169.00"
+    }
+  },
   421: {
     prices: {
       amazon: "$249.00",
@@ -9352,6 +9360,12 @@ var GUIDE_PRODUCT_OVERRIDES = {
     338: {
       desc: "Compact Finnish subwoofer that combines an 8-inch driver with Genelec's spiral bass-reflex enclosure (LSE) to reach down to 24 Hz without distortion. Its 130 W in Class D and analogue 5.1 management pair with 8010, 8020 and 8030 monitors.",
       desc_es: "Subwoofer finlandés compacto que combina un altavoz de 8 pulgadas con el recinto bass-reflex en espiral (LSE) de Genelec para bajar hasta 24 Hz sin distorsión. Sus 130 W en Clase D y gestión analógica 5.1 encajan con monitores 8010, 8020 y 8030."
+    }
+  },
+  'tracking-headphones': {
+    9046: {
+      desc: "Closed-back studio headphones optimised for critical monitoring and vocal tracking. 40 mm neodymium drivers, 40-ohm impedance, a detachable locking cable and well-sealing circumaural pads. The rich-midrange tuning keeps the voice up front without bleeding into the microphone, with a padded headband for long sessions.",
+      desc_es: "Auriculares cerrados de estudio optimizados para monitoreo crítico y grabación vocal. Drivers de neodimio de 40 mm, impedancia de 40 ohmios, cable desmontable con bloqueo y almohadillas circumaurales de gran sellado. La afinación de medios ricos mantiene la voz al frente sin fugas al micrófono, con diadema acolchada para sesiones largas."
     }
   },
   'budget-monitors': {
