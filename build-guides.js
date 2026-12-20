@@ -10419,8 +10419,8 @@ var GUIDE_PRODUCT_OVERRIDES = {
   },
   'audient-vs-motu': {
     53: {
-      desc: "Professional console sound in a desktop format. It packs the same 58 dB Class-A preamps as Audient's large-format ASP8024 desks, plus a beefy JFET instrument input for recording guitars and basses straight in. It also includes dual headphone outputs, 8-channel optical ADAT expansion and the ScrollControl wheel for handling your monitors and DAW with total comfort.",
-      desc_es: "Sonido de consola profesional en formato de escritorio. Monta los mismos previos Clase A de 58 dB que las mesas de gran formato ASP8024 de Audient, acompañados de una entrada de instrumento JFET con mucho cuerpo para grabar guitarras y bajos por línea. Además, incluye doble salida de auriculares, expansión óptica ADAT de 8 canales y la rueda ScrollControl para manejar tus monitores y tu DAW con total comodidad.",
+      desc: "Professional console sound in a desktop format. It mounts the same 58 dB Class A preamps as the ASP8024 desks, JFET instrument input, dual headphone output, 8-channel ADAT expansion and the ScrollControl wheel to handle your DAW.",
+      desc_es: "Sonido de consola profesional en formato de escritorio. Monta los mismos previos Clase A de 58 dB que las mesas ASP8024, entrada de instrumento JFET, doble salida de auriculares, expansión ADAT de 8 canales y la rueda ScrollControl para manejar tu DAW.",
       bestFor: {en:"Console preamps at home",es:"Previos de consola en casa"},
       facts: [
         {"icon":"layers","value":"2x4 analog in/out (10x4 ADAT)","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
@@ -10429,8 +10429,8 @@ var GUIDE_PRODUCT_OVERRIDES = {
       ]
     },
     54: {
-      desc: "The best value in its class for home studios. ESS Sabre32 Ultra DAC converters, built-in loopback for streaming and a full-color LCD with real-time level meters for all inputs and outputs — unique at this price.",
-      desc_es: "La mejor relación calidad-precio de su categoría para home studio. Equipa conversores DAC ESS Sabre32 Ultra, función loopback integrada para streaming y una pantalla LCD a todo color con medidores de nivel en tiempo real para todas sus entradas y salidas, algo único en su rango de precio.",
+      desc: "The best value for money in its category for home studio. Equips ESS Sabre32 Ultra DAC converters, integrated loopback function for streaming and a full-colour LCD screen with real-time level meters for its inputs and outputs.",
+      desc_es: "La mejor relación calidad-precio de su categoría para home studio. Equipa conversores DAC ESS Sabre32 Ultra, función loopback integrada para streaming y una pantalla LCD a todo color con medidores de nivel en tiempo real para sus entradas y salidas.",
       bestFor: {en:"Precise conversion and metering",es:"Conversión y medidores precisos"},
       facts: [
         {"icon":"layers","value":"2x2 analog in/out","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
