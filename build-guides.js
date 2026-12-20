@@ -9147,6 +9147,24 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "Condensador tipo lápiz pensado para un detalle acústico natural. Su circuito de clase A y diafragma ultrafino capturan guitarras, pianos y platos con agudos equilibrados. Ofrece 16 dBA de ruido propio, pad de -20 dB y filtro de 80 Hz; requiere phantom de 48 V."
     }
   },
+  'stage-wireless': {
+    93: {
+      desc: "Professional digital wireless system with an EW-D EM receiver, handheld mic with 835 capsule and ME 2 lavalier bodypack. Offers 134 dB of dynamic range, 1.9 ms of latency, management from the Smart Assist app and 100-metre range.",
+      desc_es: "Sistema inalámbrico digital profesional con receptor EW-D EM, micrófono de mano con cápsula 835 y petaca con solapa ME 2. Ofrece 134 dB de rango dinámico, 1,9 ms de latencia, gestión desde la app Smart Assist y alcance de 100 metros."
+    },
+    91: {
+      desc: "The industry standard for affordable dual-channel simultaneous wireless systems. Includes two handheld mics with PG58 capsules, one-step automatic scanning and up to 14 hours of reliable runtime on AA batteries.",
+      desc_es: "El estándar de la industria para sistemas inalámbricos asequibles de doble canal simultáneo. Incluye dos micrófonos de mano con cápsula PG58, escaneo automático en un paso y hasta 14 horas de autonomía con pilas AA de forma fiable."
+    },
+    92: {
+      desc: "Professional wireless used on tours worldwide with True Diversity reception to avoid dropouts. Offers 42 MHz of bandwidth, a very clear e935 vocal capsule and a robust metal chassis; works on a single channel.",
+      desc_es: "Inalámbrico profesional usado en giras de todo el mundo con recepción True Diversity para evitar cortes. Ofrece 42 MHz de ancho de banda, cápsula vocal e935 de gran claridad y chasis metálico robusto; funciona en un solo canal."
+    },
+    95: {
+      desc: "Digital handheld wireless system that transmits the e835 capsule's sound without noise or interference. Its UHF technology offers 56 MHz of bandwidth, fast automatic setup and remote control from the Smart Assist app.",
+      desc_es: "Sistema inalámbrico digital de mano que transmite el sonido de la cápsula e835 sin ruido ni interferencias. Su tecnología UHF ofrece 56 MHz de ancho de banda, configuración rápida automática y control remoto desde la app Smart Assist."
+    }
+  },
   'budget-monitors': {
     19: {
       desc: "Reference mixing standard with an 8-inch mineralised polypropylene woofer, 1-inch dome tweeter and rear room controls. It offers a flat, honest response that goes low with authority and makes your mixes work on any system.",
