@@ -10076,6 +10076,17 @@ var GUIDE_PRODUCT_OVERRIDES = {
         {"icon":"signal","value":"USB-C (USB 2.0)","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
       ]
     }
+,
+    17: {
+      desc: "The absolute reference in professional portable recording. Combines RME's legendary drivers with SteadyClock FS jitter suppression, impeccable AD/DA conversion, ADAT expansion and the TotalMix FX mixer with zero-latency effects and submixes.",
+      desc_es: "La referencia absoluta en grabación portátil profesional. Combina los legendarios controladores de RME con la supresión de jitter SteadyClock FS, conversión AD/DA impecable, expansión ADAT y el mezclador TotalMix FX con efectos y submezclas a latencia cero.",
+      bestFor: {en:"Portable recording reference",es:"Referencia de grabación portátil"},
+      facts: [
+        {"icon":"layers","value":"4x4 analog in/out (12x12 ADAT)","label":{"en":"Inputs / Outputs","es":"Entradas / Salidas"},"tone":"good"},
+        {"icon":"microphone","value":"2 preamps, up to +65 dB (76 dB range)","label":{"en":"Preamps","es":"Previos"},"tone":"good"},
+        {"icon":"signal","value":"USB 2.0 (TotalMix FX, SteadyClock FS)","label":{"en":"Connectivity","es":"Conectividad"},"tone":"good"}
+      ]
+    }
   },
   'premium-interfaces': {
     183: {
