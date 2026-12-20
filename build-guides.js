@@ -9183,6 +9183,16 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "Guitarra eléctrica de fibra de carbono con altavoz integrado de 10 W y efectos DSP para tocar sin amplificador. Incluye previo ES1 Pro con cuatro presets (clean, overdrive, crunch, lead) y dos pastillas humbucker de Alnico II y Alnico V."
     }
   },
+  'best-beginner-electric-guitar': {
+    313: {
+      desc: "The short-scale electric ideal for kids and small hands. Combines a lightweight alder body with a slim C-shaped maple neck that softens the strings. Its two ceramic single-coil pickups deliver a bright, very versatile sound.",
+      desc_es: "La eléctrica de escala corta ideal para niños y manos pequeñas. Combina un cuerpo ligero de álamo con un mástil de arce delgado en forma de C que ablanda las cuerdas. Sus dos pastillas simples cerámicas entregan un sonido brillante muy versátil."
+    },
+    309: {
+      desc: "The official entry point to the Fender universe at a very tight price. Offers a lightweight alder body, slim C neck, three single-coil pickups with a 5-way selector and tremolo. Comfortable, light and holds tuning to get started.",
+      desc_es: "La puerta de entrada oficial al universo Fender con un precio muy ajustado. Ofrece cuerpo ligero de álamo, mástil delgado en C, tres pastillas simples con selector de 5 posiciones y trémolo. Es cómoda, ligera y mantiene la afinación para empezar."
+    }
+  },
   'budget-monitors': {
     19: {
       desc: "Reference mixing standard with an 8-inch mineralised polypropylene woofer, 1-inch dome tweeter and rear room controls. It offers a flat, honest response that goes low with authority and makes your mixes work on any system.",
