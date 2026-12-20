@@ -8212,7 +8212,7 @@ const tocHtml = '';
   const authorBoxHtml = `<div class="guide-author-box">
     <div class="guide-author-box-body">
       <span class="guide-author-box-name">${isEs ? 'Por Daniel Carnago · ' + fmtMonthYear(guideDates(guide, idx).modified, true) : 'By Daniel Carnago · ' + fmtMonthYear(guideDates(guide, idx).modified, false)}</span>
-      <p class="guide-author-box-bio">${isEs ? 'Músico de directo y de sesión con más de 20 años sobre los escenarios de todo el mundo. Gran parte del equipo que recomiendo lo he probado yo mismo, en giras, estudios profesionales o en mi propio estudio.' : 'Touring and session musician with 20+ years on stages around the world. A great deal of the gear I recommend here I have used myself, on tours, in professional studios, or in my own studio.'}</p>
+      <p class="guide-author-box-bio">${isEs ? 'Músico de sesión y de escenarios con más de 20 años de trayectoria internacional. Gran parte del equipo que recomiendo lo he probado yo mismo en giras, producciones profesionales y en mi propio estudio.' : 'Session and stage musician with 20+ years of an international career. A great deal of the gear I recommend here I have used myself, on tours, in professional productions and in my own studio.'}</p>
     </div>
   </div>`;
 
