@@ -9141,6 +9141,12 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "Exclusividad máxima cuidando cada detalle. Emplea maderas seleccionadas de secuoya y palosanto hondureño de primer nivel. Integra arquitectura V-Class junto con el sistema de amplificación ES2. Una obra de lutería con gran resonancia para coleccionistas."
     }
   },
+  'budget-mics': {
+    1056: {
+      desc: "Pencil condenser designed for natural acoustic detail. Its class A circuit and ultra-thin diaphragm capture guitars, pianos and cymbals with balanced highs. Offers 16 dBA of self-noise, -20 dB pad and 80 Hz filter; requires 48 V phantom.",
+      desc_es: "Condensador tipo lápiz pensado para un detalle acústico natural. Su circuito de clase A y diafragma ultrafino capturan guitarras, pianos y platos con agudos equilibrados. Ofrece 16 dBA de ruido propio, pad de -20 dB y filtro de 80 Hz; requiere phantom de 48 V."
+    }
+  },
   'budget-monitors': {
     19: {
       desc: "Reference mixing standard with an 8-inch mineralised polypropylene woofer, 1-inch dome tweeter and rear room controls. It offers a flat, honest response that goes low with authority and makes your mixes work on any system.",
