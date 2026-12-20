@@ -7927,8 +7927,36 @@ function buildGuidePage(guide, lang, idx) {
   const conclusion = esText(isEs && guide.conclusion_es, guide.conclusion);
   const verdict = esText(isEs && guide.verdict_es, guide.verdict);
   const productNames = getGuideProductNames(guide, isEs);
-  const verdictHighlighted = highlightProductNames(verdict, productNames);
-  const conclusionHighlighted = highlightProductNames(conclusion, productNames);
+  // Mapa nombre->id para data-pid en product-name del veredicto (desde TODOS los productos de la guia)
+  const _nameToId = {};
+  var _allPids = new Set();
+  (guide.featuredProducts || []).forEach(function(pid) { _allPids.add(pid); });
+  (guide.sections || []).forEach(function(s) { (s.products || []).forEach(function(pid) { _allPids.add(pid); }); });
+  _allPids.forEach(function(pid) {
+    var pr = products.find(function(p) { return p.id === pid; });
+    if (pr) {
+      if (pr.title) _nameToId[pr.title.toLowerCase()] = pid;
+      if (pr.title_es) _nameToId[pr.title_es.toLowerCase()] = pid;
+    }
+  });
+  (guide.verdictProsCons || []).forEach(function(vp) {
+    var nm = (vp.name || '').trim(); var nme = (vp.name_es || '').trim();
+    var pr2 = products.find(function(p) { return (nm && p.title && p.title.toLowerCase() === nm.toLowerCase()) || (nme && p.title_es && p.title_es.toLowerCase() === nme.toLowerCase()) || (nm && p.title && p.title.toLowerCase().indexOf(nm.toLowerCase()) >= 0) || (nme && p.title_es && p.title_es.toLowerCase().indexOf(nme.toLowerCase()) >= 0); });
+    if (pr2) { if (nm) _nameToId[nm.toLowerCase()] = pr2.id; if (nme) _nameToId[nme.toLowerCase()] = pr2.id; }
+  });
+  function addPidSpans(html) {
+    return html.replace(/<span class="product-name">([^<]+)<\/span>/g, function(m, name) {
+      var key = String(name).toLowerCase().trim();
+      var pid = _nameToId[key];
+      if (!pid) {
+        // match tolerante (substring)
+        for (var k in _nameToId) { if (key.indexOf(k) >= 0 || k.indexOf(key) >= 0) { pid = _nameToId[k]; break; } }
+      }
+      return pid ? '<span class="product-name" data-pid="' + pid + '">' + name + '</span>' : m;
+    });
+  }
+  const verdictHighlighted = addPidSpans(highlightProductNames(verdict, productNames));
+  const conclusionHighlighted = addPidSpans(highlightProductNames(conclusion, productNames));
   const image = guide.image || '../img/og-image.png';
   const fullImage = guide.image && guide.image.startsWith('http') ? guide.image : 'https://topmusiciangear.com/' + (normImg(guide.image) || 'img/og-image.png');
   const heroCut = CUTOUTS_ENABLED ? cutFor(guide.image) : null;
@@ -8163,8 +8191,9 @@ function buildGuidePage(guide, lang, idx) {
       ? '<div class="guide-section-mediabuy" style="margin-top:1rem">' + productImgs + '</div>'
       : productImgs + sectionChips;
     const bodyHtml = boldedC + mediaBuy;
-    return `<div class="guide-section${splitSide ? ' guide-section-wide' : ''}">
-      <h2 class="guide-section-heading" id="sec-${si + 1}">${h}</h2>
+    const _secPid = (sectionProducts.length === 1) ? (' data-pid="' + sectionProducts[0].id + '"') : '';
+    return `<div class="guide-section${splitSide ? ' guide-section-wide' : ''}"${_secPid ? ' data-pid="' + sectionProducts[0].id + '"' : ''}>
+      <h2 class="guide-section-heading" id="sec-${si + 1}"${_secPid}>${h}</h2>
       <div class="guide-section-content">${bodyHtml}</div>
     </div>`;
   }).join('');
@@ -8526,7 +8555,7 @@ return '<div class="guide-comp-wrap"><h2 class="guide-comp-title">'+(isEs?'¿Có
       ${productCards ? `<div class="guide-products-grid"><h2 class="guide-products-title">${isEs ? (guide.productsTitle_es || '¿Qué productos hay en esta guía?') : (guide.productsTitle || 'What Products Are in This Guide?')}</h2><div class="guide-products-cards">${productCards}</div></div>` : ''}
       ${userReviewsSection(guide, isEs)}
       <script>setTimeout(function(){document.querySelectorAll('.guide-comp-wrap').forEach(function(w){var s=w.querySelector('.guide-comp-scroll');if(!s)return;if(s.scrollWidth<=s.clientWidth+1){w.querySelectorAll('.guide-comp-controls').forEach(function(c){c.style.display='none'})}});document.querySelectorAll('.guide-comp-scroll').forEach(function(s){function upd(){var w=s.closest('.guide-comp-wrap');if(!w)return;var max=s.scrollWidth-s.clientWidth;var pct=max>0?(s.scrollLeft/max*100):0;w.querySelectorAll('.guide-comp-progress-bar').forEach(function(b){b.style.width=pct+'%'})}s.addEventListener('scroll',upd);upd()})},100)</script>
-      <script>(function(){function norm(s){return String(s||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();}var STOP=['audio','the','la','el','los','las','de','by','monitor','monitores','studio','estudio'];function keywords(s){return norm(s).split(' ').filter(function(w){return w.length>1&&STOP.indexOf(w)<0;});}function scrollToEl(el){var y=el.getBoundingClientRect().top+window.pageYOffset-90;window.scrollTo({top:y,behavior:'smooth'});}var verdictNames=document.querySelectorAll('.verdict-text .product-name, .verdict-product-name');if(!verdictNames.length)return;verdictNames.forEach(function(el){if(el.dataset.tmgVerdict)return;el.dataset.tmgVerdict='1';el.style.cursor='pointer';el.addEventListener('click',function(){var target=norm(el.textContent);var kws=keywords(el.textContent);var secs=document.querySelectorAll('.guide-section');var best=null,bestScore=-1;for(var i=0;i<secs.length;i++){var h=secs[i].querySelector('.guide-section-heading');if(!h)continue;var ht=norm(h.textContent);var score=0;if(ht===target)score=1000;else if(ht.indexOf(target)>=0||target.indexOf(ht)>=0)score=500;else{var matched=0;kws.forEach(function(k){if(ht.indexOf(k)>=0)matched++;});score=matched*10;}if(score>bestScore){bestScore=score;best=h;}}if(best&&bestScore>0){scrollToEl(best);best.style.transition='background .3s';best.style.background='rgba(59,130,246,.15)';setTimeout(function(){best.style.background='';},1500);}else{var rev=document.getElementById('reviews');if(rev)scrollToEl(rev);}});});})();</script>
+      <script>(function(){function norm(s){return String(s||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();}var STOP=['audio','the','la','el','los','las','de','by','monitor','monitores','studio','estudio'];function keywords(s){return norm(s).split(' ').filter(function(w){return w.length>1&&STOP.indexOf(w)<0;});}function scrollToEl(el){var y=el.getBoundingClientRect().top+window.pageYOffset-90;window.scrollTo({top:y,behavior:'smooth'});}function flash(el){el.style.transition='background .3s';el.style.background='rgba(59,130,246,.15)';setTimeout(function(){el.style.background='';},1500);}var verdictNames=document.querySelectorAll('.verdict-text .product-name, .verdict-product-name');if(!verdictNames.length)return;verdictNames.forEach(function(el){if(el.dataset.tmgVerdict)return;el.dataset.tmgVerdict='1';el.style.cursor='pointer';el.addEventListener('click',function(){var pid=el.getAttribute('data-pid');var target=norm(el.textContent);var kws=keywords(el.textContent);var best=null;if(pid){var sec=document.querySelector('.guide-section[data-pid="'+pid+'"]');if(sec){best=sec.querySelector('.guide-section-heading')||sec;}}if(!best){var secs=document.querySelectorAll('.guide-section');var bestScore=-1;for(var i=0;i<secs.length;i++){var h=secs[i].querySelector('.guide-section-heading');if(!h)continue;var ht=norm(h.textContent);var score=0;if(ht===target)score=1000;else if(ht.indexOf(target)>=0||target.indexOf(ht)>=0)score=500;else{var matched=0;kws.forEach(function(k){if(ht.indexOf(k)>=0)matched++;});score=matched*10;}if(score>bestScore){bestScore=score;best=h;}}if(bestScore<=0)best=null;}if(best){scrollToEl(best);flash(best);}else{var rev=document.getElementById('reviews');if(rev)scrollToEl(rev);}});});})();</script>
       <script>(function(){var d=document,h=d.documentElement,sb=h.style.scrollBehavior,EV=['touchstart','wheel','mousedown','keydown'],raf=0,n=0,done=false;function getY(){try{return parseInt(sessionStorage.getItem('tmgLangScroll')||'-1',10)}catch(e){return -1}}function end(){if(done)return;done=true;if(raf)cancelAnimationFrame(raf);EV.forEach(function(e){window.removeEventListener(e,input,{passive:true})});h.style.visibility='';h.style.scrollBehavior=sb;try{sessionStorage.removeItem('tmgLangScroll')}catch(e){}}function input(){end()}function step(){if(done)return;var yy=getY();if(yy<0){end();return;}window.scrollTo(0,yy);n++;if(n>48){end();return;}raf=requestAnimationFrame(step)}if(getY()<0){h.style.scrollBehavior=sb;return;}EV.forEach(function(e){window.addEventListener(e,input,{passive:true})});step();setTimeout(end,1500);})();</script>
       <div class="guide-related">
         <h2 class="guide-related-title">${isEs ? 'Guías relacionadas' : 'Related Guides'}</h2>
