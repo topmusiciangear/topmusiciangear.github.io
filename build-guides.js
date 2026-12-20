@@ -9193,6 +9193,12 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "La puerta de entrada oficial al universo Fender con un precio muy ajustado. Ofrece cuerpo ligero de álamo, mástil delgado en C, tres pastillas simples con selector de 5 posiciones y trémolo. Es cómoda, ligera y mantiene la afinación para empezar."
     }
   },
+  'martin-d28-vs-taylor-314': {
+    8: {
+      desc: "The 300-series benchmark with a Sitka spruce top and solid sapele body. Its scalloped V-Class bracing improves bass and volume, while the Action Control neck makes adjustments easy. Includes the Claria system to sound natural when plugged in.",
+      desc_es: "El referente de la serie 300 con tapa de abeto Sitka y cuerpo de sapeli macizo. Su refuerzo V-Class festoneado mejora los graves y el volumen, mientras el mástil Action Control facilita los ajustes. Incluye el sistema Claria para sonar natural al enchufarse."
+    }
+  },
   'budget-monitors': {
     19: {
       desc: "Reference mixing standard with an 8-inch mineralised polypropylene woofer, 1-inch dome tweeter and rear room controls. It offers a flat, honest response that goes low with authority and makes your mixes work on any system.",
