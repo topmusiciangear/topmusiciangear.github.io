@@ -9209,6 +9209,24 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "Una acústica compacta que conserva la voz completa de Taylor en un tamaño reducido. Combina tapa maciza de abeto Sitka con fondo y aros de sapeli laminado y una cómoda escala de 597 mm. Incluye funda acolchada y no necesita pilas ni cables para tocar."
     }
   },
+  'best-nylon-guitars-for-beginners': {
+    1060: {
+      desc: "Taylor's proposal for playing nylon strings with maximum comfort. Its solid torrefied spruce top and walnut body deliver a warm tone with good attack. The Grand Concert body with carved armrest and ES-N electronics makes long sessions easy.",
+      desc_es: "La propuesta de Taylor para tocar cuerdas de nylon con máxima comodidad. Su tapa maciza de abeto torrefactado y cuerpo de nogal entregan un tono cálido con buen ataque. El cuerpo Grand Concert con reposabrazos tallado y electrónica ES-N facilita largas sesiones."
+    },
+    1065: {
+      desc: "Combines a spruce top and mahogany body to offer a warm, balanced nylon tone. Incorporates a Venetian cutaway, Takamine TP-E preamp with tuner and traditional classical dimensions. A very practical option for studying or playing amplified.",
+      desc_es: "Combina tapa de abeto y cuerpo de caoba para ofrecer un tono de nylon cálido y equilibrado. Incorpora corte cutaway veneciano, previo Takamine TP-E con afinador y medidas clásicas tradicionales. Es una opción muy práctica para estudiar o tocar amplificado."
+    },
+    553: {
+      desc: "A crossover guitar with a solid spruce top and mahogany body. Unites the softness of nylon strings with a narrow 43 mm neck and rounded edges. Very comfortable to start with if you have small hands or come from playing electric guitar.",
+      desc_es: "Una guitarra crossover con tapa maciza de abeto y cuerpo de caoba. Une la suavidad de las cuerdas de nylon con un mástil estrecho de 43 mm y bordes redondeados. Es muy cómoda para empezar si tienes manos pequeñas o vienes de tocar la guitarra eléctrica."
+    },
+    1062: {
+      desc: "A narrow-box electro-classical with a cutaway designed for live use. Its spruce top, sapele back and 46 mm nut are very comfortable for electric guitarists. The slim profile avoids feedback and connects directly to any system.",
+      desc_es: "Una electroclásica de caja estrecha con corte cutaway pensada para el directo. Su tapa de abeto, fondo de sapeli y cejuela de 46 mm resultan muy cómodos para guitarristas eléctricos. El perfil delgado evita acoples y se conecta directo a cualquier equipo."
+    }
+  },
   'budget-monitors': {
     19: {
       desc: "Reference mixing standard with an 8-inch mineralised polypropylene woofer, 1-inch dome tweeter and rear room controls. It offers a flat, honest response that goes low with authority and makes your mixes work on any system.",
