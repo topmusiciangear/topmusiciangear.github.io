@@ -9165,6 +9165,24 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "Sistema inalámbrico digital de mano que transmite el sonido de la cápsula e835 sin ruido ni interferencias. Su tecnología UHF ofrece 56 MHz de ancho de banda, configuración rápida automática y control remoto desde la app Smart Assist."
     }
   },
+  'beginner-guitar': {
+    459: {
+      desc: "The most recommended classical guitar for beginners. Combines a spruce top and meranti body with a 650 mm scale for a warm tone. Its nylon strings are very soft on the fingers and hold tuning well through every lesson.",
+      desc_es: "La guitarra clásica más recomendada para principiantes. Combina tapa de abeto y cuerpo de meranti con escala de 650 mm para dar un tono cálido. Sus cuerdas de nylon son muy suaves para los dedos y mantienen bien la afinación en cada clase."
+    },
+    314: {
+      desc: "The electro-acoustic version of the famous FG800. Adds a cutaway and the System 66 preamp with tuner and 3-band EQ over a solid spruce top. Ideal for playing plugged in or recording at home without losing its natural sound.",
+      desc_es: "La versión electroacústica de la famosa FG800. Añade un corte cutaway y el previo System 66 con afinador y EQ de 3 bandas sobre tapa maciza de abeto. Resulta ideal para tocar enchufada o grabar en casa sin perder su sonido natural."
+    },
+    553: {
+      desc: "A crossover guitar with a solid spruce top and mahogany body. Unites the softness of nylon strings with a narrow 43 mm neck and rounded edges. Very comfortable to start with if you have small hands or come from electric.",
+      desc_es: "Una guitarra crossover con tapa maciza de abeto y cuerpo de caoba. Une la suavidad de las cuerdas de nylon con un mástil estrecho de 43 mm y bordes redondeados. Es muy cómoda para empezar si tienes manos pequeñas o vienes de la eléctrica."
+    },
+    295: {
+      desc: "Carbon-fibre electric guitar with a built-in 10 W speaker and DSP effects to play without an amp. Includes an ES1 Pro preamp with four presets (clean, overdrive, crunch, lead) and two Alnico II and Alnico V humbucker pickups.",
+      desc_es: "Guitarra eléctrica de fibra de carbono con altavoz integrado de 10 W y efectos DSP para tocar sin amplificador. Incluye previo ES1 Pro con cuatro presets (clean, overdrive, crunch, lead) y dos pastillas humbucker de Alnico II y Alnico V."
+    }
+  },
   'budget-monitors': {
     19: {
       desc: "Reference mixing standard with an 8-inch mineralised polypropylene woofer, 1-inch dome tweeter and rear room controls. It offers a flat, honest response that goes low with authority and makes your mixes work on any system.",
