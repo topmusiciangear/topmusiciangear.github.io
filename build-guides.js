@@ -7984,7 +7984,7 @@ function buildGuidePage(guide, lang, idx) {
     });
   }
   const verdictHighlighted = addPidSpans(highlightProductNames(verdict, productNames));
-  const conclusionHighlighted = addPidSpans(highlightProductNames(conclusion, productNames));
+  const conclusionHighlighted = guide.noHighlightConclusion ? conclusion : addPidSpans(highlightProductNames(conclusion, productNames));
   const image = guide.image || '../img/og-image.png';
   const fullImage = guide.image && guide.image.startsWith('http') ? guide.image : 'https://topmusiciangear.com/' + (normImg(guide.image) || 'img/og-image.png');
   const heroCut = CUTOUTS_ENABLED ? cutFor(guide.image) : null;
