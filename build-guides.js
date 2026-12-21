@@ -9406,7 +9406,8 @@ var GUIDE_PRODUCT_OVERRIDES = {
     },
     603: {
       desc: "Beyerdynamic's renewed open-back reference with the new 30-ohm TESLA.45 transducers. They offer much more controlled, natural treble than the first generation, deep sub-bass and two sets of interchangeable pads for mixing or producing.",
-      desc_es: "La referencia abierta renovada de Beyerdynamic con los nuevos transductores TESLA.45 de 30 ohmios. Ofrecen agudos mucho más controlados y naturales que en la primera generación, subgraves profundos y dos juegos de almohadillas intercambiables para mezclar o producir."
+      desc_es: "La referencia abierta renovada de Beyerdynamic con los nuevos transductores TESLA.45 de 30 ohmios. Ofrecen agudos mucho más controlados y naturales que en la primera generación, subgraves profundos y dos juegos de almohadillas intercambiables para mezclar o producir.",
+      bestFor: {en:"Mixing and producing in open-back",es:"Mezcla y producción en abierto"}
     },
     422: {
       desc: "Open-back audiophile reference headphones. Natural, spatial imaging with excellent transient response. The classic choice for critical listening and mixing. Every part, from cable and pads to drivers, is replaceable, and the 300-ohm load rewards a dedicated headphone amplifier. The marble finish divides opinions.",
