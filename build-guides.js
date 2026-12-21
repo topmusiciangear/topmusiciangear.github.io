@@ -9485,6 +9485,16 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "Un superventas entre productores y músicos. Tienen graves potentes, buen brillo en agudos y se pliegan fácilmente para llevarlos a cualquier parte. Incluyen tres cables desmontables y su diseño cerrado aísla bastante bien para grabar o producir en casa."
     }
   },
+  'm50x-vs-mdr7506': {
+    25: {
+      desc: "A best-seller among producers and musicians. They have powerful bass, good treble brightness and fold up flat to carry anywhere. They include three detachable cables and their closed-back design isolates reasonably well for recording or producing at home.",
+      desc_es: "Un superventas entre productores y músicos. Tienen graves potentes, buen brillo en agudos y se pliegan hasta quedar planos para llevarlos a cualquier parte. Incluyen tres cables desmontables y su diseño cerrado aísla bastante bien para grabar o producir en casa."
+    },
+    26: {
+      desc: "The broadcast standard since 1991: closed-back, foldable and very reliable. Used in studios worldwide, their forward mids put vocals and dialogue front and centre, making clicks, cuts and room tone jump out instantly when editing. That said, their fixed cable requires careful handling.",
+      desc_es: "El estándar del broadcast desde 1991: cerrados, plegables y muy fiables. Usados en estudios de todo el mundo, sus medios adelantados ponen voces y diálogos en primer plano, haciendo que chasquidos, cortes y el tono de sala salten al instante al editar. Eso sí, su cable fijo requiere tratarlo con cuidado."
+    }
+  },
   'best-headphones': {
     178: {
       desc: "High-end open-back headphones with 106 mm planar magnetic transducers. They offer a fast, transparent, distortion-free sound, with very detailed bass for mastering. Their 20 ohms appreciate a good amplifier and their headband distributes their 612 grams well.",
