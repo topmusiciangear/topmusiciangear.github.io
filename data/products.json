@@ -37555,5 +37555,57 @@
         "tone": "good"
       }
     ]
+  },
+  {
+    "id": 9048,
+    "title": "Audeze LCD-XC",
+    "title_es": "Audeze LCD-XC",
+    "brand": "Audeze",
+    "category": "headphones",
+    "price": 1299,
+    "rating": 4.8,
+    "reviews": 25,
+    "badge": "recommended",
+    "desc": "High-end closed-back headphones with 106 mm planar magnetic drivers. They offer a fast, clean, distortion-free sound with excellent isolation for tracking or mixing without outside noise. Their 20 ohms perform well and their headband distributes their 677 grams.",
+    "desc_es": "Auriculares cerrados de gama alta con drivers magnéticos planares de 106 mm. Ofrecen un sonido rápido, limpio y sin distorsión, con un aislamiento excelente para grabar o mezclar sin ruidos externos. Sus 20 ohmios rinden bien y su diadema reparte sus 677 gramos.",
+    "img": "img/products/d99f379799.webp",
+    "stores": {
+      "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FHeadphones%2FAudeze-LCD-XC-Closed-Back-Headphones-with-Case-Leather-Free%2F4WL4",
+      "amazon": "https://www.amazon.com/dp/B0FP9V672M"
+    },
+    "score": 9.8,
+    "bestFor": {
+      "en": "High-end closed-back planar reference",
+      "es": "Referencia planar cerrada de gama alta"
+    },
+    "facts": [
+      {
+        "icon": "headphones",
+        "value": "Closed-back planar",
+        "label": {
+          "en": "Type",
+          "es": "Tipo"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "gauge",
+        "value": "20 Ω",
+        "label": {
+          "en": "Impedance",
+          "es": "Impedancia"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "cone",
+        "value": "106 mm planar",
+        "label": {
+          "en": "Driver size",
+          "es": "Tamaño del driver"
+        },
+        "tone": "good"
+      }
+    ]
   }
 ]

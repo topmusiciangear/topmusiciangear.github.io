@@ -373,8 +373,9 @@ var GUIDE_SCORES = {
   "Akai MPC Live III": 9.9,
   "Polyend Tracker Mini": 9.4
  },
-   "best-headphones": {
+     "best-headphones": {
     "Audeze LCD-X": 9.9,
+    "Audeze LCD-XC": 9.8,
     "Neumann NDH 30": 9.8,
     "Sennheiser HD 490 Pro Plus": 9.7,
     "Beyerdynamic DT 770 Pro": 9.6,

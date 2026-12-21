@@ -4982,6 +4982,12 @@ const TEST_SHOP_BTN = {
       andertons: "£90.00"
     }
   },
+  9048: {
+    prices: {
+      amazon: "$1,299.00",
+      gear4music: "£1,244.00"
+    }
+  },
   9047: {
     prices: {
       amazon: "$179.99",
@@ -9421,6 +9427,10 @@ var GUIDE_PRODUCT_OVERRIDES = {
     428: {
       desc: "An affordable option ideal for starting to mix at home. Their 50 mm semi-open drivers offer a wide soundstage with clear treble, while their self-adjusting headband and velvet pads are very comfortable during long working sessions.",
       desc_es: "Una opción económica ideal para empezar a mezclar en casa. Sus drivers semiabiertos de 50 mm ofrecen una escena sonora amplia con agudos claros, mientras su diadema autoajustable y almohadillas de terciopelo resultan muy cómodas durante sesiones largas de trabajo."
+    },
+    9048: {
+      desc: "High-end closed-back headphones with 106 mm planar magnetic drivers. They offer a fast, clean, distortion-free sound with excellent isolation for tracking or mixing without outside noise. Their 20 ohms perform well and their headband distributes their 677 grams.",
+      desc_es: "Auriculares cerrados de gama alta con drivers magnéticos planares de 106 mm. Ofrecen un sonido rápido, limpio y sin distorsión, con un aislamiento excelente para grabar o mezclar sin ruidos externos. Sus 20 ohmios rinden bien y su diadema reparte sus 677 gramos."
     }
   },
   'tracking-headphones': {
