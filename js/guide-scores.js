@@ -372,20 +372,20 @@ var GUIDE_SCORES = {
   "Akai MPC Live III": 9.9,
   "Polyend Tracker Mini": 9.4
  },
-     "best-headphones": {
+       "best-headphones": {
     "Audeze LCD-X": 9.9,
     "Audeze LCD-XC": 9.8,
-    "Neumann NDH 30": 9.8,
-    "Sennheiser HD 490 Pro Plus": 9.7,
-    "Beyerdynamic DT 770 Pro": 9.6,
-    "Sennheiser HD 600": 9.5,
-    "Audio-Technica ATH-R70xa": 9.4,
-    "Audio-Technica ATH-M50x": 9.3,
-    "Beyerdynamic DT 990 Pro": 9.2,
-    "AKG K371": 9.1,
-    "Sony MDR-7506": 9,
-    "Audio-Technica ATH-M20x": 8.9,
-    "Samson SR850": 8.8
+    "Neumann NDH 30": 9.7,
+    "Sennheiser HD 490 Pro Plus": 9.6,
+    "Beyerdynamic DT 770 Pro": 9.5,
+    "Sennheiser HD 600": 9.4,
+    "Audio-Technica ATH-R70xa": 9.3,
+    "Audio-Technica ATH-M50x": 9.2,
+    "Beyerdynamic DT 990 Pro": 9.1,
+    "AKG K371": 9,
+    "Sony MDR-7506": 8.9,
+    "Audio-Technica ATH-M20x": 8.8,
+    "Samson SR850": 8.7
 
    },
  "best-headphones-for-mixing": {
