@@ -7125,7 +7125,7 @@ const TEST_SHOP_BTN = {
   21: {prices:{amazon:"$899.99",zzounds:"$939.00",andertons:"£600.00",gear4music:"£600.00",musicstore:"€649.00"}},
   22: {prices:{andertons:"£959.00",gear4music:"£812.00",musicstore:"€949.00"}},
   23: {prices:{amazon:"$199.99",andertons:"£129.00",gear4music:"£129.00",musicstore:"€149.00",zzounds:"$199.99"}},
-  24: {prices:{amazon:"£339.00",andertons:"£295.00",gear4music:"£298.00",musicstore:"€359.00"},urls:{zzounds:"https://www.zzounds.com/prodsearch?form=search&q=Sennheiser+HD+490+Pro"},oos:["zzounds"]},
+  24: {prices:{amazon:"£339.00",andertons:"£295.00",gear4music:"£298.00",musicstore:"€359.00"},urls:{zzounds:"https://www.zzounds.com/item--SENHD490PRO?siid=346773"}},
   1053: {prices:{amazon:"$499.00",andertons:"£351.00",gear4music:"£351.00",musicstore:"€432.00",zzounds:"$499.00"},urls:{zzounds:"https://www.zzounds.com/item--SENHD490PROPLUS?siid=346774",gear4music:"https://www.gear4music.com/Recording-and-Computers/Sennheiser-HD-490-Pro-Plus-Open-Back-Headphones/62YL"},oos:[]},
   1054: {prices:{andertons:"£540.00",gear4music:"£568.00",musicstore:"€699.00",zzounds:"$899.00"}},
   25: {prices:{amazon:"$169.00",zzounds:"$159.00",gear4music:"£148.00",andertons:"£133.00",musicstore:"€149.00"}},
@@ -9454,6 +9454,16 @@ var GUIDE_PRODUCT_OVERRIDES = {
     56: {
       desc: "Open-back mixing headphones with excellent bass extension and a wide soundstage that reveals reverb tails and the stereo panorama with great precision. They're the open-back version of the DT 770: they let sound escape out the back, making them ideal for mixing and editing, but not for tracking vocals.",
       desc_es: "Auriculares abiertos de mezcla con una excelente extensión en graves y una escena sonora amplia que revela las colas de reverberación y el panorama estéreo con gran precisión. Son la versión abierta de los DT 770: dejan escapar el sonido por detrás, por lo que son ideales para mezclar y editar, pero no para grabar voces."
+    }
+  },
+  'hd490-pro-vs-dt990': {
+    24: {
+      desc: "Modern open-back reference for mixing. They feature 38 mm transducers, a wide, deep soundstage, two sets of interchangeable pads (for mixing or producing) and the dearVR MIX-SE plugin for reviewing the mix in virtual rooms. Their 130 ohms work without trouble from any interface or laptop.",
+      desc_es: "Referencia abierta moderna para mezclar. Incorporan transductores de 38 mm, una escena sonora amplia y profunda, dos juegos de almohadillas intercambiables (para mezclar o producir) y el plugin dearVR MIX-SE para revisar la mezcla en salas virtuales. Sus 130 ohmios funcionan sin problemas desde cualquier interfaz o portátil."
+    },
+    56: {
+      desc: "Open-back studio headphones with good bass extension and a wide soundstage that clearly reveals reverb tails and the stereo panorama. They're the open-back version of the DT 770: they let sound escape out the back, making them ideal for mixing and editing, but not for tracking vocals.",
+      desc_es: "Auriculares abiertos de estudio con buena extensión en graves y una escena amplia que revela con nitidez las colas de reverberación y el panorama estéreo. Son la versión abierta de los DT 770: dejan escapar el sonido por detrás, por lo que son ideales para mezclar y editar, pero no para grabar voces."
     }
   },
   'best-headphones': {
