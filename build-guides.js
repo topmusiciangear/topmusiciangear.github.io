@@ -9373,6 +9373,56 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "Subwoofer finlandés compacto que combina un altavoz de 8 pulgadas con el recinto bass-reflex en espiral (LSE) de Genelec para bajar hasta 24 Hz sin distorsión. Sus 130 W en Clase D y gestión analógica 5.1 encajan con monitores 8010, 8020 y 8030."
     }
   },
+  'best-headphones': {
+    178: {
+      desc: "High-end open-back headphones with 106 mm planar magnetic transducers. They offer a fast, transparent, distortion-free sound, with very detailed bass for mastering. Their 20 ohms appreciate a good amplifier and their headband distributes their 612 grams well.",
+      desc_es: "Auriculares abiertos de gama alta con transductores magnéticos planares de 106 mm. Ofrecen un sonido rápido, transparente y sin distorsión, con graves muy detallados para masterizar. Sus 20 ohmios agradecen un buen amplificador y su diadema reparte bien sus 612 gramos."
+    },
+    424: {
+      desc: "Open-back studio reference and winner of the 2023 TEC Award. Its 38 mm drivers offer a level of detail and stereo imaging worthy of Neumann monitors. They require a quiet room and a good amplifier to unlock their full potential.",
+      desc_es: "Referencia abierta de estudio ganadora del premio TEC 2023. Sus drivers de 38 mm ofrecen un nivel de detalle y una imagen estéreo dignos de unos monitores Neumann. Requieren una sala silenciosa y un buen amplificador para aprovechar todo su potencial."
+    },
+    1053: {
+      desc: "Sennheiser's modern open-back reference: 38 mm drivers, a wide soundstage and two sets of interchangeable pads for mixing or producing. They're very light, easy to drive from any interface and include the dearVR MIX-SE plugin to check your mixes.",
+      desc_es: "La referencia abierta moderna de Sennheiser: drivers de 38 mm, escena sonora amplia y dos juegos de almohadillas intercambiables para mezclar o producir. Son muy ligeros, fáciles de mover desde cualquier interfaz e incluyen el plugin dearVR MIX-SE para revisar tus mezclas."
+    },
+    23: {
+      desc: "The studio standard for closed-back tracking. It mounts 80-ohm drivers and very comfortable velvet pads for long sessions. Its cups block room noise and the clapboard, while the large transducers offer firm bass and very clear mids.",
+      desc_es: "El estándar de estudio para grabación cerrada. Monta drivers de 80 ohmios y almohadillas de terciopelo muy cómodas para sesiones largas. Sus copas bloquean el ruido de sala y la claqueta, mientras los transductores grandes ofrecen graves firmes y medios muy claros."
+    },
+    422: {
+      desc: "An open-back classic for mixing and listening in detail since 1997. Its natural, fatigue-free treble makes mixes work well on any system. Its 300 ohms need a good amplifier and all its parts are replaceable.",
+      desc_es: "Todo un clásico abierto para mezclar y escuchar con detalle desde 1997. Su sonido natural y sin fatiga en agudos hace que las mezclas funcionen bien en cualquier equipo. Sus 300 ohmios necesitan un buen amplificador y todas sus piezas son reemplazables."
+    },
+    423: {
+      desc: "Professional, ultralight open-back headphones (just 199 grams). Their 45 mm drivers and metal-mesh cups offer a neutral, comfortable sound for mixing for hours. They include a dual detachable cable and require a powerful amplifier thanks to their 470 ohms.",
+      desc_es: "Auriculares abiertos profesionales y ultraligeros (solo 199 gramos). Sus drivers de 45 mm y copas de malla metálica ofrecen un sonido neutro y cómodo para mezclar durante horas. Incluyen cable desmontable doble y requieren un amplificador potente por sus 470 ohmios."
+    },
+    25: {
+      desc: "The world's most popular studio headphones. They stand out for their clarity, deep bass and foldable design to carry anywhere. Their balanced response makes long sessions pleasant without lying in the mix, and their firm fit works for tracking.",
+      desc_es: "Los auriculares de estudio más populares del mundo. Destacan por su claridad, graves profundos y diseño plegable para llevarlos a cualquier parte. Su respuesta equilibrada hace agradables las sesiones largas sin engañar en la mezcla, y su sujeción firme sirve para grabar."
+    },
+    56: {
+      desc: "Open-back headphones with deep bass and a wide soundstage that makes it easy to spot reverb tails and flaws. They're the open-back brother of the DT 770 Pro; they let sound escape from the back, so they suit mixing, not tracking vocals.",
+      desc_es: "Auriculares abiertos con graves profundos y una escena amplia que permite detectar colas de reverb y fallos con facilidad. Son el hermano abierto de los DT 770 Pro; dejan escapar el sonido por detrás, así que sirven para mezclar, no para grabar voces."
+    },
+    57: {
+      desc: "Tuned to the Harman curve for a natural sound in a closed-back format. They offer a foldable design, interchangeable cables and controlled bass, and include a case to carry them without taking up space.",
+      desc_es: "Ajustados según la curva Harman para lograr un sonido natural en formato cerrado. Ofrecen diseño plegable, cables intercambiables y graves controlados, e incluyen funda para transportarlos sin ocupar espacio."
+    },
+    26: {
+      desc: "A radio and studio standard since 1991. Closed-back, foldable and very reliable, used by technicians worldwide. Their presence-rich mids put voices and dialogue up front to catch mistakes when editing, although their fixed cable asks for care.",
+      desc_es: "Un estándar de radio y estudio desde 1991. Cerrados, plegables y muy fiables, usados por técnicos en todo el mundo. Sus medios con presencia ponen voces y diálogos en primer plano para detectar fallos al editar, aunque su cable fijo pide cuidado."
+    },
+    609: {
+      desc: "The entry point to the M series: 40 mm closed-back, 47 ohms and a fixed 3-metre cable at an unbeatable price. Their design blocks outside noise well for tracking vocals and their slight bass emphasis makes listening pleasant.",
+      desc_es: "La puerta de entrada a la serie M: cerrados de 40 mm, 47 ohmios y cable fijo de 3 metros a un precio imbatible. Su diseño bloquea bien el ruido exterior para grabar voces y su ligero énfasis en graves hace agradable la escucha."
+    },
+    428: {
+      desc: "An affordable option ideal for starting to mix at home. Their 50 mm semi-open drivers offer a wide soundstage with clear treble, while their self-adjusting headband and velvet pads are very comfortable during long working sessions.",
+      desc_es: "Una opción económica ideal para empezar a mezclar en casa. Sus drivers semiabiertos de 50 mm ofrecen una escena sonora amplia con agudos claros, mientras su diadema autoajustable y almohadillas de terciopelo resultan muy cómodas durante sesiones largas de trabajo."
+    }
+  },
   'tracking-headphones': {
     605: {
       desc: "High-end closed-back model with 38 mm neodymium drivers, 150-ohm impedance and more than 34 dB of isolation. It offers the neutrality typical of Neumann monitors in a foldable machined-aluminum chassis with two detachable cables included.",
