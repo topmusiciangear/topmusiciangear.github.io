@@ -37500,5 +37500,60 @@
         "tone": "good"
       }
     ]
+  },
+  {
+    "id": 9047,
+    "title": "ADAM Audio H200",
+    "title_es": "ADAM Audio H200",
+    "brand": "ADAM Audio",
+    "category": "headphones",
+    "price": 179.99,
+    "rating": 4.5,
+    "reviews": 88,
+    "badge": "recommended",
+    "desc": "Modern closed-back studio headphones with 40 mm PEEK drivers, 32-ohm impedance and up to 40 dB of high-frequency attenuation, ideal for tracking vocals without leaks. Their defined mids put the voice up front, and they include a reversible detachable cable, replaceable memory-foam pads and calibration software.",
+    "desc_es": "Auriculares cerrados de estudio modernos con drivers de 40 mm PEEK, impedancia de 32 ohmios y hasta 40 dB de atenuación en agudos, ideales para grabar voces sin filtraciones. Sus medios definidos ponen la voz en primer plano e incluyen cable desmontable reversible, almohadillas viscoelásticas reemplazables y software de calibración.",
+    "img": "img/products/9becaaaf64.webp",
+    "stores": {
+      "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FRecording-and-Computers%2FADAM-Audio-H200-Closed-Back-Headphones%2F6JX2",
+      "amazon": "https://www.amazon.com/dp/B0D9QFPX31",
+      "zzounds": "https://www.zzounds.com/item--ADPH200",
+      "andertons": "https://www.andertons.co.uk/adam-audio-h200-closedback-headphone-32-ohm",
+      "musicstore": "https://www.musicstore.com/en_OE/EUR/Adam-Audio-H200/art-REC0016796-000"
+    },
+    "score": 9.5,
+    "bestFor": {
+      "en": "Vocal tracking with modern isolation",
+      "es": "Grabación vocal con aislamiento moderno"
+    },
+    "facts": [
+      {
+        "icon": "headphones",
+        "value": "Closed-back",
+        "label": {
+          "en": "Type",
+          "es": "Tipo"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "gauge",
+        "value": "32 Ω",
+        "label": {
+          "en": "Impedance",
+          "es": "Impedancia"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "cone",
+        "value": "40 mm PEEK",
+        "label": {
+          "en": "Driver size",
+          "es": "Tamaño del driver"
+        },
+        "tone": "good"
+      }
+    ]
   }
 ]

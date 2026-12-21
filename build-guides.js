@@ -4982,6 +4982,15 @@ const TEST_SHOP_BTN = {
       andertons: "£90.00"
     }
   },
+  9047: {
+    prices: {
+      amazon: "$179.99",
+      gear4music: "£130.75",
+      musicstore: "€144.00",
+      zzounds: "$149.99",
+      andertons: "£126.00"
+    }
+  },
   9046: {
     prices: {
       amazon: "$169.00",
@@ -9404,6 +9413,10 @@ var GUIDE_PRODUCT_OVERRIDES = {
     198: {
       desc: "The model with the flattest response in Audio-Technica's M series. Its 40 mm drivers offer a neutral sound ideal for catching mistakes while recording, while its foldable design, swivelling cups and two detachable cables make them very practical.",
       desc_es: "El modelo con respuesta más plana dentro de la serie M de Audio-Technica. Sus drivers de 40 mm ofrecen un sonido neutro ideal para detectar fallos al grabar, mientras su diseño plegable, copas giratorias y dos cables desmontables los hacen muy prácticos."
+    },
+    9047: {
+      desc: "Closed-back studio headphones with 40 mm drivers, 32-ohm impedance and great passive isolation. Their defined mids put the voice up front without leaks into the microphone, and they include a reversible detachable cable, replaceable memory-foam pads and calibration software.",
+      desc_es: "Auriculares cerrados de estudio con drivers de 40 mm, impedancia de 32 ohmios y gran aislamiento pasivo. Sus medios definidos ponen la voz en primer plano sin fugas al micrófono, e incluyen cable desmontable reversible, almohadillas viscoelásticas reemplazables y software de calibración."
     }
   },
   'budget-monitors': {
