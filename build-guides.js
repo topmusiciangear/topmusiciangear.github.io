@@ -7129,10 +7129,7 @@ const TEST_SHOP_BTN = {
   1053: {prices:{amazon:"$499.00",andertons:"£351.00",gear4music:"£351.00",musicstore:"€432.00",zzounds:"$499.00"},urls:{zzounds:"https://www.zzounds.com/item--SENHD490PROPLUS?siid=346774",gear4music:"https://www.gear4music.com/Recording-and-Computers/Sennheiser-HD-490-Pro-Plus-Open-Back-Headphones/62YL"},oos:[]},
   1054: {prices:{andertons:"£540.00",gear4music:"£568.00",musicstore:"€699.00",zzounds:"$899.00"}},
   25: {prices:{amazon:"$169.00",zzounds:"$159.00",gear4music:"£148.00",andertons:"£133.00",musicstore:"€149.00"}},
-  26: {
-    prices: { amazon: "$113.00", gear4music: "£85.00", musicstore: "€89.00" },
-    oos: ["zzounds"]
-  },
+  26: { prices: { amazon: "$113.00", gear4music: "£85.00", musicstore: "€89.00" }, urls: { zzounds: "https://www.zzounds.com/item--SNYMDR7506" } },
   29: {prices:{pluginboutique:"€906.50",andertons:"£639.00",zzounds:"$1,069.00",gear4music:"£639.00",musicstore:"€899.00"},pbCur:{us:"$1,069.00",uk:"£789.00"}},
   684: {prices:{amazon:"$149.99",gear4music:"£115.00",andertons:"£105.00",zzounds:"$149.99",musicstore:"€138.00"}},
 
@@ -9464,6 +9461,16 @@ var GUIDE_PRODUCT_OVERRIDES = {
     56: {
       desc: "Open-back studio headphones with good bass extension and a wide soundstage that clearly reveals reverb tails and the stereo panorama. They're the open-back version of the DT 770: they let sound escape out the back, making them ideal for mixing and editing, but not for tracking vocals.",
       desc_es: "Auriculares abiertos de estudio con buena extensión en graves y una escena amplia que revela con nitidez las colas de reverberación y el panorama estéreo. Son la versión abierta de los DT 770: dejan escapar el sonido por detrás, por lo que son ideales para mezclar y editar, pero no para grabar voces."
+    }
+  },
+  'k371-vs-mdr7506': {
+    26: {
+      desc: "The broadcast standard since 1991: closed-back, foldable and incredibly reliable. Used by professionals worldwide, their forward mids put vocals and dialogue front and centre, making clicks, cuts and room tone jump out instantly when editing. That said, their fixed cable requires careful handling.",
+      desc_es: "El estándar del broadcast desde 1991: cerrados, plegables e increíblemente fiables. Usados por profesionales en todo el mundo, sus medios adelantados ponen voces y diálogos en primer plano, haciendo que chasquidos, cortes y el tono de sala salten al instante al editar. Eso sí, su cable fijo requiere tratarlo con cuidado."
+    },
+    57: {
+      desc: "Tuned to the Harman curve to offer a natural, precise sound in closed-back headphones. They feature a foldable design, detachable cables and one of the most balanced frequency responses in their category. Their bass extension is deep but controlled, and they include a carrying case for comfortable transport anywhere.",
+      desc_es: "Ajustados a la curva Harman para ofrecer un sonido natural y preciso en auriculares cerrados. Cuentan con diseño plegable, cables desmontables y una de las respuestas de frecuencia más equilibradas de su categoría. Su extensión de graves es profunda pero controlada, e incluyen funda de transporte para llevarlos cómodamente a cualquier parte."
     }
   },
   'best-headphones': {
