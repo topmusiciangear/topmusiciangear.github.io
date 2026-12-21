@@ -9473,6 +9473,16 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "Ajustados a la curva Harman para ofrecer un sonido natural y preciso en auriculares cerrados. Cuentan con diseño plegable, cables desmontables y una de las respuestas de frecuencia más equilibradas de su categoría. Su extensión de graves es profunda pero controlada, e incluyen funda de transporte para llevarlos cómodamente a cualquier parte."
     }
   },
+  'm50x-vs-dt770': {
+    23: {
+      desc: "A studio classic for tracking. Their 80-ohm version has velvet pads and is incredibly comfortable for lasting through long sessions. Being closed-back, they hold back room noise and keep the clapboard from leaking into the mic, with defined bass and clear mids.",
+      desc_es: "Todo un clásico para grabar en estudio. Su versión de 80 ohmios tiene almohadillas de terciopelo y es comodísima para aguantar sesiones largas. Al ser cerrados, frenan el ruido de la sala y evitan que la claqueta se cuele en el micro, con graves definidos y medios claros."
+    },
+    25: {
+      desc: "A best-seller among producers and musicians. They have powerful bass, good treble brightness and fold up easily to carry anywhere. They include three detachable cables and their closed-back design isolates reasonably well for recording or producing at home.",
+      desc_es: "Un superventas entre productores y músicos. Tienen graves potentes, buen brillo en agudos y se pliegan fácilmente para llevarlos a cualquier parte. Incluyen tres cables desmontables y su diseño cerrado aísla bastante bien para grabar o producir en casa."
+    }
+  },
   'best-headphones': {
     178: {
       desc: "High-end open-back headphones with 106 mm planar magnetic transducers. They offer a fast, transparent, distortion-free sound, with very detailed bass for mastering. Their 20 ohms appreciate a good amplifier and their headband distributes their 612 grams well.",
