@@ -9393,8 +9393,8 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "Auriculares abiertos de referencia con drivers planares magnéticos, diseñados con el ingeniero de mezcla Manny Marroquin. Drivers Fluxor de 90 mm, respuesta de 5 Hz a 50 kHz, menos del 0,1% de THD y un chasis de aluminio mecanizado de 495 g para sesiones largas."
     },
     9049: {
-      desc: "High-end dynamic open-back reference with 40 mm magnesium transducers. They offer extraordinary response speed and stereo-image precision for critical mixing and mastering, with a rigid case and spare pads included.",
-      desc_es: "Referencia abierta dinámica de gama alta con transductores de magnesio de 40 mm. Ofrecen una velocidad de respuesta y una precisión en la imagen estéreo extraordinarias para mezcla crítica y mastering, con estuche rígido y almohadillas de repuesto incluidas."
+      desc: "High-end dynamic open-back headphones with 40 mm magnesium transducers. They offer extraordinary response speed and stereo-image precision for critical mixing and mastering, and include a rigid case and spare pads.",
+      desc_es: "Auriculares abiertos dinámicos de gama alta con transductores de magnesio de 40 mm. Ofrecen una velocidad de respuesta y una precisión en la imagen estéreo extraordinarias para mezcla crítica y mastering, e incluyen estuche rígido y almohadillas de repuesto."
     },
     1053: {
       desc: "Sennheiser's modern open-back studio reference: 38mm drivers, a wide and deep soundstage, and two sets of switchable earpads tuned for mixing or producing. The open-back design breathes like speakers, and the dearVR MIX-SE plugin helps check how mixes translate to other systems.",
@@ -9405,8 +9405,8 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "Auriculares abiertos de referencia de estudio. Resolución de detalles excepcional, imagen estéreo de alta precisión y localización filosa. Ganador del TEC Award 2023. Resuelve detalle, imagen y profundidad como un monitor, y su colocación estéreo se mantiene, aunque pide buen amplificador y pesa 354 g."
     },
     603: {
-      desc: "Beyerdynamic's refined open-back reference with new 30-ohm TESLA.45 transducers. Much more controlled, natural treble than the first generation, deep sub-bass and two sets of interchangeable pads for mixing or producing.",
-      desc_es: "La referencia abierta refinada de Beyerdynamic con los nuevos transductores TESLA.45 de 30 ohmios. Agudos mucho más controlados y naturales que la primera generación, subgraves profundos y dos juegos de almohadillas intercambiables para mezclar o producir."
+      desc: "Beyerdynamic's renewed open-back reference with the new 30-ohm TESLA.45 transducers. They offer much more controlled, natural treble than the first generation, deep sub-bass and two sets of interchangeable pads for mixing or producing.",
+      desc_es: "La referencia abierta renovada de Beyerdynamic con los nuevos transductores TESLA.45 de 30 ohmios. Ofrecen agudos mucho más controlados y naturales que en la primera generación, subgraves profundos y dos juegos de almohadillas intercambiables para mezclar o producir."
     },
     422: {
       desc: "Open-back audiophile reference headphones. Natural, spatial imaging with excellent transient response. The classic choice for critical listening and mixing. Every part, from cable and pads to drivers, is replaceable, and the 300-ohm load rewards a dedicated headphone amplifier. The marble finish divides opinions.",
@@ -9417,8 +9417,8 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "Auriculares de mezcla abiertos con legendaria extensión de graves. El escenario sonoro espacioso revela colas de reverb y colocación estéreo con precisión quirúrgica. El hermano abierto del DT 770. El sonido se escapa por detrás; sirven para mezclar y editar, no para voces."
     },
     23: {
-      desc: "The studio standard for closed-back monitoring. 80 Ohm drivers, velour ear pads, and exceptional comfort for marathon sessions. Sealed earcups block room bleed and click spill during tracking, while large drivers deliver tight lows and clear mids that translate to speakers without surprises.",
-      desc_es: "El estándar de estudio para monitoreo cerrado. Drivers de 80 Ohm, almohadillas de velour y comodidad excepcional para sesiones maratonianas. Las copas selladas bloquean ruido de sala y fugas de claqueta, mientras los transductores grandes dan graves prietos y medios claros que se traducen bien."
+      desc: "The studio standard for closed-back tracking. It mounts 80-ohm drivers and very comfortable velvet pads for long sessions. Its cups block room noise and the clapboard, while the large transducers offer firm bass and very clear mids.",
+      desc_es: "El estándar de estudio para grabación cerrada. Monta drivers de 80 ohmios y almohadillas de terciopelo muy cómodas para sesiones largas. Sus copas bloquean el ruido de sala y la claqueta, mientras los transductores grandes ofrecen graves firmes y medios muy claros."
     }
   },
   'best-headphones': {
