@@ -4982,6 +4982,13 @@ const TEST_SHOP_BTN = {
       andertons: "£90.00"
     }
   },
+  9049: {
+    prices: {
+      amazon: "$1,349.00",
+      gear4music: "£1,019.00",
+      musicstore: "€1,099.00"
+    }
+  },
   9048: {
     prices: {
       amazon: "$1,299.00",
@@ -9377,6 +9384,40 @@ var GUIDE_PRODUCT_OVERRIDES = {
     338: {
       desc: "Compact Finnish subwoofer that combines an 8-inch driver with Genelec's spiral bass-reflex enclosure (LSE) to reach down to 24 Hz without distortion. Its 130 W in Class D and analogue 5.1 management pair with 8010, 8020 and 8030 monitors.",
       desc_es: "Subwoofer finlandés compacto que combina un altavoz de 8 pulgadas con el recinto bass-reflex en espiral (LSE) de Genelec para bajar hasta 24 Hz sin distorsión. Sus 130 W en Clase D y gestión analógica 5.1 encajan con monitores 8010, 8020 y 8030."
+    }
+  },
+  'best-headphones-for-mixing': {
+    1050: {
+      desc: "Open-back planar magnetic reference headphones co-designed with mix engineer Manny Marroquin. 90 mm Fluxor drivers, 5 Hz-50 kHz response, under 0.1% THD and a machined aluminium chassis at 495 g for long sessions. The open-back cups leak sound, ruling out tracking sessions.",
+      desc_es: "Auriculares abiertos de referencia con drivers planares magnéticos, diseñados con el ingeniero de mezcla Manny Marroquin. Drivers Fluxor de 90 mm, respuesta de 5 Hz a 50 kHz, menos del 0,1% de THD y un chasis de aluminio mecanizado de 495 g para sesiones largas."
+    },
+    9049: {
+      desc: "High-end dynamic open-back reference with 40 mm magnesium transducers. They offer extraordinary response speed and stereo-image precision for critical mixing and mastering, with a rigid case and spare pads included.",
+      desc_es: "Referencia abierta dinámica de gama alta con transductores de magnesio de 40 mm. Ofrecen una velocidad de respuesta y una precisión en la imagen estéreo extraordinarias para mezcla crítica y mastering, con estuche rígido y almohadillas de repuesto incluidas."
+    },
+    1053: {
+      desc: "Sennheiser's modern open-back studio reference: 38mm drivers, a wide and deep soundstage, and two sets of switchable earpads tuned for mixing or producing. The open-back design breathes like speakers, and the dearVR MIX-SE plugin helps check how mixes translate to other systems.",
+      desc_es: "La referencia abierta moderna de Sennheiser: drivers de 38mm, escena sonora amplia y profunda, y dos juegos de almohadillas intercambiables para mezclar o producir. El diseño abierto respira como monitores, y el plugin dearVR MIX-SE ayuda a comprobar cómo traducen las mezclas en otros sistemas."
+    },
+    424: {
+      desc: "Open-back studio reference headphones. Outstanding detail resolution, high-precision stereo imaging, and razor-sharp localization. TEC Award 2023 winner. It resolves detail, imaging and depth with monitor-like precision, and the stereo placement survives translation, though it wants a good amp and weighs 354 g.",
+      desc_es: "Auriculares abiertos de referencia de estudio. Resolución de detalles excepcional, imagen estéreo de alta precisión y localización filosa. Ganador del TEC Award 2023. Resuelve detalle, imagen y profundidad como un monitor, y su colocación estéreo se mantiene, aunque pide buen amplificador y pesa 354 g."
+    },
+    603: {
+      desc: "Beyerdynamic's refined open-back reference with new 30-ohm TESLA.45 transducers. Much more controlled, natural treble than the first generation, deep sub-bass and two sets of interchangeable pads for mixing or producing.",
+      desc_es: "La referencia abierta refinada de Beyerdynamic con los nuevos transductores TESLA.45 de 30 ohmios. Agudos mucho más controlados y naturales que la primera generación, subgraves profundos y dos juegos de almohadillas intercambiables para mezclar o producir."
+    },
+    422: {
+      desc: "Open-back audiophile reference headphones. Natural, spatial imaging with excellent transient response. The classic choice for critical listening and mixing. Every part, from cable and pads to drivers, is replaceable, and the 300-ohm load rewards a dedicated headphone amplifier. The marble finish divides opinions.",
+      desc_es: "Auriculares abiertos de referencia para audiófilos. Imagen natural y espacial con excelente respuesta transitoria. La elección clásica para escucha crítica y mezcla. Cada pieza, del cable a los drivers, es reemplazable, y los 300 ohmios piden un amplificador dedicado. El acabado mármol divide opiniones."
+    },
+    56: {
+      desc: "Open-back mixing headphones with legendary bass extension. The spacious soundstage reveals reverb tails and stereo placement with surgical precision. The DT 770's open-back sibling. Sound leaks freely from the open rear, so they suit mixing and editing rather than vocal tracking.",
+      desc_es: "Auriculares de mezcla abiertos con legendaria extensión de graves. El escenario sonoro espacioso revela colas de reverb y colocación estéreo con precisión quirúrgica. El hermano abierto del DT 770. El sonido se escapa por detrás; sirven para mezclar y editar, no para voces."
+    },
+    23: {
+      desc: "The studio standard for closed-back monitoring. 80 Ohm drivers, velour ear pads, and exceptional comfort for marathon sessions. Sealed earcups block room bleed and click spill during tracking, while large drivers deliver tight lows and clear mids that translate to speakers without surprises.",
+      desc_es: "El estándar de estudio para monitoreo cerrado. Drivers de 80 Ohm, almohadillas de velour y comodidad excepcional para sesiones maratonianas. Las copas selladas bloquean ruido de sala y fugas de claqueta, mientras los transductores grandes dan graves prietos y medios claros que se traducen bien."
     }
   },
   'best-headphones': {

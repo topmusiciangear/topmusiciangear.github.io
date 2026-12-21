@@ -37607,5 +37607,61 @@
         "tone": "good"
       }
     ]
+  },
+  {
+    "id": 9049,
+    "title": "Focal Clear MG Pro",
+    "title_es": "Focal Clear MG Pro",
+    "brand": "Focal",
+    "category": "headphones",
+    "price": 1349,
+    "rating": 4.8,
+    "reviews": 35,
+    "badge": "recommended",
+    "desc": "High-end dynamic open-back reference with 40 mm magnesium transducers. They offer extraordinary response speed and stereo-image precision for critical mixing and mastering, with a rigid case and spare pads included.",
+    "desc_es": "Referencia abierta dinámica de gama alta con transductores de magnesio de 40 mm. Ofrecen una velocidad de respuesta y una precisión en la imagen estéreo extraordinarias para mezcla crítica y mastering, con estuche rígido y almohadillas de repuesto incluidas.",
+    "img": "img/products/2bacc37856.webp",
+    "stores": {
+      "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FRecording-and-Computers%2FFocal-Clear-MG-Professional-Studio-Headphones%2F3RF9",
+      "amazon": "https://www.amazon.com/dp/B08WQ4CCX4",
+      "musicstore": "https://www.musicstore.com/en_OE/EUR/Focal-Clear-MG-Professional/art-REC0015401-000"
+    },
+    "score": 9.7,
+    "bestFor": {
+      "en": "Surgical detail for mastering",
+      "es": "Detalle quirúrgico para mastering"
+    },
+    "facts": [
+      {
+        "icon": "headphones",
+        "value": "Open-back",
+        "label": {
+          "en": "Type",
+          "es": "Tipo"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "gauge",
+        "value": "55 Ω",
+        "label": {
+          "en": "Impedance",
+          "es": "Impedancia"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "cone",
+        "value": {
+          "en": "40 mm magnesium",
+          "es": "40 mm magnesio"
+        },
+        "label": {
+          "en": "Driver size",
+          "es": "Tamaño del driver"
+        },
+        "tone": "good"
+      }
+    ]
   }
 ]

@@ -389,16 +389,17 @@ var GUIDE_SCORES = {
     "Samson SR850": 8.7
 
    },
- "best-headphones-for-mixing": {
-  "Audeze MM-500": 9.8,
-  "Neumann NDH 30": 9.6,
-  "Audio-Technica ATH-M50x": 9.5,
-  "Sony MDR-7506": 9.4,
-  "Beyerdynamic DT 990 Pro": 9.4,
-  "Sennheiser HD 490 Pro Plus": 9.7,
-  "Beyerdynamic DT 770 Pro": 9.8,
-  "Sennheiser HD 600": 9.5
- },
+   "best-headphones-for-mixing": {
+    "Audeze MM-500": 9.8,
+    "Focal Clear MG Pro": 9.7,
+    "Sennheiser HD 490 Pro Plus": 9.6,
+    "Neumann NDH 30": 9.6,
+    "Beyerdynamic DT 1990 Pro MKII": 9.5,
+    "Sennheiser HD 600": 9.4,
+    "Beyerdynamic DT 990 Pro": 9.2,
+    "Beyerdynamic DT 770 Pro": 9
+
+   },
  "best-in-ear-monitors": {
   "Shure SE846 Gen 2": 9.8,
   "Beyerdynamic DT 70 IE": 9.6,
