@@ -5132,17 +5132,7 @@ const TEST_SHOP_BTN = {
       musicstore: "https://www.musicstore.com/en_OE/EUR/Neumann-NDH-20/art-REC0014175-000"
     }
   },
-  604: {
-    prices: {
-      zzounds: "$99.00",
-      andertons: "£58.00",
-      gear4music: "£58.00",
-      musicstore: "€75.00"
-    },
-    urls: {
-      amazon: "https://www.amazon.com/dp/B0001ARCFA?tag=topmusicg-20"
-    }
-  },
+  604: {prices:{zzounds:"$199.00",amazon:"$87.99",gear4music:"£59.99",andertons:"£63.00",musicstore:"€76.00"},urls:{zzounds:"https://www.zzounds.com/item--AKGK240MKII",amazon:"https://www.amazon.com/dp/B0016MNBAM",andertons:"https://www.andertons.co.uk/akg-k240-mkii-semi-open-circumaural-studio-headphones/"}},
   602: {
     prices: {
       amazon: "$279.99",
@@ -9420,6 +9410,40 @@ var GUIDE_PRODUCT_OVERRIDES = {
     23: {
       desc: "The studio standard for closed-back tracking. It mounts 80-ohm drivers and very comfortable velvet pads for long sessions. Its cups block room noise and the clapboard, while the large transducers offer firm bass and very clear mids.",
       desc_es: "El estándar de estudio para grabación cerrada. Monta drivers de 80 ohmios y almohadillas de terciopelo muy cómodas para sesiones largas. Sus copas bloquean el ruido de sala y la claqueta, mientras los transductores grandes ofrecen graves firmes y medios muy claros."
+    }
+  },
+  'budget-headphones': {
+    26: {
+      desc: "The classic radio and studio standard since 1991. They're closed-back, foldable and tremendously reliable for daily use. Their forward mids put vocals front and centre, exposing clicks, cuts or room noise when editing. Their fixed cable is worth looking after.",
+      desc_es: "El estándar clásico de la radio y el estudio desde 1991. Son cerrados, plegables y tremendamente fiables para el uso diario. Sus medios adelantados ponen las voces en primer plano, dejando al descubierto chasquidos, cortes o ruido de sala al editar. Conviene cuidar su cable fijo."
+    },
+    198: {
+      desc: "The most balanced model in Audio-Technica's M series. Their 40 mm transducers with CCAW voice coils offer a flat response ideal for mixing, while their foldable chassis, 90-degree swivelling cups and two detachable cables make them a very versatile portable tool.",
+      desc_es: "El modelo más equilibrado de la serie M de Audio-Technica. Sus transductores de 40 mm con bobinas CCAW ofrecen una respuesta plana ideal para mezclar, mientras que su chasis plegable, sus copas giratorias de 90 grados y sus dos cables desmontables lo convierten en una herramienta portátil muy versátil."
+    },
+    419: {
+      desc: "Monitoring closed-back headphones with outstanding acoustic isolation. They offer linear reproduction, a foldable design and a firm fit for long sessions. Their attenuation of up to 32 dB keeps out the clapboard and room noise, while their 64-ohm transducers deliver plenty of volume.",
+      desc_es: "Auriculares cerrados de monitorización con un aislamiento acústico sobresaliente. Ofrecen una reproducción lineal, diseño plegable y ajuste firme para sesiones largas. Su atenuación de hasta 32 dB deja fuera la claqueta y el ruido de la sala, mientras sus transductores de 64 ohmios entregan volumen de sobra."
+    },
+    420: {
+      desc: "Closed-back studio headphones with a precise, transparent sound. They feature 40 mm neodymium transducers, a detachable cable and a foldable structure. Their circumaural seal lets you track vocals without music leaking in, their response is very neutral and their replaceable pads extend their lifespan.",
+      desc_es: "Auriculares de estudio cerrados con un sonido preciso y transparente. Incorporan transductores de neodimio de 40 mm, cable desmontable y estructura plegable. Su sellado circumaural permite grabar voces sin que se cuele la música, su respuesta es muy neutra y sus almohadillas recambiables alargan su vida útil."
+    },
+    426: {
+      desc: "Reference open-back headphones with a natural, precise sound. Their angled transducers (E.A.R. technology) offer a wide soundstage in a light design of just 240 g. Their bass goes down to 20 Hz, their 120 ohms work from any interface and their velvet pads are very comfortable.",
+      desc_es: "Auriculares abiertos de referencia con sonido natural y preciso. Sus transductores inclinados (tecnología E.A.R.) ofrecen una escena sonora amplia en un diseño ligero de solo 240 g. Sus graves bajan hasta 20 Hz, sus 120 ohmios funcionan desde cualquier interfaz y sus almohadillas de terciopelo resultan muy cómodas."
+    },
+    427: {
+      desc: "The entry point to Audio-Technica's reference open-back series. Their 40 mm transducers offer a natural sound with defined bass, clear mids and soft treble, in an ultralight 210 g chassis with velvet pads. Their 36 ohms work without trouble on any interface or laptop.",
+      desc_es: "La puerta de entrada a la serie abierta de referencia de Audio-Technica. Sus transductores de 40 mm ofrecen un sonido natural con graves definidos, medios claros y agudos suaves, en un chasis ultraligero de 210 g con almohadillas de terciopelo. Sus 36 ohmios funcionan sin problemas en cualquier interfaz o portátil."
+    },
+    428: {
+      desc: "One of the best options to start in a home studio on a minimal budget. Their 50 mm semi-open transducers offer a clear sound with firm bass and defined treble, accompanied by a self-adjusting headband and very comfortable velvet pads for musicians and content creators.",
+      desc_es: "Una de las mejores opciones para empezar en un estudio casero con presupuesto mínimo. Sus transductores semiabiertos de 50 mm ofrecen un sonido claro con graves firmes y agudos definidos, acompañados de una diadema autoajustable y almohadillas de terciopelo muy cómodas para músicos y creadores de contenido."
+    },
+    604: {
+      desc: "A true semi-open studio classic since 1975. They feature 30 mm Varimotion transducers, a 55-ohm impedance compatible with any gear, a detachable mini-XLR cable and a self-adjusting headband. They offer a wider soundstage than any closed-back model at this price, although they come with a 3 m studio cable.",
+      desc_es: "Todo un clásico semiabierto de estudio desde 1975. Montan transductores Varimotion de 30 mm, una impedancia de 55 ohmios compatible con cualquier equipo, cable desmontable mini-XLR y diadema autoajustable. Ofrecen una escena sonora más amplia que cualquier modelo cerrado de este precio, aunque llevan cable de estudio de 3 m."
     }
   },
   'best-headphones': {

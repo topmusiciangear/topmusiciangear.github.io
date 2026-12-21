@@ -3762,17 +3762,7 @@ const TEST_SHOP_BTN = {
       musicstore: "https://www.musicstore.com/en_OE/EUR/Neumann-NDH-20/art-REC0014175-000"
     }
   },
-  604: {
-    prices: {
-      zzounds: "$99.00",
-      andertons: "£58.00",
-      gear4music: "£58.00",
-      musicstore: "€75.00"
-    },
-    urls: {
-      amazon: "https://www.amazon.com/dp/B0001ARCFA?tag=topmusicg-20"
-    }
-  },
+  604: {prices:{zzounds:"$199.00",amazon:"$87.99",gear4music:"£59.99",andertons:"£63.00",musicstore:"€76.00"},urls:{zzounds:"https://www.zzounds.com/item--AKGK240MKII",amazon:"https://www.amazon.com/dp/B0016MNBAM",andertons:"https://www.andertons.co.uk/akg-k240-mkii-semi-open-circumaural-studio-headphones/"}},
   602: {
     prices: {
       amazon: "$279.99",
