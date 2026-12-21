@@ -9365,9 +9365,45 @@ var GUIDE_PRODUCT_OVERRIDES = {
     }
   },
   'tracking-headphones': {
+    605: {
+      desc: "High-end closed-back model with 38 mm neodymium drivers, 150-ohm impedance and more than 34 dB of isolation. It offers the neutrality typical of Neumann monitors in a foldable machined-aluminum chassis with two detachable cables included.",
+      desc_es: "Modelo cerrado de gama alta con drivers de neodimio de 38 mm, 150 ohmios de impedancia y más de 34 dB de aislamiento. Ofrece la neutralidad propia de los monitores Neumann en un chasis plegable de aluminio mecanizado con dos cables desmontables incluidos."
+    },
+    23: {
+      desc: "The studio standard for closed-back tracking. It mounts 80-ohm drivers and very comfortable velvet pads for long sessions. Its cups block room noise and the clapboard, while the large transducers offer firm bass and very clear mids.",
+      desc_es: "El estándar de estudio para grabación cerrada. Monta drivers de 80 ohmios y almohadillas de terciopelo muy cómodas para sesiones largas. Sus copas bloquean el ruido de sala y la claqueta, mientras los transductores grandes ofrecen graves firmes y medios muy claros."
+    },
+    421: {
+      desc: "Closed-back reference headphones with exclusive cone technology. They provide precision, neutrality and good control over the whole spectrum with excellent isolation. Their bass goes down without smearing, the mids are natural and the treble avoids harshness, with a light, comfortable headband.",
+      desc_es: "Auriculares cerrados de referencia con tecnología exclusiva de cono. Brindan precisión, neutralidad y buen control sobre todo el espectro con un excelente aislamiento. Sus graves bajan sin emborronar, los medios son naturales y los agudos evitan la aspereza, con diadema ligera y cómoda."
+    },
+    606: {
+      desc: "Closed-back headphones with a flat 6 Hz to 25 kHz response and up to 32 dB of passive isolation. They incorporate 64-ohm drivers, memory-foam pads, a coiled cable and fully replaceable parts. They're designed for tracking on stage, radio and in the booth.",
+      desc_es: "Auriculares cerrados con respuesta plana de 6 Hz a 25 kHz y hasta 32 dB de aislamiento pasivo. Incorporan drivers de 64 ohmios, almohadillas viscoelásticas, cable en espiral y piezas totalmente reemplazables. Están pensados para grabar en escenario, radio y cabina."
+    },
+    25: {
+      desc: "The world's most popular studio headphones. They stand out for their clarity, deep bass and foldable design to carry anywhere. Their balanced response makes long sessions pleasant without lying in the mix, and their firm fit works for tracking.",
+      desc_es: "Los auriculares de estudio más populares del mundo. Destacan por su claridad, graves profundos y diseño plegable para llevarlos a cualquier parte. Su respuesta equilibrada hace agradables las sesiones largas sin engañar en la mezcla, y su sujeción firme sirve para grabar."
+    },
     9046: {
-      desc: "Closed-back studio headphones optimised for critical monitoring and vocal tracking. 40 mm neodymium drivers, 40-ohm impedance, a detachable locking cable and well-sealing circumaural pads. The rich-midrange tuning keeps the voice up front without bleeding into the microphone, with a padded headband for long sessions.",
-      desc_es: "Auriculares cerrados de estudio optimizados para monitoreo crítico y grabación vocal. Drivers de neodimio de 40 mm, impedancia de 40 ohmios, cable desmontable con bloqueo y almohadillas circumaurales de gran sellado. La afinación de medios ricos mantiene la voz al frente sin fugas al micrófono, con diadema acolchada para sesiones largas."
+      desc: "Closed-back headphones optimised for critical listening and vocal tracking. They feature 40 mm neodymium drivers, 40-ohm impedance, a detachable locking cable and well-sealing pads. Their defined mids keep the voice clear without leaks into the microphone.",
+      desc_es: "Auriculares cerrados optimizados para escucha crítica y grabación de voces. Cuentan con drivers de neodimio de 40 mm, impedancia de 40 ohmios, cable desmontable con cierre y almohadillas de gran sellado. Sus medios definidos mantienen la voz clara sin fugas al micrófono."
+    },
+    419: {
+      desc: "Closed-back headphones with great ability to block outside noise. They offer precise, linear sound, a foldable design and comfortable fit for long sessions. Their 32 dB of attenuation keeps out the clapboard and room noise, with plenty of volume.",
+      desc_es: "Auriculares cerrados con gran capacidad para bloquear el ruido exterior. Ofrecen sonido preciso y lineal, diseño plegable y ajuste cómodo para jornadas largas. Sus 32 dB de atenuación dejan fuera la claqueta y el ruido de sala, con volumen de sobra."
+    },
+    26: {
+      desc: "A radio and studio standard since 1991. Closed-back, foldable and very reliable, used by technicians worldwide. Their presence-rich mids put voices and dialogue up front to catch mistakes when editing, although their fixed cable asks for care.",
+      desc_es: "Un estándar de radio y estudio desde 1991. Cerrados, plegables y muy fiables, usados por técnicos en todo el mundo. Sus medios con presencia ponen voces y diálogos en primer plano para detectar fallos al editar, aunque su cable fijo pide cuidado."
+    },
+    57: {
+      desc: "Tuned to the Harman curve for a very natural sound in a closed-back format. They have a foldable design, detachable cables and a very flat response in their category. Their bass is deep but controlled, and the folding cups with pouch make transport easy.",
+      desc_es: "Ajustados según la curva Harman para lograr un sonido muy natural en formato cerrado. Tienen diseño plegable, cables desmontables y una respuesta muy plana en su categoría. Sus graves son profundos pero controlados, y las copas plegables con funda facilitan el transporte."
+    },
+    198: {
+      desc: "The model with the flattest response in Audio-Technica's M series. Its 40 mm drivers offer a neutral sound ideal for catching mistakes while recording, while its foldable design, swivelling cups and two detachable cables make them very practical.",
+      desc_es: "El modelo con respuesta más plana dentro de la serie M de Audio-Technica. Sus drivers de 40 mm ofrecen un sonido neutro ideal para detectar fallos al grabar, mientras su diseño plegable, copas giratorias y dos cables desmontables los hacen muy prácticos."
     }
   },
   'budget-monitors': {
