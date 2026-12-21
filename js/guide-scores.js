@@ -791,16 +791,17 @@ var GUIDE_SCORES = {
   "Yamaha BB434": 9.8,
   "G&L Tribute L-2000": 9
  },
- "budget-headphones": {
-  "Sennheiser HD 560S": 9.8,
-  "Sony MDR-7506": 9.4,
-  "Audio-Technica ATH-M40x": 9.1,
-  "Audio-Technica ATH-R30x": 8.9,
-  "Shure SRH440A": 9.3,
-  "Samson SR850": 8.9,
-  "AKG K240 Studio": 9,
-  "Sennheiser HD 280 PRO II": 9.2
- },
+   "budget-headphones": {
+    "Sennheiser HD 560S": 9.7,
+    "Sony MDR-7506": 9.4,
+    "Shure SRH440A": 9.3,
+    "Audio-Technica ATH-M40x": 9.2,
+    "Sennheiser HD 280 PRO II": 9.1,
+    "AKG K240 MKII": 9,
+    "Audio-Technica ATH-R30x": 8.9,
+    "Samson SR850": 8.8
+
+   },
  "budget-interfaces": {
   "Focusrite Scarlett 2i2 4th Gen": 9.2,
   "MOTU M2": 9.4,
