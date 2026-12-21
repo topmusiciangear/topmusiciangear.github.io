@@ -7129,7 +7129,7 @@ const TEST_SHOP_BTN = {
   1053: {prices:{amazon:"$499.00",andertons:"£351.00",gear4music:"£351.00",musicstore:"€432.00",zzounds:"$499.00"},urls:{zzounds:"https://www.zzounds.com/item--SENHD490PROPLUS?siid=346774",gear4music:"https://www.gear4music.com/Recording-and-Computers/Sennheiser-HD-490-Pro-Plus-Open-Back-Headphones/62YL"},oos:[]},
   1054: {prices:{andertons:"£540.00",gear4music:"£568.00",musicstore:"€699.00",zzounds:"$899.00"}},
   25: {prices:{amazon:"$169.00",zzounds:"$159.00",gear4music:"£148.00",andertons:"£133.00",musicstore:"€149.00"}},
-  26: { prices: { amazon: "$113.00", gear4music: "£85.00", musicstore: "€89.00" }, urls: { zzounds: "https://www.zzounds.com/item--SNYMDR7506" } },
+  26: { prices: { amazon: "$113.00", gear4music: "£85.00", musicstore: "€89.00" }, urls: { zzounds: "https://www.zzounds.com/item--SNYMDR7506" }, oos: ["zzounds"] },
   29: {prices:{pluginboutique:"€906.50",andertons:"£639.00",zzounds:"$1,069.00",gear4music:"£639.00",musicstore:"€899.00"},pbCur:{us:"$1,069.00",uk:"£789.00"}},
   684: {prices:{amazon:"$149.99",gear4music:"£115.00",andertons:"£105.00",zzounds:"$149.99",musicstore:"€138.00"}},
 
