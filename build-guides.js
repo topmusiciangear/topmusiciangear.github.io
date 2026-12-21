@@ -8266,6 +8266,8 @@ const tocHtml = '';
     "description": guideDesc(guide, intro, isEs),
     "author": { "@type": "Person", "name": "Daniel Carnago", "givenName": "Daniel", "familyName": "Carnago", "alternateName": "Cuban3Beats", "jobTitle": isEs ? "Músico profesional e ingeniero de audio" : "Professional Musician & Audio Engineer", "url": "https://topmusiciangear.com/about.html", "sameAs": ["https://www.youtube.com/@Cuban3Beats","https://open.spotify.com/artist/3HMtcts1AYCzkI4pBQKRzX","https://www.tiktok.com/@cuban3beats","https://www.facebook.com/Cuban3Beats/","https://www.instagram.com/cuban3beats","https://x.com/Cuban3Beats"], "knowsAbout": isEs ? ["Ingeniería de audio","Producción musical","Sonido en vivo","Grabación en estudio","Equipo musical"] : ["Audio Engineering","Music Production","Live Sound","Studio Recording","Music Gear"] },
     "publisher": { "@type": "Organization", "name": "TopMusicianGear", "url": "https://topmusiciangear.com", "logo": { "@type": "ImageObject", "url": "https://topmusiciangear.com/img/favicon.png" } },
+    "brand": { "@type": "Brand", "name": "TopMusicianGear", "url": "https://topmusiciangear.com", "logo": { "@type": "ImageObject", "url": "https://topmusiciangear.com/img/favicon.png" } },
+    "writer": { "@type": "Person", "name": "Daniel Carnago", "url": "https://topmusiciangear.com/about.html" },
     "image": { "@type": "ImageObject", "url": fullImage, "width": 1200, "height": 630 },
     "thumbnailUrl": fullImage,
     "datePublished": guideDates(guide, idx).published, "dateModified": guideDates(guide, idx).modified,
