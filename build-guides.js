@@ -9446,6 +9446,16 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "Todo un clásico semiabierto de estudio desde 1975. Montan transductores Varimotion de 30 mm, una impedancia de 55 ohmios compatible con cualquier equipo, cable desmontable mini-XLR y diadema autoajustable. Ofrecen una escena sonora más amplia que cualquier modelo cerrado de este precio, aunque llevan cable de estudio de 3 m."
     }
   },
+  'dt770-vs-dt990': {
+    23: {
+      desc: "The studio standard for closed-back monitoring. They feature 80-ohm transducers, velvet pads and outstanding comfort for long sessions. Their sealed cups block room noise and keep the clapboard from leaking into the microphone, offering firm bass and clear mids.",
+      desc_es: "El estándar de estudio para monitorización cerrada. Incorporan transductores de 80 ohmios, almohadillas de terciopelo y una comodidad sobresaliente para sesiones largas. Sus copas selladas bloquean el ruido de la sala y evitan que se cuele la claqueta en el micrófono, ofreciendo graves firmes y medios claros."
+    },
+    56: {
+      desc: "Open-back mixing headphones with excellent bass extension and a wide soundstage that reveals reverb tails and the stereo panorama with great precision. They're the open-back version of the DT 770: they let sound escape out the back, making them ideal for mixing and editing, but not for tracking vocals.",
+      desc_es: "Auriculares abiertos de mezcla con una excelente extensión en graves y una escena sonora amplia que revela las colas de reverberación y el panorama estéreo con gran precisión. Son la versión abierta de los DT 770: dejan escapar el sonido por detrás, por lo que son ideales para mezclar y editar, pero no para grabar voces."
+    }
+  },
   'best-headphones': {
     178: {
       desc: "High-end open-back headphones with 106 mm planar magnetic transducers. They offer a fast, transparent, distortion-free sound, with very detailed bass for mastering. Their 20 ohms appreciate a good amplifier and their headband distributes their 612 grams well.",

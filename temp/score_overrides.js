@@ -951,10 +951,11 @@ var GUIDE_SCORES = {
   "Elektron Digitakt II": 9.8,
   "Roland TR-8S": 9.3
  },
- "dt770-vs-dt990": {
-  "Beyerdynamic DT 770 Pro": 9.8,
-  "Beyerdynamic DT 990 Pro": 9.9
- },
+   "dt770-vs-dt990": {
+    "Beyerdynamic DT 770 Pro": 9,
+    "Beyerdynamic DT 990 Pro": 9.2
+
+   },
  "dxr-vs-prx": {
   "Altavoz Activo Yamaha DXR12mkII": 9.5,
   "Yamaha DXR12mkII Active PA Speaker": 9.5,
