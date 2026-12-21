@@ -4986,7 +4986,8 @@ const TEST_SHOP_BTN = {
     prices: {
       amazon: "$1,349.00",
       gear4music: "£1,019.00",
-      musicstore: "€1,099.00"
+      musicstore: "€1,099.00",
+      zzounds: "$1,269.00"
     }
   },
   9048: {
