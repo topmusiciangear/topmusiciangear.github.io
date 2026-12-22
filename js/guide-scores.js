@@ -363,15 +363,19 @@ var GUIDE_SCORES = {
   "Kiive Audio Lunchbox Amp Sim": 8.9,
   "Softube Amp Room Marshall Suite": 9.1
  },
- "best-hardware-samplers": {
-  "Akai MPC One G2": 9.5,
-  "Akai MPC Sample": 8.9,
-  "Roland SP-404MKII": 9.8,
-  "Elektron Digitakt II": 9.8,
-  "Teenage Engineering EP-133 K.O. II": 9,
-  "Akai MPC Live III": 9.9,
-  "Polyend Tracker Mini": 9.4
- },
+   "best-hardware-samplers": {
+    "Akai Professional MPC XL": 9.9,
+    "Akai MPC Live III": 9.8,
+    "Elektron Digitakt II": 9.7,
+    "Roland SP-404MKII": 9.6,
+    "Akai MPC One G2": 9.5,
+    "Native Instruments Maschine+": 9.4,
+    "Akai Professional MPC Key 37 Gen 2": 9.3,
+    "Polyend Tracker Mini": 9.1,
+    "Teenage Engineering EP-133 K.O. II": 8.9,
+    "Akai MPC Sample": 8.8
+
+   },
        "best-headphones": {
     "Audeze LCD-X": 9.9,
     "Audeze LCD-XC": 9.8,
