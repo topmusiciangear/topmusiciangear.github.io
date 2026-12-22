@@ -9540,8 +9540,8 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "Groovebox autónoma with batería integrada, cuatro pistas de batería, dos sintetizadores polifónicos and dos pistas MIDI para controlar equipo externo sin ordenador. Incluye efectos de reverb and delay, encadenamiento de patrones and ranura microSD; es una de las opciones más intuitivas para empezar."
     },
     256: {
-      desc: "The most recent standalone MPC: 8-core processor with four times the power of the previous generation, 7-inch touchscreen, 16 velocity-sensitive RGB pads, 24x24 audio over USB-C and the MPC 3 OS system with up to 16 stereo audio tracks and 32 plugins per project. Includes over 20 GB of factory sounds, Native Instruments and Spitfire Audio libraries, and two months of Splice.",
-      desc_es: "La MPC autónoma más reciente: procesador de 8 núcleos con cuatro veces más potencia que la generación anterior, pantalla táctil de 7 pulgadas, 16 pads RGB sensibles a la velocidad, audio 24x24 por USB-C and sistema MPC 3 OS con hasta 16 pistas de audio estéreo y 32 plugins por proyecto. Incluye más de 20 GB de sonidos de fábrica, librerías de Native Instruments y Spitfire Audio, y dos meses de Splice."
+      desc: "The most recent standalone MPC: 8-core processor with four times the power of the previous generation, 7-inch touchscreen and 16 RGB pads. With MPC 3 OS it handles 16 stereo audio tracks and 32 plugins without using a computer.",
+      desc_es: "La MPC autónoma más reciente: procesador de 8 núcleos con cuatro veces más potencia que la generación anterior, pantalla táctil de 7 pulgadas y 16 pads RGB. Con MPC 3 OS maneja 16 pistas de audio estéreo y 32 plugins sin usar ordenador."
     },
     610: {
       desc: "Pocket drum machine with Roland's ACB engines: classic 808, 909 and 606 sounds plus TB-303 bass in 6+1 tracks, 64 patterns and 4.5 hours of battery. At just 310 grams it fits in any backpack for getting ideas anywhere, although its controls are very small and it doesn't load samples.",
