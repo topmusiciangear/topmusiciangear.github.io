@@ -662,12 +662,12 @@ var GUIDE_SCORES = {
   "Coles 4038": 9.4,
   "Royer R-121": 9.8
  },
-   "best-samplers-drum-computers": {
+     "best-samplers-drum-computers": {
     "Novation Circuit Tracks": 9.5,
+    "Yamaha SEQTRAK": 9.4,
     "Roland AIRA Compact P-6": 9.3,
     "Arturia DrumBrute Impact": 9.2,
     "Novation Circuit Rhythm": 9.1,
-    "Yamaha SEQTRAK": 9.1,
     "Teenage Engineering EP-133 K.O. II": 9,
     "Akai MPC Sample": 8.9,
     "Behringer RD-9": 8.8
