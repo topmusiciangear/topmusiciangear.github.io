@@ -1354,14 +1354,11 @@ const TEST_SHOP_BTN = {
     ]
   },
   178: {
-    prices: {
+    prices:{
       amazon: "$1,199.00",
       gear4music: "£1,159.00",
       musicstore: "€1,244.00"
-    },
-    oos: [
-      "andertons"
-    ]
+    ,andertons:"£999.00"}
   },
   9011: {
     prices: { amazon: "$219.00", zzounds: "$219.00", gear4music: "£189.00", musicstore: "€219.00", andertons: "£189.00" },
