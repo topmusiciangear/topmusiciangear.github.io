@@ -9589,6 +9589,19 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc: "Handheld portable tracker with stereo sampling, digital synthesis engines, 16 tracks, microphone and up to 8 hours of battery. At just 350 grams it fits in any backpack, although its vertical workflow with buttons asks for a few weeks of practice to master.",
       desc_es: "Tracker portátil de mano with sampling estéreo, motores de síntesis digital, 16 pistas, micrófono and hasta 8 horas de batería. Con solo 350 gramos cabe en cualquier mochila, aunque su flujo vertical with botones pide unas semanas de práctica para dominarlo."
     }
+,
+    619: {
+      desc: "Akai's largest studio model, with a tilt-back 10.1-inch touchscreen, 16 motorized Q-Link knobs with OLED screens and 16 CV/Gate outputs. Its passive cooling keeps it completely silent for working without a computer next to sensitive microphones.",
+      desc_es: "El modelo más grande de Akai para estudio, con pantalla táctil inclinable de 10,1 pulgadas, 16 mandos motorizados Q-Link con pantallas OLED y 16 salidas CV/Gate. Su refrigeración pasiva lo mantiene en completo silencio para trabajar sin ordenador junto a micrófonos sensibles."
+    },
+    620: {
+      desc: "Groovebox and sampler for working without a computer, with a 16 GB factory library, Wi-Fi, Bluetooth and eight groups of 16 pads. Lets you change arrangements instantly live via Snapshots and connect as a full controller to the Maschine software in the studio.",
+      desc_es: "Groovebox y sampler para trabajar sin ordenador, con librería de fábrica de 16 GB, Wi-Fi, Bluetooth y ocho grupos de 16 pads. Permite cambiar arreglos al instante en directo mediante Snapshots y conectarse como controlador completo al software Maschine en el estudio."
+    },
+    616: {
+      desc: "MPC sampler and production hub with 37 full-size aftertouch keys, 16 velocity-sensitive pads and a 7-inch touchscreen. Includes CV/Gate outputs for external synthesizers and the MPC 3 OS system with linear sequencer.",
+      desc_es: "Sampler y centro de producción MPC con 37 teclas de tamaño real con aftertouch, 16 pads sensibles a la velocidad y pantalla táctil de 7 pulgadas. Incluye salidas CV/Gate para sintetizadores externos y el sistema MPC 3 OS con secuenciador lineal."
+    }
   },
   'best-headphones': {
     178: {
