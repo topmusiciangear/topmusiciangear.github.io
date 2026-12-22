@@ -9560,6 +9560,36 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "Diez voces 100 % analógicas with control Color independiente por instrumento, secuenciador polirrítmico de 64 pasos and distorsión en la salida general. Ritmos contundentes al instante sin pantallas ni menús, con un canal de percusión FM modificable en vivo and funciones roller and looper para improvisar."
     }
   },
+  'best-hardware-samplers': {
+    127: {
+      desc: "Reference stereo drum machine and sampler, with 16 audio or MIDI tracks, Elektron's step sequencer, per-track overdrive and huge possibilities for transforming any sample. Its Overbridge integration lets you record independent tracks over USB to your computer.",
+      desc_es: "Caja de ritmos y sampler estéreo de referencia, con 16 pistas de audio o MIDI, el secuenciador por pasos de Elektron, overdrive por pista y grandes posibilidades para transformar cualquier muestra. Su integración con Overbridge permite grabar pistas independientes por USB en tu ordenador."
+    },
+    188: {
+      desc: "Akai's most complete portable MPC: 8-core processor, 8 GB of RAM, 128 GB of storage, pads with 3D expression, battery, speakers and built-in microphone. With the MPC 3 OS system and stem separation, it lets you produce entire songs without a computer.",
+      desc_es: "La MPC portátil más completa de Akai: procesador de 8 núcleos, 8 GB de RAM, 128 GB de almacenamiento, pads con expresión 3D, batería, altavoces y micrófono integrados. Con sistema MPC 3 OS y separación de stems, permite producir canciones enteras sin ordenador."
+    },
+    255: {
+      desc: "The reference sampler for lo-fi and live resampling. It keeps the classic 16-pad flow with batteries or USB-C and adds an OLED screen, 37 DJ-style effects, built-in microphone and speaker for recording and slicing sounds anywhere.",
+      desc_es: "El sampler de referencia for lo-fi and resampling en directo. Mantiene el clásico flujo de 16 pads with pilas or USB-C y suma pantalla OLED, 37 efectos estilo DJ, micrófono and altavoz integrados para grabar and trocear sonidos en cualquier parte."
+    },
+    256: {
+      desc: "The most recent standalone MPC: 8-core processor with four times the power of the previous generation, 7-inch touchscreen and 16 RGB pads. With MPC 3 OS it handles 16 stereo audio tracks and 32 plugins without using a computer.",
+      desc_es: "La MPC autónoma más reciente: procesador de 8 núcleos con cuatro veces más potencia que la generación anterior, pantalla táctil de 7 pulgadas y 16 pads RGB. Con MPC 3 OS maneja 16 pistas de audio estéreo y 32 plugins sin usar ordenador."
+    },
+    257: {
+      desc: "Akai portable sampler that brings the classic MPC60 workflow to a pocket format with battery. It includes 16 velocity-sensitive pads, a 2.4-inch color screen, microphone, speaker and direct USB-C sampling from your phone.",
+      desc_es: "Sampler portátil de Akai que lleva el flujo clásico de la MPC60 a un formato de bolsillo with batería. Incluye 16 pads sensibles a la velocidad, pantalla a color de 2,4 pulgadas, micrófono, altavoz and muestreo directo por USB-C desde el móvil."
+    },
+    615: {
+      desc: "Very light sampler and sequencer with live punch-in effects, pressure-sensitive keys and built-in microphone. Its 128 MB of memory can run short for long tracks and it has no song mode, but it's great for quick sketches.",
+      desc_es: "Sampler y secuenciador muy ligero with efectos punch-in en vivo, teclas sensibles a la presión and micrófono integrado. Sus 128 MB de memoria pueden quedarse cortos for temas largos y no tiene modo canción, pero es genial for bocetos rápidos."
+    },
+    625: {
+      desc: "Handheld portable tracker with stereo sampling, digital synthesis engines, 16 tracks, microphone and up to 8 hours of battery. At just 350 grams it fits in any backpack, although its vertical workflow with buttons asks for a few weeks of practice to master.",
+      desc_es: "Tracker portátil de mano with sampling estéreo, motores de síntesis digital, 16 pistas, micrófono and hasta 8 horas de batería. Con solo 350 gramos cabe en cualquier mochila, aunque su flujo vertical with botones pide unas semanas de práctica para dominarlo."
+    }
+  },
   'best-headphones': {
     178: {
       desc: "High-end open-back headphones with 106 mm planar magnetic transducers. They offer a fast, transparent, distortion-free sound, with very detailed bass for mastering. Their 20 ohms appreciate a good amplifier and their headband distributes their 612 grams well.",
