@@ -28235,7 +28235,7 @@
     "badge": "pocket",
     "desc": "Pocket-size creative sampler with granular engine, USB-C audio/MIDI, rechargeable battery, and Roland master effects. It samples from a phone over USB-C and stretches grains into textures, though the tiny screen relies on shortcuts and polyphony is limited, and the mini pads resist finger-drumming.",
     "desc_es": "Sampler creativo de bolsillo con motor granular, audio/MIDI USB-C, batería recargable y efectos maestros de Roland. Muestrea desde un móvil por USB-C y estira granos en texturas; la pantalla diminuta usa atajos, la polifonía es limitada y los pads mini frenan el finger-drumming.",
-    "img": "img/products/17607d1963.webp",
+    "img": "img/products/ecadfd6673.webp",
     "stores": {
       "andertons": "https://www.andertons.co.uk/roland-p6-aira-compact-creative-sampler-sound-module/",
       "zzounds": "https://www.zzounds.com/item--ROLP6?siid=360113",
@@ -37667,5 +37667,58 @@
         "tone": "good"
       }
     ]
+  },
+  {
+    "id": 9050,
+    "title": "Behringer RD-9 Drum Machine",
+    "title_es": "Behringer RD-9",
+    "category": "drum-machine",
+    "price": 349,
+    "img": "img/products/6fdc6c8be8.webp",
+    "desc": "The Behringer RD-9 is a faithful recreation of the legendary Roland TR-909, packing 11 analog/digital drum voices, a 64-step sequencer, dual-mode filter, wave designer and full MIDI/USB connectivity. Each sound has its own tune, level, attack and decay controls for deep sound sculpting.",
+    "desc_es": "El Behringer RD-9 es una recreación fiel de la legendaria Roland TR-909, con 11 voces de batería analógico-digitales, secuenciador de 64 pasos, filtro de doble modo, wave designer y conectividad MIDI/USB completa. Cada sonido tiene sus propios controles de afinación, nivel, ataque y decay para esculpir el sonido a fondo.",
+    "bestFor": {
+      "en": "Classic 909 sound on a budget",
+      "es": "Sonido 909 clásico a buen precio"
+    },
+    "facts": [
+      {
+        "icon": "drum",
+        "value": "11 voices (7 analog + 4 digital)",
+        "label": {
+          "en": "Voices",
+          "es": "Voces"
+        }
+      },
+      {
+        "icon": "chip",
+        "value": "64-step sequencer",
+        "label": {
+          "en": "Sequencer",
+          "es": "Secuenciador"
+        }
+      },
+      {
+        "icon": "signal",
+        "value": "MIDI I/O, USB, sync",
+        "label": {
+          "en": "Connectivity",
+          "es": "Conectividad"
+        }
+      },
+      {
+        "icon": "weight",
+        "value": "3.0 kg",
+        "label": {
+          "en": "Weight",
+          "es": "Peso"
+        }
+      }
+    ],
+    "stores": {
+      "gear4music": "https://www.gear4music.com/Recording-and-Computers/Behringer-RD-9-Drum-Machine/3QRG",
+      "amazon": "https://www.amazon.com/dp/B0CSMQHXN5"
+    },
+    "score": 8.8
   }
 ]

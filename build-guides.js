@@ -9603,6 +9603,40 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "Sampler y centro de producción MPC con 37 teclas de tamaño real con aftertouch, 16 pads sensibles a la velocidad y pantalla táctil de 7 pulgadas. Incluye salidas CV/Gate para sintetizadores externos y el sistema MPC 3 OS con secuenciador lineal."
     }
   },
+  'best-samplers-drum-computers': {
+    128: {
+      desc: "Roland's classic ACB sounds (808, 909, 707, 500, 303, 505, 909) in a compact, affordable format. TR-REC sequencer, runs on six AA batteries or USB-C, and the easiest Roland drum machine to pick up and play.",
+      desc_es: "Los sonidos ACB clásicos de Roland (808, 909, 707, 500, 303, 505, 909) en un formato compacto y asequible. Secuenciador TR-REC, funciona con seis pilas AA o USB-C, y la caja de ritmos Roland más fácil de coger y tocar."
+    },
+    129: {
+      desc: "The most complete groovebox under $400: two polyphonic synths, four drum tracks, two MIDI tracks, 4-hour battery and a screenless workflow with 32 backlit pads. Its scene-chaining system is among the fastest to learn for building complete tracks.",
+      desc_es: "La groovebox más completa por menos de $400: dos sintes polifónicos, cuatro pistas de batería, dos pistas MIDI, batería de 4 horas y un flujo sin pantallas con 32 pads retroiluminados. Su sistema de encadenamiento de escenas es de los más rápidos de aprender para montar temas completos."
+    },
+    257: {
+      desc: "Akai's most portable sampler: classic MPC60 workflow with 16 velocity-sensitive pads, 2.4-inch color screen, built-in microphone, speaker and 5-hour battery. The easiest entry point to the MPC world.",
+      desc_es: "El sampler más portátil de Akai: flujo clásico MPC60 con 16 pads sensibles a la velocidad, pantalla a color de 2,4 pulgadas, micrófono, altavoz y batería de 5 horas. La puerta de entrada más fácil al mundo MPC."
+    },
+    614: {
+      desc: "Ten 100% analog voices with per-instrument Color control, 64-step polyrhythmic sequencer with roller and looper, and analog master distortion. Raw, organic character for rock, industrial and dark electronic.",
+      desc_es: "Diez voces 100 % analógicas con control Color por instrumento, secuenciador polirrítmico de 64 pasos con roller y looper, y distorsión analógica master. Carácter crudo y orgánico para rock, industrial y electrónica oscura."
+    },
+    615: {
+      desc: "Very light sampler with live punch-in effects, pressure-sensitive keys and built-in microphone. Its 128 MB of memory can run short for long tracks and it has no song mode, but it's great for quick sketches under $300.",
+      desc_es: "Sampler muy ligero con efectos punch-in en vivo, teclas sensibles a la presión y micrófono integrado. Sus 128 MB de memoria pueden quedarse cortos para temas largos y no tiene modo canción, pero es genial para bocetos rápidos por menos de $300."
+    },
+    617: {
+      desc: "Roland's granular engine in a pocket format. Record any sound, slice it into grains and process in real time with reverb, delay, filter and pitch. An experimental sound laboratory that fits in your hand.",
+      desc_es: "El motor granular de Roland en formato bolsillo. Graba cualquier sonido, trocéalo en granos y procesa en tiempo real con reverb, delay, filtro y pitch. Un laboratorio de sonido experimental que cabe en la mano."
+    },
+    618: {
+      desc: "The sampling half of the Circuit family: 16 velocity-sensitive pads for recording and resampling live, built-in per-track effects and a rechargeable battery. No synths, but a very direct tool for sampling on the go.",
+      desc_es: "La mitad sampler de la familia Circuit: 16 pads sensibles a la velocidad para grabar y remuestrear en directo, efectos integrados por pista y batería recargable. Sin sintes, pero una herramienta muy directa para samplear sobre la marcha."
+    },
+    9050: {
+      desc: "Faithful recreation of the legendary TR-909 with 11 analog-digital voices, per-sound tuning/attack/decay controls, dual-mode filter, 64-step sequencer and full MIDI/USB connectivity. The classic 909 sound without the vintage price.",
+      desc_es: "Recreación fiel de la legendaria TR-909 con 11 voces analógico-digitales, controles de afinación/ataque/decay por sonido, filtro de doble modo, secuenciador de 64 pasos y conectividad MIDI/USB completa. El sonido 909 clásico sin el precio de una vintage."
+    }
+  },
   'best-headphones': {
     178: {
       desc: "High-end open-back headphones with 106 mm planar magnetic transducers. They offer a fast, transparent, distortion-free sound, with very detailed bass for mastering. Their 20 ohms appreciate a good amplifier and their headband distributes their 612 grams well.",
