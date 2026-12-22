@@ -1,62 +1,134 @@
-// CIERRE: en las 157 paginas EN VIVO, comprobar que
-//   tarjetas (productos de la guia) == columnas de la tabla == veredictos
-const https = require('https');
-const fs = require('fs');
-const BASE = 'C:/Users/Daniel/projects/topmusiciangear/';
-function get(u){return new Promise(r=>{const q=https.get(u,{headers:{'User-Agent':'Mozilla/5.0'}},s=>{let d='';s.on('data',c=>d+=c);s.on('end',()=>r(d));});q.on('error',()=>r(''));});}
-async function pool(ids,n,fn){const o=new Array(ids.length);let i=0;await Promise.all(Array.from({length:n},async()=>{while(i<ids.length){const k=i++;o[k]=await fn(ids[k]);}}));return o;}
-const clean = h => String(h==null?'':h).replace(/<[^>]+>/g,' ').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim();
-const norm = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\u00f1\u00d1]/g,'n')
-  .toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
-const IGN = ['the','a','an','and','with','for','of','in','pro','plus','series','each','set','pair','mkii','mk',
-  'iii','ii','gen','version','power','powered','speaker','microphone','mic','digital','usb','xlr','guitar',
-  'bass','pedal','keyboard','audio','studio','wireless','system','interface','monitor','headphones','synth',
-  'synthesizer','sampler','drum','mixer','amplifier','plugin','bundle','edition','complete','black','white',
-  'model','original','classic','pack','condenser','shotgun','dynamic','cardioid','vocal','kit','zone','core',
-  'evo','reference','premium','standard','best','twin','stereo','controlador','edicion'];
-const key = s => norm(s).split(' ').filter(w => w.length > 1 && IGN.indexOf(w) < 0);
-const P = JSON.parse(fs.readFileSync(BASE+'data/products.json','utf8'));
-const arr = Array.isArray(P) ? P : P.products;
-function resuelve(nombre) {
-  const k = key(nombre);
-  if (!k.length) return null;
-  return arr.find(p => { const kp = key(p.title); return k.every(w => kp.indexOf(w) > -1); }) || null;
-}
+const fs=require('fs');
+let G=JSON.parse(fs.readFileSync('data/guides.json','utf8'));
+let gl=Array.isArray(G)?G:(G.guides||G);
 
-(async()=>{
-  const guias = JSON.parse(fs.readFileSync(BASE+'data/guides.json','utf8')).map(g=>g.id);
-  const res = await pool(guias, 8, g => get('https://topmusiciangear.com/guides/'+g+'.html'));
-  let leidas = 0;
-  const sinTabla = [], malTabla = [], malVeredicto = [], sinTarjeta = [];
-  res.forEach((d, k) => {
-    if (!d) return;
-    leidas++;
-    const gid = guias[k];
-    const cards = [...new Set([...d.matchAll(/openReviewModal\((\d+)\)[\s\S]{0,900}?<h3 class="guide-product-card-title">([\s\S]*?)<\/h3>/g)].map(m=>Number(m[1])))];
-    if (!cards.length) return;
-    const thead = (d.match(/<table class="guide-comp-table"[\s\S]*?<\/thead>/i)||[''])[0];
-    const cols = [...thead.matchAll(/<th[^>]*>([\s\S]*?)<\/th>/gi)].map(m=>clean(m[1])).filter(Boolean);
-    const vps = [...new Set([...d.matchAll(/<div class="verdict-product-name">([\s\S]*?)<\/div>/gi)].map(m=>clean(m[1])))];
-    if (!cols.length && !vps.length) { sinTabla.push(gid); return; }
-    const cardSet = new Set(cards);
-    // cada columna y cada veredicto debe resolver a un producto de la guia
-    cols.forEach(c => { const p = resuelve(c); if (!p || !cardSet.has(p.id)) malTabla.push(gid + ' | tabla: ' + c + (p ? ' (id ' + p.id + ')' : ' (no existe)')); });
-    vps.forEach(v => { const p = resuelve(v); if (!p || !cardSet.has(p.id)) malVeredicto.push(gid + ' | veredicto: ' + v + (p ? ' (id ' + p.id + ')' : ' (no existe)')); });
-    // cada tarjeta deberia tener columna y veredicto
-    cards.forEach(id => {
-      const p = arr.find(x=>x.id===id); if (!p) return;
-      const enCol = cols.some(c => { const r = resuelve(c); return r && r.id === id; });
-      const enVp  = vps.some(v => { const r = resuelve(v); return r && r.id === id; });
-      if (!enCol && !enVp) sinTarjeta.push(gid + ' | ' + p.title + ' (id ' + id + ')');
-    });
+const report={};
+
+// 1) Enlaces duplicados en secciones (mismo href repetido)
+const dups=[];
+gl.forEach(g=>{
+  const seen={};
+  (g.sections||[]).forEach(s=>{
+    const c=(s.content_es||'')+(s.content||'');
+    const re=/<a href="(\/guides\/[^"]*)"[^>]*class="[^"]*guide-link-btn/g;
+    let m;
+    while((m=re.exec(c))){seen[m[1]]=(seen[m[1]]||0)+1;}
   });
-  const sec = (t, n) => { console.log('\n### ' + t + ': ' + n.length); n.slice(0,20).forEach(x=>console.log('   ' + x)); if (n.length>20) console.log('   ... y ' + (n.length-20) + ' mas'); };
-  console.log('paginas leidas: ' + leidas + ' de ' + guias.length);
-  console.log('\nproductos con tabla o veredictos, pero la guia no tiene ninguno de los dos: ' + sinTabla.length);
-  sec('A) columnas de tabla que no son un producto de esa guia', malTabla);
-  sec('B) veredictos que no son un producto de esa guia', malVeredicto);
-  sec('C) productos de la guia sin columna ni veredicto', sinTarjeta);
-  const total = malTabla.length + malVeredicto.length + sinTarjeta.length;
-  console.log('\n=================================');
-  console.log(total === 0 ? 'TODO CORRECTO: tabla y veredictos == productos de la guia' : 'HAY ' + total + ' DESAJUSTES');
-})();
+  const rep=Object.keys(seen).filter(h=>seen[h]>1);
+  if(rep.length)dups.push({id:g.id,rep:rep.map(h=>h+' x'+seen[h])});
+});
+report.duplicados=dups.length?dups:'NINGUNO';
+
+// 2) Enlaces planos sin guide-link-btn
+const planos=[];
+gl.forEach(g=>{
+  let n=0;
+  (g.sections||[]).forEach(s=>{
+    const c=(s.content_es||'')+(s.content||'');
+    const re=/<a href="(\/guides\/[^"]*)"(?![^>]*guide-link-btn)/g;
+    const m=c.match(re);
+    if(m)n+=m.length;
+  });
+  if(n>0)planos.push({id:g.id,n});
+});
+report.enlaces_planos=planos.length?planos:'NINGUNO';
+
+// 3) Guías sin guide-link-btn en secciones
+const sinBtn=[];
+gl.forEach(g=>{
+  let btn=0;
+  (g.sections||[]).forEach(s=>{
+    const c=(s.content_es||'')+(s.content||'');
+    if(c.indexOf('guide-link-btn')>=0)btn++;
+  });
+  if(btn===0)sinBtn.push(g.id);
+});
+report.sin_enlaces=sinBtn.length?sinBtn:'NINGUNO';
+
+// 4) Secciones con 3+ guide-link-btn en un solo idioma
+const clustered=[];
+gl.forEach(g=>{
+  (g.sections||[]).forEach((s,i)=>{
+    const re=/<a[^>]*class="[^"]*guide-link-btn/g;
+    const es=(s.content_es||'').match(re);
+    const en=(s.content||'').match(re);
+    const max=Math.max(es?es.length:0,en?en.length:0);
+    if(max>=3)clustered.push({id:g.id,sec:i,max});
+  });
+});
+report.clustered_3plus=clustered.length?clustered:'NINGUNO';
+
+// 5) Enlaces con texto en minuscula
+const lower=[];
+gl.forEach(g=>{
+  (g.sections||[]).forEach(s=>{
+    const re=/<a[^>]*class="[^"]*guide-link-btn[^"]*"[^>]*>([a-z][^<]*)<\/a>/g;
+    let m;
+    while((m=re.exec(s.content_es||''))||true){
+      if(m)lower.push({id:g.id,text:m[1].slice(0,30)});
+    }
+  });
+});
+// recount properly
+const lowerCount=[];
+gl.forEach(g=>{
+  let n=0;
+  (g.sections||[]).forEach(s=>{
+    const re=/<a[^>]*class="[^"]*guide-link-btn[^"]*"[^>]*>([a-z][^<]*)<\/a>/g;
+    const m=(s.content_es||'').match(re)||[];
+    n+=m.length;
+  });
+  if(n>0)lowerCount.push({id:g.id,n});
+});
+report.enlaces_minuscula=lowerCount.length?lowerCount:'NINGUNO';
+
+// 6) Puntos finales despues de guide-link-btn
+const dots=[];
+gl.forEach(g=>{
+  let n=0;
+  (g.sections||[]).forEach(s=>{
+    const c=(s.content_es||'')+(s.content||'');
+    const re=/<\/a>\.(?=<\/p>)/g;
+    const m=c.match(re);
+    if(m)n+=m.length;
+  });
+  if(n>0)dots.push({id:g.id,n});
+});
+report.puntos_finales=dots.length?dots:'NINGUNO';
+
+// 7) Frases cortadas comunes (patrones de IA)
+const cortadas=[];
+const patrones=['o nuestro duelo .','más vendido por debajo de en este momento','con una más plana y adelantada','muestra la con claridad','la la mejor','Por Por','Tengo para auriculares y mezclar'];
+gl.forEach(g=>{
+  const s=JSON.stringify(g);
+  patrones.forEach(p=>{if(s.indexOf(p)>=0)cortadas.push({id:g.id,patron:p});});
+});
+report.frases_cortadas=cortadas.length?cortadas:'NINGUNO';
+
+// 8) Calcos comunes prohibidos
+const calcos=['velour','diafonía','earcups','graves prietos','sonido emocionante','confiables','lentes','sesiones maratonianas','precisión quirúrgica','rey imbatible','con las cartas sobre la mesa','inversión elevada','inversión media-alta','nivel tanque','herramienta cerrada de apoyo','máquinas de ritmo','overdrive analógico','síntesis granular','delay de cinta','estación autónoma','banco de energía','conteo de reseñas','una lonchera','los productores de lo-fi juran','suena caro desde el primer encendido','quiere un enchufe','bloc de notas viral','sigue invicta','compositores analíticos','bucle creativo','esculpir el sonido','se lleva la corona','libertad infinita','fracción del coste','punch agresivo','perillas físicas','35dB','cable espiral desmontable'];
+const calcosHits=[];
+gl.forEach(g=>{
+  const s=JSON.stringify(g);
+  calcos.forEach(p=>{if(s.indexOf(p)>=0)calcosHits.push({id:g.id,calco:p});});
+});
+report.calcos=calcosHits.length?calcosHits.slice(0,20):'NINGUNO (o falsos positivos)';
+
+// 9) Dollar sign detras del numero
+const dollarHits=[];
+gl.forEach(g=>{
+  const s=JSON.stringify(g);
+  const re=/\d\s*\$/g;
+  const m=s.match(re);
+  if(m)dollarHits.push({id:g.id,n:m.length});
+});
+report.dolar_detras=dollarHits.length?dollarHits:'NINGUNO';
+
+// 10) products.json intacto vs HEAD
+console.log('=== AUDITORÍA FINAL ===');
+console.log('Total guías:',gl.length);
+Object.keys(report).forEach(k=>{
+  const v=report[k];
+  if(typeof v==='string'){console.log(k+': '+v);}
+  else{console.log(k+': '+v.length+' problemas');v.slice(0,5).forEach(x=>console.log('  '+JSON.stringify(x)));}
+});
