@@ -1,13 +1,15 @@
-const fs = require('fs');
-const content = fs.readFileSync('C:/Users/Daniel/projects/topmusiciangear/guides/best-monitors.html', 'utf8');
-
-const imgMatches = content.match(/img\/products\/[^"]+\.webp/g);
-console.log('Imagenes LOCAL:', imgMatches ? imgMatches.length : 0);
-if (imgMatches) {
-  const unique = [...new Set(imgMatches)];
-  console.log('Unicas LOCAL:', unique.length);
-  unique.forEach((img, i) => console.log('  ' + i + ': ' + img));
-}
-
-const ldMatches = content.match(/"position": \d+, "item": \{/g);
-console.log('\nJSON-LD positions LOCAL:', ldMatches ? ldMatches.length : 0);
+const fs=require('fs');
+const html=fs.readFileSync('guides/best-hardware-samplers_es.html','utf8');
+const re=/<a href="([^"]+)" class="guide-link-btn">([^<]+)<\/a>/g;
+let m,c=0,found={};
+while((m=re.exec(html))){c++;found[m[1]]=(found[m[1]]||0)+1;}
+console.log('guide-link-btn en HTML LOCAL:',c);
+console.log('hrefs:',JSON.stringify(found,null,1));
+console.log('best-drum-machine_en_secciones:',html.indexOf('best-drum-machine_es')>=0?'SI':'no');
+// verificar que guides.json tiene los enlaces
+const G=JSON.parse(fs.readFileSync('data/guides.json','utf8'));
+const gl=Array.isArray(G)?G:(G.guides||G);
+const x=gl.find(v=>v.id==='best-hardware-samplers');
+let conEnlace=0;
+(x.sections||[]).forEach(s=>{if((s.content_es||'').indexOf('guide-link-btn')>=0)conEnlace++;});
+console.log('secciones con guide-link-btn en guides.json:',conEnlace);
