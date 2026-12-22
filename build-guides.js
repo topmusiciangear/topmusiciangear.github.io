@@ -9642,6 +9642,40 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "Groovebox de 8 pistas con el motor de efectos integrado de Yamaha (Reverb, Delay, Chorus, Comp/EQ), pads sensibles a la velocidad, pantalla táctil de 5 pulgadas y batería recargable. Secuencia audio, MIDI y samples simultáneamente en un formato portátil."
     }
   },
+  'best-samplers-drum-computers': {
+    129: {
+      desc: "The most complete station under $400: two polyphonic synthesizers, four drum tracks, two MIDI tracks, a 4-hour rechargeable battery and direct screenless handling with 32 backlit pads. Its scene-chaining system is among the fastest to learn if you want to finish complete tracks.",
+      desc_es: "La estación más completa por menos de $400: dos sintetizadores polifónicos, cuatro pistas de batería, dos pistas MIDI, batería recargable de 4 horas y un manejo directo sin pantallas con 32 pads retroiluminados. Su sistema para encadenar escenas es de los más rápidos de aprender si quieres terminar canciones enteras."
+    },
+    257: {
+      desc: "Akai's most portable sampler: the classic MPC60 workflow with 16 velocity-sensitive pads, 2.4-inch color screen, microphone, speaker and 5 hours of battery. The simplest, cheapest entry point to the MPC world.",
+      desc_es: "El sampler más portátil de Akai: el flujo clásico de la MPC60 con 16 pads sensibles a la velocidad, pantalla a color de 2,4 pulgadas, micrófono, altavoz y 5 horas de batería. La puerta de entrada más sencilla y económica al mundo MPC."
+    },
+    614: {
+      desc: "Ten 100% analog sounds with per-instrument Color control, 64-step polyrhythmic sequencer with live rolls and loops, and analog distortion on the master output. Raw, organic punch ideal for rock, industrial and dark electronic.",
+      desc_es: "Diez sonidos 100 % analógicos con control Color por instrumento, secuenciador polirrítmico de 64 pasos con redobles y bucles en directo, y distorsión analógica en la salida general. Pegada cruda y orgánica ideal para rock, industrial y electrónica oscura."
+    },
+    615: {
+      desc: "Ultralight sampler with instant effects for live use, pressure-sensitive keys and built-in microphone. Its 128 MB of memory can run short for long tracks and it has no song mode, but it's tons of fun for quick sketches under $300.",
+      desc_es: "Sampler ultraligero con efectos instantáneos para directo, teclas sensibles a la presión y micrófono integrado. Sus 128 MB de memoria se quedan cortos para proyectos largos y no tiene modo canción, pero es divertidísimo para montar bocetos rápidos por menos de $300."
+    },
+    617: {
+      desc: "Roland's granular engine in a pocket format. Record any sound, slice it into grains and transform it in real time with reverb, delay, filter and pitch shift. An experimental sound laboratory that fits in the palm of your hand.",
+      desc_es: "El motor granular de Roland en formato de bolsillo. Graba cualquier sonido, trocéalo en granos y transfórmalo en tiempo real con reverb, delay, filtro y cambio de tono. Un laboratorio de sonido experimental que cabe en la palma de la mano."
+    },
+    618: {
+      desc: "The sampler version of the Circuit family: 32 velocity-sensitive pads for recording, slicing and resampling live, per-track effects and a rechargeable battery. No synthesizers, but a very agile tool for making beats on the go without looking at screens.",
+      desc_es: "La versión sampler de la familia Circuit: 32 pads sensibles a la velocidad para grabar, cortar y remuestrear en directo, efectos por pista y batería recargable. No incluye sintetizadores, pero es una herramienta muy ágil para hacer beats sobre la marcha sin mirar pantallas."
+    },
+    621: {
+      desc: "Portable 11-track station in a bar format with two synthesis engines (AWM2 and FM), seven drum tracks, sampler with built-in microphone and speaker, Yamaha effects and a rechargeable battery. A pocket studio controlled with physical knobs and a very visual mobile app.",
+      desc_es: "Estación portátil de 11 pistas en formato barra con dos motores de síntesis (AWM2 y FM), siete pistas de batería, sampler con micrófono y altavoz integrados, efectos de Yamaha y batería recargable. Un estudio de bolsillo que se controla con perillas físicas y una aplicación móvil muy visual."
+    },
+    9050: {
+      desc: "Faithful recreation of the legendary TR-909 with 11 analog-digital voices, dedicated tuning and decay controls per sound, dual-mode filter, 64-step sequencer and full MIDI and USB connectivity. The classic 909 punch without paying what an original costs.",
+      desc_es: "Recreación fiel de la legendaria TR-909 con 11 voces analógico-digitales, controles dedicados de afinación y caída por sonido, filtro de doble modo, secuenciador de 64 pasos y conexión MIDI y USB completa. El golpe clásico de la 909 sin pagar lo que cuesta una original."
+    }
+  },
   'best-headphones': {
     178: {
       desc: "High-end open-back headphones with 106 mm planar magnetic transducers. They offer a fast, transparent, distortion-free sound, with very detailed bass for mastering. Their 20 ohms appreciate a good amplifier and their headband distributes their 612 grams well.",
