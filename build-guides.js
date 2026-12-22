@@ -9526,6 +9526,40 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "La referencia abierta moderna de Sennheiser: transductores de 38 mm, escena sonora amplia y profunda, y dos juegos de almohadillas intercambiables para mezclar o producir. Su diseño abierto ofrece una sensación espacial cercana a unos monitores, y el plugin dearVR MIX-SE ayuda a comprobar cómo se trasladan las mezclas a otros sistemas."
     }
   },
+  'best-drum-machine': {
+    33: {
+      desc: "A true standard for live performance. Combines the classic 808, 909 and 707 sounds with importing your own samples and advanced sequencing. Its faders, knobs and buttons let you play and vary patterns on the fly like an instrument, mixing imported samples with the classic kits.",
+      desc_es: "Todo un estándar para el directo. Combina los sonidos clásicos de las 808, 909 y 707 with importación de samples propios and secuenciación avanzada. Sus faders, mandos y botones permiten tocar y variar patrones al vuelo como un instrumento, mezclando muestras importadas with los kits clásicos."
+    },
+    127: {
+      desc: "Reference stereo drum machine and sampler, with 16 audio or MIDI tracks, Elektron's step sequencer, per-track overdrive and huge possibilities for transforming any sample. Its Overbridge integration lets you record independent tracks over USB to your computer.",
+      desc_es: "Caja de ritmos y sampler estéreo de referencia, con 16 pistas de audio o MIDI, el secuenciador por pasos de Elektron, overdrive por pista y grandes posibilidades para transformar cualquier muestra. Su integración con Overbridge permite grabar pistas independientes por USB en tu ordenador."
+    },
+    129: {
+      desc: "Standalone groovebox with built-in battery, four drum tracks, two polyphonic synthesizers and two MIDI tracks for controlling external gear without a computer. Includes reverb and delay effects, pattern chaining and microSD slot; it's one of the most intuitive options for starting out.",
+      desc_es: "Groovebox autónoma with batería integrada, cuatro pistas de batería, dos sintetizadores polifónicos and dos pistas MIDI para controlar equipo externo sin ordenador. Incluye efectos de reverb and delay, encadenamiento de patrones and ranura microSD; es una de las opciones más intuitivas para empezar."
+    },
+    256: {
+      desc: "The most recent standalone MPC: 8-core processor with four times the power of the previous generation, 7-inch touchscreen, 16 velocity-sensitive RGB pads, 24x24 audio over USB-C and the MPC 3 OS system with up to 16 stereo audio tracks and 32 plugins per project. Includes over 20 GB of factory sounds, Native Instruments and Spitfire Audio libraries, and two months of Splice.",
+      desc_es: "La MPC autónoma más reciente: procesador de 8 núcleos con cuatro veces más potencia que la generación anterior, pantalla táctil de 7 pulgadas, 16 pads RGB sensibles a la velocidad, audio 24x24 por USB-C and sistema MPC 3 OS con hasta 16 pistas de audio estéreo y 32 plugins por proyecto. Incluye más de 20 GB de sonidos de fábrica, librerías de Native Instruments y Spitfire Audio, y dos meses de Splice."
+    },
+    610: {
+      desc: "Pocket drum machine with Roland's ACB engines: classic 808, 909 and 606 sounds plus TB-303 bass in 6+1 tracks, 64 patterns and 4.5 hours of battery. At just 310 grams it fits in any backpack for getting ideas anywhere, although its controls are very small and it doesn't load samples.",
+      desc_es: "Caja de ritmos de bolsillo with motores ACB de Roland: sonidos clásicos de 808, 909 y 606 más bajo TB-303 en 6+1 pistas, 64 patrones and 4,5 horas de batería. Con solo 310 gramos cabe en cualquier mochila para sacar ideas en cualquier sitio, aunque sus controles son muy pequeños and no carga samples."
+    },
+    612: {
+      desc: "12-track hybrid drum machine and synthesizer (8 digital and 4 analog) with 37 different sound engines, 64-step sequencer with parameter locks and song mode. Combines analog punch with percussions and FM tones, its tracks serve to control external MIDI and Overbridge integrates it straight into your DAW.",
+      desc_es: "Caja de ritmos y sintetizador híbrido de 12 pistas (8 digitales y 4 analógicas) con 37 motores de sonido distintos, secuenciador de 64 pasos con parameter locks and modo canción. Combina pegada analógica con percusiones and tonos FM, sus pistas sirven para controlar MIDI externo and Overbridge la integra directo en tu DAW."
+    },
+    613: {
+      desc: "4-voice hybrid drum machine focused on techno: digital engines with independent analog filters per channel, analog BBD delay, 64 kits and a large panel with one knob per function and no menus. Its heavy metal chassis keeps it fixed in the studio and it doesn't let you load samples.",
+      desc_es: "Caja de ritmos híbrida de 4 voces enfocada al techno: motores digitales con filtros analógicos independientes por canal, delay analógico BBD, 64 kits y un panel grande con un mando por función sin menús. Su chasis metálico pesado la mantiene fija en el estudio and no permite cargar samples."
+    },
+    614: {
+      desc: "Ten 100% analog voices with independent Color control per instrument, 64-step polyrhythmic sequencer and distortion on the master output. Punchy rhythms instantly without screens or menus, with a live-modifiable FM percussion channel and roller and looper functions for improvising.",
+      desc_es: "Diez voces 100 % analógicas with control Color independiente por instrumento, secuenciador polirrítmico de 64 pasos and distorsión en la salida general. Ritmos contundentes al instante sin pantallas ni menús, con un canal de percusión FM modificable en vivo and funciones roller and looper para improvisar."
+    }
+  },
   'best-headphones': {
     178: {
       desc: "High-end open-back headphones with 106 mm planar magnetic transducers. They offer a fast, transparent, distortion-free sound, with very detailed bass for mastering. Their 20 ohms appreciate a good amplifier and their headband distributes their 612 grams well.",
