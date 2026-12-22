@@ -9495,6 +9495,40 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc_es: "El estándar del broadcast desde 1991: cerrados, plegables y muy fiables. Usados en estudios de todo el mundo, sus medios adelantados ponen voces y diálogos en primer plano, haciendo que chasquidos, cortes y el tono de sala salten al instante al editar. Eso sí, su cable fijo requiere tratarlo con cuidado."
     }
   },
+  'open-headphones': {
+    56: {
+      desc: "Open-back mixing headphones with great bass extension and a wide soundstage that exposes reverb tails and stereo planes in great detail. They're the open-back version of the DT 770 Pro: by letting sound escape out the back, they're designed for mixing and editing, not for tracking vocals.",
+      desc_es: "Auriculares abiertos de mezcla con gran extensión de graves y una escena sonora amplia que deja al descubierto colas de reverb y planos estéreo con gran detalle. Es la versión abierta del DT 770 Pro: al dejar escapar el sonido por detrás, están pensados para mezclar y editar, no para grabar voces."
+    },
+    178: {
+      desc: "Professional open-back reference headphones with 106 mm planar magnetic transducers that offer a precise, transparent sound with minimal distortion. 10 Hz to 50 kHz response, 103 dB sensitivity and 20-ohm impedance. Their suspension-strap headband distributes weight well in long sessions.",
+      desc_es: "Auriculares abiertos de referencia profesional con transductores magneto-planares de 106 mm que ofrecen un sonido preciso, transparente y con una distorsión mínima. Respuesta de 10 Hz a 50 kHz, sensibilidad de 103 dB y 20 ohmios de impedancia. Su diadema con cinta de suspensión reparte bien el peso en sesiones largas."
+    },
+    422: {
+      desc: "A reference classic both for studio and critical listening, with a natural stereo image and excellent transient response. Every part, from the cable to the capsules, is replaceable, although their 300 ohms ask for a dedicated amplifier. Their traditional design remains a true standard of neutrality.",
+      desc_es: "Un clásico de referencia tanto para estudio como para escucha crítica, con imagen estéreo natural y excelente respuesta transitoria. Cada pieza, desde el cable hasta las cápsulas, es reemplazable, aunque sus 300 ohmios piden un amplificador dedicado. Su diseño tradicional sigue siendo todo un estándar de neutralidad."
+    },
+    423: {
+      desc: "Professional reference open-back headphones with custom-designed 45 mm transducers and an acoustically transparent aluminium mesh housing. Detachable cable on both sides and featherweight. Their high impedance requires a dedicated amplifier, and their light clamping proves very comfortable for hours.",
+      desc_es: "Auriculares abiertos de referencia profesional con transductores de 45 mm diseñados a medida y carcasa de malla de aluminio acústicamente transparente. Cable desmontable en ambos lados y peso pluma. Su alta impedancia requiere un amplificador dedicado, y su sujeción ligera resulta muy cómoda durante horas."
+    },
+    424: {
+      desc: "Studio reference open-back headphones with exceptional resolution, high-precision stereo image and surgical localisation. Winner of the 2023 TEC Award. They resolve detail, planes and depth like a studio monitor, although they weigh 354 g and appreciate a good headphone output.",
+      desc_es: "Auriculares abiertos de referencia de estudio con una resolución excepcional, imagen estéreo de alta precisión y localización quirúrgica. Ganador del TEC Award 2023. Resuelve el detalle, los planos y la profundidad como un monitor de estudio, aunque pesa 354 g y agradece una buena salida de auriculares."
+    },
+    602: {
+      desc: "Studio open-back headphones with 48-ohm STELLAR.45 transducers that offer high, clean volume from any laptop, tablet or interface without an amplifier. Detailed, wide sound, detachable mini-XLR cables and velvet pads. Handmade in Germany.",
+      desc_es: "Auriculares abiertos de estudio con transductores STELLAR.45 de 48 ohmios que ofrecen un volumen alto y limpio desde cualquier portátil, tablet o interfaz sin amplificador. Sonido detallado y amplio, cables mini-XLR desmontables y almohadillas de terciopelo. Fabricados a mano en Alemania."
+    },
+    603: {
+      desc: "High-end open-back model with 45 mm TESLA.45 transducers and an easy-to-drive 30-ohm impedance. Includes two sets of velvet pads (production plus mixing and mastering), smoothed 8 kHz peak, detachable cables and hard case. Handmade in Germany.",
+      desc_es: "Modelo abierto de gama alta con transductores TESLA.45 de 45 mm y una impedancia de 30 ohmios fácil de alimentar. Incluye dos juegos de almohadillas de terciopelo (producción más mezcla y mastering), pico de 8 kHz suavizado, cables desmontables y estuche rígido. Fabricados a mano en Alemania."
+    },
+    1053: {
+      desc: "Sennheiser's modern open-back reference: 38 mm transducers, a wide, deep soundstage, and two sets of interchangeable pads for mixing or producing. Their open-back design offers a spatial feel close to monitors, and the dearVR MIX-SE plugin helps check how mixes translate to other systems.",
+      desc_es: "La referencia abierta moderna de Sennheiser: transductores de 38 mm, escena sonora amplia y profunda, y dos juegos de almohadillas intercambiables para mezclar o producir. Su diseño abierto ofrece una sensación espacial cercana a unos monitores, y el plugin dearVR MIX-SE ayuda a comprobar cómo se trasladan las mezclas a otros sistemas."
+    }
+  },
   'best-headphones': {
     178: {
       desc: "High-end open-back headphones with 106 mm planar magnetic transducers. They offer a fast, transparent, distortion-free sound, with very detailed bass for mastering. Their 20 ohms appreciate a good amplifier and their headband distributes their 612 grams well.",
