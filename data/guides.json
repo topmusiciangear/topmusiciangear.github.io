@@ -51696,12 +51696,13 @@
       },
       {
         "products": [
-          128
+          621
         ],
-        "heading": "Roland classics on a budget: TR-6S",
-        "heading_es": "Clásicos Roland a buen precio: TR-6S",
+        "heading": "Groovebox with Yamaha's effect engine: SEQTRAK",
+        "heading_es": "Groovebox con motor de efectos Yamaha: SEQTRAK",
         "content": "<p><strong>The TR-6S packs Roland's ACB sounds (808, 909, 707, 500, 303, 505 and 909) into a compact, affordable format.</strong> Its TR-REC sequencer is among the easiest to use from the first minute: you press a button, tap the rhythm and you're done. It runs on six AA batteries or USB-C, so you take it anywhere.</p><p>Its five audio outputs are fewer than the TR-8S's for live use, and it doesn't let you import your own samples. But if you want Roland classics without spending what a TR-8S costs and without complicating your life with menus, it's the most direct option on this list.</p>",
-        "content_es": "<p><strong>La TR-6S mete los sonidos ACB de Roland (808, 909, 707, 500, 303, 505 y 909) en un formato compacto y asequible.</strong> Su secuenciador TR-REC es de lo más fácil de usar desde el primer minuto: pulsas botón, tocas el ritmo y listo. Funciona con seis pilas AA o por USB-C, así que te lo llevas a cualquier sitio.</p><p>Sus cinco salidas de audio son fewer que las de la TR-8S para directo, y no permite importar samples propios. Pero si quieres los clásicos de Roland sin gastar lo de una TR-8S y sin complicarte la vida con menús, es la opción más directa de esta lista.</p>"
+        "content_es": "<p><strong>La SEQTRAK mete el motor de efectos de Yamaha (Reverb, Delay, Chorus, Comp/EQ) en una groovebox de 8 pistas con batería integrada, pads sensibles a la velocidad y una pantalla táctil de 5 pulgadas.</strong> Es más que una caja de ritmos: puede secuenciar audio, MIDI y samples al mismo tiempo.</p><p>Su formato compacto y su batería recargable la hacen portátil, y su pantalla táctil facilita la edición sin necesidad de conectarla al ordenador. Si quieres algo más versátil que una caja de ritmos pura pero sin saltar al precio de una MPC Live, es una opción muy equilibrada.</p>",
+        "content_en": "<p>The SEQTRAK packs Yamaha's effect engine (Reverb, Delay, Chorus, Comp/EQ) into an 8-track groovebox with built-in battery, velocity-sensitive pads and a 5-inch touchscreen. It's more than a drum machine: it can sequence audio, MIDI and samples at the same time.</p><p>Its compact format and rechargeable battery make it portable, and its touchscreen makes editing easy without connecting it to a computer. If you want something more versatile than a pure drum machine but without jumping to MPC Live prices, it's a very balanced option.</p>"
       },
       {
         "products": [
@@ -51740,7 +51741,7 @@
       617,
       614,
       618,
-      128,
+      621,
       615,
       257,
       9050
@@ -51863,8 +51864,8 @@
           "title_es": "Novation Circuit Rhythm"
         },
         {
-          "title": "Roland TR-6S",
-          "title_es": "Roland TR-6S"
+          "title": "Yamaha SEQTRAK",
+          "title_es": "Yamaha SEQTRAK"
         },
         {
           "title": "Teenage Engineering EP-133 K.O. II",
@@ -51901,8 +51902,8 @@
               "value_es": "Sampling y resampling"
             },
             {
-              "value": "Classic 808/909 on a budget",
-              "value_es": "Clásicos 808/909 a buen precio"
+              "value": "Versatile groovebox with effects",
+              "value_es": "Groovebox versátil con efectos"
             },
             {
               "value": "Quick sketches and live effects",
@@ -51939,8 +51940,8 @@
               "value_es": "Groovebox (sampling)"
             },
             {
-              "value": "Drum machine",
-              "value_es": "Caja de ritmos"
+              "value": "Groovebox (8 tracks)",
+              "value_es": "Groovebox (8 pistas)"
             },
             {
               "value": "Pocket sampler/sequencer",
@@ -51977,8 +51978,8 @@
               "value_es": "16 pads (sampling)"
             },
             {
-              "value": "11 parts + trigger",
-              "value_es": "11 partes + trigger"
+              "value": "8 tracks (audio + MIDI + samples)",
+              "value_es": "8 pistas (audio + MIDI + samples)"
             },
             {
               "value": "6 drum + 1 bass",
@@ -52015,8 +52016,8 @@
               "value_es": "Por patrones"
             },
             {
-              "value": "TR-REC, 64 patterns",
-              "value_es": "TR-REC, 64 patrones"
+              "value": "Step + pattern + song",
+              "value_es": "Paso + patrón + canción"
             },
             {
               "value": "Step / real-time",
@@ -52053,8 +52054,8 @@
               "value_es": "Samples + efectos"
             },
             {
-              "value": "ACB 808/909/707/500/303",
-              "value_es": "ACB 808/909/707/500/303"
+              "value": "Yamaha synth engine + samples",
+              "value_es": "Motor de síntesis Yamaha + samples"
             },
             {
               "value": "ACB 808/909/606 + TB-303",
@@ -52091,8 +52092,8 @@
               "value_es": "Reverb, delay, filtro, bitcrusher"
             },
             {
-              "value": "Per-part FX, reverb",
-              "value_es": "FX por parte, reverb"
+              "value": "Reverb, Delay, Chorus, Comp/EQ per track",
+              "value_es": "Reverb, Delay, Chorus, Comp/EQ por pista"
             },
             {
               "value": "6 master + 12 punch-in",
@@ -52129,8 +52130,8 @@
               "value_es": "Tarjeta microSD"
             },
             {
-              "value": "Internal patterns",
-              "value_es": "Patrones internos"
+              "value": "Internal + microSD",
+              "value_es": "Interna + microSD"
             },
             {
               "value": "128 MB internal",
@@ -52167,8 +52168,8 @@
               "value_es": "MIDI, sync, USB-C"
             },
             {
-              "value": "MIDI, USB, headphones",
-              "value_es": "MIDI, USB, auriculares"
+              "value": "USB-C, MIDI, headphones, sync",
+              "value_es": "USB-C, MIDI, auriculares, sync"
             },
             {
               "value": "USB-C, MIDI, sync",
@@ -52205,8 +52206,8 @@
               "value_es": "Recargable"
             },
             {
-              "value": "6 AA or USB-C",
-              "value_es": "6 pilas AA o USB-C"
+              "value": "Rechargeable",
+              "value_es": "Recargable"
             },
             {
               "value": "4 AAA or USB-C",
@@ -52243,8 +52244,8 @@
               "value_es": "0,78 kg"
             },
             {
-              "value": "0.68 kg",
-              "value_es": "0,68 kg"
+              "value": "0.9 kg",
+              "value_es": "0,9 kg"
             },
             {
               "value": "0.31 kg",
@@ -52380,8 +52381,8 @@
         ]
       },
       {
-        "name": "Roland TR-6S",
-        "name_es": "Roland TR-6S",
+        "name": "Yamaha SEQTRAK",
+        "name_es": "Yamaha SEQTRAK",
         "score": 0,
         "pros": [
           "Classic Roland ACB sounds (808, 909, 707, 500, 303, 505, 909) in a compact format.",
@@ -52390,10 +52391,10 @@
           "Compact, lightweight build ideal for studying or travelling."
         ],
         "pros_es": [
-          "Sonidos ACB clásicos de Roland (808, 909, 707, 500, 303, 505, 909) en un formato compacto.",
-          "Secuenciador TR-REC muy fácil de usar desde el primer minuto.",
-          "Seis pilas AA o USB-C para usarla en cualquier sitio sin enchufe.",
-          "Construcción compacta y ligera ideal para estudiar o llevar de viaje."
+          "Ocho pistas que secuencian audio, MIDI y samples simultáneamente.",
+          "Motor de efectos Yamaha integrado (Reverb, Delay, Chorus, Comp/EQ) por pista.",
+          "Pantalla táctil de 5 pulgadas para editar sin conectar al ordenador.",
+          "Batería recargable y formato compacto para trabajar en cualquier sitio."
         ],
         "cons": [
           "Only five audio outputs; less versatile than the TR-8S for live performance.",
@@ -52402,10 +52403,22 @@
           "No full dynamic MIDI: live pattern changes are limited."
         ],
         "cons_es": [
-          "Solo tiene cinco salidas de audio; menos versátil que la TR-8S para directo.",
-          "Su pantalla es pequeña y los ajustes profundos requieren navegar menús.",
-          "No permite importar samples propios; trabajas solo con los sonidos incluidos.",
-          "Sin MIDI dinámico completo: los cambios de patrón en vivo son limitados."
+          "Su precio la sitúa en el límite superior de esta guía (cerca de $300).",
+          "No tiene los sonidos ACB clásicos de Roland; su motor es más electrónico.",
+          "La pantalla táctil puede resultar pequeña para editar patrones complejos.",
+          "Sin salidas de audio individuales por voz como la RD-9 o la DrumBrute."
+        ],
+        "pros_en": [
+          "Eight tracks that sequence audio, MIDI and samples simultaneously.",
+          "Built-in Yamaha effect engine (Reverb, Delay, Chorus, Comp/EQ) per track.",
+          "5-inch touchscreen for editing without connecting to a computer.",
+          "Rechargeable battery and compact format for working anywhere."
+        ],
+        "cons_en": [
+          "Its price puts it at the upper limit of this guide (around $300).",
+          "It doesn't have Roland's classic ACB sounds; its engine is more electronic.",
+          "The touchscreen can feel small for editing complex patterns.",
+          "No individual voice audio outputs like the RD-9 or DrumBrute."
         ]
       },
       {

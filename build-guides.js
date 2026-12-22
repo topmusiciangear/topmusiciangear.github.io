@@ -9636,6 +9636,11 @@ var GUIDE_PRODUCT_OVERRIDES = {
       desc: "Faithful recreation of the legendary TR-909 with 11 analog-digital voices, per-sound tuning/attack/decay controls, dual-mode filter, 64-step sequencer and full MIDI/USB connectivity. The classic 909 sound without the vintage price.",
       desc_es: "Recreación fiel de la legendaria TR-909 con 11 voces analógico-digitales, controles de afinación/ataque/decay por sonido, filtro de doble modo, secuenciador de 64 pasos y conectividad MIDI/USB completa. El sonido 909 clásico sin el precio de una vintage."
     }
+,
+    621: {
+      desc: "An 8-track groovebox with Yamaha's built-in effect engine (Reverb, Delay, Chorus, Comp/EQ), velocity-sensitive pads, a 5-inch touchscreen and a rechargeable battery. Sequences audio, MIDI and samples simultaneously in a portable format.",
+      desc_es: "Groovebox de 8 pistas con el motor de efectos integrado de Yamaha (Reverb, Delay, Chorus, Comp/EQ), pads sensibles a la velocidad, pantalla táctil de 5 pulgadas y batería recargable. Secuencia audio, MIDI y samples simultáneamente en un formato portátil."
+    }
   },
   'best-headphones': {
     178: {
