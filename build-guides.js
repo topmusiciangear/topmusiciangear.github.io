@@ -1610,7 +1610,11 @@ const TEST_SHOP_BTN = {
       zzounds: "$109.00",
       gear4music: "£103.75",
       andertons: "£103.00",
-      musicstore: "€105.00"
+      musicstore: "€105.00",
+      thomann: "€99.00"
+    },
+    urls: {
+      thomann: "https://go.linkapprove.com/tZHgP27K9"
     }
   },
   6: {
@@ -1723,7 +1727,11 @@ const TEST_SHOP_BTN = {
       zzounds: "$319.00",
       gear4music: "£222.00",
       andertons: "£231.00",
-      musicstore: "€249.00"
+      musicstore: "€249.00",
+      thomann: "€249.00"
+    },
+    urls: {
+      thomann: "https://go.linkapprove.com/5wl9tu5ui"
     }
   },
   52: {
@@ -1732,7 +1740,11 @@ const TEST_SHOP_BTN = {
       zzounds: "$449.00",
       gear4music: "£575.00",
       andertons: "£549.00",
-      musicstore: "€639.00"
+      musicstore: "€639.00",
+      thomann: "€499.00"
+    },
+    urls: {
+      thomann: "https://go.linkapprove.com/N8OK6dg2Q"
     }
   },
   53: {
@@ -3040,7 +3052,11 @@ const TEST_SHOP_BTN = {
       zzounds: "$1,599.00",
       andertons: "£1,399.00",
       gear4music: "£1,399.00",
-      musicstore: "€1,799.00"
+      musicstore: "€1,799.00",
+      thomann: "€1,699.00"
+    },
+    urls: {
+      thomann: "https://go.linkapprove.com/er2EWnZSb"
     }
   },
   207: {
@@ -3057,7 +3073,11 @@ const TEST_SHOP_BTN = {
       zzounds: "$899.00",
       andertons: "£709.00",
       gear4music: "£709.28",
-      musicstore: "€729.00"
+      musicstore: "€729.00",
+      thomann: "€749.00"
+    },
+    urls: {
+      thomann: "https://go.linkapprove.com/wMZWZUniC"
     }
   },
   209: {
@@ -3183,7 +3203,11 @@ const TEST_SHOP_BTN = {
       zzounds: "$179.00",
       andertons: "£163.00",
       musicstore: "€175.00",
-      gear4music: "£163.50"
+      gear4music: "£163.50",
+      thomann: "€169.00"
+    },
+    urls: {
+      thomann: "https://go.linkapprove.com/TPY16oq5q"
     }
   },
 227: {
