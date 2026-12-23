@@ -7407,12 +7407,6 @@ function shopButtonsTest(p, lang) {
     isCheck = !(isAmRe || hasPrice || hasRealUrl);
     return {html, isCheck};
   });
-  // Fila extra Thomann (prueba): solo aparece en productos con urls.thomann en
-  // TEST_SHOP_BTN. Enlace directo sin afiliado (Thomann no esta en wrapAffiliate).
-  if (cfg.urls && cfg.urls.thomann) {
-    const thFlag = SHOP_FLAG.thomann ? SHOP_FLAG.thomann() : '';
-    rowsTmp.push({ isCheck: false, html: '<a data-store="thomann" href="' + cfg.urls.thomann + '" target="_blank" rel="noopener noreferrer sponsored" style="width:100%;box-sizing:border-box;flex:none;min-height:40px;display:flex;align-items:center;gap:8px;padding:8px 16px;height:auto;flex-wrap:wrap;row-gap:2px;border-radius:12px;background:#333333;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;color:#ffffff;text-decoration:none;font-size:15px;font-weight:800;border:none"><span style="white-space:nowrap;flex-shrink:0;' + SHOP_ROW_FONT + '" class="shop-wm">' + thFlag + (SHOP_LOGO_TEXT.thomann || 'Thomann') + '</span><span style="margin-left:auto;font-weight:700;color:#fff;white-space:nowrap">' + t('Ver precio', 'View Price') + '</span></a>' });
-  }
   const mixed = rowsTmp.some(r => r.isCheck) && rowsTmp.some(r => !r.isCheck);
   if (mixed) rowsTmp.sort((a,b) => a.isCheck - b.isCheck);
   const rows = rowsTmp.map(r => r.html).join('');
