@@ -7008,28 +7008,32 @@ const TEST_SHOP_BTN = {
       zzounds: "$99.00",
       musicstore: "€129.00",
       gear4music: "£82.00",
-      andertons: "£82.00"
+      andertons: "£82.00",
+      thomann: "€119.00"
     },
     urls: {
       amazon: "https://www.amazon.com/dp/B072F5J32C?tag=topmusicg-20",
       zzounds: "https://www.zzounds.com/item--LEWLCT240PRO",
       musicstore: "https://www.musicstore.com/en_OE/EUR/Lewitt-LCT-240-Pro-Black-/art-REC0013523-000",
       gear4music: "https://www.gear4music.com/Recording-and-Computers/Lewitt-LCT-240-PRO-Large-Diaphragm-Condenser-Microphone-Black/24PS",
-      andertons: "https://www.andertons.co.uk/lewitt-lct-240-pro-bk-ea-condenser-microphone-fet-sound/?search_query=Lewitt%20LCT%20240%20PRO"
+      andertons: "https://www.andertons.co.uk/lewitt-lct-240-pro-bk-ea-condenser-microphone-fet-sound/?search_query=Lewitt%20LCT%20240%20PRO",
+      thomann: "https://go.linkapprove.com/v1VBvtvYo"
     }
   },
   673: {
     prices: {
       gear4music: "£198.25",
       musicstore: "€299.00",
-      andertons: "£199.00"
+      andertons: "£199.00",
+      thomann: "€279.00"
     },
     urls: {
       gear4music: "https://www.gear4music.com/Recording-and-Computers/Aston-Microphones-Origin-Cardioid-Condenser-Microphone/1F3F",
       amazon: "https://www.amazon.com/dp/B019RVU0C0?tag=topmusicg-20",
       zzounds: "https://www.zzounds.com/item--ASTORIGIN",
       musicstore: "https://www.musicstore.com/en_OE/EUR/Aston-Microphones-Origin-Black-Bundle/art-REC0014747-000",
-      andertons: "https://www.andertons.co.uk/aston-origin-cardioid-condenser-microphone/"
+      andertons: "https://www.andertons.co.uk/aston-origin-cardioid-condenser-microphone/",
+      thomann: "https://go.linkapprove.com/FpBlfVG7c"
     }
   },
   676: {
@@ -7194,13 +7198,15 @@ const TEST_SHOP_BTN = {
       zzounds: "$249.00",
       gear4music: "£149.00",
       musicstore: "€229.00",
-      andertons: "£149.00"
+      andertons: "£149.00",
+      thomann: "€209.00"
     },
     urls: {
       musicstore: "https://www.musicstore.com/en_OE/EUR/sE-electronics-X1R-Ribbon-Microphone-/art-REC0009426-000",
       gear4music: "https://www.gear4music.com/Recording-and-Computers/sE-Electronics-sE-X1R-Ribbon-Microphone/I6K",
       zzounds: "https://www.zzounds.com/item--SEEX1R?siid=133957",
-      andertons: "https://www.andertons.co.uk/se-electronics-se-x1-r-ribbon-mic/"
+      andertons: "https://www.andertons.co.uk/se-electronics-se-x1-r-ribbon-mic/",
+      thomann: "https://go.linkapprove.com/v1VBvtvYo"
     }
   },
   674: {
