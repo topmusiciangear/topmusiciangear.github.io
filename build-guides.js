@@ -7401,11 +7401,12 @@ function shopButtonsTest(p, lang) {
     // disponible, igual que en el boton primario.
     // REGLA FIJA: Amazon y Reverb siempre muestran "Check price" / "Verificar precio"
     const isAmRe = k === 'amazon' || k === 'reverb';
-    const hasPrice = !!(prices[k] && prices[k] !== '');
+    const isThomannFallback = k === 'thomann' && (cfg.urls && cfg.urls.thomann && cfg.urls.thomann.includes('k5K2vcG1D'));
+    const hasPrice = !isThomannFallback && !!(prices[k] && prices[k] !== '');
     const hasRealUrl = !!((cfg.urls && cfg.urls[k]) || (stores[k] && !/search/i.test(String(stores[k]))));
-    const showLabel = isAmRe || hasPrice || hasRealUrl ? t('Ver precio', 'View Price') : t('Consultar stock', 'Check Stock');
-    const rowBg = isAmRe || hasPrice || hasRealUrl ? '#333333' : '#262626';
-    const labelColor = (isAmRe || hasPrice || hasRealUrl) ? '#fff' : '#a8a8a8';
+    const showLabel = isAmRe || hasPrice || (hasRealUrl && !isThomannFallback) ? t('Ver precio', 'View Price') : t('Consultar stock', 'Check Stock');
+    const rowBg = isAmRe || hasPrice || (hasRealUrl && !isThomannFallback) ? '#333333' : '#262626';
+    const labelColor = (isAmRe || hasPrice || (hasRealUrl && !isThomannFallback)) ? '#fff' : '#a8a8a8';
     const rowHref = (!isAmRe && !hasPrice && !rowUrl(k) && storeSearch[k]) ? wrapAffiliate(k, storeSearch[k]()) : rowUrl(k);
     const html = '<a' + ds + ' href="' + rowHref + '" target="_blank" rel="noopener noreferrer sponsored" ' +
       'style="width:100%;box-sizing:border-box;flex:none;min-height:40px;display:flex;align-items:center;gap:8px;padding:8px 16px;min-height:40px;height:auto;flex-wrap:wrap;row-gap:2px;border-radius:12px;background:' + rowBg + ';transition:transform .18s ease,background .18s ease,box-shadow .18s ease;' +
