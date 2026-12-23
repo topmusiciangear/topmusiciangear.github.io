@@ -1597,7 +1597,11 @@ const TEST_SHOP_BTN = {
       zzounds: "$1,299.00",
       gear4music: "£893.00",
       andertons: "£849.00",
-      musicstore: "€990.00"
+      musicstore: "€990.00",
+      thomann: "€1,199.00"
+    },
+    urls: {
+      thomann: "https://go.linkapprove.com/g2Un8edDn"
     }
   },
   5: {
@@ -2127,12 +2131,16 @@ const TEST_SHOP_BTN = {
       andertons: "£479.00",
       zzounds: "$579.99",
       musicstore: "€569.00",
-      pluginboutique: "€583.83"
+      pluginboutique: "€583.83",
+      thomann: "€549.00"
     },
     pbCur: {
       us: "$579.99",
       uk: "£461.61"
     },
+    urls: {
+      thomann: "https://go.linkapprove.com/DA7r9kP1Q"
+    }
   },
   115: {
     prices: {
@@ -3870,7 +3878,11 @@ const TEST_SHOP_BTN = {
       zzounds: "$159.00",
       andertons: "£119.99",
       gear4music: "£119.99",
-      musicstore: "€128.00"
+      musicstore: "€128.00",
+      thomann: "€149.00"
+    },
+    urls: {
+      thomann: "https://go.linkapprove.com/FFfe5wMPv"
     }
   },
   298: {
