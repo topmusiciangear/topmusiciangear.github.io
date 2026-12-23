@@ -1733,7 +1733,8 @@ const TEST_SHOP_BTN = {
       zzounds: "$399.99",
       gear4music: "£175.00",
       andertons: "£175.00",
-      musicstore: "€255.01"
+      musicstore: "€255.01",
+      thomann: "€259.00"
     },
     urls: {
       thomann: "https://www.thomann.de/intl/audient_id14_mkii.htm"
