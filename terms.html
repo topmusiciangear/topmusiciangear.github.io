@@ -240,10 +240,6 @@
         var dd = e.target.closest('.nav-dd');
         document.querySelectorAll('.nav-dd.open').forEach(function(d) { if (!dd || dd !== d) d.classList.remove('open'); });
       });
-      document.querySelectorAll('.lang-btn').forEach(btn => {
-        btn.classList.toggle('active', btn.textContent.toLowerCase() === lang);
-      });
-    }
   </script>
   <style>.lang-show-es{display:none}html[lang="es"] .lang-show-es{display:inline}html[lang="es"] .lang-show-en{display:none}</style>
   <div style="text-align:center;padding:20px 32px 60px;">
