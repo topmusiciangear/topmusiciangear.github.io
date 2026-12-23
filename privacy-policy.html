@@ -121,7 +121,7 @@
 
     <div id="lang-en" class="lang-section active">
       <h2 class="lang-section-title">Privacy Policy</h2>
-      <p class="updated">Last updated: August 2026</p>
+      <p class="updated">Last updated: <span class="legal-date-en"></span></p>
 
       <h2>1. Who We Are</h2>
       <p>TopMusicianGear (<strong>topmusiciangear.com</strong>) is an independent music gear review website operated by Daniel, a professional musician based in Europe. We provide honest gear reviews and buying guides for musicians worldwide.</p>
@@ -169,7 +169,7 @@
 
     <div id="lang-es" class="lang-section">
       <h2 class="lang-section-title">Política de Privacidad</h2>
-      <p class="updated">Última actualización: Agosto 2026</p>
+      <p class="updated">Última actualización: <span class="legal-date-es"></span></p>
 
       <h2>1. Quiénes somos</h2>
       <p>TopMusicianGear (<strong>topmusiciangear.com</strong>) es un sitio web independiente de reseñas de equipo musical operado por Daniel, músico profesional con base en Europa. Ofrecemos reseñas honestas y guías de compra para músicos de todo el mundo.</p>
@@ -256,5 +256,6 @@
     <a onclick="history.back();return false" href="/" class="guide-back-btn"><i class="fa-solid fa-arrow-left"></i> <span class="lang-show-en">Back</span><span class="lang-show-es">Volver atrás</span></a>
   </div>
 <script defer src="/js/aff-defer.js"></script>
+<script>(function(){var d=new Date();var m=["Enero","Febrero","Marzo","Abril","Mayo","Junio","Julio","Agosto","Septiembre","Octubre","Noviembre","Diciembre"][d.getMonth()];var y=d.getFullYear();var mEn=["January","February","March","April","May","June","July","August","September","October","November","December"][d.getMonth()];document.querySelectorAll('.legal-date-es').forEach(function(el){el.textContent=m+' '+y;});document.querySelectorAll('.legal-date-en').forEach(function(el){el.textContent=mEn+' '+y;});})();</script>
 </body>
 </html>

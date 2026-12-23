@@ -167,7 +167,7 @@
 
       <h2 class="lang-section-title">Affiliate Disclosure</h2>
 
-      <p class="updated">Last updated: August 2026</p>
+      <p class="updated">Last updated: <span class="legal-date-en"></span></p>
 
 
 
@@ -243,7 +243,7 @@
 
       <h2 class="lang-section-title">Divulgación de afiliados</h2>
 
-      <p class="updated">Última actualización: Agosto 2026</p>
+      <p class="updated">Última actualización: <span class="legal-date-es"></span></p>
 
 
 
@@ -375,6 +375,7 @@
   </div>
 
 <script defer src="/js/aff-defer.js"></script>
+<script>(function(){var d=new Date();var m=["Enero","Febrero","Marzo","Abril","Mayo","Junio","Julio","Agosto","Septiembre","Octubre","Noviembre","Diciembre"][d.getMonth()];var y=d.getFullYear();var mEn=["January","February","March","April","May","June","July","August","September","October","November","December"][d.getMonth()];document.querySelectorAll('.legal-date-es').forEach(function(el){el.textContent=m+' '+y;});document.querySelectorAll('.legal-date-en').forEach(function(el){el.textContent=mEn+' '+y;});})();</script>
 </body>
 
 </html>
