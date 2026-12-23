@@ -367,7 +367,7 @@ const TEST_SHOP_BTN = {
       thomann: "€259.00"
     },
     urls: {
-      thomann: "https://www.thomann.de/intl/audient_id14_mkii.htm"
+      thomann: "https://go.linkapprove.com/ulmPFhV3n"
     }
   },
   54: {
