@@ -1453,7 +1453,6 @@ function globeIcon() {
 }
 const SHOP_FLAG = { zzounds: usaFlag, reverb: globeIcon, gear4music: ukFlag, musicstore: euFlag, andertons: ukFlag, amazon: globeIcon, thomann: euFlag };
 const TEST_SHOP_BTN = {
-  3: { prices: { amazon: "$219.00", gear4music: "£189.00", musicstore: "€219.00", thomann: "€229.00" }, urls: { thomann: "https://go.linkapprove.com/Wo0BbjQcx" } },
   103: { prices: { gear4music: "£289.00", musicstore: "€349.00", zzounds: "$379,519.99", amazon: "$349.00", andertons: "£289.00" }, urls: { gear4music: "https://www.gear4music.com/Guitar-and-Bass/Yamaha-Pacifica-112V-Natural-Satin/3SL4", musicstore: "https://www.musicstore.com/en_OE/EUR/Yamaha-Pacifica-112V-RL-Black/art-GIT0056349-000", amazon: "https://www.amazon.com/dp/B0010X7LF8", andertons: "https://www.andertons.co.uk/yamaha-pacifica-112v-mx-in-yellow-natural-satin-with-remote-lesson/", zzounds: "https://www.zzounds.com/a--925521/item--YAMPAC112V" } },
   459: { prices: { gear4music: "£129.00", andertons: "£129.00", musicstore: "€129.00", zzounds: "$239.99", amazon: "$149.99" }, urls: { gear4music: "https://www.gear4music.com/Guitar-and-Bass/Yamaha-C40-III-Classical-Guitar/A20", andertons: "https://www.andertons.co.uk/yamaha-c40ii-nylon-classical-guitar/", musicstore: "https://www.musicstore.com/en_OE/EUR/Yamaha-C40-Classical-Guitar-/art-GIT0000636-000", zzounds: "https://www.zzounds.com/item--YAMC40PK" } },
   3001: { prices: { gear4music: "£145.00", musicstore: "€179.00", zzounds: "$199.99", andertons: "£139.00" }, urls: { gear4music: "https://www.gear4music.com/Recording-and-Computers/Fender-Studio-Pro-8/7SI3", musicstore: "https://www.musicstore.com/en_OE/EUR/Fender-Studio-Pro-8-License-Code/art-PCM0018746-000", zzounds: "https://www.zzounds.com/item--FENSTUDIOPRO", andertons: "https://www.andertons.co.uk/fender-studio-pro-8-daw" } },
@@ -1593,7 +1592,11 @@ const TEST_SHOP_BTN = {
       zzounds: "$214.00",
       gear4music: "£188.00",
       andertons: "£182.00",
-      musicstore: "€199.00"
+      musicstore: "€199.00",
+      thomann: "€229.00"
+    },
+    urls: {
+      thomann: "https://go.linkapprove.com/Wo0BbjQcx"
     }
   },
   4: {
