@@ -1265,11 +1265,14 @@ nav {
   transform: translateY(3.5px);
 }
 
-/* Padded square marks (zZounds): slightly larger box for optical parity
-   with icons that fill their frame */
+/* Padded square marks (zZounds): same 20px box as other icons */
 .store-logo-img-pad {
-  width: 24px;
-  height: 24px;
+  width: 20px;
+  height: 20px;
+  border-radius: 3px;
+  object-fit: contain;
+  object-position: center;
+  flex-shrink: 0;
 }
 
 /* Amazon glyph + Reverb/Andertons letter badges: same 20px box as images */
@@ -2939,7 +2942,7 @@ footer ul li a:hover { color: var(--accent); }
   .store-logo-img { width: 14px; height: 14px; }
   .store-logo-img-wide { width: auto; height: 12px; max-width: 64px; }
   .store-logo-ms { transform: translateY(2px); }
-  .store-logo-img-pad { width: 16px; height: 16px; }
+  .store-logo-img-pad { width: 20px; height: 20px; border-radius: 3px; }
   .store-logo-svg { width: 14px; height: 14px; font-size: 14px; }
   .store-badge { width: 14px; height: 14px; font-size: 10px; border-radius: 2px; }
   .store-logo-img-light { height: 16px; padding: 2px 4px; }
