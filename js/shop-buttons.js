@@ -1563,7 +1563,11 @@ const TEST_SHOP_BTN = {
       zzounds: "$119.00",
       andertons: "£79.00",
       gear4music: "£82.60",
-      musicstore: "€98.00"
+      musicstore: "€98.00",
+      thomann: "€95.00"
+    },
+    urls: {
+      thomann: "https://go.linkapprove.com/XWKhNMjC7"
     }
   },
   197: {
@@ -3871,10 +3875,12 @@ const TEST_SHOP_BTN = {
     prices: {
       amazon: "$79.99",
       gear4music: "£95.00",
-      musicstore: "€105.00"
+      musicstore: "€105.00",
+      thomann: "€89.00"
     },
     urls: {
-      zzounds: "https://www.zzounds.com/item--AKGP120"
+      zzounds: "https://www.zzounds.com/item--AKGP120",
+      thomann: "https://go.linkapprove.com/k5K2vcG1D"
     },
     oos: [
       "andertons",
