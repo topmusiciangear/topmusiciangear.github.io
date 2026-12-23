@@ -348,17 +348,16 @@
 
   <script>
 
-    document.querySelector('.lang-section')?.classList.add('active');
-
     // Auto-detect language from localStorage (set by home page)
     try {
       var savedLang = localStorage.getItem('lang');
       if (savedLang === 'es') {
         document.documentElement.lang = 'es';
-        document.querySelectorAll('.lang-section').forEach(function(el) { el.classList.toggle('active', el.id === 'lang-es'); });
-        document.querySelectorAll('.lang-btn').forEach(function(btn) { btn.classList.toggle('active', btn.getAttribute('data-lang') === 'es' || btn.textContent.trim() === 'es'); });
       }
     } catch(e) {}
+    var _initLang = (function(){ try { return localStorage.getItem('lang') || 'en'; } catch(e) { return 'en'; } })();
+    document.querySelectorAll('.lang-section').forEach(function(el) { el.classList.toggle('active', el.id === 'lang-' + _initLang); });
+    document.querySelectorAll('.lang-btn').forEach(function(btn) { btn.classList.toggle('active', btn.getAttribute('data-lang') === _initLang); });
 
     function setLang(lang) {
       document.documentElement.lang = lang;
