@@ -3101,7 +3101,11 @@ const TEST_SHOP_BTN = {
       zzounds: "$219.00",
       andertons: "£149.00",
       gear4music: "£149.50",
-      musicstore: "€149.00"
+      musicstore: "€149.00",
+      thomann: "€169.00"
+    },
+    urls: {
+      thomann: "https://go.linkapprove.com/WrSUUGIi5"
     }
   },
   211: {
@@ -3110,10 +3114,12 @@ const TEST_SHOP_BTN = {
       amazon: "$399.00",
       zzounds: "$399.00",
       andertons: "£372.00",
-      musicstore: "€349.00"
+      musicstore: "€349.00",
+      thomann: "€359.00"
     },
     urls: {
-      zzounds: "https://www.zzounds.com/item--BEYM201TG"
+      zzounds: "https://www.zzounds.com/item--BEYM201TG",
+      thomann: "https://go.linkapprove.com/gpiACrnre"
     }
   },
   212: {
@@ -3131,7 +3137,11 @@ const TEST_SHOP_BTN = {
       zzounds: "$199.00",
       andertons: "£179.00",
       gear4music: "£185.50",
-      musicstore: "€219.00"
+      musicstore: "€219.00",
+      thomann: "€229.00"
+    },
+    urls: {
+      thomann: "https://go.linkapprove.com/v74V4DNwW"
     }
   },
   214: {
@@ -3146,10 +3156,12 @@ const TEST_SHOP_BTN = {
     prices: {
       gear4music: "£532.00",
       amazon: "$660.00",
-      andertons: "£405.00"
+      andertons: "£405.00",
+      thomann: "€599.00"
     },
     urls: {
-      zzounds: "https://www.zzounds.com/a--925521/item--DPAVO4099D"
+      zzounds: "https://www.zzounds.com/a--925521/item--DPAVO4099D",
+      thomann: "https://go.linkapprove.com/dAPnEnCUo"
     },
     oos: [
       "zzounds"
