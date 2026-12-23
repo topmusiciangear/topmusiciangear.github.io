@@ -6689,7 +6689,7 @@ const TEST_SHOP_BTN = {
       andertons: "https://www.andertons.co.uk/shure-beta-57a-dynamic-instrument-microphone",
       musicstore: "https://www.musicstore.com/en_OE/EUR/Shure-Beta-57-A-dynamic-Microphone/art-PAH0000168-000",
       reverb: "https://reverb.com/p/shure-beta-57a",
-      thomann: "https://go.linkapprove.com/PLACEHOLDER_LINK_BETA57A"
+      thomann: "https://go.linkapprove.com/k5K2vcG1D"
     }
   },
 
