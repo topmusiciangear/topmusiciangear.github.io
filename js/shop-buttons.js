@@ -1768,7 +1768,11 @@ const TEST_SHOP_BTN = {
       amazon: "$219.00",
       zzounds: "$219.00",
       andertons: "£193.00",
-      musicstore: "€209.00"
+      musicstore: "€209.00",
+      thomann: "€199.00"
+    },
+    urls: {
+      thomann: "https://go.linkapprove.com/cZQMPBNnw"
     }
   },
   213: {
