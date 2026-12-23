@@ -7201,15 +7201,14 @@ const TEST_SHOP_BTN = {
       zzounds: "$249.00",
       gear4music: "£149.00",
       musicstore: "€229.00",
-      andertons: "£149.00",
-      thomann: "€209.00"
+      andertons: "£149.00"
     },
     urls: {
       musicstore: "https://www.musicstore.com/en_OE/EUR/sE-electronics-X1R-Ribbon-Microphone-/art-REC0009426-000",
       gear4music: "https://www.gear4music.com/Recording-and-Computers/sE-Electronics-sE-X1R-Ribbon-Microphone/I6K",
       zzounds: "https://www.zzounds.com/item--SEEX1R?siid=133957",
       andertons: "https://www.andertons.co.uk/se-electronics-se-x1-r-ribbon-mic/",
-      thomann: "https://go.linkapprove.com/v1VBvtvYo"
+      thomann: "https://go.linkapprove.com/k5K2vcG1D"
     }
   },
   674: {
