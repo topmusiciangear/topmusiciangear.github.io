@@ -6843,13 +6843,15 @@ const TEST_SHOP_BTN = {
       gear4music: "£215.00",
       musicstore: "€264.00",
       zzounds: "$249.00",
-      andertons: "£205.00"
+      andertons: "£205.00",
+      thomann: "€259.00"
     },
     urls: {
       gear4music: "https://www.gear4music.com/Recording-and-Computers/Lewitt-LCT-440-PURE-Condenser-Microphone/1ZJI",
       musicstore: "https://www.musicstore.com/en_OE/EUR/Lewitt-LCT-440-Pure/art-REC0013117-000",
       zzounds: "https://www.zzounds.com/item--LEWLCT440PURE?siid=244282",
-      andertons: "https://www.andertons.co.uk/lewitt-lct-440-pure-large-diaphragm-condenser-microphone/"
+      andertons: "https://www.andertons.co.uk/lewitt-lct-440-pure-large-diaphragm-condenser-microphone/",
+      thomann: "https://go.linkapprove.com/GgqzfWLlg"
     }
   },
   654: {
@@ -6857,13 +6859,15 @@ const TEST_SHOP_BTN = {
       gear4music: "£976.00",
       zzounds: "$1,295.00",
       andertons: "£966.00",
-      musicstore: "€1,039.00"
+      musicstore: "€1,039.00",
+      thomann: "€1,049.00"
     },
     urls: {
       gear4music: "https://www.gear4music.com/Recording-and-Computers/Neumann-TLM-103-Condenser-Microphone-Nickel/22FD",
       zzounds: "https://www.zzounds.com/item--NEUTLM103",
       andertons: "https://www.andertons.co.uk/neumann-tlm103-studio-condenser-mic/",
-      musicstore: "https://www.musicstore.com/en_OE/EUR/Neumann-TLM103-ni-Condenser-Microphone/art-REC0000317-000"
+      musicstore: "https://www.musicstore.com/en_OE/EUR/Neumann-TLM103-ni-Condenser-Microphone/art-REC0000317-000",
+      thomann: "https://go.linkapprove.com/hXBcfTFwp"
     }
   },
   655: {
@@ -6902,14 +6906,16 @@ const TEST_SHOP_BTN = {
       gear4music: "£177.00",
       andertons: "£143.00",
       zzounds: "$299.00",
-      musicstore: "€259.00"
+      musicstore: "€259.00",
+      thomann: "€249.00"
     },
     urls: {
       gear4music: "https://www.gear4music.com/Recording-and-Computers/sE-Electronics-SE2200-Large-Diaphragm-Condenser-Microphone/2CYA",
       amazon: "https://www.amazon.com/SE-ELECTRONICS-Diaphragm-Condenser-Shockmount/dp/B077HZJJSJ",
       andertons: "https://www.andertons.co.uk/se-electronics-se2200a-microphone",
       zzounds: "https://www.zzounds.com/item--SEESE2200",
-      musicstore: "https://www.musicstore.com/en_OE/EUR/sE-electronics-sE2200/art-REC0013378-000"
+      musicstore: "https://www.musicstore.com/en_OE/EUR/sE-electronics-sE2200/art-REC0013378-000",
+      thomann: "https://go.linkapprove.com/6lwGTocvD"
     }
   },
 
