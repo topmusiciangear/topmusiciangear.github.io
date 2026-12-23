@@ -1570,7 +1570,11 @@ const TEST_SHOP_BTN = {
       zzounds: "$439.00",
       gear4music: "£387.00",
       andertons: "£379.00",
-      musicstore: "€398.00"
+      musicstore: "€398.00",
+      thomann: "€419.00"
+    },
+    urls: {
+      thomann: "https://go.linkapprove.com/bLLImyZqX"
     }
   },
   2: {
@@ -6638,7 +6642,8 @@ const TEST_SHOP_BTN = {
       amazon: "$94.63",
       gear4music: "£95.30",
       andertons: "£91.00",
-      musicstore: "€115.00"
+      musicstore: "€115.00",
+      thomann: "€109.00"
     },
     urls: {
       zzounds: "https://www.zzounds.com/item--AUDI5",
@@ -6646,7 +6651,8 @@ const TEST_SHOP_BTN = {
       gear4music: "https://www.gear4music.com/Recording-and-Computers/Audix-I5-All-Purpose-Dynamic-Instrument-Microphone-VLM-Type-B/OIL",
       andertons: "https://www.andertons.co.uk/audix-i5-dynamic-mic",
       musicstore: "https://www.musicstore.com/en_OE/EUR/Audix-i-5/art-PAH0006797-000",
-      reverb: "https://reverb.com/p/audix-i5"
+      reverb: "https://reverb.com/p/audix-i5",
+      thomann: "https://go.linkapprove.com/k6z27Wus6"
     }
   },
   636: {
