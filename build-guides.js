@@ -6875,8 +6875,7 @@ const TEST_SHOP_BTN = {
       gear4music: "£1,020.00",
       andertons: "£949.00",
       zzounds: "$1,299.00",
-      musicstore: "€1,149.00",
-      thomann: "€1,099.00"
+      musicstore: "€1,149.00"
     },
     urls: {
       gear4music: "https://www.gear4music.com/Recording-and-Computers/Warm-Audio-WA-8000-Condenser-Microphone/436V",
