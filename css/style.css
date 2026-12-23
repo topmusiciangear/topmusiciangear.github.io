@@ -1262,6 +1262,12 @@ nav {
   transform: translateY(3.5px);
 }
 
+/* Rounded icons for footer store logos (G4M, Thomann, etc.) */
+.store-logo-img-rounded {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
 /* Padded square marks (zZounds): slightly larger box for optical parity
    with icons that fill their frame */
 .store-logo-img-pad {
