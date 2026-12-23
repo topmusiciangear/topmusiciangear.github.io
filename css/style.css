@@ -452,17 +452,22 @@ nav {
   align-items: center;
   gap: 10px;
   padding: 9px 12px;
-  border-radius: 6px;
-  color: var(--white);
+  border-radius: var(--radius);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
   font-size: 13px;
   font-weight: 600;
   text-decoration: none;
   white-space: nowrap;
-  transition: background 0.15s, color 0.15s;
+  transition: var(--transition);
 }
 
 .nav-dd-link:hover {
-  color: var(--accent);
+  border-color: var(--store-color, var(--accent));
+  color: var(--white);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.3);
 }
 
 .nav-dd-link-icon {
