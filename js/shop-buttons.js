@@ -5914,8 +5914,8 @@ function shopButtonsTest(p, lang) {
   // casi nunca lo hay (y antes la fila acababa apuntando a la portada de Amazon).
   const _amazonUrl = (cfg.urls && cfg.urls.amazon) || stores.amazon || '';
   const amazonReal = /\/dp\/[A-Z0-9]{10}/i.test(_amazonUrl);
-  const _allStores = ['amazon', 'reverb', 'zzounds', 'gear4music', 'andertons', 'musicstore'];
-  const order = isLogic ? [] : (dawHasAmazon ? _allStores : isDaw ? ['zzounds', 'reverb', 'gear4music', 'andertons', 'musicstore'] : (p.category === 'plugins' && !amazonReal ? _allStores.filter(k => k !== 'amazon') : _allStores));
+  const _allStores = ['amazon', 'reverb', 'zzounds', 'gear4music', 'andertons', 'musicstore', 'thomann'];
+  const order = isLogic ? [] : (dawHasAmazon ? _allStores : isDaw ? ['zzounds', 'reverb', 'gear4music', 'andertons', 'musicstore', 'thomann'] : (p.category === 'plugins' && !amazonReal ? _allStores.filter(k => k !== 'amazon') : _allStores));
   const naList = cfg.na || [];
   const oosList = cfg.oos || [];
   const avail = order.filter(k => naList.indexOf(k) === -1 && ((cfg.urls && cfg.urls[k]) || k === 'reverb' || stores[k]));
@@ -6003,7 +6003,7 @@ function shopButtonsTest(p, lang) {
   const rowsTmp = order.filter(k => k !== primaryStoreKey).map(k => {
     const nm = SHOP_LOGO_TEXT[k] || storeNames[k] || k;
     const st = SHOP_ROW_FONT;
-    const storeNotes = { zzounds: ['(Planes de pago f\u00e1ciles)', '(Easy Payment Plans)'], reverb: ['(Mercado nuevo y usado)', '(New & Used Market)'], gear4music: ['(Env\u00edos r\u00e1pidos UK)', '(Fast UK Delivery)'], andertons: ['(Soporte experto)', '(Expert Support)'], musicstore: ['(Garant\u00eda de 3 a\u00f1os)', '(3-Year Warranty)'], amazon: ['(Env\u00edo Prime)', '(Prime Delivery)'] };
+    const storeNotes = { zzounds: ['(Planes de pago f\u00e1ciles)', '(Easy Payment Plans)'], reverb: ['(Mercado nuevo y usado)', '(New & Used Market)'], gear4music: ['(Env\u00edos r\u00e1pidos UK)', '(Fast UK Delivery)'], andertons: ['(Soporte experto)', '(Expert Support)'], musicstore: ['(Garant\u00eda de 3 a\u00f1os)', '(3-Year Warranty)'], amazon: ['(Env\u00edo Prime)', '(Prime Delivery)'], thomann: ['(Devoluciones 30 d\u00edas)', '(30-Day Returns)'] };
     const storeNote = '';
     const ds = ' data-store="' + k + '"';
     let isCheck = false;
@@ -6580,8 +6580,8 @@ function shopButtonsTest(p, lang) {
   // casi nunca lo hay (y antes la fila acababa apuntando a la portada de Amazon).
   const _amazonUrl = (cfg.urls && cfg.urls.amazon) || stores.amazon || '';
   const amazonReal = /\/dp\/[A-Z0-9]{10}/i.test(_amazonUrl);
-  const _allStores = ['amazon', 'reverb', 'zzounds', 'gear4music', 'andertons', 'musicstore'];
-  const order = isLogic ? [] : (dawHasAmazon ? _allStores : isDaw ? ['zzounds', 'reverb', 'gear4music', 'andertons', 'musicstore'] : (p.category === 'plugins' && !amazonReal ? _allStores.filter(k => k !== 'amazon') : _allStores));
+  const _allStores = ['amazon', 'reverb', 'zzounds', 'gear4music', 'andertons', 'musicstore', 'thomann'];
+  const order = isLogic ? [] : (dawHasAmazon ? _allStores : isDaw ? ['zzounds', 'reverb', 'gear4music', 'andertons', 'musicstore', 'thomann'] : (p.category === 'plugins' && !amazonReal ? _allStores.filter(k => k !== 'amazon') : _allStores));
   const naList = cfg.na || [];
   const oosList = cfg.oos || [];
   const avail = order.filter(k => naList.indexOf(k) === -1 && ((cfg.urls && cfg.urls[k]) || k === 'reverb' || stores[k]));
@@ -6669,7 +6669,7 @@ function shopButtonsTest(p, lang) {
   const rowsTmp = order.filter(k => k !== primaryStoreKey).map(k => {
     const nm = SHOP_LOGO_TEXT[k] || storeNames[k] || k;
     const st = SHOP_ROW_FONT;
-    const storeNotes = { zzounds: ['(Planes de pago f\u00e1ciles)', '(Easy Payment Plans)'], reverb: ['(Mercado nuevo y usado)', '(New & Used Market)'], gear4music: ['(Env\u00edos r\u00e1pidos UK)', '(Fast UK Delivery)'], andertons: ['(Soporte experto)', '(Expert Support)'], musicstore: ['(Garant\u00eda de 3 a\u00f1os)', '(3-Year Warranty)'], amazon: ['(Env\u00edo Prime)', '(Prime Delivery)'] };
+    const storeNotes = { zzounds: ['(Planes de pago f\u00e1ciles)', '(Easy Payment Plans)'], reverb: ['(Mercado nuevo y usado)', '(New & Used Market)'], gear4music: ['(Env\u00edos r\u00e1pidos UK)', '(Fast UK Delivery)'], andertons: ['(Soporte experto)', '(Expert Support)'], musicstore: ['(Garant\u00eda de 3 a\u00f1os)', '(3-Year Warranty)'], amazon: ['(Env\u00edo Prime)', '(Prime Delivery)'], thomann: ['(Devoluciones 30 d\u00edas)', '(30-Day Returns)'] };
     const storeNote = '';
     const ds = ' data-store="' + k + '"';
     let isCheck = false;

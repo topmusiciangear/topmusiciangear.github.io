@@ -7284,8 +7284,8 @@ function shopButtonsTest(p, lang) {
   // casi nunca lo hay (y antes la fila acababa apuntando a la portada de Amazon).
   const _amazonUrl = (cfg.urls && cfg.urls.amazon) || stores.amazon || '';
   const amazonReal = /\/dp\/[A-Z0-9]{10}/i.test(_amazonUrl);
-  const _allStores = ['amazon', 'reverb', 'zzounds', 'gear4music', 'andertons', 'musicstore'];
-  const order = isLogic ? [] : (dawHasAmazon ? _allStores : isDaw ? ['zzounds', 'reverb', 'gear4music', 'andertons', 'musicstore'] : (p.category === 'plugins' && !amazonReal ? _allStores.filter(k => k !== 'amazon') : _allStores));
+  const _allStores = ['amazon', 'reverb', 'zzounds', 'gear4music', 'andertons', 'musicstore', 'thomann'];
+  const order = isLogic ? [] : (dawHasAmazon ? _allStores : isDaw ? ['zzounds', 'reverb', 'gear4music', 'andertons', 'musicstore', 'thomann'] : (p.category === 'plugins' && !amazonReal ? _allStores.filter(k => k !== 'amazon') : _allStores));
   const naList = cfg.na || [];
   const oosList = cfg.oos || [];
   const avail = order.filter(k => naList.indexOf(k) === -1 && ((cfg.urls && cfg.urls[k]) || k === 'reverb' || stores[k]));
@@ -7373,7 +7373,7 @@ function shopButtonsTest(p, lang) {
   const rowsTmp = order.filter(k => k !== primaryStoreKey).map(k => {
     const nm = SHOP_LOGO_TEXT[k] || storeNames[k] || k;
     const st = SHOP_ROW_FONT;
-    const storeNotes = { zzounds: ['(Planes de pago f\u00e1ciles)', '(Easy Payment Plans)'], reverb: ['(Mercado nuevo y usado)', '(New & Used Market)'], gear4music: ['(Env\u00edos r\u00e1pidos UK)', '(Fast UK Delivery)'], andertons: ['(Soporte experto)', '(Expert Support)'], musicstore: ['(Garant\u00eda de 3 a\u00f1os)', '(3-Year Warranty)'], amazon: ['(Env\u00edo Prime)', '(Prime Delivery)'] };
+    const storeNotes = { zzounds: ['(Planes de pago f\u00e1ciles)', '(Easy Payment Plans)'], reverb: ['(Mercado nuevo y usado)', '(New & Used Market)'], gear4music: ['(Env\u00edos r\u00e1pidos UK)', '(Fast UK Delivery)'], andertons: ['(Soporte experto)', '(Expert Support)'], musicstore: ['(Garant\u00eda de 3 a\u00f1os)', '(3-Year Warranty)'], amazon: ['(Env\u00edo Prime)', '(Prime Delivery)'], thomann: ['(Devoluciones 30 d\u00edas)', '(30-Day Returns)'] };
     const storeNote = '';
     const ds = ' data-store="' + k + '"';
     let isCheck = false;
@@ -8817,7 +8817,7 @@ window.hideAffiliateDisclosure=function(){var d=document.getElementById('affilia
       var dispEl=pb.querySelector('.shop-price');
       var dispPlain=dispEl?dispEl.getAttribute('data-price'):'';
       var dispPriceSpan = curStore==='amazon' ? '<span style="margin-left:auto;font-weight:700;color:#fff;white-space:nowrap">'+tmgCheckLabel+'</span>' : (dispPlain ? '<span style="margin-left:auto;display:flex;align-items:baseline;gap:6px;white-space:nowrap;flex-shrink:0"><span style="font-weight:700;color:#fff">'+tmgPriceHtml(dispPlain)+'</span></span>' : '<span style="margin-left:auto;font-weight:700;color:#a8a8a8;white-space:nowrap">'+(tmgIsEsDoc()?'Consultar stock':'Check Stock')+'</span>');
-      var dispNotes={zzounds:['(Planes de pago f\u00e1ciles)','(Easy Payment Plans)'],reverb:['(Mercado nuevo y usado)','(New & Used Market)'],gear4music:['(Env\u00edos r\u00e1pidos UK)','(Fast UK Delivery)'],andertons:['(Soporte experto)','(Expert Support)'],musicstore:['(Garant\u00eda de 3 a\u00f1os)','(3-Year Warranty)'],amazon:['(Env\u00edo Prime)','(Prime Delivery)']};
+      var dispNotes={zzounds:['(Planes de pago f\u00e1ciles)','(Easy Payment Plans)'],reverb:['(Mercado nuevo y usado)','(New & Used Market)'],gear4music:['(Env\u00edos r\u00e1pidos UK)','(Fast UK Delivery)'],andertons:['(Soporte experto)','(Expert Support)'],musicstore:['(Garant\u00eda de 3 a\u00f1os)','(3-Year Warranty)'],amazon:['(Env\u00edo Prime)','(Prime Delivery)'],thomann:['(Devoluciones 30 d\u00edas)','(30-Day Returns)']};
       var isEs=tmgIsEsDoc();
       var dispNote='';
       var dispRow='<a data-store="'+curStore+'" href="'+aUrl+'"'+aAffAttr+' target="_blank" rel="noopener noreferrer sponsored" style="width:100%;box-sizing:border-box;flex:none;min-height:40px;display:flex;align-items:center;gap:8px;padding:8px 16px;min-height:40px;height:auto;flex-wrap:wrap;row-gap:2px;border-radius:12px;background:#333333;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;color:#ffffff;text-decoration:none;font-size:15px;font-weight:800;border:none"><span style="white-space:nowrap;flex-shrink:0;'+gRowFont+'" class="shop-wm">'+gFlag(curStore)+(gText[curStore]||curStore)+'</span>'+dispNote+dispPriceSpan+'</a>';
