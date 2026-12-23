@@ -220,10 +220,16 @@
     } catch(e) {}
     function setLang(lang) {
       document.documentElement.lang = lang;
+      try { localStorage.setItem('lang', lang); } catch(e) {}
       document.querySelectorAll('.lang-section').forEach(el => {
         el.classList.toggle('active', el.id === 'lang-' + lang);
       });
-      window.toggleNavDropdown = function(b) {
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+      });
+    }
+
+    window.toggleNavDropdown = function(b) {
         var d = b.closest('.nav-dd'); if (!d) return;
         var w = !d.classList.contains('open');
         document.querySelectorAll('.nav-dd.open').forEach(function(x) { if (x !== d) x.classList.remove('open'); });
