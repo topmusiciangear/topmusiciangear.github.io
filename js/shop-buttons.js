@@ -1714,11 +1714,13 @@ const TEST_SHOP_BTN = {
     prices: {
       amazon: "$1,399.00",
       andertons: "£879.00",
-      musicstore: "€1,199.00"
+      musicstore: "€1,199.00",
+      thomann: "€1,299.00"
     },
     urls: {
       gear4music: "https://www.gear4music.com/Recording-and-Computers/Austrian-Audio-OC818-Studio-Set-Black/4PIK",
-      zzounds: "https://www.zzounds.com/a--925521/item--AAUOC818STUDSET"
+      zzounds: "https://www.zzounds.com/a--925521/item--AAUOC818STUDSET",
+      thomann: "https://go.linkapprove.com/CDSRppxn5"
     },
     oos: [
       "zzounds",
