@@ -477,6 +477,7 @@ nav {
   object-fit: contain;
   object-position: center;
   flex-shrink: 0;
+  overflow: hidden;
 }
 
 /* Mobile dropdown in header-right */
