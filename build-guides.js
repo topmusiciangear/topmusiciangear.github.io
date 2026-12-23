@@ -4569,7 +4569,8 @@ const TEST_SHOP_BTN = {
     urls: {
       gear4music: "https://www.gear4music.com/Recording-and-Computers/sE-Electronics-VR2-Voodoo-Active-Ribbon-Mic/DRQ",
       zzounds: "https://www.zzounds.com/item--SEEVR2",
-      amazon: "https://www.amazon.com/dp/B0053GPY9S"
+      amazon: "https://www.amazon.com/dp/B0053GPY9S",
+      thomann: "https://go.linkapprove.com/k8wsb7Tkj"
     }
   },
   366: {
