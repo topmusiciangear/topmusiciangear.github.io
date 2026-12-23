@@ -3068,7 +3068,11 @@ const TEST_SHOP_BTN = {
       amazon: "$1,762.00",
       andertons: "£1,069.00",
       gear4music: "£1,099.00",
-      musicstore: "€1,279.00"
+      musicstore: "€1,279.00",
+      thomann: "€1,699.00"
+    },
+    urls: {
+      thomann: "https://go.linkapprove.com/SNMfMsi6R"
     }
   },
   208: {
@@ -3155,7 +3159,11 @@ const TEST_SHOP_BTN = {
       zzounds: "$159.00",
       andertons: "£112.00",
       gear4music: "£111.00",
-      musicstore: "€139.00"
+      musicstore: "€139.00",
+      thomann: "€149.00"
+    },
+    urls: {
+      thomann: "https://go.linkapprove.com/ka1JGYwG2"
     }
   },
   215: {
@@ -6660,7 +6668,8 @@ const TEST_SHOP_BTN = {
       zzounds: "$159.00",
       gear4music: "£153.00",
       andertons: "£151.00",
-      musicstore: "€149.00"
+      musicstore: "€149.00",
+      thomann: "€169.00"
     },
     urls: {
       zzounds: "https://www.zzounds.com/item--SHUBETA57A",
@@ -6668,7 +6677,8 @@ const TEST_SHOP_BTN = {
       gear4music: "https://www.gear4music.com/PA-DJ-and-Lighting/Shure-Beta-57A-Dynamic-Microphone/1UV",
       andertons: "https://www.andertons.co.uk/shure-beta-57a-dynamic-instrument-microphone",
       musicstore: "https://www.musicstore.com/en_OE/EUR/Shure-Beta-57-A-dynamic-Microphone/art-PAH0000168-000",
-      reverb: "https://reverb.com/p/shure-beta-57a"
+      reverb: "https://reverb.com/p/shure-beta-57a",
+      thomann: "https://go.linkapprove.com/PLACEHOLDER_LINK_BETA57A"
     }
   },
 
