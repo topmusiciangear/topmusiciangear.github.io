@@ -1458,7 +1458,11 @@ const TEST_SHOP_BTN = {
   3001: { prices: { gear4music: "£145.00", musicstore: "€179.00", zzounds: "$199.99", andertons: "£139.00" }, urls: { gear4music: "https://www.gear4music.com/Recording-and-Computers/Fender-Studio-Pro-8/7SI3", musicstore: "https://www.musicstore.com/en_OE/EUR/Fender-Studio-Pro-8-License-Code/art-PCM0018746-000", zzounds: "https://www.zzounds.com/item--FENSTUDIOPRO", andertons: "https://www.andertons.co.uk/fender-studio-pro-8-daw" } },
   3002: { prices: { gear4music: "£69.00", musicstore: "€79.00", andertons: "£69.00" }, urls: { gear4music: "https://www.gear4music.com/Recording-and-Computers/Ableton-Live-12-Intro/6A9I", musicstore: "https://www.musicstore.com/en_OE/EUR/Ableton-Live-12-Intro-License-Code/art-PCM0018005-000", andertons: "https://www.andertons.co.uk/ableton-live-12-intro-esd" }, oos: ["zzounds"] },
   3003: { prices: { gear4music: "£43.00", musicstore: "€99.00", zzounds: "$99.99" }, urls: { gear4music: "https://www.gear4music.com/Recording-and-Computers/Cubase-Elements-16-Full-Version/8M3A", musicstore: "https://www.musicstore.com/en_OE/EUR/Steinberg-Cubase-Elements-16/art-PCM0019136-000", zzounds: "https://www.zzounds.com/item--STECUBASEELM16" } },
-  553: { prices: { gear4music: "£189.00", andertons: "£189.00", musicstore: "€215.00" }, urls: { amazon: "https://www.amazon.com/dp/B07K2JLS56?tag=topmusicg-20", gear4music: "https://www.gear4music.com/Guitar-and-Bass/Fender-CN-60S-Nylon-Walnut-Fingerboard-Natural/2VXD", andertons: "https://www.andertons.co.uk/fender-classic-design-cn60s-nylon-strung-classical-guitar-in-natural-w-walnut-fingerboard/?search_query=Fender%20CN-60S", musicstore: "https://www.musicstore.com/en_OE/EUR/Fender-CN-60S-Natural-/art-GIT0049159-000" } },
+  553: { prices: {gear4music: "£189.00", andertons: "£189.00", musicstore: "€215.00",
+      thomann: "€259.00"
+    }, urls: {amazon: "https://www.amazon.com/dp/B07K2JLS56?tag=topmusicg-20", gear4music: "https://www.gear4music.com/Guitar-and-Bass/Fender-CN-60S-Nylon-Walnut-Fingerboard-Natural/2VXD", andertons: "https://www.andertons.co.uk/fender-classic-design-cn60s-nylon-strung-classical-guitar-in-natural-w-walnut-fingerboard/?search_query=Fender%20CN-60S", musicstore: "https://www.musicstore.com/en_OE/EUR/Fender-CN-60S-Natural-/art-GIT0049159-000",
+      thomann: "https://go.linkapprove.com/ulmPFhV3n"
+    } },
   1058: { prices: { gear4music: "£319.00", andertons: "£379.00", zzounds: "$449.99" }, urls: { gear4music: "https://www.gear4music.com/Guitar-and-Bass/Cordoba-Iberia-C5-Classical-Acoustic-Guitar-Gloss-Finish/18OQ", andertons: "https://www.andertons.co.uk/cordoba-iberia-c5-classical-guitar/", zzounds: "https://www.zzounds.com/item--CODC5" } },
   1059: { prices: { musicstore: "€209.00" }, urls: { zzounds: "https://www.zzounds.com/item--ORTR121", gear4music: "https://www.gear4music.com/search?q=Ortega%20R121", andertons: "https://www.andertons.co.uk/search.php?search_query=Ortega%20R121", musicstore: "https://www.musicstore.com/en_OE/EUR/Ortega-R121-NT/art-GIT0014064-000" } },
   1060: { prices: { gear4music: "£655.00", andertons: "£699.00", zzounds: "$799.00", musicstore: "€769.00" }, urls: { gear4music: "https://www.gear4music.com/Guitar-and-Bass/Taylor-Academy-12e-N-Natural/6BTP", andertons: "https://www.andertons.co.uk/taylor-academy-series-12en-walnut-nylon-string/", zzounds: "https://www.zzounds.com/item--TAYACADEMY12EN", musicstore: "https://www.musicstore.com/en_OE/EUR/Taylor-Academy-12e-N/art-GIT0040877-000" } },
@@ -1488,12 +1492,12 @@ const TEST_SHOP_BTN = {
     }
   },
   1055: {
-    prices: {
-      andertons: "£114.00",
+    prices: {andertons: "£114.00",
       zzounds: "$199.00",
       musicstore: "€169.00",
       gear4music: "£119.00",
-      amazon: "$179.00"
+      amazon: "$179.00",
+      thomann: "€149.00"
     }
   },
   1056: {
@@ -1741,12 +1745,12 @@ const TEST_SHOP_BTN = {
     }
   },
   54: {
-    prices: {
-      amazon: "$199.95",
+    prices: {amazon: "$199.95",
       zzounds: "$199.95",
       gear4music: "£226.00",
       andertons: "£210.00",
-      musicstore: "€235.00"
+      musicstore: "€235.00",
+      thomann: "€199.00"
     }
   },
   55: {
@@ -2142,20 +2146,20 @@ const TEST_SHOP_BTN = {
     },
   },
   116: {
-     prices: {
-       amazon: "$199.00",
+     prices: {amazon: "$199.00",
        andertons: "£165.00",
        gear4music: "£165.00",
-       musicstore: "€195.00"
-     }
+       musicstore: "€195.00",
+      thomann: "€999.00"
+    }
    },
   117: {
-    prices: {
-      amazon: "$249.00",
+    prices: {amazon: "$249.00",
       zzounds: "$249.00",
       andertons: "£169.00",
       gear4music: "£194.00",
-      musicstore: "€199.00"
+      musicstore: "€199.00",
+      thomann: "€899.00"
     }
   },
   119: {
@@ -2732,38 +2736,46 @@ const TEST_SHOP_BTN = {
     ,andertons:"£999.00"}
   },
   9011: {
-    prices: { amazon: "$219.00", zzounds: "$219.00", gear4music: "£189.00", musicstore: "€219.00", andertons: "£189.00" },
-    urls: {
-      amazon: "https://www.amazon.com/dp/B0BXP4P1QJ?tag=topmusicg-20",
+    prices: {amazon: "$219.00", zzounds: "$219.00", gear4music: "£189.00", musicstore: "€219.00", andertons: "£189.00",
+      thomann: "€149.00"
+    },
+    urls: {amazon: "https://www.amazon.com/dp/B0BXP4P1QJ?tag=topmusicg-20",
       zzounds: "https://www.zzounds.com/item--ADIID2?siid=399388",
       gear4music: "https://www.gear4music.com/Recording-and-Computers/Audient-iD2-MK3-10-in-6-out-USB-Audio-Interface/8LHA",
       musicstore: "https://www.musicstore.com/en_OE/EUR/Audient-iD2/art-PCM0019062-000",
-      andertons: "https://www.andertons.co.uk/audient-id2-10in6out-high-performance-usb-audio-interface/"
+      andertons: "https://www.andertons.co.uk/audient-id2-10in6out-high-performance-usb-audio-interface/",
+      thomann: "https://www.thomann.de/intl/audient-id2.htm"
     }
   },
   9012: {
-    prices: { amazon: "$219.00", zzounds: "$219.00", gear4music: "£142.00", musicstore: "€168.00", andertons: "£149.00" },
-    urls: {
-      amazon: "https://www.amazon.com/clp/B0HJDDFDH7?lv=shuf&channelId=500",
+    prices: {amazon: "$219.00", zzounds: "$219.00", gear4music: "£142.00", musicstore: "€168.00", andertons: "£149.00",
+      thomann: "€179.00"
+    },
+    urls: {amazon: "https://www.amazon.com/clp/B0HJDDFDH7?lv=shuf&channelId=500",
       zzounds: "https://www.zzounds.com/item--UADVOLT2G2?siid=394656",
       gear4music: "https://www.gear4music.com/Recording-and-Computers/Universal-Audio-Volt-2-Gen-2-Audio-Interface/8F8X",
       musicstore: "https://www.musicstore.com/en_OE/EUR/Universal-Audio-Volt-2-Gen-2/art-PCM0019051-000",
-      andertons: "https://www.andertons.co.uk/universal-audio-volt-2-gen-2-audio-interface/"
+      andertons: "https://www.andertons.co.uk/universal-audio-volt-2-gen-2-audio-interface/",
+      thomann: "https://www.thomann.de/intl/universal-audio-volt-2-gen-2.htm"
     }
   },
   9013: {
-    prices: { gear4music: "£510.00", musicstore: "€599.00", zzounds: "$499.00", amazon: "$595.00", andertons: "£438.00", reverb: "$599.00" },
-    urls: {
-      gear4music: "https://www.gear4music.com/Recording-and-Computers/Universal-Audio-Apollo-Solo-USB-Heritage-Edition-Desktop-Win/3RU4",
+    prices: {gear4music: "£510.00", musicstore: "€599.00", zzounds: "$499.00", amazon: "$595.00", andertons: "£438.00", reverb: "$599.00",
+      thomann: "€699.00"
+    },
+    urls: {gear4music: "https://www.gear4music.com/Recording-and-Computers/Universal-Audio-Apollo-Solo-USB-Heritage-Edition-Desktop-Win/3RU4",
       musicstore: "https://www.musicstore.com/en_OE/EUR/Universal-Audio-Apollo-Solo-USB-Heritage-Edition/art-PCM0016754-000",
       zzounds: "https://www.zzounds.com/item--UADAPOLLOSOLOUSB",
       amazon: "https://www.amazon.com/dp/B08NYL1J34",
       andertons: "https://www.andertons.co.uk/universal-audio-apollo-solo-heritage-edition-usb-audio-interface/",
-      reverb: "https://reverb.com/p/universal-audio-apollo-solo-heritage-edition-usb-3-dot-0-audio-interface"
+      reverb: "https://reverb.com/p/universal-audio-apollo-solo-heritage-edition-usb-3-dot-0-audio-interface",
+      thomann: "https://www.thomann.de/intl/universal-audio-apollo-solo-heritage.htm"
     }
   },
   9014: {
-    prices: { gear4music: "£581.00", musicstore: "€549.00", zzounds: "$519.95", reverb: "$399.00" },
+    prices: {gear4music: "£581.00", musicstore: "€549.00", zzounds: "$519.95", reverb: "$399.00",
+      thomann: "€599.00"
+    },
     urls: {
       gear4music: "https://www.gear4music.com/Recording-and-Computers/Apogee-Duet-3-DSP-Audio-Interface/3X95",
       musicstore: "https://www.musicstore.com/en_OE/EUR/Apogee-Duet-3-2X4-USB-C/art-PCM0016973-000",
@@ -2774,13 +2786,15 @@ const TEST_SHOP_BTN = {
     oos: ["gear4music"]
   },
   9015: {
-    prices: { gear4music: "£685.00", musicstore: "€699.00", amazon: "$699.95", andertons: "£629.00", reverb: "$699.95" },
-    urls: {
-      gear4music: "https://www.gear4music.com/Recording-and-Computers/MOTU-Ultralite-MK5-Audio-Interface/3WU9",
+    prices: {gear4music: "£685.00", musicstore: "€699.00", amazon: "$699.95", andertons: "£629.00", reverb: "$699.95",
+      thomann: "€899.00"
+    },
+    urls: {gear4music: "https://www.gear4music.com/Recording-and-Computers/MOTU-Ultralite-MK5-Audio-Interface/3WU9",
       musicstore: "https://www.musicstore.com/en_OE/EUR/MOTU-UltraLite-MK5/art-PCM0016919-000",
       amazon: "https://www.amazon.com/dp/B091V1VWNB",
       andertons: "https://www.andertons.co.uk/motu-ultralite-mk5-18x22-usb-audio-interface-with-dsp-mixing-and-effects/",
-      reverb: "https://reverb.com/p/motu-ultralite-mk5-usb-c-audio-interface"
+      reverb: "https://reverb.com/p/motu-ultralite-mk5-usb-c-audio-interface",
+      thomann: "https://www.thomann.de/intl/motu-ultralite-mk5.htm"
     }
   },
   180: {
@@ -2816,12 +2830,12 @@ const TEST_SHOP_BTN = {
     }
   },
   183: {
-    prices: {
-      amazon: "$3,199.00",
+    prices: {amazon: "$3,199.00",
       zzounds: "$3,199.00",
       andertons: "£2,434.00",
       gear4music: "£2,213.00",
-      musicstore: "€2,899.00"
+      musicstore: "€2,899.00",
+      thomann: "€1999.00"
     }
   },
   185: {
@@ -3133,12 +3147,12 @@ const TEST_SHOP_BTN = {
     }
   },
   218: {
-    prices: {
-      amazon: "$669.99",
+    prices: {amazon: "$669.99",
       zzounds: "$670.00",
       andertons: "£463.00",
       gear4music: "£463.00",
-      musicstore: "€586.00"
+      musicstore: "€586.00",
+      thomann: "€299.00"
     }
   },
   219: {
@@ -3284,12 +3298,12 @@ const TEST_SHOP_BTN = {
     ]
   },
   239: {
-    prices: {
-      amazon: "$438.50",
+    prices: {amazon: "$438.50",
       zzounds: "$488.00",
       andertons: "£386.00",
       gear4music: "£366.00",
-      musicstore: "€385.00"
+      musicstore: "€385.00",
+      thomann: "€499.00"
     }
   },
   240: {
@@ -3464,21 +3478,21 @@ const TEST_SHOP_BTN = {
     }
   },
   262: {
-    prices: {
-      amazon: "$129.99",
+    prices: {amazon: "$129.99",
       zzounds: "$179.00",
       andertons: "£91.00",
       gear4music: "£94.00",
-      musicstore: "€115.00"
+      musicstore: "€115.00",
+      thomann: "€129.00"
     }
   },
   263: {
-    prices: {
-      amazon: "$299.00",
+    prices: {amazon: "$299.00",
       zzounds: "$299.00",
       andertons: "£225.00",
       gear4music: "£234.00",
-      musicstore: "€234.45"
+      musicstore: "€234.45",
+      thomann: "€279.00"
     }
   },
   264: {
@@ -4111,12 +4125,12 @@ const TEST_SHOP_BTN = {
     }
   },
    328: {
-    prices: {
-      gear4music: "£139.99",
+    prices: {gear4music: "£139.99",
       amazon: "$219.00",
       zzounds: "$219.00",
       andertons: "£152.00",
-      musicstore: "€199.16"
+      musicstore: "€199.16",
+      thomann: "€99.00"
     }
   },
   329: {
