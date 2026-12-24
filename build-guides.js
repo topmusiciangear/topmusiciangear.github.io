@@ -4560,16 +4560,14 @@ const TEST_SHOP_BTN = {
   },
   365: {
     prices: {
-      amazon: "$477.73",
       zzounds: "$519.00",
       andertons: "£323.00",
-      gear4music: "£466.00",
-      musicstore: "€436.13"
+      gear4music: "£466.00"
     },
     urls: {
-      gear4music: "https://www.gear4music.com/Recording-and-Computers/sE-Electronics-VR2-Voodoo-Active-Ribbon-Mic/DRQ",
-      zzounds: "https://www.zzounds.com/item--SEEVR2",
-      amazon: "https://www.amazon.com/dp/B0053GPY9S",
+      gear4music: "https://www.gear4music.com/Recording-and-Computers/sE-Electronics-VR2-Active-Ribbon-Microphone/8C4S",
+      zzounds: "https://www.zzounds.com/item--SEEVR2NG?siid=399661",
+      andertons: "https://www.andertons.co.uk/se-electronics-vr2-ng-active-ribbon-microphone/",
       thomann: "https://go.linkapprove.com/k8wsb7Tkj"
     }
   },
