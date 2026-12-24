@@ -3204,10 +3204,12 @@ const TEST_SHOP_BTN = {
   366: {
     prices: {
       amazon: "$99.95",
-      zzounds: "$99.95"
+      zzounds: "$99.95",
+      thomann: "€109.00"
     },
     urls: {
-      zzounds: "https://www.zzounds.com/item--MXLR144HE"
+      zzounds: "https://www.zzounds.com/item--MXLR144HE",
+      thomann: "https://go.linkapprove.com/h4aevsqeb"
     },
     oos: [
       "zzounds",
