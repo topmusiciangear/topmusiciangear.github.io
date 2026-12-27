@@ -67790,66 +67790,66 @@
         {
           "label": "Tracks",
           "label_es": "Pistas",
-          "val1": "16 (8 stereo / 16 mono)",
-          "val2": "11 (8 instruments + 3 FX)",
-          "val1_es": "16 (8 stereo / 16 mono)",
-          "val2_es": "11 (8 instruments + 3 FX)"
+          "val1": "16 (stereo or mono)",
+          "val2": "11 instrument tracks",
+          "val1_es": "16 (estéreo o mono)",
+          "val2_es": "11 pistas de instrumento"
         },
         {
           "label": "Type",
           "label_es": "Tipo",
-          "val1": "Sampler + Drum Computer",
-          "val2": "ACB Modeling + Sample Layering",
-          "val1_es": "Sampler + Drum Computer",
-          "val2_es": "ACB Modeling + Sample Layering"
+          "val1": "Sampler and drum machine",
+          "val2": "ACB modeling and sample playback",
+          "val1_es": "Sampler y caja de ritmos",
+          "val2_es": "Modelado ACB y reproducción de muestras"
         },
         {
           "label": "Sequencer",
           "label_es": "Secuenciador",
-          "val1": "64-step, Parameter Locks",
-          "val2": "16-step, Real-time Recording",
-          "val1_es": "64-step, Parameter Locks",
-          "val2_es": "16-step, Real-time Recording"
+          "val1": "64 steps, Parameter Locks",
+          "val2": "16 steps, real-time recording",
+          "val1_es": "64 pasos, Parameter Locks",
+          "val2_es": "16 pasos, grabación en tiempo real"
         },
         {
           "label": "Storage",
           "label_es": "Almacenamiento",
-          "val1": "20GB+ via Overbridge",
-          "val2": "SD Card (sample import)",
-          "val1_es": "20GB+ vía Overbridge",
-          "val2_es": "SD Card (sample import)"
+          "val1": "20 GB internal",
+          "val2": "SD card (sample import)",
+          "val1_es": "20 GB internos",
+          "val2_es": "Tarjeta SD (carga de muestras)"
         },
         {
           "label": "USB Audio",
           "label_es": "Audio USB",
-          "val1": "16-ch Overbridge",
-          "val2": "Stereo USB",
-          "val1_es": "16-ch Overbridge",
-          "val2_es": "Stereo USB"
+          "val1": "16 channels via Overbridge",
+          "val2": "Multitrack (14 channels) and stereo",
+          "val1_es": "16 canales vía Overbridge",
+          "val2_es": "Multipista (14 canales) y estéreo"
         },
         {
           "label": "Weight",
           "label_es": "Peso",
-          "val1": "3.7 lbs",
-          "val2": "4.2 lbs",
-          "val1_es": "3.7 lbs",
-          "val2_es": "4.2 lbs"
+          "val1": "1.68 kg",
+          "val2": "2.1 kg",
+          "val1_es": "1,68 kg",
+          "val2_es": "2,1 kg"
         },
         {
           "label": "Sound Engine",
           "label_es": "Motor de sonido",
-          "val1": "Sample-based with 6 SRC + 5 filter machines",
-          "val1_es": "Basado en samples con 6 máquinas SRC + 5 filtros",
-          "val2": "ACB (808, 909, 707, 727, 606), FM, samples",
-          "val2_es": "ACB (808, 909, 707, 727, 606), FM, samples"
+          "val1": "Sample-based with 6 engines and 5 filters",
+          "val1_es": "Basado en muestras con 6 máquinas y 5 filtros",
+          "val2": "ACB (808, 909, 707, 727, 606), FM and samples",
+          "val2_es": "ACB (808, 909, 707, 727, 606), FM y muestras"
         },
         {
           "label": "Effects",
           "label_es": "Efectos",
-          "val1": "Inst FX, reverb, delay, master FX, sidechain",
-          "val1_es": "Inst FX, reverb, delay, master FX, sidechain",
-          "val2": "Delay, reverb, chorus, bit/SR reduction, drive",
-          "val2_es": "Delay, reverb, chorus, bit/SR reduction, drive"
+          "val1": "Per-track effects, reverb, delay, master effects and sidechain",
+          "val1_es": "Efectos por pista, reverb, delay, efectos maestros y sidechain",
+          "val2": "Delay, reverb, chorus, bit reduction and distortion",
+          "val2_es": "Delay, reverb, chorus, reducción de bits y distorsión"
         }
       ]
     },
