@@ -17859,8 +17859,8 @@
     "rating": 4.7,
     "reviews": 6100,
     "badge": "topQuality",
-    "desc": "AI-powered mixing assistant. 8 plugins in one: mothership plus EQ, Compressor, Gate, Transient Shaper, Exciter, Sculptor and Unmask modules. Identifies frequency conflicts automatically. A Mix Assistant analyzes frequency content, dynamics and stereo image, then recommends modules with starting parameters close to a finished sound.",
-    "desc_es": "Asistente de mezcla con IA. 8 plugins en uno: mothership más módulos EQ, Compressor, Gate, Transient Shaper, Exciter, Sculptor y Unmask. Identifica conflictos de frecuencia automáticamente. Un Mix Assistant analiza frecuencias, dinámica e imagen estéreo, y recomienda módulos con parámetros iniciales cercanos al sonido final.",
+    "desc": "AI mixing suite that brings together eight tools in one window: EQ, compressor, gate, transient shaper, exciter, Sculptor and Unmask. Its assistant analyzes the audio, detects frequency clashes and proposes an initial chain ready to mix.",
+    "desc_es": "Suite de mezcla con IA que reúne ocho herramientas en una ventana: ecualizador, compresor, gate, transitorios, excitador, Sculptor y Unmask. Su asistente analiza el audio, detecta choques de frecuencia y propone una cadena inicial lista para mezclar.",
     "img": "img/products/eaa3ef2ddd.webp",
     "stores": {
       "pluginboutique": "https://www.pluginboutique.com/product/2-Effects/21-Channel-Strip/13502-Neutron-5?a_aid=6a01e859cbe1a",
@@ -17984,8 +17984,8 @@
     "rating": 4.8,
     "reviews": 2900,
     "badge": "topQuality",
-    "desc": "Intelligent EQ with AI analysis. Spectral mixing across channels with hierarchical control. Mix Profiles trained on genre-specific mixes. Dynamic EQ bands with compressor-style controls. AI analysis builds a custom curve in seconds, detecting frequency buildup, masking and tonal imbalance across tracks.",
-    "desc_es": "EQ inteligente con análisis por IA. Mezcla espectral entre canales con control jerárquico. Perfiles de mezcla entrenados en mezclas específicas por género. Bandas EQ dinámicas con controles estilo compresor. La IA crea una curva a medida en segundos y detecta enmascaramiento y desequilibrios tonales.",
+    "desc": "Smart EQ that analyzes your track and creates a custom curve in seconds. It lets you connect multiple channels with hierarchical control to prevent them from stepping on each other, using profiles trained by instrument and musical style to clean up mixes.",
+    "desc_es": "Ecualizador inteligente que analiza tu pista y crea una curva a medida en segundos. Permite conectar varios canales con control jerárquico para evitar que se pisen entre sí, usando perfiles entrenados por instrumento y estilo musical para limpiar mezclas.",
     "img": "img/products/a096354200.webp",
     "stores": {
       "pluginboutique": "https://www.pluginboutique.com/product/2-Effects/16-EQ/11784-smart-EQ-4?a_aid=6a01e859cbe1a",
@@ -18047,8 +18047,8 @@
     "rating": 4.7,
     "reviews": 1800,
     "badge": "",
-    "desc": "Content-aware intelligent limiter. Automatic parametrization in seconds. Extensive loudness and dynamics monitoring. Guides toward streaming platform requirements. It preserves transients and dynamics, detects genre, dynamic range and frequency content, then sets attack, release and threshold while keeping the mix natural.",
-    "desc_es": "Limitador inteligente que analiza el contenido. Parametrización automática en segundos. Monitoreo extensivo de loudness y dinámicas. Guía hacia los requisitos de plataformas de streaming. Conserva transientes y dinámica, detecta el género y ajusta ataque, release y umbral para lograr un nivel competitivo.",
+    "desc": "Smart limiter that listens to your mix and adjusts its timing in seconds to respect the original punch. It includes clear LUFS and dynamics meters, plus targets ready for streaming platforms like Spotify, Apple Music or YouTube.",
+    "desc_es": "Limitador inteligente que escucha tu mezcla y ajusta sus tiempos en segundos para respetar la pegada original. Incluye medidores claros de LUFS y dinámica, además de objetivos listos para plataformas de streaming como Spotify, Apple Music o YouTube.",
     "img": "img/products/06075d948d.webp",
     "stores": {
       "pluginboutique": "https://www.pluginboutique.com/product/2-Effects/9-Limiter/8476-smart-limit?a_aid=6a01e859cbe1a",
@@ -18108,8 +18108,8 @@
     "rating": 4.7,
     "reviews": 1400,
     "badge": "",
-    "desc": "Immersive 3D EQ plugin. Analyzes your audio and lets you shape tonal balance by pulling frequencies forward or pushing them back. Smart Presets, level-matched monitoring, and phase-stable fixed bands. Pressing ANALYZE yields a Smart Preset tailored to the source, on tracks or a full mix.",
-    "desc_es": "Plugin de EQ 3D inmersivo. Analiza tu audio y te permite moldear el balance tonal acercando o alejando frecuencias. Smart Presets, monitoreo con nivel igualado y bandas fijas de fase estable. Pulsar ANALYZE genera un Smart Preset ajustado a la fuente o mezcla completa.",
+    "desc": "Visual 3D EQ that analyzes your audio to balance the tone by bringing frequencies closer or pushing them away on screen. It features smart presets, stable phase bands and automatic volume compensation for hearing real changes without tricks.",
+    "desc_es": "Ecualizador visual en 3D que analiza tu audio para equilibrar el tono acercando o alejando frecuencias en pantalla. Cuenta con presets inteligentes, bandas de fase estable y compensación automática de volumen para escuchar cambios reales sin engaños.",
     "img": "img/products/a7f377af19.webp",
     "stores": {
       "pluginboutique": "https://www.pluginboutique.com/product/3-Studio-Tools/72-Utility/17627-MIXVAULT?a_aid=6a01e859cbe1a"
@@ -18170,8 +18170,8 @@
     "rating": 4.6,
     "reviews": 3200,
     "badge": "",
-    "desc": "Revived distortion and texturizing plugin with modern AI motor. Creative distortion, waveshaping and texturizing for music production and sound design. It analyzes harmonic content and picks from over 20 distortion algorithms, while multi-band processing lets grit sit on lows and highs stay clean.",
-    "desc_es": "Plugin de distorsión y texturización revivido con un motor de IA moderno. Distorsión creativa, moldeado de formas de onda y texturización para producción musical y diseño sonoro. Analiza la armonía y sugiere más de 20 algoritmos, con multibanda para grano en graves y agudos limpios.",
+    "desc": "The classic creative distortion plugin, renewed with an AI engine that analyzes the harmony of your audio and suggests more than twenty algorithms. Its multiband mode lets you add character and weight to the lows while keeping the highs clean and defined.",
+    "desc_es": "El clásico plugin de distorsión creativa, renovado con un motor de IA que analiza la armonía de tu audio y sugiere más de veinte algoritmos. Su modo multibanda permite dar carácter y peso en los graves mientras mantiene los agudos limpios y definidos.",
     "img": "img/products/fbb17e6322.webp",
     "stores": {
       "pluginboutique": "https://www.pluginboutique.com/product/2-Effects/30-Distortion/11987-Trash?a_aid=6a01e859cbe1a",

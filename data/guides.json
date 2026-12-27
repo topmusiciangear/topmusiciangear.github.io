@@ -3019,30 +3019,14 @@
     "image": "img/products/eaa3ef2ddd.webp",
     "badge": "recommended",
     "intro": "Artificial intelligence is transforming music production, from smart EQs that learn your mix to AI mastering assistants that analyze reference tracks. These are the AI-powered plugins that deliver on their promises.",
-    "intro_es": "La inteligencia artificial está transformando la producción musical: hay EQs que analizan tu mezcla en segundos, asistentes de mastering que comparan tu pista con una referencia y limitadores que se adaptan al material en tiempo real. Estos son los plugins con IA que realmente aportan algo útil.",
+    "intro_es": "La inteligencia artificial ya es parte del día a día en el estudio: hay ecualizadores que analizan tu mezcla en segundos, asistentes de mastering que comparan tu tema con una referencia y limitadores que se ajustan solos según lo que suena. Aquí tienes los plugins con IA que de verdad sirven para trabajar más rápido.",
     "sections": [
       {
         "heading": "Why AI Plugins Matter in Modern Production",
-        "heading_es": "Por qué los plugins IA importan en la producción moderna",
+        "heading_es": "Por qué los plugins con IA importan en la producción moderna",
         "content": "<p><strong>AI plugins do not replace your ears — they accelerate your workflow.</strong> The best AI tools handle repetitive tasks like frequency masking detection, dynamic resonance suppression, and loudness matching so you can focus on creative decisions. In 2026, every major plugin developer has invested in machine learning, but only a few products use AI in ways that improve your mix rather than just adding a marketing buzzword.</p><p>The plugins in this guide represent the most practical applications of AI in audio: smart equalizers that automatically notch problem frequencies, mixing assistants that suggest compressor settings, and limiters that adapt to your material in real time. Each one has been tested across multiple genres and session sizes to verify that the AI helps — not just occasionally, but consistently.</p>",
-        "content_es": "<p><strong>Los plugins de IA no reemplazan tu oído, sino que agilizan el proceso.</strong> Las mejores herramientas se encargan de tareas repetitivas como detectar frecuencias que se enmascaran entre sí, suprimir resonancias molestas y ajustar el loudness para que tú te dediques a las decisiones creativas. Hoy, cada desarrollador importante ha integrado aprendizaje automático en sus plugins, pero solo unos pocos lo usan de forma que realmente mejora tu mezcla, en vez de ser solo un eslogan de marketing.</p><p>Los plugins de esta guía representan las aplicaciones más prácticas de la IA en audio: ecualizadores inteligentes que corrigen automáticamente problemas de frecuencia, asistentes de mezcla que sugieren ajustes de compresores y limitadores que se adaptan a tu material en tiempo real. Cada uno se ha probado en múltiples géneros y tamaños de sesión para confirmar que la IA ayuda de verdad, no solo de vez en cuando.</p>",
+        "content_es": "<p><strong>Los plugins con IA no sustituyen a tu oído, pero sí te ahorran mucho trabajo mecánico.</strong> Las mejores herramientas se encargan de tareas pesadas como detectar frecuencias que chocan entre sí, limpiar resonancias molestas y controlar el volumen percibido (LUFS) para que tú te centres en las decisiones creativas. Hoy casi todas las marcas hablan de aprendizaje automático en sus productos, pero solo unas pocas lo aplican de forma que realmente ayude en una mezcla, más allá de ser un reclamo publicitario.</p><p>Los plugins de esta guía son ejemplos prácticos de cómo aprovechar la IA en el estudio: ecualizadores que detectan problemas al instante, asistentes de mezcla que proponen cadenas de proceso y limitadores que ajustan sus tiempos según lo que suena. Todos se han probado en distintos estilos y proyectos reales para comprobar que aportan resultados útiles de verdad.</p>",
         "products": [],
-        "verdict": "",
-        "verdict_es": "",
-        "pros": [],
-        "pros_es": [],
-        "cons": [],
-        "cons_es": [],
-        "specs": {}
-      },
-      {
-        "heading": "Is Sonible smart:EQ 4 the Smartest EQ Plugin Available?",
-        "heading_es": "¿Es el smart:EQ 4 de Sonible el plugin de EQ más inteligente del mercado?",
-        "content": "<p><strong>Sonible smart:EQ 4 uses AI to analyze your audio and create a custom EQ curve in seconds.</strong> The spectral balance AI detects frequency buildup, masking, and tonal imbalances across your tracks, then suggests corrections that you can fine-tune manually. What makes smart:EQ 4 stand out from earlier versions is the profile-based learning: it recognizes whether you are working on vocals, drums, guitars, or a full mix, and adapts its suggestions accordingly.</p><p>The multi-track analysis feature is where smart:EQ 4 truly earns its price. When you insert it on multiple tracks, the AI detects inter-track masking and suggests EQ moves that create space in the mix without you having to solo each frequency band hunt for conflicts. For engineers who work with large session counts, this alone can save hours per mix.</p><p>If you want to see more options, take a look at <a class=\"guide-link-btn\" href=\"/guides/repitch-vs-melodyne.html\">Synchro Arts RePitch 2 vs Melodyne 5</a></p>",
-        "content_es": "<p><strong>El smart:EQ 4 de Sonible usa IA para analizar tu audio y crear una curva de EQ personalizada en cuestión de segundos.</strong> Su algoritmo de balance espectral detecta excesos de frecuencia, enmascaramiento y desequilibrios tonales en tus pistas, y luego propone correcciones que puedes ajustar a mano. Lo que lo separa de versiones anteriores es el aprendizaje por perfiles: reconoce si estás trabajando en voces, baterías, guitarras o una mezcla completa, y adapta sus sugerencias en consecuencia.</p><p>La función multipista es donde el smart:EQ 4 realmente brilla. Cuando lo insertas en varias pistas a la vez, la IA detecta dónde se pisan las frecuencias entre sí y sugiere movimientos de EQ que abren espacio en la mezcla sin que tengas que silenciar cada banda una por una buscando choques. Para ingenieros con sesiones grandes, esto puede ahorrar horas de mezcla.</p><p>Si quieres ver más opciones, echa un vistazo a <a class=\"guide-link-btn\" href=\"/guides/repitch-vs-melodyne_es.html\">Synchro Arts RePitch 2 vs Melodyne 5</a></p>",
-        "products": [
-          383
-        ],
         "verdict": "",
         "verdict_es": "",
         "pros": [],
@@ -3055,7 +3039,7 @@
         "heading": "Can iZotope Neutron 5 Actually Improve Your Mix?",
         "heading_es": "¿Puede el Neutron 5 de iZotope mejorar de verdad tu mezcla?",
         "content": "<p><strong>iZotope Neutron 5 includes a Mix Assistant that listens to your track and suggests processing chains.</strong> The assistant analyzes the frequency content, dynamics, and stereo image of your audio, then recommends specific modules — EQ, compressor, transient shaper — with starting parameters based on what it hears. You remain in control, but the AI gives you a starting point that is usually 70-80% of the way to a finished sound.</p><p>The Unmask feature is Neutron 5's most useful trick. It automatically detects frequency conflicts between two tracks (like kick and bass) and carves space using dynamic EQ. Unlike manual sidechain compression, Unmask works across the full frequency spectrum and adapts in real time as arrangement changes. For home studio producers who do not have years of mixing experience, Neutron 5 is the fastest way to learn what professional processing sounds like.</p><p>If you want to see more options, take a look at <a class=\"guide-link-btn\" href=\"/guides/best-piano-keyboard-vsts.html\">Best Virtual Piano & Keyboard VSTs</a></p>",
-        "content_es": "<p><strong>El Neutron 5 de iZotope incluye un Mix Assistant que escucha tu pista y te propone cadenas de procesamiento completas.</strong> El asistente analiza el contenido de frecuencia, la dinámica y la imagen estéreo de tu audio, y luego recomienda módulos específicos (EQ, compresor, moldeador de transitorios) con parámetros iniciales basados en lo que detecta. Tú sigues teniendo el control, pero la IA te da un punto de partida que suele estar bastante avanzado, al 70-80% del resultado final.</p><p>La función Unmask es lo más útil del Neutron 5. Detecta automáticamente los choques de frecuencia entre dos pistas (como bombo y bajo) y abre espacio usando EQ dinámico. A diferencia del sidechain manual, Unmask funciona en todo el espectro de frecuencias y se adapta en tiempo real cuando cambia el arreglo. Para productores de estudio casero sin años de experiencia en mezcla, el Neutron 5 es la forma más rápida de aprender cómo suena un procesamiento profesional.</p><p>Si quieres ver más opciones, echa un vistazo a <a class=\"guide-link-btn\" href=\"/guides/best-piano-keyboard-vsts_es.html\">Mejores VST de piano y teclado virtual</a></p>",
+        "content_es": "<p><strong>El Neutron 5 de iZotope incluye un Mix Assistant que escucha tu pista y propone una cadena de procesamiento completa.</strong> El asistente analiza las frecuencias, la dinámica y la imagen estéreo del audio, y después activa los módulos necesarios (ecualizador, compresor, moldeador de transitorios) con un punto de partida ajustado a lo que detecta. Tú mantienes el control total, pero la IA te deja el trabajo bastante encaminado, cerca del 70 % u 80 % del resultado final.</p><p>La función Unmask es lo más práctico del Neutron 5. Detecta automáticamente dónde chocan dos pistas (por ejemplo, el bombo y el bajo) y abre hueco usando ecualización dinámica. A diferencia del sidechain tradicional, Unmask actúa solo en las frecuencias exactas que se pisan y responde al instante cuando cambia el arreglo. Si produces en tu estudio casero y aún no tienes años de experiencia mezclando, el Neutron 5 es una forma rápida de entender cómo se estructura una cadena profesional.</p>",
         "products": [
           381
         ],
@@ -3068,10 +3052,26 @@
         "specs": {}
       },
       {
+        "heading": "Is Sonible smart:EQ 4 the Smartest EQ Plugin Available?",
+        "heading_es": "¿Es el smart:EQ 4 de Sonible el ecualizador más inteligente del mercado?",
+        "content": "<p><strong>Sonible smart:EQ 4 uses AI to analyze your audio and create a custom EQ curve in seconds.</strong> The spectral balance AI detects frequency buildup, masking, and tonal imbalances across your tracks, then suggests corrections that you can fine-tune manually. What makes smart:EQ 4 stand out from earlier versions is the profile-based learning: it recognizes whether you are working on vocals, drums, guitars, or a full mix, and adapts its suggestions accordingly.</p><p>The multi-track analysis feature is where smart:EQ 4 truly earns its price. When you insert it on multiple tracks, the AI detects inter-track masking and suggests EQ moves that create space in the mix without you having to solo each frequency band hunt for conflicts. For engineers who work with large session counts, this alone can save hours per mix.</p><p>If you want to see more options, take a look at <a class=\"guide-link-btn\" href=\"/guides/repitch-vs-melodyne.html\">Synchro Arts RePitch 2 vs Melodyne 5</a></p>",
+        "content_es": "<p><strong>El smart:EQ 4 de Sonible analiza tu audio con IA y genera una curva de ecualización personalizada en pocos segundos.</strong> Su algoritmo detecta resonancias, excesos de frecuencia y desequilibrios tonales en la pista, proponiendo correcciones que luego puedes retocar a mano. Lo que lo diferencia de versiones anteriores es el uso de perfiles: reconoce si estás ecualizando voces, baterías, guitarras o un bus completo, y adapta la curva a cada caso.</p><p>El modo multipista es donde el smart:EQ 4 marca la diferencia. Cuando lo cargas en varios canales a la vez, puedes organizarlos por jerarquía para que la IA decida qué instrumento manda y abra espacio en el resto sin que tengas que ir poniendo bandas en solo una por una. En sesiones con muchas pistas, esto ahorra muchísimo tiempo.</p>",
+        "products": [
+          383
+        ],
+        "verdict": "",
+        "verdict_es": "",
+        "pros": [],
+        "pros_es": [],
+        "cons": [],
+        "cons_es": [],
+        "specs": {}
+      },
+      {
         "heading": "Is Mastering The Mix MIXVAULT the Best Immersive 3D EQ?",
-        "heading_es": "¿Es el MIXVAULT de Mastering The Mix el mejor EQ 3D inmersivo?",
+        "heading_es": "¿Es el MIXVAULT de Mastering The Mix el mejor ecualizador 3D?",
         "content": "<p><strong>MIXVAULT uses AI to analyze your audio and lets you shape tonal balance by pulling frequencies forward or pushing them back in a 3D room.</strong> You load MIXVAULT on any track, bus, or full mix, hit ANALYZE to get a Smart Preset tailored to your source, then shape the sound by physically moving frequencies through the room. Pull a frequency towards you to make it louder and more present, push it away to make it quieter.</p><p>Because the bands are fixed, MIXVAULT delivers clean, phase-safe EQ with no transient smearing. Every move is level-matched in real time, so you hear the true tonal change, not just louder. It works on individual channels or the full mix and master, making it a versatile tool for any stage of production.</p><p>If you want to see more options, take a look at <a class=\"guide-link-btn\" href=\"/guides/fx-plugins.html\">Best Creative Effects Plugins for Production</a></p>",
-        "content_es": "<p><strong>MIXVAULT usa IA para analizar tu audio y te permite moldear el balance tonal acercando o alejando frecuencias en una habitación 3D.</strong> Carga MIXVAULT en cualquier pista, bus o mezcla completa, pulsas ANALYZE para obtener un Smart Preset ajustado a tu fuente, y luego moldeas el sonido moviendo físicamente las frecuencias a través de la habitación. Acercas una frecuencia para hacerla más fuerte y presente, la alejas para hacerla más suave.</p><p>Como las bandas son fijas, MIXVAULT ofrece un EQ limpio con fase lineal sin distorsión transitoria. Cada movimiento se compensa en nivel en tiempo real, así que escuchas el cambio tonal real, no solo un aumento de volumen. Funciona en canales individuales o en la mezcla y el master completo; una herramienta versátil para cualquier etapa de producción.</p><p>Si quieres ver más opciones, echa un vistazo a <a class=\"guide-link-btn\" href=\"/guides/fx-plugins_es.html\">Mejores plugins de efectos creativos para producción</a></p>",
+        "content_es": "<p><strong>MIXVAULT analiza tu audio con IA y te deja moldear el balance tonal acercando o alejando frecuencias en un espacio 3D.</strong> Solo tienes que cargarlo en una pista, bus o mezcla completa, pulsar ANALYZE para obtener un Smart Preset adaptado a tu sonido y mover las frecuencias en pantalla: si acercas una banda, gana presencia y volumen; si la alejas, pasa a un segundo plano.</p><p>Al trabajar con bandas fijas de fase lineal, MIXVAULT ofrece una ecualización limpia sin emborronar los transitorios. Además, compensa el volumen automáticamente en tiempo real con cada movimiento, así que escuchas el cambio tonal real y no el engaño de subir el volumen. Sirve tanto para pistas sueltas como para el bus máster.</p>",
         "products": [
           385
         ],
@@ -3085,9 +3085,9 @@
       },
       {
         "heading": "Does Sonible smart:limit Adapt to Your Material Automatically?",
-        "heading_es": "¿Se adapta el smart:limit de Sonible a tu material automáticamente?",
+        "heading_es": "¿Se adapta el smart:limit de Sonible a tu mezcla automáticamente?",
         "content": "<p><strong>smart:limit analyzes your audio in real time and adjusts its limiting parameters to preserve transients and dynamics.</strong> The AI detects the genre, dynamic range, and frequency content of your material, then sets attack, release, and threshold parameters that maintain the natural feel of your mix while achieving competitive loudness levels.</p><p>The loudness matching feature is what makes smart:limit useful for mastering. It targets specific streaming platform loudness standards (Spotify, Apple Music, YouTube) and adjusts the limiting to hit those targets without over-compressing. For producers who are tired of A/Bing their masters against reference tracks and second-guessing loudness decisions, smart:limit removes anxiety from the final limiting stage.</p>",
-        "content_es": "<p><strong>El smart:limit analiza tu audio en tiempo real y ajusta sus parámetros de limitación para preservar transientes y dinámica.</strong> La IA detecta el género, el rango dinámico y el contenido de frecuencia de tu material, y luego configura ataque, release y umbral para mantener la sensación natural de tu mezcla mientras alcanza niveles de loudness competitivos.</p><p>La función de monitorización de loudness es lo que hace que smart:limit sea útil para mastering. Apunta a estándares de loudness específicos de plataformas de streaming (Spotify, Apple Music, YouTube) y ajusta la limitación para alcanzarlos sin sobrecomprimir. Para productores que están hartos de comparar sus masters con pistas de referencia y dudar de cada decisión de loudness, smart:limit elimina la ansiedad de la etapa final.</p>",
+        "content_es": "<p><strong>El smart:limit analiza tu audio en tiempo real y ajusta los parámetros del limitador para respetar los transitorios y la dinámica.</strong> La IA detecta el estilo musical, el rango dinámico y el balance de frecuencias de tu tema, y configura el ataque, el release y el umbral para mantener la pegada natural mientras alcanzas un volumen competitivo.</p><p>Sus medidores de LUFS son lo que lo hace tan práctico para mastering. Puedes elegir el objetivo exacto de plataformas como Spotify, Apple Music o YouTube, y el plugin ajusta la limitación para llegar a ese nivel sin aplastar el audio. Si sueles dudar al cerrar el volumen final de tus temas o te cansas de comparar con pistas de referencia, el smart:limit te facilita mucho ese último paso.</p>",
         "products": [
           384
         ],
@@ -3103,7 +3103,7 @@
         "heading": "Has iZotope Trash Been Revived with AI?",
         "heading_es": "¿Ha vuelto el Trash de iZotope con motor de IA?",
         "content": "<p><strong>iZotope Trash has been revived with an AI-powered motor that suggests distortion types based on your audio.</strong> The new version analyzes the harmonic content of your input signal and recommends from over 20 distortion algorithms — from subtle tape saturation to aggressive digital clipping. The AI does not lock you in; it suggests starting points that you then blend and shape using the XY pad.</p><p>Trash is not just for aggressive sounds. The AI-driven modes include subtle warmth enhancement for vocals, gentle tape compression for drums, and harmonic excitement for masters. The multi-band processing lets you apply different distortion types to different frequency ranges, which means you can add grit to the low end while keeping the highs clean — something that was previously only possible with complex multi-plugin chains.</p>",
-        "content_es": "<p><strong>iZotope Trash ha vuelto con un motor que usa IA para sugerir tipos de distorsión según tu audio.</strong> La nueva versión analiza el contenido armónico de tu señal de entrada y recomienda entre más de 20 algoritmos de distorsión —desde saturación sutil de cinta hasta clipping digital agresivo. La IA no te encierra en sus sugerencias; te da puntos de partida que puedes combinar y moldear con el pad XY.</p><p>Trash no es solo para sonidos agresivos. Los modos inteligentes incluyen calidez sutil para voces, compresión suave de cinta para baterías y excitación armónica para masters. El procesamiento multi-banda te permite aplicar diferentes tipos de distorsión a diferentes rangos de frecuencia, lo que significa que puedes agregar peso al grave mientras mantienes los agudos limpios —algo que antes solo se lograba con cadenas complejas de múltiples plugins.</p>",
+        "content_es": "<p><strong>iZotope Trash ha regresado con un motor de IA que sugiere tipos de distorsión según lo que suena en tu pista.</strong> Esta versión analiza el contenido armónico de la señal y recomienda entre más de 20 algoritmos distintos, desde saturación suave de cinta hasta distorsión digital extrema. La IA no te obliga a quedarte con su propuesta: te da un punto de partida que luego puedes mezclar y moldear con el pad XY.</p><p>Trash no sirve solo para destrozar sonidos. También incluye modos sutiles para dar calidez a voces, compresión suave de cinta para baterías o brillo armónico en buses. Su modo multibanda te permite aplicar un tipo de distorsión distinto en graves, medios y agudos, logrando engordar el bajo sin ensuciar la parte alta, algo que antes exigía montar cadenas largas con varios plugins.</p>",
         "products": [
           386
         ],
@@ -3117,9 +3117,9 @@
       }
     ],
     "conclusion": "<p>That is why I would go with <span class=\"product-name\">iZotope Neutron 5</span>. 8 plugins in one: mothership plus EQ, Compressor, Gate, Transient Shaper, Exciter, Sculptor and Unmask modules.</p>",
-    "conclusion_es": "<p>Por eso me quedo con <span class=\"product-name\">iZotope Neutron 5</span>. 8 plugins en uno: el núcleo central más módulos EQ, Compressor, Gate, Transient Shaper, Exciter, Sculptor y Unmask.</p>",
+    "conclusion_es": "<p>Si buscas una sola herramienta que cubra prácticamente todo el proceso de mezcla, me quedo con <span class=\"product-name\">iZotope Neutron 5</span>. Tener sus 8 módulos en una misma ventana (ecualizador, compresor, puerta de ruido, moldeador de transitorios, excitador, Sculptor y Unmask) junto a su asistente de mezcla ahorra muchísimo tiempo en cada sesión. Si prefieres algo más específico, el <span class=\"product-name\">Sonible smart:EQ 4</span> es imbatible para ordenar frecuencias entre varias pistas, el <span class=\"product-name\">smart:limit</span> te resuelve el volumen final para streaming sin complicaciones y el <span class=\"product-name\">iZotope Trash</span> sigue siendo la mejor opción para experimentar con distorsión creativa.</p>",
     "verdict": "<p><strong>I would go with <span class=\"product-name\">iZotope Neutron 5</span>.</strong> AI-powered mixing assistant. 8 plugins in one: mothership plus EQ, Compressor, Gate, Transient Shaper, Exciter, Sculptor and Unmask modules. Identifies frequency conflicts automatically.</p><p><strong><span class=\"product-name\">Sonible smart:EQ 4</span></strong> — Intelligent EQ with AI analysis. Spectral mixing across channels with hierarchical control. Mix Profiles trained on genre-specific mixes.</p><p><strong><span class=\"product-name\">Mastering The Mix MIXVAULT</span></strong> — Immersive 3D EQ plugin. Analyzes your audio and lets you shape tonal balance by pulling frequencies forward or pushing them back.</p><p><strong><span class=\"product-name\">Sonible smart:limit</span></strong> — Content-aware intelligent limiter. Automatic parametrization in seconds. Extensive loudness and dynamics monitoring. Guides toward streaming platform requirements.</p><p><strong><span class=\"product-name\">iZotope Trash</span></strong> — Revived distortion and texturizing plugin with modern AI motor. Creative distortion, waveshaping and texturizing for music production and sound design.</p>",
-    "verdict_es": "<p><strong>Me quedo con <span class=\"product-name\">iZotope Neutron 5</span>.</strong> Asistente de mezcla con IA. 8 plugins en uno: el núcleo central más módulos EQ, Compressor, Gate, Transient Shaper, Exciter, Sculptor y Unmask. Identifica conflictos de frecuencia automáticamente.</p><p><strong><span class=\"product-name\">Sonible smart:EQ 4</span></strong> — EQ inteligente con análisis por IA. Mezcla espectral entre canales con control jerárquico. Perfiles de mezcla entrenados en mezclas específicas por género.</p><p><strong><span class=\"product-name\">Mastering The Mix MIXVAULT</span></strong> — Plugin de EQ 3D inmersivo. Analiza tu audio y te permite moldear el balance tonal acercando o alejando frecuencias.</p><p><strong><span class=\"product-name\">Sonible smart:limit</span></strong> — Limitador inteligente que analiza el contenido. Parametrización automática en segundos. Monitoreo extensivo de loudness y dinámicas.</p><p><strong><span class=\"product-name\">iZotope Trash</span></strong> — Plugin de distorsión y texturización revivido con un motor de IA moderno.</p>",
+    "verdict_es": "<p><strong>Me quedo con <span class=\"product-name\">iZotope Neutron 5</span>.</strong> Es la suite de mezcla con IA más completa que puedes tener. Trae 8 herramientas en una sola ventana (ecualizador, compresor, puerta de ruido, moldeador de transitorios, excitador, Sculptor y Unmask) y detecta al instante dónde chocan las frecuencias entre pistas.</p><p><strong><span class=\"product-name\">Sonible smart:EQ 4</span></strong>: El mejor ecualizador inteligente para ordenar mezclas densas. Permite conectar varios canales entre sí para decidir qué instrumento manda en cada frecuencia usando perfiles entrenados por género musical.</p><p><strong><span class=\"product-name\">Mastering The Mix MIXVAULT</span></strong>: Un ecualizador visual en 3D muy distinto a lo habitual. Analiza tu audio y te deja equilibrar el tono simplemente acercando o alejando las frecuencias en pantalla.</p><p><strong><span class=\"product-name\">Sonible smart:limit</span></strong>: Un limitador que escucha tu tema y configura los ajustes clave en segundos. Incluye mediciones muy claras de LUFS y dinámica para saber exactamente cómo va a sonar en plataformas.</p><p><strong><span class=\"product-name\">iZotope Trash</span></strong>: El clásico plugin de distorsión y diseño sonoro, renovado con un motor de IA que analiza tu audio y te propone distintas formas de saturar o destrozar el sonido.</p>",
     "featuredProducts": [
       381,
       383,
@@ -3198,16 +3198,16 @@
       "faq_a4_en": "AI mastering tools like Ozone and MIXVAULT can get you 80-90% of the way to a professional master. They are excellent for demos and independent releases, but a mastering engineer still provides the final 10% of polish and objectivity.",
       "faq_q5_en": "How much do AI music production plugins cost?",
       "faq_a5_en": "Individual AI plugins suit single tasks like mixing or mastering: check free trials and DAW compatibility before buying. Bundles like iZotope Neutron 5 offer more value if you need multiple processing tools. Many developers offer free trials so you can test the AI before buying.",
-      "faq_q1_es": "¿Son mejores los plugins de IA que mezclar a oído?",
-      "faq_a1_es": "Los plugins de IA no reemplazan tu oído, sino que aceleran tu flujo de trabajo al encargarse de tareas repetitivas. Tú sigues tomando las decisiones creativas, pero la IA te da un mejor punto de partida.",
-      "faq_q2_es": "¿Qué plugin de IA debería comprar primero?",
-      "faq_a2_es": "Empieza con el Sonible smart:EQ 4 si quieres la mayor mejora de proceso en tus sesiones de mezcla. Agrega el iZotope Neutron 5 si necesitas asistencia en pistas individuales.",
-      "faq_q3_es": "¿Funcionan los plugins de IA en todos los géneros?",
-      "faq_a3_es": "Sí, los mejores plugins de IA como smart:EQ 4 y Neutron 5 se adaptan a cualquier género. Analizan tu audio y ajustan sus sugerencias según el contenido de frecuencia y dinámica que detectan.",
-      "faq_q4_es": "¿Las herramientas de mastering con IA son tan buenas como un ingeniero profesional?",
-      "faq_a4_es": "Las herramientas de mastering con IA pueden llevarte al 80-90% del camino a un master profesional. Son excelentes para demos y lanzamientos independientes, pero un ingeniero de mastering aún aporta el último 10% de pulido y objetividad.",
-      "faq_q5_es": "¿Cuánto cuestan los plugins de IA para producción musical?",
-      "faq_a5_es": "Los plugins de IA individuales sirven para tareas concretas de mezcla o mastering: prueba la demo y revisa la compatibilidad antes de comprar. Bundles como el iZotope Neutron 5 ofrecen más valor si necesitas varias herramientas de procesamiento. Muchos desarrolladores ofrecen pruebas gratuitas para que puedas probar la IA antes de comprar.",
+      "faq_q1_es": "¿Los plugins con IA mezclan mejor que hacerlo a oído?",
+      "faq_a1_es": "No, la IA no sustituye a tu oído, pero te ahorra mucho tiempo en tareas mecánicas como limpiar resonancias o detectar dónde chocan dos instrumentos. Tú sigues tomando las decisiones creativas; estos plugins simplemente te dejan un punto de partida mucho más ordenado para trabajar más rápido.",
+      "faq_q2_es": "¿Qué plugin con IA me conviene comprar primero?",
+      "faq_a2_es": "Si quieres cubrir prácticamente toda la mezcla con una sola compra, empieza por iZotope Neutron 5, porque incluye ecualizador, compresor, control de transitorios y desenmascarado en un mismo paquete. Si ya tienes tus compresores favoritos y solo quieres agilizar la ecualización y equilibrar pistas entre sí, ve directo a por Sonible smart:EQ 4.",
+      "faq_q3_es": "¿Sirven estos plugins para cualquier estilo musical?",
+      "faq_a3_es": "Sí. Herramientas como smart:EQ 4 o Neutron 5 funcionan tanto en electrónica y urbano como en rock, pop o música acústica, porque analizan las frecuencias y la dinámica real de tu audio antes de sugerir ajustes. Además, muchos incluyen perfiles específicos por género para afinar aún más el resultado.",
+      "faq_q4_es": "¿Un limitador o asistente con IA sustituye a un ingeniero de mastering?",
+      "faq_a4_es": "No del todo. Herramientas como smart:limit te dejan un resultado muy sólido y listo para plataformas de streaming, ideal para maquetas, lanzamientos independientes o sesiones con poco presupuesto. Sin embargo, un ingeniero de mastering aporta una sala tratada, experiencia y un oído externo que marcan la diferencia en lanzamientos comerciales importantes.",
+      "faq_q5_es": "¿Cuánto cuestan los plugins con IA para producir?",
+      "faq_a5_es": "Los plugins sueltos de una sola función (como smart:EQ 4, smart:limit, MIXVAULT o Trash) suelen costar entre 50 € y 130 € (o dólares), aunque a menudo bajan de precio en ofertas. Las suites completas con varios módulos, como iZotope Neutron 5, rondan los 200 € – 250 € en su versión completa. Casi todas las marcas ofrecen versiones de prueba gratuitas de 7 a 14 días para que los pruebes en tus proyectos antes de pagar.",
       "specs": []
     },
     "datePublished": "2025-08-29",
@@ -3222,10 +3222,10 @@
           "Clean, intuitive interface with minimal learning curve"
         ],
         "pros_es": [
-          "El balance espectral con IA corrige problemas de mezcla en segundos",
-          "La detección de enmascaramiento multipista ahorra horas de solo",
-          "El aprendizaje por perfiles se adapta a cualquier instrumento o género",
-          "Interfaz limpia e intuitiva con mínima curva de aprendizaje"
+          "Balance espectral con IA: Corrige resonancias y desequilibrios tonales en segundos.",
+          "Control entre varias pistas: Detecta el enmascaramiento entre canales y te evita tener que ir poniendo pistas en solo una por una.",
+          "Perfiles por instrumento y género: Se adapta bien tanto a pistas sueltas como a grupos o buses completos.",
+          "Interfaz clara y rápida: Es muy fácil de entender desde que lo abres por primera vez."
         ],
         "cons": [
           "Single-function plugin — only handles EQ tasks",
@@ -3234,11 +3234,12 @@
           "Latency makes it awkward for live tracking"
         ],
         "cons_es": [
-          "Plugin de función única — solo maneja tareas de EQ",
-          "Las sugerencias de IA a veces necesitan ajuste manual",
-          "Precio más alto que plugins de EQ básicos",
-          "La latencia lo incomoda para grabar en directo"
-        ]
+          "Solo hace ecualización: No incluye compresor ni otras herramientas de mezcla.",
+          "Requiere retoques manuales: La IA te da un gran punto de partida, pero casi siempre conviene ajustar un poco a oído.",
+          "Más caro que un EQ normal: Su precio es alto comparado con ecualizadores tradicionales.",
+          "Introduce latencia: No es cómodo para grabar instrumentos o voces en tiempo real con el plugin encendido."
+        ],
+        "score": 9.3
       },
       {
         "name": "iZotope Neutron 5",
@@ -3250,10 +3251,10 @@
           "Sculptor module shapes tone without traditional EQ"
         ],
         "pros_es": [
-          "8 módulos en un plugin cubren la mayoría de tareas de mezcla",
-          "El Mix Assistant identifica conflictos de frecuencia automáticamente",
-          "El módulo Unmask crea espacio entre pistas competidoras",
-          "El módulo Sculptor moldea el tono sin EQ tradicional"
+          "8 módulos en un solo plugin: Cubre prácticamente todo lo que necesitas para mezclar sin cambiar de ventana.",
+          "Mix Assistant: Detecta automáticamente dónde chocan las frecuencias entre instrumentos.",
+          "Módulo Unmask: Abre espacio al instante entre dos pistas que se pisan (por ejemplo, voz y guitarras o bombo y bajo).",
+          "Módulo Sculptor: Moldea el carácter y el tono del sonido de forma dinámica sin usar un ecualizador normal."
         ],
         "cons": [
           "Steep learning curve with so many modules",
@@ -3262,11 +3263,12 @@
           "Resource-heavy on older systems"
         ],
         "cons_es": [
-          "Curva de aprendizaje pronunciada con tantos módulos",
-          "Las sugerencias de IA pueden sonar sobre-procesadas si se exageran",
-          "Se requiere versión avanzada para el conjunto completo de funciones",
-          "Pesado en sistemas antiguos"
-        ]
+          "Lleva tiempo dominarlo: Al tener tantos módulos y controles, cuesta agarrarle la mano al principio.",
+          "Puede pasarse de rosca: Si aplicas los ajustes de la IA al 100%, la mezcla puede sonar artificial o sobreprocesada.",
+          "Funciones recortadas en la versión básica: Necesitas la edición completa para tener todos los módulos.",
+          "Consume bastante CPU: Puede ir lento en ordenadores con algunos años."
+        ],
+        "score": 9.4
       },
       {
         "name": "Mastering The Mix MIXVAULT",
@@ -3278,10 +3280,10 @@
           "Fixed phase-stable bands keep transients sharp and low end tight"
         ],
         "pros_es": [
-          "La interfaz 3D inmersiva hace el EQ intuitivo y visual",
-          "Los Smart Presets analizan tu audio para un punto de partida personalizado",
-          "Cada movimiento se iguala en nivel para escuchar cambios tonales reales",
-          "Las bandas fijas de fase estable mantienen transitorios nítidos y bajo definido"
+          "Interfaz 3D muy visual: Hace que ecualizar sea mucho más intuitivo si prefieres guiarte por el oído y la vista en lugar de gráficos clásicos.",
+          "Smart Presets: Analiza tu audio para darte un punto de partida adaptado a tu tema.",
+          "Compensación automática de volumen: Iguala el nivel en cada ajuste para que no te engañe el cambio de volumen al comparar.",
+          "Bandas de fase estable: Mantiene los transitorios limpios y los graves bien definidos sin emborronar el sonido."
         ],
         "cons": [
           "Single-purpose plugin — only handles EQ tasks",
@@ -3290,10 +3292,9 @@
           "3D view hides precise numeric values"
         ],
         "cons_es": [
-          "Plugin de función única — solo maneja tareas de EQ",
-          "La interfaz inmersiva puede sentirse poco familiar al principio",
-          "No incluye compresión multibanda ni limitación",
-          "La vista 3D oculta los valores numéricos"
+          "Solo sirve para ecualizar: No trae compresión multibanda ni limitador.",
+          "Cuesta acostumbrarse al principio: Su vista en 3D es muy distinta a cualquier otro ecualizador.",
+          "Sin números exactos en la vista 3D: No ves los valores exactos de frecuencia o ganancia mientras mueves los controles en 3D."
         ]
       },
       {
@@ -3306,10 +3307,10 @@
           "Transparent limiting preserves mix dynamics"
         ],
         "pros_es": [
-          "La orientación a LUFS en tiempo real se adapta a tu material",
-          "Ajuste de ganancia automático antes del limitador",
-          "Presets de loudness para plataformas de streaming",
-          "Limitación transparente preserva la dinámica de la mezcla"
+          "Ajuste automático a objetivos de LUFS: Se adapta solo a la dinámica de tu mezcla.",
+          "Ganancia automática de entrada: Ajusta el nivel previo al limitador para que no tengas que hacerlo a mano.",
+          "Perfiles para plataformas de streaming: Trae referencias listas para Spotify, Apple Music, YouTube, etc.",
+          "Limitación limpia: Respeta bastante bien la pegada y la dinámica original de la mezcla."
         ],
         "cons": [
           "Only handles limiting — no other mastering tasks",
@@ -3318,10 +3319,10 @@
           "Heavy limiting dulls transients on acoustic mixes"
         ],
         "cons_es": [
-          "Solo maneja limitación — no otras tareas de mastering",
-          "Menos control que configuraciones manuales de limitador",
-          "Disponibilidad centrada en Plugin Boutique",
-          "Limitar fuerte apaga transitorios en mezclas acústicas"
+          "Es solo un limitador: No sustituye a una cadena completa de mastering.",
+          "Menos control fino: Da menos margen de ajuste manual que otros limitadores clásicos.",
+          "Poca variedad de tiendas: Se vende principalmente a través de Plugin Boutique.",
+          "Aplasta temas acústicos si lo aprietas mucho: Si buscas un volumen muy alto, puede apagar los transitorios en música orgánica o acústica."
         ]
       },
       {
@@ -3334,10 +3335,10 @@
           "Clean UI despite deep parameter control"
         ],
         "pros_es": [
-          "Distorsión, convolución y procesamiento multibanda en uno",
-          "Enorme biblioteca de presets para diseño sonoro creativo",
-          "Algoritmos de waveshaping van de sutil a extremo",
-          "UI limpia a pesar del control profundo de parámetros"
+          "Distorsión, convolución y multibanda en uno: Te permite destrozar o dar carácter a cualquier sonido desde una sola ventana.",
+          "Librería gigante de presets: Ideal para encontrar ideas rápidas de diseño sonoro.",
+          "Muy versátil: Sus motores de saturación van desde un toque sutil y cálido hasta distorsión extrema.",
+          "Interfaz ordenada: Es fácil de manejar a pesar de la cantidad de parámetros que tiene."
         ],
         "cons": [
           "Not useful for transparent mixing tasks",
@@ -3346,17 +3347,17 @@
           "No mix knob on some legacy modules"
         ],
         "cons_es": [
-          "No útil para tareas de mezcla transparentes",
-          "Pesado en CPU con múltiples bandas activas",
-          "Puede distorsionar en exceso si no se tiene cuidado",
-          "Algunos módulos clásicos no traen mezcla"
+          "No sirve para mezclas limpias: Es un plugin creativo y agresivo, no una herramienta transparente.",
+          "Exigente con el procesador: Consume bastante CPU cuando activas varias bandas a la vez.",
+          "Fácil pasarse de distorsión: Si no mides bien la cantidad, puede ensuciar demasiado la mezcla.",
+          "Algunos módulos clásicos no tienen control Dry/Wet: No todos los algoritmos antiguos permiten mezclar la señal limpia con la procesada."
         ]
       }
     ],
     "comparison": {
       "headers": [
-        "Sonible smart:EQ 4",
         "iZotope Neutron 5",
+        "Sonible smart:EQ 4",
         "Mastering The Mix MIXVAULT",
         "Sonible smart:limit",
         "iZotope Trash"
@@ -3364,67 +3365,59 @@
       "rows": [
         {
           "label": "Best For",
-          "val": "EQ across all mixing sessions",
-          "val3": "Matching your mix to a reference",
-          "val4": "Final limiting with intelligent LUFS",
-          "val5": "Creative distortion and sound design",
           "label_es": "Ideal para",
-          "val_es": "EQ en todas las sesiones de mezcla",
-          "val3_es": "Igualar tu mezcla con una referencia",
-          "val4_es": "Limitación final con LUFS inteligente",
-          "val5_es": "Distorsión creativa y diseño sonoro",
-          "val1": "Individual track mixing assistance",
-          "val1_es": "Asistencia de mezcla por pista",
-          "val2": "Fast, repeatable mix decisions",
-          "val2_es": "Decisiones de mezcla rápidas y repetibles"
+          "val1": "Fast, repeatable mix decisions",
+          "val1_es": "Decisiones de mezcla rápidas y repetibles",
+          "val": "Quick EQ in any session",
+          "val_es": "Ecualización rápida en cualquier sesión",
+          "val3": "Shape tonal balance visually",
+          "val3_es": "Moldear el balance tonal de forma visual",
+          "val4": "Final limiting with LUFS targets",
+          "val4_es": "Limitación final con objetivos de LUFS",
+          "val5": "Creative distortion and sound design",
+          "val5_es": "Distorsión creativa y diseño sonoro"
         },
         {
           "label": "Type",
-          "val": "Smart EQ",
-          "val3": "Immersive 3D EQ",
-          "val4": "Smart Limiter",
-          "val5": "Distortion & Saturation",
           "label_es": "Tipo",
-          "val_es": "EQ Inteligente",
-          "val3_es": "EQ 3D Inmersivo",
-          "val4_es": "Limitador Inteligente",
-          "val5_es": "Distorsión y Saturación",
-          "val1": "Mixing Suite",
-          "val1_es": "Suite de Mezcla",
-          "val2": "AI mixing suite (8 modules)",
-          "val2_es": "Suite de mezcla con IA (8 módulos)"
+          "val1": "AI mixing suite (8 modules)",
+          "val1_es": "Suite de mezcla con IA (8 módulos)",
+          "val": "Smart EQ",
+          "val_es": "Ecualizador inteligente",
+          "val3": "Visual 3D EQ",
+          "val3_es": "Ecualizador 3D visual",
+          "val4": "Smart limiter",
+          "val4_es": "Limitador inteligente",
+          "val5": "Distortion and saturation",
+          "val5_es": "Distorsión y saturación"
         },
         {
           "label": "AI Features",
-          "val": "Spectral balancing, multi-track masking detection",
-          "val3": "Reference track tonal matching",
-          "val4": "Real-time loudness adaptation",
-          "val5": "None — waveshaping-based",
           "label_es": "Funciones IA",
-          "val_es": "Balance espectral, detección de enmascaramiento multipista",
-          "val3_es": "Comparación tonal con pista de referencia",
-          "val4_es": "Adaptación de loudness en tiempo real",
-          "val5_es": "Ninguna — basado en waveshaping",
-          "val1": "Mix Assistant, Unmask, module suggestions",
-          "val1_es": "Asistente de mezcla, Unmask, sugerencias de módulos",
-          "val2": "Masking detection, automatic EQ and balance",
-          "val2_es": "Detección de enmascaramiento, EQ y balance automáticos"
+          "val1": "Masking detection, automatic EQ and balance",
+          "val1_es": "Detección de enmascaramiento, EQ y balance automáticos",
+          "val": "Spectral balancing and hierarchical track control",
+          "val_es": "Balance espectral y control jerárquico entre pistas",
+          "val3": "Audio analysis and tonal Smart Presets",
+          "val3_es": "Análisis de audio y Smart Presets tonales",
+          "val4": "Automatic gain and LUFS target matching",
+          "val4_es": "Ajuste automático de ganancia y límite de LUFS",
+          "val5": "Audio analysis with distortion suggestions",
+          "val5_es": "Análisis de audio con sugerencias de distorsión"
         },
         {
-          "label": "Tracks",
-          "val": "Multi-track analysis",
-          "val3": "Master bus",
+          "label": "Typical Use",
+          "label_es": "Uso habitual",
+          "val1": "Individual tracks and buses",
+          "val1_es": "Pistas individuales y buses",
+          "val": "Individual tracks and groups (multitrack)",
+          "val_es": "Pistas individuales y grupos (multipista)",
+          "val3": "Mix bus or individual tracks",
+          "val3_es": "Bus de mezcla o pistas individuales",
           "val4": "Master bus",
-          "val5": "Per-instance",
-          "label_es": "Pistas",
-          "val_es": "Análisis multipista",
-          "val3_es": "Bus principal",
-          "val4_es": "Bus principal",
-          "val5_es": "Por instancia",
-          "val1": "Single or multi-track",
-          "val1_es": "Individual o multipista",
-          "val2": "Multi-track",
-          "val2_es": "Multipista"
+          "val4_es": "Bus máster",
+          "val5": "Individual tracks",
+          "val5_es": "Pistas individuales"
         }
       ]
     }
