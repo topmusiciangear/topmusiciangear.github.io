@@ -2512,8 +2512,8 @@
     "rating": 4.8,
     "reviews": 2345,
     "badge": "premium",
-    "desc": "The ultimate compressor plug-in. 14 compression styles from transparent mastering control to aggressive pumping. Character modes with analog saturation, Dolby Atmos support, and advanced side-chain EQ. Everything you need in one elegant compressor. It covers opto warmth, VCA punch and FET bite.",
-    "desc_es": "El compresor definitivo. 14 estilos de compresión desde control transparente de masterización hasta pumping agresivo. Modos Character con saturación analógica, soporte Dolby Atmos y EQ de side-chain avanzado. Todo lo que necesitas en un elegante compresor. Cubre calidez opto, pegada VCA y mordiente FET.",
+    "desc": "Clean and versatile compressor with 14 styles ranging from soft leveling to aggressive punch. It includes specific modes for voice, Character analog saturation, advanced sidechain equalizer and Dolby Atmos support with a very clear interface.",
+    "desc_es": "Compresor limpio y versátil con 14 estilos que van desde nivelación suave hasta pegada agresiva. Incluye modos específicos para voz, saturación analógica Character, ecualizador de sidechain avanzado y soporte Dolby Atmos con una interfaz muy clara.",
     "img": "img/products/8ffea44740.webp",
     "stores": {
       "pluginboutique": "https://www.pluginboutique.com/product/2-Effects/8-Compressor/16644-Pro-C-3?a_aid=6a01e859cbe1a",
@@ -17673,8 +17673,8 @@
     "rating": 4.7,
     "reviews": 1200,
     "badge": "",
-    "desc": "Two separate plugins for vocal doubling: Thicken adds body and weight, Widen spreads across stereo field. Natural-sounding vocal doubles without multiple takes. Algorithmic processing replicates the subtle timing and pitch variations of real stacked vocals, avoiding the metallic artifacts of simple pitch shifting.",
-    "desc_es": "Dos plugins separados para doblaje vocal: Thicken agrega cuerpo y peso, Widen extiende por el campo estéreo. Dobles vocales que suenan naturales sin múltiples tomas. El procesamiento algorítmico replica las variaciones de tiempo y afinación de voces apiladas reales, evitando artefactos metálicos del pitch-shift simple.",
+    "desc": "Two dedicated plugins for creating realistic vocal doubles without recording extra takes: Thicken brings body in the center and Widen opens the voice in stereo. It replicates the natural variations of time and tuning avoiding the usual metallic sound.",
+    "desc_es": "Dos plugins dedicados para crear dobles vocales realistas sin grabar tomas extra: Thicken aporta cuerpo en el centro y Widen abre la voz en estéreo. Replica las variaciones naturales de tiempo y afinación evitando el sonido metálico habitual.",
     "img": "img/products/1bcc3a09df.webp",
     "stores": {
       "pluginboutique": "https://www.pluginboutique.com/product/2-Effects/54-Vocal-Processing/5373-VoxDoubler?a_aid=6a01e859cbe1a",
@@ -33219,12 +33219,12 @@
       "pluginboutique": "https://www.pluginboutique.com/product/81-Bundles/84-Mix-Master/17933-RePitch-2-Standard-VocAlign-7-Pro-Bundle",
       "gear4music": "https://www.gear4music.com/Recording-and-Computers/Synchro-Arts-RePitch-2-Standard-VocAlign-Pro-Bundle/7MWH"
     },
-    "desc": "Complete vocal production bundle: natural pitch correction and industry-standard timing alignment in one package. RePitch edits pitch, timing and formants with precision, while VocAlign aligns doubles, harmonies and ad-libs to the lead in seconds, saving hours of manual work on dense vocal stacks.",
+    "desc": "Complete vocal editing package that unites natural tuning and automatic synchronization. RePitch 2 corrects pitch and formants with total transparency, while VocAlign 7 adjusts the time of choruses and doubles against the main voice in seconds.",
     "rating": 4.5,
     "reviews": 60,
     "badge": "bundle",
     "img": "img/products/4956e5c2f5.webp",
-    "desc_es": "Paquete completo de producción vocal: corrección de afinación natural y alineación temporal estándar del sector en un solo paquete. RePitch edita tono, timing y formantes con precisión, y VocAlign alinea dobles, armonías y ad-libs a la voz principal en segundos, ahorrando horas de edición.",
+    "desc_es": "Paquete completo de edición vocal que une afinación natural y sincronización automática. RePitch 2 corrige tono y formantes con total transparencia, mientras que VocAlign 7 ajusta el tiempo de coros y dobles frente a la voz principal en segundos.",
     "title_es": "Synchro Arts RePitch 2 Standard + VocAlign 7 Pro Bundle",
     "score": 9.1,
     "bestFor": {
@@ -33325,10 +33325,10 @@
       "musicstore": "https://www.musicstore.com/en_OE/EUR/iZotope-Nectar-4-Advanced-License-Code/art-PCM0017758-000"
     },
     "image": "img/products/6af08b4f81.webp",
-    "desc": "Complete AI-assisted vocal chain: Vocal Assistant, Auto-Level, Voices layering and Backer for polished, mix-ready vocals. Thirteen vocal modules sit behind a Vocal Assistant that sets EQ, compression and de-essing, while Auto-Level rides gain before processing and inter-plugin communication keeps the voice seated in the mix.",
+    "desc": "Complete vocal suite with 13 modules and artificial intelligence. It brings together Vocal Assistant to set up equalization, compression and de-esser, Auto-Level to level the volume instantly, and the Voices and Backer tools to create harmonies and choruses.",
     "title": "iZotope Nectar 4 Advanced",
     "img": "img/products/6af08b4f81.webp",
-    "desc_es": "Cadena vocal completa asistida por IA: Vocal Assistant, Auto-Level, la capa Voices y Backer para voces pulidas y listas para la mezcla. Trece módulos vocales se apoyan en un Asistente Vocal que ajusta EQ, compresión y de-essing, y Auto-Level nivela la ganancia antes de procesar.",
+    "desc_es": "Suite vocal completa con 13 módulos e inteligencia artificial. Reúne Vocal Assistant para configurar ecualización, compresión y de-esser, Auto-Level para nivelar el volumen al instante, y las herramientas Voices y Backer para crear armonías y coros.",
     "title_es": "iZotope Nectar 4 Advanced",
     "score": 9,
     "bestFor": {
