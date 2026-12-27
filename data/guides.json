@@ -75574,7 +75574,79 @@
       "live-sound-pa",
       "stage-wireless",
       "active-vs-passive-pa"
-    ]
+    ],
+    "comparison": {
+      "headers": [
+        "Radial J48 MK2",
+        "Rupert Neve Designs RNDI"
+      ],
+      "rows": [
+        {
+          "label": "Best For",
+          "label_es": "Ideal para",
+          "val": "Clean and versatile DI for almost everything",
+          "val_es": "Caja DI limpia y versátil para casi todo",
+          "val2": "Analog character and speaker outputs",
+          "val2_es": "Carácter analógico y salidas de altavoz"
+        },
+        {
+          "label": "Type",
+          "label_es": "Tipo",
+          "val": "Active (48V phantom)",
+          "val_es": "Activa (48V phantom)",
+          "val2": "Active (48V phantom)",
+          "val2_es": "Activa (48V phantom)"
+        },
+        {
+          "label": "Connectivity",
+          "label_es": "Conectividad",
+          "val": "1/4\" input + Thru, XLR output",
+          "val_es": "Entrada 1/4\" + Thru, salida XLR",
+          "val2": "1/4\" input + Thru, XLR output",
+          "val2_es": "Entrada 1/4\" + Thru, salida XLR"
+        },
+        {
+          "label": "Response",
+          "label_es": "Respuesta",
+          "val": "20 Hz - 20 kHz (linear up to 40 kHz)",
+          "val_es": "20 Hz – 20 kHz (lineal hasta 40 kHz)",
+          "val2": "Flat from 5 Hz to over 90 kHz",
+          "val2_es": "Plana de 5 Hz a más de 90 kHz"
+        },
+        {
+          "label": "Max Level",
+          "label_es": "Nivel máximo",
+          "val": "Up to 9 V (+10 dBu)",
+          "val_es": "Hasta 9 V (+10 dBu)",
+          "val2": "Instrument up to +20.5 dBu / Speaker up to +41.5 dBu (1,000 W)",
+          "val2_es": "Instrumento hasta +20,5 dBu / Altavoz hasta +41,5 dBu (1.000 W)"
+        },
+        {
+          "label": "Controls",
+          "label_es": "Controles",
+          "val": "-15 dB pad, polarity reverse, ground lift, 80 Hz filter, Merge",
+          "val_es": "Pad -15 dB, inversor de polaridad, ground lift, filtro 80 Hz, Merge",
+          "val2": "Ground lift and speaker/instrument level selector",
+          "val2_es": "Ground lift y selector de nivel altavoz/instrumento"
+        },
+        {
+          "label": "Output Impedance",
+          "label_es": "Impedancia de salida",
+          "val": "Low",
+          "val_es": "Baja",
+          "val2": "Below 40 ohms",
+          "val2_es": "Inferior a 40 ohmios"
+        },
+        {
+          "label": "Weight",
+          "label_es": "Peso",
+          "val": "612 g",
+          "val_es": "612 g",
+          "val2": "816 g",
+          "val2_es": "816 g"
+        }
+      ]
+    }
   },
   {
     "id": "jbl-vs-kali",
