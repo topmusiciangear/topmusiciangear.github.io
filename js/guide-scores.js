@@ -948,9 +948,9 @@ var GUIDE_SCORES = {
   "Shure PSM300": 9.3
  },
  "fabfilter-vs-ozone": {
-  "FabFilter Paquete Total": 9.7,
-  "FabFilter Total Bundle": 9.7,
-  "iZotope Ozone 12 Advanced": 9.7
+  "FabFilter Paquete Total": 9.6,
+  "FabFilter Total Bundle": 9.6,
+  "iZotope Ozone 12 Advanced": 9.5
  },
  "fender-bass-guide": {
   "Fender American Ultra II Precision Bass": 9.8,

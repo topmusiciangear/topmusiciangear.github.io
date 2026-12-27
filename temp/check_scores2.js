@@ -1,16 +1,24 @@
-const https = require('https');
-https.get('https://raw.githubusercontent.com/topmusiciangear/topmusiciangear.github.io/main/guides/j48-vs-rndi_es.html', (r) => {
-  let d = '';
-  r.on('data', c => d += c);
-  r.on('end', () => {
-    // Search for 9.4 or 9.5
-    const matches = d.match(/9\.[45]/g);
-    console.log('9.4/9.5 matches:', matches);
-    // Search for "Nota" or "Score" badge
-    const badge = d.match(/Nota[^<]*9\.[45]|Score[^<]*9\.[45]/g);
-    console.log('Badge matches:', badge);
-    // Find rating rows
-    const rating = d.match(/rating-num">[0-9.]+/g);
-    console.log('Rating num:', rating);
-  });
-});
+const fs = require('fs');
+let h = fs.readFileSync('guides/fabfilter-vs-ozone_es.html', 'utf8');
+
+// Buscar el bloque de veredicto pros/cons (VPC) que contiene los scores
+const idx = h.indexOf('verdictProsCons') !== -1 ? h.indexOf('verdictProsCons') : -1;
+console.log('verdictProsCons encontrado en:', idx);
+
+// Buscar el JSON embebido __VPC__
+const vpcIdx = h.indexOf('__VPC__');
+if (vpcIdx > -1) {
+  console.log('--- __VPC__ encontrado ---');
+  console.log(h.slice(vpcIdx, vpcIdx + 2000));
+} else {
+  // Buscar el bloque de datos del veredicto
+  const dataIdx = h.indexOf('data-vpc');
+  console.log('data-vpc encontrado en:', dataIdx);
+  
+  // Buscar 'score' en el JSON embebido
+  const scoreIdx = h.indexOf('"score"');
+  if (scoreIdx > -1) {
+    console.log('--- "score" encontrado ---');
+    console.log(h.slice(Math.max(0, scoreIdx - 200), scoreIdx + 200));
+  }
+}

@@ -1,22 +1,31 @@
-const https = require('https');
-https.get('https://raw.githubusercontent.com/topmusiciangear/topmusiciangear.github.io/main/guides/j48-vs-rndi_es.html', (r) => {
-  let d = '';
-  r.on('data', c => d += c);
-  r.on('end', () => {
-    // Find the product cards section
-    const start = d.indexOf('¿Qué productos hay en esta guía?');
-    const end = d.indexOf('</div>', start + 1000);
-    if (start > 0) {
-      const section = d.slice(start, end + 1000);
-      // Find score badges in this section
-      const badges = section.match(/guide-product-card-rating-num">[0-9.]+/g);
-      console.log('Product card badges:', badges);
-    }
-    // Also search for "Nuestra nota"
-    const nota = d.match(/Nuestra nota[^<]*9\.[45]/g);
-    console.log('Nuestra nota:', nota);
-    // Find aria-label with score
-    const aria = d.match(/aria-label="[^"]*9\.[45][^"]*"/g);
-    console.log('Aria labels:', aria);
-  });
+const fs = require('fs');
+let h = fs.readFileSync('guides/fabfilter-vs-ozone_es.html', 'utf8');
+
+// Buscar el bloque de veredicto pros/cons renderizado
+// Las guías de duelo muestran los pros/cons con classes específicas
+const vpcPatterns = [
+  'guide-verdict-pros',
+  'guide-verdict-cons',
+  'verdict-pros',
+  'verdict-cons',
+  'vpc-'
+];
+
+vpcPatterns.forEach(pattern => {
+  const idx = h.indexOf(pattern);
+  if (idx > -1) {
+    console.log('--- Patrón encontrado:', pattern, 'en posición', idx, '---');
+    console.log(h.slice(idx, idx + 500).replace(/\n/g, ' '));
+    console.log('');
+  }
 });
+
+// Buscar el score en el contexto de las secciones de producto
+const sectionsIdx = h.indexOf('guide-section');
+if (sectionsIdx > -1) {
+  const section = h.slice(sectionsIdx, sectionsIdx + 5000);
+  const scoreMatch = section.match(/(\d\.\d)/g);
+  if (scoreMatch) {
+    console.log('Scores encontrados en secciones:', scoreMatch);
+  }
+}

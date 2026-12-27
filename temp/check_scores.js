@@ -1,8 +1,19 @@
-const fs=require('fs');
-const products=JSON.parse(fs.readFileSync('C:\\Users\\Daniel\\projects\\topmusiciangear\\data\\products.json'));
-const scores=JSON.parse(fs.readFileSync('C:\\Users\\Daniel\\projects\\topmusiciangear\\js\\guide-scores.js','utf8').match(/"tuners-bass-guitar":\s*({[\s\S]*?})\n  }/)[1]);
-console.log('products');
-[9003,9004,98,9005,9006,9001,61,9007,9008].forEach(id=>{
-  const p=products.find(x=>x.id===id);
-  console.log(id, p.title);
-});
+const fs = require('fs');
+let h = fs.readFileSync('guides/fabfilter-vs-ozone_es.html', 'utf8');
+
+// Buscar todas las clases que contengan 'score' o 'badge'
+const scoreClasses = h.match(/class="[^"]*score[^"]*"/gi) || [];
+const badgeClasses = h.match(/class="[^"]*badge[^"]*"/gi) || [];
+console.log('Clases con score:', scoreClasses.length);
+scoreClasses.slice(0, 5).forEach(c => console.log(c));
+console.log('');
+console.log('Clases con badge:', badgeClasses.length);
+badgeClasses.slice(0, 5).forEach(c => console.log(c));
+console.log('');
+
+// Buscar el contexto de '9.6' (nuevo score de FabFilter)
+const idx96 = h.indexOf('9.6');
+if (idx96 > -1) {
+  console.log('--- Contexto de 9.6 ---');
+  console.log(h.slice(Math.max(0, idx96 - 150), idx96 + 100).replace(/\n/g, ' '));
+}
