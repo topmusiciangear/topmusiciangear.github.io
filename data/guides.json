@@ -13657,14 +13657,14 @@
     "category": "plugins",
     "metaDesc": "RX 12, Smooth Operator Pro, Sonible smart:deess, Acon Restoration Suite 2 and Zynaptiq Unveil: the top audio repair and noise restoration plugins for professional studios.",
     "metaDesc_es": "RX 12, Smooth Operator Pro, smart:deess, Acon Restoration 2 y Zynaptiq Unveil: mejores plugins de reparación de audio para estudios.",
-    "intro": "Bad audio is an inevitable reality. Recordings often have background noise, harsh resonances, excess reverb, or clicks that ruin otherwise perfect takes. These plugins solve those problems with surgical precision. These are the ones I believe in and that some professional engineers trust: iZotope RX 12 Standard for spectral repair, Waves Clarity Vx Pro for real-time AI voice isolation, Sonible smart:deess for intelligent de-essing, Acon Digital Restoration Suite 2 as an affordable cleanup option, and Zynaptiq Unveil for rescuing overly reverberant audio.",
-    "intro_es": "El mal audio es una realidad inevitable. Las grabaciones suelen tener ruido de fondo, resonancias estridentes, exceso de reverberación o clics que arruinan tomas que de otro modo serían perfectas. Estos plugins solucionan esos problemas con precisión quirúrgica. Estos son en los que yo creo y en los que confían algunos ingenieros profesionales: iZotope RX 12 Standard para reparación espectral, Waves Clarity Vx Pro para aislamiento de voz por IA en tiempo real, Sonible smart:deess para un de-essing inteligente, Acon Digital Restoration Suite 2 como una opción de limpieza económica y Zynaptiq Unveil para rescatar audios con demasiado eco.",
+    "intro": "Even in a well-set-up studio, background noises, clicks, annoying ess sounds or too much room echo appear in the takes. These plugins let you clean and rescue the audio without it sounding artificial: iZotope RX 11 Standard for spectral restoration, Waves Clarity Vx Pro for isolating vocals in real time, Sonible smart:deess for smoothing sibilance, Acon Digital Restoration Suite 2 if you are looking for something complete without spending much and Zynaptiq Unveil for eliminating unwanted reverberation.",
+    "intro_es": "Incluso en un estudio bien montado aparecen ruidos de fondo, clics, eses molestas o demasiado eco de sala en las tomas. Estos plugins te permiten limpiar y rescatar el audio sin que suene artificial: iZotope RX 11 Standard para restauración espectral, Waves Clarity Vx Pro para aislar voces en tiempo real, Sonible smart:deess para suavizar sibilancias, Acon Digital Restoration Suite 2 si buscas algo completo sin gastar mucho y Zynaptiq Unveil para eliminar reverberación indeseada.",
     "sections": [
       {
-        "heading": "iZotope RX 12 Standard: The Spectral Repair Tool That Rescues Unsalvageable Recordings",
-        "heading_es": "iZotope RX 12 Standard: la herramienta de reparación espectral que rescata grabaciones insalvables",
-        "content": "<p><strong>RX 12 is the industry standard for audio repair.</strong> Its spectral editor lets you see and remove noise, clicks, hums, and reverbs that are impossible to fix with traditional EQ or gating. The dialogue de-noise, music rebalance, and de-reverb modules handle problems that would otherwise require re-recording.</p><p>The learning curve is real. RX is not a one-knob plugin: you need to understand spectral editing to use it effectively. But for engineers who fix audio daily, RX 12 is indispensable. If you can only buy one restoration plugin, this is it.</p>",
-        "content_es": "<p><strong>RX 12 es el estándar de la industria para reparación de audio.</strong> Su editor espectral te permite ver y eliminar ruido, clics, zumbidos y reverbs que son imposibles de arreglar con EQ tradicional o compuertas. Los módulos de diálogo de-noise, rebalanceo musical y de-reverb resuelven problemas que de otro modo requerirían regrabación.</p><p>La curva de aprendizaje es considerable. RX no es un plugin de una perilla: necesitas entender la edición espectral para usarlo eficazmente. Pero para ingenieros que arreglan audio a diario, RX 12 es indispensable. Si solo puedes comprar un plugin de restauración, este es.</p>",
+        "heading": "iZotope RX 11 Standard: the spectral editor that rescues difficult recordings",
+        "heading_es": "iZotope RX 11 Standard: el editor espectral que rescata grabaciones difíciles",
+        "content": "<p><strong>RX 11 Standard is the industry standard for repairing audio.</strong> Its spectral editor lets you see and erase noises, clicks, hums and reverberations on screen that would be impossible to clean with a normal EQ or a noise gate. Its modules for dialogue, reverb elimination and track separation (Music Rebalance) save takes that you would otherwise have to re-record.</p><p>That said, it takes time to master. RX is not a one-knob plugin: you need to learn to read the spectrogram to get the most out of it. But if you edit or clean audio daily, it is an essential tool. If you are only going to invest in one restoration suite, this is the most complete one.</p>",
+        "content_es": "<p><strong>RX 11 Standard es el estándar del sector para reparar audio.</strong> Su editor espectral te permite ver en pantalla y borrar ruidos, clics, zumbidos y reverberaciones que serían imposibles de limpiar con un ecualizador normal o una puerta de ruido. Sus módulos para diálogos, eliminación de reverb y separación de pistas (Music Rebalance) salvan tomas que de otro modo tocaría volver a grabar.</p><p>Eso sí, lleva tiempo dominarlo. RX no es un plugin de una sola perilla: necesitas aprender a leer el espectrograma para sacarle todo el partido. Pero si editas o limpias audio a diario, es una herramienta indispensable. Si solo vas a invertir en una suite de restauración, esta es la más completa.</p>",
         "pros": [
           "Industry standard for spectral repair and restoration",
           "Dialogue de-noise, music rebalance, de-reverb, de-ess",
@@ -13697,10 +13697,10 @@
         "specs": {}
       },
       {
-        "heading": "Sonible smart:deess: The AI De-Esser That Listens Before It Acts",
+        "heading": "Sonible smart:deess: the AI de-esser that listens before acting",
         "heading_es": "Sonible smart:deess: el de-esser con IA que escucha antes de actuar",
-        "content": "<p><strong>Sonible smart:deess uses a neural network to analyze incoming audio and identify sibilance, plosives, and other harsh phonemes.</strong> It then applies targeted reduction only where needed, preserving the natural character of the voice. The AI processing adjusts settings automatically based on the source material.</p><p>The difference from a traditional de-esser is precision. Traditional de-essers reduce a fixed frequency range, which can dull the voice. Sonible smart:deess identifies the exact start and end points of each sibilant event and processes only those moments. For dialogue, vocals, and podcast production, it delivers natural results with minimal effort.</p><p>If you want to see more options, take a look at <a class=\"guide-link-btn\" href=\"/guides/ai-tools-plugins.html\">Best AI Tools for Music Production</a></p>",
-        "content_es": "<p><strong>Sonible smart:deess usa una red neuronal para analizar el audio entrante e identificar sibilancia, plosivos y otros sonidos duros.</strong> Luego aplica reducción dirigida solo donde es necesario, preservando el carácter natural de la voz. El procesamiento con IA ajusta la configuración automáticamente según la fuente.</p><p>La diferencia con un de-esser tradicional es la precisión. Los de-essers tradicionales reducen un rango de frecuencia fijo, lo que puede apagar la voz. Sonible smart:deess identifica los puntos exactos de inicio y fin de cada evento sibilante y procesa solo esos momentos. Para diálogo, voces y producción de podcast, ofrece resultados naturales con mínimo esfuerzo.</p><p>Si quieres ver más opciones, echa un vistazo a <a class=\"guide-link-btn\" href=\"/guides/ai-tools-plugins_es.html\">Mejores herramientas IA para producción musical</a></p>",
+        "content": "<p><strong>Sonible smart:deess uses a neural network to analyze the voice and detect sibilance, plosive consonants and strident sounds.</strong> Instead of always cutting the same way, it applies the reduction only where needed, respecting the brightness and natural character of the singer or voice-over. In addition, the AI adjusts the initial parameters according to the timbre of each voice.</p><p>The big difference compared to a traditional de-esser is its precision. Classic models usually lower a fixed band of highs and end up killing the voice; instead, smart:deess locates the exact start and end of each \"s\" and acts only at that instant. For sung vocals, voice-overs and podcasts, it achieves a natural result with very little effort.</p>",
+        "content_es": "<p><strong>Sonible smart:deess utiliza una red neuronal para analizar la voz y detectar sibilancias, consonantes explosivas y sonidos estridentes.</strong> En lugar de recortar siempre igual, aplica la reducción solo donde hace falta, respetando el brillo y el carácter natural del cantante o locutor. Además, la IA ajusta los parámetros iniciales según el timbre de cada voz.</p><p>La gran diferencia frente a un de-esser tradicional es su precisión. Los modelos clásicos suelen bajar una banda fija de agudos y acaban apagando la voz; en cambio, smart:deess localiza el inicio y el final exacto de cada \"s\" y actúa solo en ese instante. Para voces cantadas, locuciones y podcasts, consigue un resultado natural con muy poco esfuerzo.</p>",
         "pros": [
           "Neural network identifies sibilance and plosives precisely",
           "Targeted reduction: processes only harsh moments",
@@ -13733,10 +13733,10 @@
         "specs": {}
       },
       {
-        "heading": "Acon Digital Acon Restoration Suite 2: Four Tools for Under $100",
-        "heading_es": "Acon Digital Acon Restoration Suite 2: cuatro herramientas por menos de $100",
-        "content": "<p><strong>Acon Restoration Suite 2 includes four specialized tools: DeNoise 2, DeHum 2, DeClick 2, and DeReverb 2.</strong> Each tool targets a specific problem: DeNoise reduces broadband noise, DeHum removes electrical hum and harmonics, DeClick fixes clicks and pops, and DeReverb reduces room reverberation.</p><p>The sound quality is excellent for the price. These are not as advanced as RX 12, but they cover the most common repair tasks. For podcasters, home recordists, and engineers on a budget, Acon Restoration Suite 2 delivers professional results at a fraction of the cost.</p><p>If you want to see more options, take a look at <a class=\"guide-link-btn\" href=\"/guides/best-piano-keyboard-vsts.html\">Best Virtual Piano & Keyboard VSTs</a></p>",
-        "content_es": "<p><strong>Acon Restoration Suite 2 incluye cuatro herramientas especializadas: DeNoise 2, DeHum 2, DeClick 2 y DeReverb 2.</strong> Cada herramienta se enfoca en un problema específico: DeNoise reduce ruido de banda ancha, DeHum elimina zumbido eléctrico y armónicos, DeClick arregla clics y pops, y DeReverb reduce la reverberación de la sala.</p><p>La calidad de sonido es excelente para el precio. No son tan avanzados como RX 12, pero cubren las tareas de reparación más comunes. Para podcasters, grabadores caseros e ingenieros con poco presupuesto, Acon Restoration Suite 2 ofrece resultados profesionales a una fracción del coste.</p><p>Si quieres ver más opciones, echa un vistazo a <a class=\"guide-link-btn\" href=\"/guides/best-piano-keyboard-vsts_es.html\">Mejores VST de piano y teclado virtual</a></p>",
+        "heading": "Acon Digital Restoration Suite 2: four tools for less than $100",
+        "heading_es": "Acon Digital Restoration Suite 2: cuatro herramientas por menos de 100 $",
+        "content": "<p><strong>Acon Digital Restoration Suite 2 brings together four specialized plugins: DeNoise 2, DeHum 2, DeClick 2 and DeReverb 2.</strong> Each one attacks a concrete problem: DeNoise cleans general background noise, DeHum eliminates electrical hum, DeClick erases clicks and crackles, and DeReverb reduces room echo.</p><p>The sound quality surprises for what it costs. It does not reach the level of detail of RX 11, but it solves the most common faults without problems. If you record podcasts, work from a home studio or look to clean your tracks without spending much money, it offers very clean results for a fraction of the price.</p>",
+        "content_es": "<p><strong>Acon Digital Restoration Suite 2 reúne cuatro plugins especializados: DeNoise 2, DeHum 2, DeClick 2 y DeReverb 2.</strong> Cada uno ataca un problema concreto: DeNoise limpia ruido de fondo general, DeHum elimina el zumbido eléctrico, DeClick borra clics y chasquidos, y DeReverb reduce el eco de la sala.</p><p>La calidad de sonido sorprende por lo que cuesta. No llega al nivel de detalle de RX 11, pero resuelve sin problemas los fallos más habituales. Si grabas podcasts, trabajas desde un estudio casero o buscas limpiar tus pistas sin gastar mucho dinero, ofrece resultados muy limpios a una fracción del precio.</p>",
         "pros": [
           "Four tools: DeNoise, DeHum, DeClick, DeReverb",
           "Excellent sound quality for the price",
@@ -13769,10 +13769,10 @@
         "specs": {}
       },
       {
-        "heading": "Waves Clarity Vx Pro: Real-Time AI Noise Isolation for Dialogue",
-        "heading_es": "Waves Clarity Vx Pro: aislamiento de ruido por IA en tiempo real para diálogos",
-        "content": "<p><strong>Waves Clarity Vx Pro is the absolute industry disrupter for noise restoration.</strong> Powered by Waves' advanced Neural Networks, it isolates dialogue from complex background noise — traffic, wind, air conditioning, or even construction — in real time with a single knob. The Pro version offers multi-band processing, allowing post-production engineers to surgically clean specific frequency ranges without introducing the metallic artifacts common in older spectral tools.</p><p>If you want to see more options, take a look at <a class=\"guide-link-btn\" href=\"/guides/fx-plugins.html\">Best Creative Effects Plugins for Production</a></p>",
-        "content_es": "<p><strong>Waves Clarity Vx Pro rompe el molde de la restauración de ruido.</strong> Basado en las redes neuronales avanzadas de Waves, aísla los diálogos de ruidos de fondo complejos — tráfico, viento, aire acondicionado o incluso construcción — en tiempo real con una sola perilla. La versión Pro ofrece procesamiento multibanda, lo que permite a los ingenieros de postproducción limpiar quirúrgicamente rangos de frecuencia específicos sin introducir los artefactos metálicos comunes en las herramientas espectrales más antiguas.</p><p>Si quieres ver más opciones, echa un vistazo a <a class=\"guide-link-btn\" href=\"/guides/fx-plugins_es.html\">Mejores plugins de efectos creativos para producción</a></p>",
+        "heading": "Waves Clarity Vx Pro: AI voice cleaning in real time",
+        "heading_es": "Waves Clarity Vx Pro: limpieza de voz por IA en tiempo real",
+        "content": "<p><strong>Waves Clarity Vx Pro completely changes the way you clean dialogue.</strong> Backed by Waves' neural networks, it separates the voice from complex background noises — like traffic, wind, air conditioning or construction noise — in real time and with a single main knob. In addition, the Pro version adds multiband control to clean specific frequencies without leaving that typical metallic sound of old noise reducers.</p><p>If you want to see more options, take a look at Best creative effects plugins for production.</p>",
+        "content_es": "<p><strong>Waves Clarity Vx Pro cambia por completo la forma de limpiar diálogos.</strong> Apoyado en las redes neuronales de Waves, separa la voz de ruidos de fondo complejos —como tráfico, viento, aire acondicionado o ruido de obra— en tiempo real y con una sola perilla principal. Además, la versión Pro añade control multibanda para limpiar frecuencias concretas sin dejar ese sonido metálico típico de los reductores de ruido antiguos.</p><p>Si quieres ver más opciones, echa un vistazo a Mejores plugins de efectos creativos para producción.</p>",
         "pros": [
           "Real-time noise isolation with a single knob",
           "Multi-band processing for surgical cleaning",
@@ -13805,10 +13805,10 @@
         "specs": {}
       },
       {
-        "heading": "Zynaptiq Unveil: The De-Reverb Processor That Rescues Live Recordings",
-        "heading_es": "Zynaptiq Unveil: el procesador de de-reverb que rescata grabaciones en vivo",
-        "content": "<p><strong>Zynaptiq Unveil is a de-mixing-based de-reverb processor.</strong> Instead of filtering frequencies, it separates the direct sound from the room reflections using phase cancellation. The result is a dramatic reduction of reverb that preserves the clarity and presence of the original performance.</p><p>It is particularly effective on live recordings, podcast interviews, and dialogue captured in reflective rooms. The processing is surgical: you can adjust the amount of reverb removal and the recovery of direct sound. For engineers who rescue recordings made in bad rooms, Zynaptiq Unveil is a specialized but powerful tool.</p>",
-        "content_es": "<p><strong>Zynaptiq Unveil es un procesador de de-reverb basado en-mixing.</strong> En lugar de filtrar frecuencias, separa el sonido directo de las reflexiones de la sala usando cancelación de fase. El resultado es una reducción drástica del reverb que preserva la claridad y presencia de la actuación original.</p><p>Es particularmente efectivo en grabaciones en vivo, entrevistas de podcast y diálogo capturado en salas reflectantes. El procesamiento es quirúrgico: puedes ajustar la cantidad de eliminación de reverb y la recuperación del sonido directo. Para ingenieros que rescatan grabaciones hechas en salas malas, Zynaptiq Unveil es una herramienta especializada pero poderosa.</p>",
+        "heading": "Zynaptiq Unveil: the processor that rescues recordings with lots of echo",
+        "heading_es": "Zynaptiq Unveil: el procesador que rescata grabaciones con mucho eco",
+        "content": "<p><strong>Zynaptiq Unveil is a reverberation eliminator based on signal separation (de-mixing).</strong> Instead of simply filtering frequencies, it distinguishes between the direct sound and the room reflections to reduce the echo drastically without killing the clarity or presence of the original take.</p><p>It works especially well in live recordings, interviews, podcasts and dialogue captured in rooms with lots of echo. It lets you regulate with great precision how much room tail you want to remove and how much direct body you want to recover. If you usually rescue audio recorded in untreated spaces, it is a very powerful tool.</p>",
+        "content_es": "<p><strong>Zynaptiq Unveil es un eliminador de reverberación basado en separación de señales (de-mixing).</strong> En lugar de simplemente filtrar frecuencias, distingue entre el sonido directo y las reflexiones de la sala para reducir el eco de forma drástica sin apagar la claridad ni la presencia de la toma original.</p><p>Funciona especialmente bien en grabaciones en directo, entrevistas, podcasts y diálogos capturados en habitaciones con mucho eco. Permite regular con mucha precisión cuánta cola de sala quieres quitar y cuánto cuerpo directo quieres recuperar. Si sueles rescatar audios grabados en espacios sin tratar, es una herramienta muy potente.</p>",
         "pros": [
           "De-mixing-based: separates direct sound from reflections",
           "Dramatic reverb reduction preserves clarity",
@@ -13844,173 +13844,178 @@
     "verdictProsCons": [
       {
         "pros": [
-          "Industry standard for spectral repair",
-          "Dialogue de-noise, de-reverb, de-ess",
-          "Visual spectral editor",
-          "Indispensable for daily repair work"
+          "Industry standard in restoration: It is the reference tool for cleaning and repairing professional audio.",
+          "Everything in one package: It includes dialogue noise reduction, reverb elimination, sibilance control and click repair.",
+          "Visual spectral editor: It lets you see the noises on screen and erase them by hand as if you were retouching a photo.",
+          "Essential if you edit audio daily: It solves problems that other normal plugins cannot touch."
         ],
         "pros_es": [
-          "Estándar de la industria para reparación espectral",
-          "Diálogo de-noise, de-reverb, de-ess",
-          "Editor espectral visual",
-          "Indispensable para trabajo de reparación diario"
+          "Estándar del sector en restauración: Es la herramienta de referencia para limpiar y reparar audio profesional.",
+          "Todo en un paquete: Incluye reducción de ruido en diálogos, eliminación de reverb, control de sibilancias y reparación de clics.",
+          "Editor espectral visual: Permite ver los ruidos en pantalla y borrarlos a mano como si retocaras una foto.",
+          "Imprescindible si editas audio a diario: Resuelve problemas que otros plugins normales no pueden tocar."
         ],
         "cons": [
-          "Steep learning curve",
-          "Expensive vs simpler tools",
-          "Overkill for quick tasks",
-          "Requires spectral editing knowledge"
+          "Takes time to master: It has so many modules and options that it takes getting used to at first.",
+          "High price: It costs considerably more than simple cleaning plugins.",
+          "Too complex for quick fixes: Sometimes opening the standalone application slows things down if you just want to remove a light noise.",
+          "Requires practice with the spectrogram: Getting the most out of it requires learning how to read audio visually."
         ],
         "cons_es": [
-          "Curva de aprendizaje pronunciada",
-          "Caro vs herramientas simples",
-          "Excesivo para tareas rápidas",
-          "Requiere conocimiento de edición espectral"
+          "Lleva tiempo dominarlo: Tiene tantos módulos y opciones que cuesta agarrarle la mano al principio.",
+          "Precio elevado: Cuesta bastante más que los plugins de limpieza sencillos.",
+          "Demasiado complejo para arreglos rápidos: A veces abrir la aplicación independiente frena el ritmo si solo quieres quitar un ruido ligero.",
+          "Requiere práctica con el espectrograma: Sacarle todo el partido exige aprender cómo leer el audio de forma visual."
         ],
-        "name": "iZotope RX 12 Standard",
-        "name_es": "iZotope RX 12 Standard"
+        "name": "iZotope RX 11 Standard",
+        "name_es": "iZotope RX 12 Standard",
+        "score": 9.4
       },
       {
         "pros": [
-          "Neural network precise sibilance detection",
-          "Targeted reduction only where needed",
-          "AI auto-adjusts settings",
-          "Natural results"
+          "Intelligent detection by neural network: It identifies each \"s\", \"z\" or plosive consonant with great precision without affecting the rest of the voice.",
+          "Acts only where needed: Unlike a traditional de-esser, it does not crush the highs when there is no sibilance.",
+          "Fast automatic adjustment: It analyzes the singer's timbre and configures the base parameters in seconds.",
+          "Very natural result: It maintains the brightness and clarity of the voice without leaving the classic lisping effect."
         ],
         "pros_es": [
-          "Red neuronal con detección precisa de sibilancia",
-          "Reducción dirigida solo donde se necesita",
-          "La IA ajusta la configuración automáticamente",
-          "Resultados naturales"
+          "Detección inteligente por red neuronal: Identifica con gran precisión cada letra \"s\", \"z\" o consonante explosiva sin afectar al resto de la voz.",
+          "Actúa solo donde hace falta: A diferencia de un de-esser tradicional, no aplasta los agudos cuando no hay sibilancia.",
+          "Ajuste automático rápido: Analiza el timbre del cantante y configura los parámetros base en segundos.",
+          "Resultado muy natural: Mantiene el brillo y la claridad de la voz sin dejar el clásico efecto ceceante."
         ],
         "cons": [
-          "Not for heavy music vocals",
-          "AI processing adds latency",
-          "Less control than manual",
-          "Requires clean audio"
+          "Not designed for very aggressive vocals: In voices saturated with effects or extreme styles it works worse than a classic manual de-esser.",
+          "Introduces latency: When analyzing audio with AI, it is not comfortable for recording live with the plugin active.",
+          "Less manual control: If you like to adjust thresholds and times to the millimeter, it will seem too automatic to you.",
+          "Works better on clean tracks: If the voice brings a lot of background noise or reverb, it has a harder time isolating the ess sounds."
         ],
         "cons_es": [
-          "No para voces musicales pesadas",
-          "El procesamiento con IA añade latencia",
-          "Menos control que manual",
-          "Requiere audio limpio"
+          "No está pensado para voces muy agresivas: En voces saturadas de efectos o estilos extremos funciona peor que un de-esser manual clásico.",
+          "Introduce latencia: Al analizar el audio con IA, no es cómodo para grabar en directo con el plugin encendido.",
+          "Menos control manual: Si te gusta ajustar umbrales y tiempos al milímetro, te parecerá demasiado automático.",
+          "Funciona mejor en pistas limpias: Si la voz trae mucho ruido de fondo o reverb, le cuesta más aislar las eses."
         ],
         "name": "Sonible smart:deess",
-        "name_es": "Sonible smart:deess"
+        "name_es": "Sonible smart:deess",
+        "score": 9
       },
       {
         "pros": [
-          "Four tools: DeNoise, DeHum, DeClick, DeReverb",
-          "Excellent quality for price",
-          "Covers common repair tasks",
-          "Professional results at budget prices"
+          "Four specialized plugins: It includes DeNoise 2, DeHum 2, DeClick 2 and DeReverb 2 in one package.",
+          "Great value for money: It offers very clean results for a fraction of the cost of iZotope RX.",
+          "Covers the most common problems: It solves electrical hums, background noise, clicks and light echo without complications.",
+          "Very easy to use: Its controls are clear and direct from the first minute."
         ],
         "pros_es": [
-          "Cuatro herramientas: DeNoise, DeHum, DeClick, DeReverb",
-          "Excelente calidad para el precio",
-          "Cubre tareas comunes de reparación",
-          "Resultados profesionales a precios económicos"
+          "Cuatro plugins especializados: Incluye DeNoise 2, DeHum 2, DeClick 2 y DeReverb 2 en un mismo paquete.",
+          "Gran relación calidad-precio: Ofrece resultados muy limpios por una fracción de lo que cuesta iZotope RX.",
+          "Cubre los problemas más habituales: Resuelve zumbidos eléctricos, ruido de fondo, clics y eco ligero sin complicaciones.",
+          "Muy fácil de usar: Sus controles son claros y directos desde el primer minuto."
         ],
         "cons": [
-          "Not as advanced as RX 12",
-          "Dated interface",
-          "No spectral editing",
-          "Less control than premium"
+          "Less powerful than RX 11: In extreme cases of noise or complex interference it does not reach the level of iZotope.",
+          "Somewhat dated interface: Its visual design feels less modern than other current plugins.",
+          "No spectral editor: It works only as a traditional plugin, without visual editing by frequency.",
+          "Fewer advanced adjustments: It offers less fine configuration margin than high-end suites."
         ],
         "cons_es": [
-          "No tan avanzado como RX 12",
-          "Interfaz anticuada",
-          "Sin edición espectral",
-          "Menos control que premium"
+          "Menos potente que RX 11: En casos extremos de ruido o interferencias complejas no llega al nivel de iZotope.",
+          "Interfaz algo anticuada: Su diseño visual se siente menos moderno que el de otros plugins actuales.",
+          "Sin editor espectral: Trabaja solo como plugin tradicional, sin edición visual por frecuencias.",
+          "Menos ajustes avanzados: Ofrece menos margen de configuración fina que las suites de gama alta."
         ],
-        "name": "Acon Restoration Suite 2",
-        "name_es": "Acon Restoration Suite 2"
+        "name": "Acon Digital Restoration Suite 2",
+        "name_es": "Acon Restoration Suite 2",
+        "score": 9.1
       },
       {
         "pros": [
-          "De-mixing-based de-reverb",
-          "Dramatic reverb reduction",
-          "Surgical control",
-          "Essential for live recordings"
+          "Real separation of direct signal and reverb: It uses advanced processing to reduce the echo without killing the timbre of the voice or instrument.",
+          "Very powerful reverb reduction: Capable of rescuing recordings made in rooms with lots of echo where other plugins fail.",
+          "Precise control by frequency: It lets you decide in which zones of the spectrum you want to remove more or less room tail.",
+          "Very useful in live recordings: It saves takes from outdoors, interviews or concerts with difficult acoustics."
         ],
         "pros_es": [
-          "De-reverb basado en-mixing",
-          "Reducción drástica de reverb",
-          "Control quirúrgico",
-          "Esencial para grabaciones en vivo"
+          "Separación real de señal directa y reverb: Usa procesamiento avanzado para reducir el eco sin apagar el timbre de la voz o el instrumento.",
+          "Reducción de reverb muy potente: Capaz de rescatar grabaciones hechas en habitaciones con mucho eco donde otros plugins fallan.",
+          "Control preciso por frecuencias: Permite decidir en qué zonas del espectro quieres quitar más o menos cola de sala.",
+          "Muy útil en grabaciones en vivo: Salva tomas de exteriores, entrevistas o conciertos con acústica difícil."
         ],
         "cons": [
-          "Specialized: not general repair",
-          "Artifacts with aggressive settings",
-          "Requires clean source",
-          "Less effective on processed audio"
+          "Very specialized: It serves only to control reverberation, not to remove noises, clicks or hums.",
+          "Artifacts if forced too much: If you try to eliminate a gigantic reverb at 100%, the sound can become hollow or artificial.",
+          "Needs a relatively clean signal: If there is a lot of background noise mixed with the echo, the result loses naturalness.",
+          "Less effective on heavily processed audio: It works much better on raw recordings than on tracks already compressed or limited."
         ],
         "cons_es": [
-          "Especializado: no reparación general",
-          "Artefactos con configuraciones agresivas",
-          "Requiere fuente limpia",
-          "Menos efectivo en audio procesado"
+          "Muy especializado: Sirve únicamente para controlar la reverberación, no para quitar ruidos, clics o zumbidos.",
+          "Artefactos si se fuerza demasiado: Si intentas eliminar una reverb gigantesca al 100%, el sonido puede volverse hueco o artificial.",
+          "Necesita una señal relativamente limpia: Si hay mucho ruido de fondo mezclado con el eco, el resultado pierde naturalidad.",
+          "Menos eficaz en audio muy procesado: Funciona mucho mejor sobre grabaciones crudas que sobre pistas ya comprimidas o limitadas."
         ],
         "name": "Zynaptiq Unveil",
-        "name_es": "Zynaptiq Unveil"
+        "name_es": "Zynaptiq Unveil",
+        "score": 8.9
       },
       {
         "pros": [
-          "Real-time noise isolation with a single knob",
-          "Multi-band processing for surgical cleaning",
-          "Ambient gate reduces residual noise",
-          "Ambience extraction mode"
+          "Real-time cleaning with one knob: It isolates the voice instantly without having to train noise profiles beforehand.",
+          "Detailed multiband control: It lets you adjust how much cleaning you apply to lows, mids and highs separately.",
+          "Integrated ambient gate: It helps reduce residual noise between phrases without cutting natural breaths.",
+          "Ambient extraction mode: It lets you keep only the background noise to reuse it or balance scenes."
         ],
         "pros_es": [
-          "Aislamiento en tiempo real con una sola perilla",
-          "Procesamiento multibanda para limpieza quirúrgica",
-          "Compuerta de ambiente reduce ruido residual",
-          "Modo de extracción de ambiente"
+          "Limpieza en tiempo real con una perilla: Aísla la voz al instante sin tener que entrenar perfiles de ruido previamente.",
+          "Control multibanda detallado: Permite ajustar cuánta limpieza aplicas en graves, medios y agudos por separado.",
+          "Puerta de ambiente integrada: Ayuda a reducir el ruido residual entre frases sin cortar las respiraciones naturales.",
+          "Modo de extracción de ambiente: Permite quedarse solo con el ruido de fondo para reutilizarlo o equilibrar escenas."
         ],
         "cons": [
-          "Heavy CPU usage",
-          "Artifacts with extreme settings",
-          "Shares basic engine with standard version",
-          "Does not repair digital artifacts"
+          "High CPU consumption: It is very demanding on the processor, especially if you load it on several tracks at once.",
+          "Can sound artificial if you overdo it: If you take the knob to the extreme on very dirty recordings, metallic artifacts appear.",
+          "Shares engine with the basic version: The central algorithm is the same as standard Clarity Vx, although here you have much more control.",
+          "Only for vocals and dialogue: It is not designed to clean guitars, pianos or complete musical mixes."
         ],
         "cons_es": [
-          "Consumo masivo de CPU",
-          "Artefactos con configuraciones extremas",
-          "Comparte motor básico con la versión estándar",
-          "No repara artefactos digitales"
+          "Consumo alto de CPU: Es muy exigente con el procesador, especialmente si lo cargas en varias pistas a la vez.",
+          "Puede sonar artificial si te pasas: Si llevas la perilla al extremo en grabaciones muy sucias, aparecen artefactos metálicos.",
+          "Comparte motor con la versión básica: El algoritmo central es el mismo que el de Clarity Vx estándar, aunque aquí tienes mucho más control.",
+          "Solo sirve para voces y diálogos: No está diseñado para limpiar guitarras, pianos ni mezclas musicales completas."
         ],
         "name": "Waves Clarity Vx Pro",
-        "name_es": "Waves Clarity Vx Pro"
+        "name_es": "Waves Clarity Vx Pro",
+        "score": 9.2
       }
     ],
     "faq": [
       {
-        "q": "What is the best audio repair plugin for beginners?",
-        "q_es": "¿Cuál es el mejor plugin de reparación de audio para principiantes?",
-        "a": "Acon Digital Acon Restoration Suite 2 is the best starting point for beginners. At $99, you get four specialized tools (DeNoise 2, DeHum 2, DeClick 2, DeReverb 2) that cover the most common repair tasks. The interfaces are straightforward, and the results are professional. For engineers who need advanced spectral repair, RX 12 is the next step up.",
-        "a_es": "Acon Digital Acon Restoration Suite 2 es el mejor punto de partida para principiantes. A $99, obtienes cuatro herramientas especializadas (DeNoise 2, DeHum 2, DeClick 2, DeReverb 2) que cubren las tareas de reparación más comunes. Las interfaces son sencillas y los resultados son profesionales. Para ingenieros que necesitan reparación espectral avanzada, RX 12 es el paso siguiente."
+        "q": "What is the best audio repair plugin to start with?",
+        "q_es": "¿Cuál es el mejor plugin de reparación de audio para empezar?",
+        "a": "Acon Digital Restoration Suite 2 is the best starting point if you are looking for something simple and economical. For around $99, it includes four specialized plugins (DeNoise 2, DeHum 2, DeClick 2 and DeReverb 2) that solve the most common faults. Its controls are very intuitive and offer clean results from day one. If you later need advanced spectral editing, the natural next step is iZotope RX 11 Standard.",
+        "a_es": "Acon Digital Restoration Suite 2 es el mejor punto de partida si buscas algo sencillo y económico. Por unos 99 $, incluye cuatro plugins especializados (DeNoise 2, DeHum 2, DeClick 2 y DeReverb 2) que resuelven los fallos más habituales. Sus controles son muy intuitivos y ofrecen resultados limpios desde el primer día. Si más adelante necesitas edición espectral avanzada, el siguiente paso natural es iZotope RX 11 Standard."
       },
       {
-        "q": "Is iZotope RX 12 worth the price?",
-        "q_es": "¿Merece la pena iZotope RX 12 por el precio?",
-        "a": "RX 12 is worth the price if you fix audio regularly. The spectral editor lets you see and remove noise, clicks, and reverbs that are impossible to fix with traditional tools. The dialogue de-noise and de-reverb modules handle problems that would otherwise require re-recording. For podcasters, post-production engineers, and studio professionals, RX 12 pays for itself quickly.",
-        "a_es": "RX 12 merece la pena si arreglas audio regularmente. El editor espectral te permite ver y eliminar ruido, clics y reverbs que son imposibles de arreglar con herramientas tradicionales. Los módulos de diálogo de-noise y de-reverb resuelven problemas que de otro modo requerirían regrabación. Para podcasters, ingenieros de post-producción y profesionales de estudio, RX 12 se paga rápidamente."
+        "q": "Is it worth paying what iZotope RX 11 costs?",
+        "q_es": "¿Vale la pena pagar lo que cuesta iZotope RX 11?",
+        "a": "Yes, as long as you clean or edit audio frequently. Its spectral editor lets you see and erase background noises, clicks and reverberation that cannot be fixed with a traditional EQ. In addition, its modules for dialogue and echo elimination save recordings that you would otherwise have to redo. For podcasters, post-production technicians and studios, it pays for itself in very few sessions.",
+        "a_es": "Sí, siempre que limpies o edites audio con frecuencia. Su editor espectral te permite ver y borrar ruidos de fondo, clics y reverberación que no se pueden arreglar con un ecualizador tradicional. Además, sus módulos para diálogos y eliminación de eco salvan grabaciones que de otro modo tocaría repetir. Para podcasters, técnicos de posproducción y estudios, se amortiza en muy pocas sesiones."
       },
       {
-        "q": "How does Waves Clarity Vx Pro compare to iZotope RX for noise reduction?",
-        "q_es": "¿Cómo se compara Waves Clarity Vx Pro con iZotope RX para reducción de ruido?",
-        "a": "Waves Clarity Vx Pro excels at real-time dialogue isolation with a single knob, while iZotope RX 12 offers deeper spectral editing and repair tools. Use Clarity Vx Pro for fast, on-the-fly cleanup; use RX 12 for surgical repair of clicks, hums, and complex restoration.",
-        "a_es": "Waves Clarity Vx Pro sobresale en el aislamiento de diálogos en tiempo real con una sola perilla, mientras que iZotope RX 12 ofrece herramientas de edición espectral y reparación más profundas. Usa Clarity Vx Pro para limpieza rápida sobre la marcha; usa RX 12 para reparación quirúrgica de clics, zumbidos y restauración compleja."
+        "q": "How do Waves Clarity Vx Pro and iZotope RX 11 differ for noise removal?",
+        "q_es": "¿En qué se diferencian Waves Clarity Vx Pro e iZotope RX 11 para quitar ruido?",
+        "a": "Waves Clarity Vx Pro stands out for cleaning vocals and dialogue in real time with a single main knob, while iZotope RX 11 offers a visual spectral editor to repair much more complex faults. Use Clarity Vx Pro when you need to clean a voice quickly on the fly; turn to RX 11 when you have to remove clicks, electrical hums or spot noises with maximum precision.",
+        "a_es": "Waves Clarity Vx Pro destaca por limpiar voces y diálogos en tiempo real con una sola perilla principal, mientras que iZotope RX 11 ofrece un editor espectral visual para reparar fallos mucho más complejos. Usa Clarity Vx Pro cuando necesites limpiar una voz rápido sobre la marcha; recurre a RX 11 cuando tengas que quitar clics, zumbidos eléctricos o ruidos puntuales con máxima precisión."
       },
       {
-        "q": "Can Zynaptiq Unveil remove reverb from a finished mix?",
-        "q_es": "¿Puede Zynaptiq Unveil eliminar el reverb de una mezcla terminada?",
-        "a": "No. Zynaptiq Unveil works on individual tracks or stems, not finished mixes. It separates direct sound from room reflections using de-mixing, which rescues live recordings, podcast interviews and dialogue tracked in reflective rooms. For reducing reverb before mixing, process each track individually, then balance with automation and EQ.",
-        "a_es": "No. Zynaptiq Unveil funciona en pistas individuales o stems, no en mezclas terminadas. Separa el sonido directo de las reflexiones de la sala usando de-mixing, lo que rescata grabaciones en vivo, entrevistas de podcast y diálogo capturado en salas reflectantes. Para reducir reverb antes de mezclar, procesa cada pista individualmente, luego balancea con automatización y EQ."
+        "q": "Can Zynaptiq Unveil remove the reverb from a finished mix?",
+        "q_es": "¿Puede Zynaptiq Unveil quitar la reverb de una mezcla ya terminada?",
+        "a": "No. Zynaptiq Unveil is designed to act on individual tracks or groups (stems), not on a complete stereo mix with several instruments sounding at the same time. It works by separating the direct sound from the room reflections, which allows you to rescue live recordings, interviews and dialogue recorded in rooms with lots of echo. To get a natural result, apply it to each track separately before making the final mix.",
+        "a_es": "No. Zynaptiq Unveil está pensado para actuar sobre pistas sueltas o grupos (stems), no sobre una mezcla estéreo completa con varios instrumentos sonando a la vez. Funciona separando el sonido directo de las reflexiones de la sala, lo que permite rescatar grabaciones en vivo, entrevistas y diálogos grabados en habitaciones con mucho eco. Para obtener un resultado natural, aplícalo en cada pista por separado antes de hacer la mezcla final."
       }
     ],
-    "conclusion": "<p>If you can only keep one, make it <span class=\"product-name\">iZotope RX 12 Standard</span>. Spectral editing, dialogue de-noise, de-reverb, de-ess, and music rebalance.</p>",
-    "conclusion_es": "<p>Si solo puedes quedarte con uno, que sea <span class=\"product-name\">iZotope RX 12 Standard</span>. Edición espectral, reducción de ruido en diálogos, eliminación de reverb, de-esser y reequilibrio de la música.</p>",
+    "conclusion": "<p>If you are looking for a single tool capable of solving almost any audio problem in the studio, the most complete choice is <span class=\"product-name\">iZotope RX 11 Standard</span>. Its visual spectral editor, along with its dialogue cleaning modules, reverb elimination, sibilance control and track separation (Music Rebalance), make it a lifesaver for rescuing recordings. If you prefer more specific or economical solutions, <span class=\"product-name\">Waves Clarity Vx Pro</span> is unbeatable for cleaning vocals in real time, <span class=\"product-name\">Acon Digital Restoration Suite 2</span> offers great quality for its price, <span class=\"product-name\">Sonible smart:deess</span> smooths ess sounds without killing the voice and <span class=\"product-name\">Zynaptiq Unveil</span> saves takes recorded in rooms with lots of echo.</p>",
+    "conclusion_es": "<p>Si buscas una sola herramienta capaz de resolver casi cualquier problema de audio en el estudio, la elección más completa es <span class=\"product-name\">iZotope RX 11 Standard</span>. Su editor espectral visual, junto a sus módulos de limpieza de diálogos, eliminación de reverb, control de sibilancias y separación de pistas (Music Rebalance), la convierten en un seguro de vida para rescatar grabaciones. Si prefieres soluciones más concretas o económicas, <span class=\"product-name\">Waves Clarity Vx Pro</span> es imbatible para limpiar voces en tiempo real, <span class=\"product-name\">Acon Digital Restoration Suite 2</span> ofrece una gran calidad por su precio, <span class=\"product-name\">Sonible smart:deess</span> suaviza eses sin apagar la voz y <span class=\"product-name\">Zynaptiq Unveil</span> salva tomas grabadas en salas con mucho eco.</p>",
     "featuredProducts": [
       1025,
       1028,
@@ -14023,20 +14028,20 @@
       "title_es": "Comparativa de plugins de reparación",
       "columns": [
         {
-          "title": "iZotope RX 12 Standard",
-          "title_es": "iZotope RX 12 Standard"
+          "title": "iZotope RX 11 Standard",
+          "title_es": "iZotope RX 11 Standard"
         },
         {
           "title": "Waves Clarity Vx Pro",
           "title_es": "Waves Clarity Vx Pro"
         },
         {
-          "title": "Sonible smart:deess",
-          "title_es": "Sonible smart:deess"
+          "title": "Acon Digital Restoration Suite 2",
+          "title_es": "Acon Digital Restoration Suite 2"
         },
         {
-          "title": "Acon Restoration Suite 2",
-          "title_es": "Acon Restoration Suite 2"
+          "title": "Sonible smart:deess",
+          "title_es": "Sonible smart:deess"
         },
         {
           "title": "Zynaptiq Unveil",
@@ -14049,24 +14054,24 @@
           "label_es": "Ideal para",
           "values": [
             {
-              "value": "Spectral repair of any audio problem",
-              "value_es": "Reparación espectral de cualquier problema de audio"
+              "value": "Spectral repair of any audio fault",
+              "value_es": "Reparación espectral de cualquier fallo de audio"
             },
             {
-              "value": "Real-time dialogue isolation",
-              "value_es": "Aislamiento de diálogos en tiempo real"
+              "value": "Real-time vocal and dialogue cleaning",
+              "value_es": "Limpieza de voces y diálogos en tiempo real"
             },
             {
-              "value": "Natural AI de-essing for vocals",
-              "value_es": "De-essing natural con IA para voces"
+              "value": "Daily cleaning with a tight budget",
+              "value_es": "Limpieza diaria con presupuesto ajustado"
             },
             {
-              "value": "Everyday cleanup on a budget",
-              "value_es": "Limpieza diaria con poco presupuesto"
+              "value": "Natural sibilance control with AI",
+              "value_es": "Control natural de sibilancias con IA"
             },
             {
-              "value": "Removing room acoustics from bad spaces",
-              "value_es": "Eliminar acústica de salas problemáticas"
+              "value": "Remove excessive echo from untreated rooms",
+              "value_es": "Quitar eco excesivo de salas sin tratar"
             }
           ]
         },
@@ -14075,24 +14080,24 @@
           "label_es": "Tipo",
           "values": [
             {
-              "value": "Audio repair suite",
-              "value_es": "Suite de reparación de audio"
+              "value": "Complete restoration suite",
+              "value_es": "Suite completa de restauración"
             },
             {
-              "value": "AI voice isolation processor",
-              "value_es": "Procesador de aislamiento de voz por IA"
+              "value": "AI vocal noise reducer",
+              "value_es": "Reductor de ruido vocal por IA"
             },
             {
-              "value": "AI de-esser",
-              "value_es": "De-esser con IA"
+              "value": "4-plugin cleaning suite",
+              "value_es": "Suite de 4 plugins de limpieza"
             },
             {
-              "value": "4-tool restoration suite",
-              "value_es": "Suite de 4 herramientas"
+              "value": "Smart AI de-esser",
+              "value_es": "De-esser inteligente con IA"
             },
             {
-              "value": "De-reverb processor",
-              "value_es": "Procesador de-reverb"
+              "value": "Reverberation eliminator",
+              "value_es": "Eliminador de reverberación"
             }
           ]
         },
@@ -14101,24 +14106,24 @@
           "label_es": "Formato",
           "values": [
             {
-              "value": "VST3/AU/AAX",
-              "value_es": "VST3/AU/AAX"
+              "value": "Standalone app + VST3 / AU / AAX",
+              "value_es": "Aplicación independiente + VST3 / AU / AAX"
             },
             {
-              "value": "VST3/AU/AAX",
-              "value_es": "VST3/AU/AAX"
+              "value": "VST3 / AU / AAX",
+              "value_es": "VST3 / AU / AAX"
             },
             {
-              "value": "VST2/VST3/AU/AAX",
-              "value_es": "VST2/VST3/AU/AAX"
+              "value": "VST / VST3 / AU / AAX",
+              "value_es": "VST / VST3 / AU / AAX"
             },
             {
-              "value": "VST/VST3/AU/AAX",
-              "value_es": "VST/VST3/AU/AAX"
+              "value": "VST2 / VST3 / AU / AAX",
+              "value_es": "VST2 / VST3 / AU / AAX"
             },
             {
-              "value": "VST/VST3/AU/AAX",
-              "value_es": "VST/VST3/AU/AAX"
+              "value": "VST / VST3 / AU / AAX",
+              "value_es": "VST / VST3 / AU / AAX"
             }
           ]
         },
@@ -14127,57 +14132,57 @@
           "label_es": "Plataformas",
           "values": [
             {
-              "value": "macOS & Windows",
+              "value": "macOS and Windows",
               "value_es": "macOS y Windows"
             },
             {
-              "value": "macOS & Windows",
+              "value": "macOS and Windows",
               "value_es": "macOS y Windows"
             },
             {
-              "value": "macOS & Windows",
+              "value": "macOS and Windows",
               "value_es": "macOS y Windows"
             },
             {
-              "value": "macOS & Windows",
+              "value": "macOS and Windows",
               "value_es": "macOS y Windows"
             },
             {
-              "value": "macOS & Windows",
+              "value": "macOS and Windows",
               "value_es": "macOS y Windows"
             }
           ]
         },
         {
           "label": "Standout Feature",
-          "label_es": "Característica destacada",
+          "label_es": "Punto fuerte",
           "values": [
             {
-              "value": "Visual spectral editor with dialogue tools",
-              "value_es": "Editor espectral visual con herramientas de diálogo"
+              "value": "Visual spectral editor and modules for dialogue and music",
+              "value_es": "Editor espectral visual y módulos para diálogo y música"
             },
             {
-              "value": "Real-time neural noise removal",
-              "value_es": "Eliminación de ruido por red neuronal en tiempo real"
+              "value": "Neural network voice isolation in real time",
+              "value_es": "Aislamiento de voz por red neuronal en tiempo real"
             },
             {
-              "value": "Neural network finds exact sibilant events",
-              "value_es": "La red neuronal localiza eventos sibilantes exactos"
+              "value": "DeNoise, DeHum, DeClick and DeReverb in one package",
+              "value_es": "DeNoise, DeHum, DeClick y DeReverb en un paquete"
             },
             {
-              "value": "DeNoise, DeHum, DeClick and DeReverb in one",
-              "value_es": "DeNoise, DeHum, DeClick y DeReverb en uno"
+              "value": "Detects exact ess sounds and plosives without killing the voice",
+              "value_es": "Detecta eses y plosivas exactas sin apagar la voz"
             },
             {
-              "value": "Phase-cancellation room reflection removal",
-              "value_es": "Eliminación de reflexiones de sala por cancelación de fase"
+              "value": "Separates direct signal and reverb using MAP technology",
+              "value_es": "Separa señal directa y reverb mediante tecnología MAP"
             }
           ]
         }
       ]
     },
-    "verdict": "<p><strong><span class=\"product-name\">iZotope RX 12 Standard</span> is a step ahead of the rest.</strong> The industry standard for audio repair. Spectral editing, dialogue de-noise, de-reverb, de-ess, and music rebalance.</p><p><strong><span class=\"product-name\">Waves Clarity Vx Pro</span></strong> — Real-time AI noise isolation for dialogue. Multi-band spectral cleaning without metallic artifacts.</p><p><strong><span class=\"product-name\">Acon Restoration Suite 2</span></strong> — Four specialized tools: DeNoise 2, DeHum 2, DeClick 2, and DeReverb 2. Effective and affordable noise reduction suite.</p><p><strong><span class=\"product-name\">Sonible smart:deess</span></strong> — AI-powered de-esser that identifies sibilance and plosives in real time and adjusts processing automatically for natural results.</p><p><strong><span class=\"product-name\">Zynaptiq Unveil</span></strong> — De-mixing-based de-reverb processor. Surgical removal of room acoustics from recordings made in problematic spaces.</p>",
-    "verdict_es": "<p><strong><span class=\"product-name\">iZotope RX 12 Standard</span> está un paso por delante del resto.</strong> El estándar del sector en reparación de audio. Edición espectral, reducción de ruido en diálogos, eliminación de reverb, de-esser y reequilibrio de la música.</p><p><strong><span class=\"product-name\">Sonible smart:deess</span></strong> — De-esser con IA que detecta la sibilancia y las consonantes explosivas en tiempo real y ajusta el proceso automáticamente para que suene natural.</p><p><strong><span class=\"product-name\">Acon Restoration Suite 2</span></strong> — Cuatro herramientas especializadas: DeNoise 2, DeHum 2, DeClick 2 y DeReverb 2. Una suite de reducción de ruido eficaz y asequible.</p><p><strong><span class=\"product-name\">Zynaptiq Unveil</span></strong> — Procesador de eliminación de reverb basado en demix. Quita de forma quirúrgica la acústica de la sala en grabaciones hechas en espacios problemáticos.</p><p><strong><span class=\"product-name\">Waves Clarity Vx Pro</span></strong> — Aislamiento de ruido por IA en tiempo real para diálogos. Limpieza espectral multibanda sin artefactos metálicos.</p>",
+    "verdict": "<p><strong>The winner is <span class=\"product-name\">iZotope RX 11 Standard</span>.</strong> It remains the industry standard for restoring audio in the studio and post-production. It brings together spectral editing, dialogue noise reduction, reverb elimination, de-esser and track separation (Music Rebalance) in one package.</p><p><strong><span class=\"product-name\">Sonible smart:deess</span></strong>: The best smart de-esser for smoothing ess sounds and plosive consonants in real time, adjusting only to each voice to maintain a totally natural sound.</p><p><strong><span class=\"product-name\">Acon Digital Restoration Suite 2</span></strong>: The most economical and direct alternative for cleaning recordings. It includes four very effective tools: DeNoise 2, DeHum 2, DeClick 2 and DeReverb 2.</p><p><strong><span class=\"product-name\">Zynaptiq Unveil</span></strong>: The most powerful processor for removing room echo without destroying the original timbre, ideal for rescuing recordings made in untreated spaces.</p><p><strong><span class=\"product-name\">Waves Clarity Vx Pro</span></strong>: The fastest solution for cleaning vocals and dialogue in real time using AI, eliminating constant or changing background noise without leaving metallic artifacts.</p>",
+    "verdict_es": "<p><strong>El ganador es <span class=\"product-name\">iZotope RX 11 Standard</span>.</strong> Sigue siendo el estándar del sector para restaurar audio en estudio y posproducción. Reúne editor espectral, reducción de ruido en diálogos, eliminación de reverb, de-esser y separación de pistas (Music Rebalance) en un mismo paquete.</p><p><strong><span class=\"product-name\">Sonible smart:deess</span></strong>: El mejor de-esser inteligente para suavizar eses y consonantes explosivas en tiempo real, ajustándose solo a cada voz para mantener un sonido totalmente natural.</p><p><strong><span class=\"product-name\">Acon Digital Restoration Suite 2</span></strong>: La alternativa más económica y directa para limpiar grabaciones. Incluye cuatro herramientas muy eficaces: DeNoise 2, DeHum 2, DeClick 2 y DeReverb 2.</p><p><strong><span class=\"product-name\">Zynaptiq Unveil</span></strong>: El procesador más potente para quitar el eco de sala sin destrozar el timbre original, ideal para rescatar grabaciones hechas en espacios sin tratar.</p><p><strong><span class=\"product-name\">Waves Clarity Vx Pro</span></strong>: La solución más rápida para limpiar voces y diálogos en tiempo real mediante IA, eliminando ruido de fondo constante o cambiante sin dejar artefactos metálicos.</p>",
     "image": "img/products/dd7701603e.webp",
     "description": "We tested top Audio Repair & Noise Restoration Plugins with hands-on reviews, specs and real prices to help you pick the right option for your setup.",
     "description_es": "Probamos los mejores plugins de reparación y restauración de audio con análisis en mano, especificaciones y precios reales para ayudarte a elegir."

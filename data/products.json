@@ -32750,11 +32750,11 @@
       "musicstore": "https://www.musicstore.com/en_OE/EUR/iZotope-RX-12-Standard/art-PCM0018851-000"
     },
     "image": "img/products/dd7701603e.webp",
-    "desc": "The industry standard for audio repair. Spectral editing, dialogue de-noise, de-reverb, de-ess, and music rebalance. The spectral editor reveals and removes noise, clicks, hums and reverbs that EQ or gating cannot fix, and the module set handles problems that would otherwise demand re-recording.",
-    "title": "iZotope RX 12 Standard",
+    "desc": "The industry standard in audio restoration. It brings together visual spectral editor, dialogue cleaning, reverb elimination, de-esser and track separation to erase noises, clicks or complex hums without having to re-record.",
+    "title": "iZotope RX 11 Standard",
     "img": "img/products/dd7701603e.webp",
-    "desc_es": "El estándar del sector en reparación de audio. Edición espectral, reducción de ruido en diálogos, eliminación de reverb, de-esser y reequilibrio de la música. El editor espectral muestra y elimina ruidos, clics y zumbidos que el EQ no arregla, y los módulos evitan regrabar.",
-    "title_es": "iZotope RX 12 Standard",
+    "desc_es": "El estándar del sector en restauración de audio. Reúne editor espectral visual, limpieza de diálogos, eliminación de reverb, de-esser y separación de pistas para borrar ruidos, clics o zumbidos complejos sin tener que repetir la grabación.",
+    "title_es": "iZotope RX 11 Standard",
     "score": 9.8,
     "bestFor": {
       "en": "Spectral audio repair",
@@ -32800,10 +32800,10 @@
       "pluginboutique": "https://www.pluginboutique.com/product/2-Effects/59-De-Esser/11480-smart-deess"
     },
     "image": "img/products/d742450cf7.webp",
-    "desc": "AI-powered de-esser that identifies sibilance and plosives in real time and adjusts processing automatically for natural results. A neural network analyses the incoming audio and applies reduction only where needed, identifying the exact start and end of each sibilant so the natural voice character survives.",
+    "desc": "Smart de-esser that analyzes the voice with AI to detect exact sibilance and plosive consonants. It adjusts the process automatically and acts only at the necessary instant, smoothing ess sounds without killing the natural brightness of the take.",
     "title": "Sonible smart:deess",
     "img": "img/products/d742450cf7.webp",
-    "desc_es": "De-esser con IA que detecta la sibilancia y las consonantes explosivas en tiempo real y ajusta el proceso automáticamente para que suene natural. Una red neuronal analiza el audio y reduce solo donde hace falta, localizando cada sibilante para conservar el carácter.",
+    "desc_es": "De-esser inteligente que analiza la voz con IA para detectar sibilancias y consonantes explosivas exactas. Ajusta el proceso automáticamente y actúa solo en el instante necesario, suavizando las eses sin apagar el brillo natural de la toma.",
     "title_es": "Sonible smart:deess",
     "score": 9.3,
     "bestFor": {
@@ -32852,11 +32852,11 @@
       "zzounds": "https://www.zzounds.com/item--ACNRESTORATIONST"
     },
     "image": "img/products/05b79c4cea.webp",
-    "desc": "Four specialized tools: DeNoise 2, DeHum 2, DeClick 2, and DeReverb 2. Effective and affordable noise reduction suite. DeNoise tackles broadband noise, DeHum removes electrical hum and its harmonics, DeClick fixes clicks and pops, and DeReverb reduces room reverberation across everyday repair tasks.",
-    "title": "Acon Restoration Suite 2",
+    "desc": "Economical package with four specialized tools: DeNoise 2, DeHum 2, DeClick 2 and DeReverb 2. It solves background noise, electrical hum, crackles and room echo with very intuitive controls and great quality for its tight price.",
+    "title": "Acon Digital Restoration Suite 2",
     "img": "img/products/05b79c4cea.webp",
-    "desc_es": "Cuatro herramientas especializadas: DeNoise 2, DeHum 2, DeClick 2 y DeReverb 2. Una suite de reducción de ruido eficaz y asequible. DeNoise ataca el ruido de banda ancha, DeHum elimina zumbido y armónicos, DeClick arregla clics y pops, y DeReverb reduce la reverberación.",
-    "title_es": "Acon Restoration Suite 2",
+    "desc_es": "Paquete económico con cuatro herramientas especializadas: DeNoise 2, DeHum 2, DeClick 2 y DeReverb 2. Resuelve ruido de fondo, zumbido eléctrico, chasquidos y eco de sala con controles muy intuitivos y gran calidad para su precio ajustado.",
+    "title_es": "Acon Digital Restoration Suite 2",
     "score": 9.5,
     "bestFor": {
       "en": "Everyday cleanup on a budget",
@@ -32903,10 +32903,10 @@
       "gear4music": "https://www.gear4music.com/Recording-and-Computers/Zynaptiq-Unveil/52G4"
     },
     "image": "img/products/f930c88545.webp",
-    "desc": "De-mixing-based de-reverb processor. Surgical removal of room acoustics from recordings made in problematic spaces. It separates direct sound from room reflections through phase cancellation, preserving clarity and presence, with adjustable reverb removal and direct-sound recovery for live recordings, podcast interviews and dialogue.",
+    "desc": "Reverberation eliminator based on signal separation that rescues recordings made in rooms with lots of echo. It distinguishes the direct sound from the reflections to reduce the room tail cleanly, preserving clarity and presence.",
     "title": "Zynaptiq Unveil",
     "img": "img/products/f930c88545.webp",
-    "desc_es": "Procesador de eliminación de reverb basado en demix. Quita de forma quirúrgica la acústica de la sala en grabaciones hechas en espacios problemáticos. Separa el sonido directo de las reflexiones por cancelación de fase, conservando claridad y presencia, con ajuste de la reducción.",
+    "desc_es": "Eliminador de reverberación basado en separación de señales que rescata grabaciones hechas en salas con mucho eco. Distingue el sonido directo de las reflexiones para reducir la cola de sala de forma limpia, conservando la claridad y presencia.",
     "title_es": "Zynaptiq Unveil",
     "score": 9.2,
     "bestFor": {
@@ -35641,8 +35641,8 @@
     "rating": 4.8,
     "reviews": 0,
     "badge": "",
-    "desc": "The absolute industry disrupter for real-time noise restoration. Powered by neural networks, it instantly isolates dialogue from heavy background noise—like traffic, wind, or construction—with a single control knob while keeping the vocal performance perfectly natural.",
-    "desc_es": "Rompe el molde de la restauración de ruido en tiempo real. Basado en redes neuronales, aísla los diálogos de ruidos de fondo pesados—como tráfico, viento o construcción—con una sola perilla mientras mantiene la actuación vocal perfectamente natural.",
+    "desc": "Neural network noise reducer designed to clean dialogue in real time. It isolates the voice against traffic, wind or air conditioning with a single knob and multiband control, maintaining a natural sound without metallic artifacts.",
+    "desc_es": "Reductor de ruido por redes neuronales pensado para limpiar diálogos en tiempo real. Aísla la voz frente a tráfico, viento o aire acondicionado con una sola perilla y control multibanda, manteniendo un sonido natural sin artefactos metálicos.",
     "img": "img/products/e1c0b12f0a.webp",
     "stores": {
       "pluginboutique": "https://www.pluginboutique.com/product/2-Effects/54-Vocal-Processing/13821-Clarity-Vx-Pro"
