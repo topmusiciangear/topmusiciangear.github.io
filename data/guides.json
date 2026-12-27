@@ -81809,14 +81809,14 @@
     "category": "plugins",
     "image": "img/products/3a7109f0f7.webp",
     "badge": "topQuality",
-    "intro": "Mixing and mastering plugins are the tools that turn good recordings into professional releases. This guide goes deep on what matters: precision, recall, and the processing chain that actually translates.",
-    "intro_es": "Los plugins de mezcla y masterización son las herramientas que convierten buenas grabaciones en lanzamientos profesionales. Esta guía profundiza en lo que realmente importa: precisión, recuperación (recall) y la cadena de procesamiento que suena bien en cualquier sistema.",
+    "intro": "A good equalizer, a reliable compressor and a mastering tool are the base for any recording to sound clear, balanced and with good volume on any speaker. In this guide we review the best plugins in each category to clean frequencies, control dynamics and give the final touch to your songs with studio quality.",
+    "intro_es": "Un buen ecualizador, un compresor fiable y una herramienta de mastering son la base para que cualquier grabación suene clara, equilibrada y con buen volumen en cualquier altavoz. En esta guía repasamos los mejores plugins de cada categoría para limpiar frecuencias, controlar la dinámica y dar el toque final a tus canciones con calidad de estudio.",
     "sections": [
       {
-        "heading": "What Separates a Mixing Plugin from a Toy",
-        "heading_es": "Qué distingue un plugin de mezcla de un juguete",
-        "content": "<p><strong>Mixing plugins live or die on precision — ability to make surgical moves without harming the signal.</strong> Cheap tools smear your audio; great ones let you work transparently and recall everything later.</p><p><strong>Look for linear-phase and oversampling options.</strong> Equalizers that shift phase or alias at high frequencies change your sound in ways you cannot hear but can feel. High-quality mixing EQs offer phase control and clean processing at any sample rate.</p><p><strong>Zero-latency and low-CPU matter more than presets.</strong> A mixing session runs many plugins at once. Tools that stay responsive with moderate CPU let you audition choices in real time instead of freezing tracks and waiting.</p><p><strong>Precision EQ must handle narrow cuts cleanly.</strong> Removing a resonant ring or a room boom without touching the surrounding music is the core skill of mixing. A plugin that can do that without artefacts is worth its price many times over.</p><p><strong>Undo and recall are the silent features.</strong> Mixing is iterative — you will try a move, walk away, and come back. Solid automation, straightforward gain staging, and reliable recall make the difference between a workflow and a chore.</p>",
-        "content_es": "<p><strong>Los plugins de mezcla se juzgan por su precisión — la capacidad de hacer movimientos quirúrgicos sin dañar la señal.</strong> Las herramientas baratas manchan tu audio; las grandes te permiten trabajar de forma transparente y recuperarlo todo después.</p><p><strong>Busca opciones de fase lineal y sobremuestreo.</strong> Los ecualizadores que desplazan la fase o crean aliasing a altas frecuencias cambian el sonido de maneras que no puedes oír pero sí sentir. Los EQs de mezcla de alta calidad ofrecen control de fase y procesamiento limpio a cualquier tasa de muestreo.</p><p><strong>La latencia cero y el bajo consumo de CPU importan más que los presets.</strong> Una sesión de mezcla corre muchos plugins a la vez. Las herramientas que se mantienen receptivas con CPU moderada te permiten probar opciones en tiempo real en lugar de congelar pistas y esperar.</p><p><strong>El EQ de precisión debe manejar cortes estrechos con limpieza.</strong> Eliminar una resonancia o un retumbo de sala sin tocar la música circundante es la habilidad central de la mezcla. Un plugin que pueda hacerlo sin artefactos vale su precio muchas veces.</p><p><strong>El undo y el recall son las funciones discretas.</strong> Mezclar es iterativo — probarás un movimiento, te irás y volverás. La automatización sólida, la estructura de ganancia clara y el recall fiable marcan la diferencia entre un flujo de trabajo ágil y una tarea pesada.</p>",
+        "heading": "What distinguishes a good mixing plugin from a basic one",
+        "heading_es": "Qué distingue a un buen plugin de mezcla de uno básico",
+        "content": "<p><strong>Good mixing plugins stand out for their precision: they let you clean or shape a track without spoiling the original sound.</strong> The simplest tools tend to color or dirty the signal unintentionally, while professional plugins work with total cleanliness and let you go back at any moment.</p><p>It is worth checking that they include linear phase mode and oversampling. Basic equalizers can alter the phase or generate digital distortion in the highs when raising high frequencies; instead, a good equalizer keeps the phase controlled and sounds clean at any sampling frequency.</p><p>Low latency and moderate CPU consumption matter more than bringing a thousand presets. In a real mix you open dozens of plugins at once, so you will appreciate that they respond quickly when moving controls without forcing you to freeze tracks every two minutes.</p><p>A good equalizer must also make very narrow cuts without leaving strange resonances. Being able to eliminate a room hum or an annoying frequency without killing the rest of the instrument is key when mixing.</p><p>Finally, having quick undo (Undo), A/B comparison and good automation makes working much more agile when you try different settings throughout a session.</p>",
+        "content_es": "<p><strong>Los buenos plugins de mezcla destacan por su precisión: te permiten limpiar o moldear una pista sin estropear el sonido original.</strong> Las herramientas más sencillas suelen colorear o ensuciar la señal sin querer, mientras que los plugins profesionales trabajan con total limpieza y te dejan volver atrás en cualquier momento.</p><p>Conviene fijarse en que incluyan modo de fase lineal y sobremuestreo (oversampling). Los ecualizadores básicos pueden alterar la fase o generar distorsión digital en los agudos al subir frecuencias altas; en cambio, un buen ecualizador mantiene la fase controlada y suena limpio a cualquier frecuencia de muestreo.</p><p>La latencia baja y un consumo moderado de CPU importan más que traer mil presets. En una mezcla real abres decenas de plugins a la vez, así que agradecerás que respondan rápido al mover controles sin obligarte a congelar pistas cada dos minutos.</p><p>Un buen ecualizador también debe hacer cortes muy estrechos sin dejar resonancias raras. Poder eliminar un zumbido de sala o una frecuencia molesta sin apagar el resto del instrumento es clave al mezclar.</p><p>Por último, contar con deshacer rápido (Undo), comparativa A/B y buena automatización hace que trabajar sea mucho más ágil cuando pruebas distintos ajustes a lo largo de una sesión.</p>",
         "products": [],
         "verdict": "",
         "verdict_es": "",
@@ -81827,10 +81827,10 @@
         "specs": {}
       },
       {
-        "heading": "Is Ozone 12 Advanced the Best Mastering Suite for Home Producers?",
-        "heading_es": "¿Es Ozone 12 Advanced la mejor suite de masterización para productores en casa?",
-        "content": "<strong>Home mastering stops being guesswork when an assistant builds the first draft for you.</strong> The Master Assistant listens to your track and assembles a genre-aware chain of EQ, compression, stereo imaging, and limiting, which you then refine module by module across twenty pro processors. The standouts are Stem EQ, which shapes vocals or drums inside the master bus, and Clarity, which lifts mud with surgical precision, backed by neural-network stem splitting. Dull premasters improve in minutes by letting the assistant propose, then dialing back its bolder moves. Before buying, confirm your machine and DAW format fit a heavyweight suite, since this is a flagship, not a lightweight. Made for home producers finishing releasable masters.<p>If you want to see more options, take a look at <a class=\"guide-link-btn\" href=\"/guides/ai-tools-plugins.html\">Best AI Tools for Music Production</a></p>",
-        "content_es": "<strong>La masterización casera deja de ser adivinanza cuando un asistente te construye el primer borrador.</strong> El Asistente de Masterización escucha tu tema y monta una cadena según el género con ecualización, compresión, imagen estéreo y limitación, que luego refinas módulo a módulo. Lo diferencial es Stem EQ, que moldea voces o batería dentro del bus maestro, y Clarity, que levanta el embarrado con precisión quirúrgica, respaldados por separación de stems con redes neuronales. Los premásters apagados mejoran en minutos dejando que el asistente proponga y recortando sus excesos. Antes de comprar, confirma que tu equipo y formato de DAW encajan con una suite pesada, porque esto es un buque insignia, no un ligero. Hecho para productores en casa que terminan másters publicables.<p>Si quieres ver más opciones, echa un vistazo a <a class=\"guide-link-btn\" href=\"/guides/ai-tools-plugins_es.html\">Mejores herramientas IA para producción musical</a></p>",
+        "heading": "FabFilter Pro-Q 4: the reference equalizer for any mix",
+        "heading_es": "FabFilter Pro-Q 4: el ecualizador de referencia para cualquier mezcla",
+        "content": "<p><strong>FabFilter Pro-Q 4 is the equalizer against which all others are compared.</strong> It has 24 bands, dynamic equalization per band, linear phase mode and a real-time spectrum analyzer that shows you where the problem is before even touching a curve. It serves both to clean lows with high-pass filters and to control resonances or give air in mastering.</p><p>If the complete FabFilter package goes beyond your budget, buying Pro-Q 4 separately already covers practically all your equalization needs in mixing and mastering.</p>",
+        "content_es": "<p><strong>FabFilter Pro-Q 4 es el ecualizador contra el que se comparan todos los demás.</strong> Cuenta con 24 bandas, ecualización dinámica por banda, modo de fase lineal y un analizador de espectro en tiempo real que te muestra dónde está el problema antes siquiera de tocar una curva. Sirve tanto para limpiar graves con filtros paso alto como para controlar resonancias o dar aire en mastering.</p><p>Si el paquete completo de FabFilter se sale de tu presupuesto, comprar Pro-Q 4 por separado ya cubre prácticamente todas tus necesidades de ecualización en mezcla y mastering.</p>",
         "products": [
           30
         ],
@@ -81843,10 +81843,10 @@
         "specs": {}
       },
       {
-        "heading": "Is the FabFilter Total Bundle the Best Complete Mixing Toolkit?",
-        "heading_es": "¿Es el FabFilter Total Bundle el mejor kit completo de mezcla?",
-        "content": "<strong>The FabFilter Total Bundle is the best complete mixing toolkit for audio production. </strong>Pro-Q 4 is a go-to EQ for many engineers. The spectral display, dynamic bands, and interface are perfection. Pro-C 3 handles every compression task from transparent leveling to aggressive punch. Pro-L 2 is the cleanest limiter in the business. Saturn 2 adds saturation and warmth, Timeless 3 does delay, Volcano 3 handles filtering. Every plugin this bundle is best-in-class. It's expensive, but it's the last mixing bundle you'll ever buy. Pro-Q 4 and Pro-C 3 can also be purchased separately.",
-        "content_es": "<strong>El FabFilter Total Bundle es el mejor kit completo de mezcla para producción de audio. </strong>Pro-Q 4 es el único ecualizador que necesitas — la pantalla espectral, las bandas dinámicas y la interfaz son perfección. Pro-C 3 maneja cada tarea de compresión, desde nivelación transparente hasta pegada agresiva. Pro-L 2 es el limitador más limpio del mercado. Saturn 2 añade saturación y calidez, Timeless 3 hace delay, Volcano 3 maneja filtrado. Cada plugin en este pack es el mejor en su clase. Es caro, pero es el último pack de mezcla que comprarás. Pro-Q 4 y Pro-C 3 también se pueden comprar por separado.",
+        "heading": "Is FabFilter Total Bundle the most complete package for mixing?",
+        "heading_es": "¿Es el FabFilter Total Bundle el paquete más completo para mezclar?",
+        "content": "<p><strong>FabFilter Total Bundle brings together in one purchase the best digital mixing and mastering tools on the market.</strong> Pro-Q 4 covers equalization with a very clear visual display, Pro-C 3 solves any type of compression from soft control to punch on buses, and Pro-L 2 is one of the cleanest limiters available.</p><p>To that add Saturn 2 for multiband saturation, Timeless 3 for delays and Volcano 3 for filters. They all share an intuitive design and very controlled resource consumption. It is an important investment, but it solves your mixing and mastering for years (and if you only want one tool, Pro-Q 4 and Pro-C 3 are also sold separately).</p>",
+        "content_es": "<p><strong>FabFilter Total Bundle reúne en una sola compra las mejores herramientas digitales de mezcla y mastering del mercado.</strong> Pro-Q 4 cubre la ecualización con una pantalla visual muy clara, Pro-C 3 resuelve cualquier tipo de compresión desde control suave hasta pegada en buses, y Pro-L 2 es uno de los limitadores más limpios disponibles.</p><p>A eso se suman Saturn 2 para saturación multibanda, Timeless 3 para delays y Volcano 3 para filtros. Todos comparten un diseño intuitivo y un consumo de recursos muy controlado. Es una inversión importante, pero te resuelve mezcla y mastering durante años (y si solo quieres una herramienta, Pro-Q 4 y Pro-C 3 también se venden sueltos).</p>",
         "products": [
           29
         ],
@@ -81859,10 +81859,10 @@
         "specs": {}
       },
       {
-        "heading": "Is the Universal Audio 1176 Classic Limiter Collection the Best Way to Add Punch?",
-        "heading_es": "¿Es la colección Universal Audio 1176 Classic Limiter la mejor forma de añadir pegada?",
-        "content": "<strong>The Universal Audio 1176 Classic Limiter Collection has the sound of countless hit records. </strong>Three emulations of the most famous compressor ever made — the Rev A Bluestripe, the Rev E Blackface and the 1176AE Anniversary Edition — built by Universal Audio, the company that originally designed the hardware. Its lightning-fast FET gain reduction is what gives drums and vocals that unmistakable punch. It is a character compressor, not a transparent one, and that character is exactly why it has been a studio staple since 1967. For anyone adding that 'pressed' analog energy to their mixes, this is the definitive collection.<p>If you want to see more options, take a look at <a class=\"guide-link-btn\" href=\"/guides/best-midi-theory-plugins.html\">Best MIDI & Music Theory Plugins</a></p>",
-        "content_es": "<strong>La Colección Universal Audio 1176 Classic Limiter tiene el sonido de innumerables discos exitosos. </strong>Tres emulaciones del compresor más famoso jamás creado — la Rev A Bluestripe, la Rev E Blackface y la 1176AE Anniversary Edition — construidas por Universal Audio, la compañía que originalmente diseñó el hardware. Su reducción de ganancia FET ultrarrápida es lo que da a la batería y a las voces esa pegada inconfundible. Es un compresor de carácter, no transparente, y ese carácter es exactamente por qué es un clásico de estudio desde 1967. Para cualquiera que quiera añadir esa energía analógica 'comprimida' a sus mezclas, esta es la colección definitiva.<p>Si quieres ver más opciones, echa un vistazo a <a class=\"guide-link-btn\" href=\"/guides/best-midi-theory-plugins_es.html\">Mejores plugins de MIDI y teoría musical</a></p>",
+        "heading": "Is iZotope Ozone 12 Advanced the best mastering suite for producing at home?",
+        "heading_es": "¿Es iZotope Ozone 12 Advanced la mejor suite de mastering para producir en casa?",
+        "content": "<p><strong>Mastering your own songs at home becomes much faster when you have a good starting point.</strong> The Master Assistant of Ozone 12 Advanced listens to your track and builds an initial chain adapted to the musical style with equalization, dynamics, stereo image and limiting, which you can then tweak module by module.</p><p>The most useful is Stem EQ, which lets you adjust the voice, drums or bass within the stereo mix, along with Clarity, which cleans the lack of definition in low-mids. That said, being a very complete suite with 20 modules, it demands a powerful computer if you load many processes at once.</p>",
+        "content_es": "<p><strong>Masterizar tus propias canciones en casa resulta mucho más rápido cuando cuentas con un buen punto de partida.</strong> El Master Assistant de Ozone 12 Advanced escucha tu tema y monta una cadena inicial adaptada al estilo musical con ecualización, dinámica, imagen estéreo y limitación, que luego puedes retocar módulo por módulo.</p><p>Lo más útil es Stem EQ, que permite ajustar la voz, la batería o el bajo dentro de la mezcla estéreo, junto con Clarity, que limpia la falta de definición en medios graves. Eso sí, al ser una suite muy completa con 20 módulos, exige un ordenador potente si cargas muchos procesos a la vez.</p>",
         "products": [
           60
         ],
@@ -81875,10 +81875,10 @@
         "specs": {}
       },
       {
-        "heading": "Is Brainworx bx_clipper the Best Clipper for Louder, Cleaner Masters?",
-        "heading_es": "¿Es Brainworx bx_clipper el mejor clipper para másters más fuertes y limpios?",
-        "content": "<strong>Brainworx bx_clipper solves the loudness problem without destroying your master. </strong>Limiters gain volume by catching peaks with pumping and distortion; clipping shapes the waveform itself, which sounds far more transparent on drums and dense mixes. Load it on the mix bus, bring the output up, and you can add several decibels of loudness that actually translate. It is the modern answer to the loudness war: master loud while keeping the dynamics and punch intact. For anyone pushing masters toward commercial levels, this is the tool to get there cleanly.",
-        "content_es": "<strong>Brainworx bx_clipper resuelve el problema de la sonoridad sin destruir tu máster. </strong>Los limitadores ganan volumen atrapando picos con pumping y distorsión; el clipping moldea la forma de onda, lo que suena mucho más transparente en batería y mezclas densas. Cárgalo en el bus de mezcla, sube la salida, y podrás añadir varios decibelios de sonoridad que de verdad se traducen a otros sistemas. Es la respuesta moderna a la guerra de la sonoridad: másters fuertes manteniendo dinámica y punch. Para cualquiera que empuje másters hacia niveles comerciales, esta es la herramienta para llegar limpio.",
+        "heading": "Is the Universal Audio 1176 Classic Limiter collection the best option for punch?",
+        "heading_es": "¿Es la colección Universal Audio 1176 Classic Limiter la mejor opción para dar pegada?",
+        "content": "<p>The Universal Audio 1176 Classic Limiter collection brings together the sound of thousands of classic records in three historical versions: Rev A Bluestripe, Rev E Blackface and 1176AE Anniversary Edition, developed by the same brand that designed the original equipment.</p><p>Its ultra-fast FET compression brings that direct punch to the front and immediate presence on drums, vocals and basses. It is not an invisible compressor, but a tool with a lot of analog character that has been a standard in any professional studio for decades.</p>",
+        "content_es": "<p>La colección Universal Audio 1176 Classic Limiter reúne el sonido de miles de discos clásicos en tres versiones históricas: Rev A Bluestripe, Rev E Blackface y 1176AE Anniversary Edition, desarrolladas por la misma marca que diseñó el equipo original.</p><p>Su compresión FET ultrarrápida aporta esa pegada directa al frente y presencia inmediata en baterías, voces y bajos. No es un compresor invisible, sino una herramienta con mucho carácter analógico que lleva décadas siendo un estándar en cualquier estudio profesional.</p>",
         "products": [
           473
         ],
@@ -81891,10 +81891,10 @@
         "specs": {}
       },
       {
-        "heading": "Is Mastering The Mix REFERENCE 3 the Smartest Way to Match Commercial Loudness?",
-        "heading_es": "¿Es Mastering The Mix REFERENCE 3 la forma más inteligente de igualar la sonoridad comercial?",
-        "content": "<strong>Mixes translate when every referencing decision stops depending on loudness luck.</strong> Loading a commercial track here gain-matches and centers it automatically, so your mix and the reference meet at equal loudness and comparable stereo placement instead of the louder one winning by default. Spectral overlays then show precisely where your balance diverges, turning vague hunches into concrete EQ moves. Overbuilt low mids show up in seconds when toggling against a trusted reference at matched level. Before buying, prepare a small folder of references you know inside out, since the tool is only as honest as the tracks you feed it. Made for mixers who want referencing as a repeatable chain step.<p>If you want to see more options, take a look at <a class=\"guide-link-btn\" href=\"/guides/fabfilter-vs-ozone.html\">FabFilter vs Ozone: Best Mixing/Mastering Suite?</a></p>",
-        "content_es": "<strong>Las mezclas se trasladan cuando cada decisión de referencia deja de depender de la suerte del volumen.</strong> Cargar un tema comercial aquí iguala ganancia y centra la imagen automáticamente, así tu mezcla y la referencia se encuentran al mismo nivel y con colocación estéreo comparable, en vez de que gane por defecto la más fuerte. Las superposiciones espectrales muestran dónde diverge tu balance, convirtiendo corazónadas en movimientos de ecualización concretos. Los medios-bajos pasados aparecen en segundos al conmutar contra una referencia de confianza. Antes de comprar, prepara una carpetita de referencias que conozcas al dedillo, porque la herramienta solo es tan honesta como los temas que le das. Hecha para quien mezcla y quiere la referencia como un paso repetible de la cadena.<p>Si quieres ver más opciones, echa un vistazo a <a class=\"guide-link-btn\" href=\"/guides/fabfilter-vs-ozone_es.html\">FabFilter vs Ozone: ¿mejor suite de mezcla y masterización?</a></p>",
+        "heading": "Is Brainworx bx_clipper the best tool to achieve a master with more volume and cleanliness?",
+        "heading_es": "¿Es Brainworx bx_clipper la mejor herramienta para lograr un máster con más volumen y limpieza?",
+        "content": "<p><strong>Brainworx bx_clipper helps you gain volume without crushing the music.</strong> While forcing a limiter too much can cause pumping or distortion in the lows, a good clipper cuts the fastest peaks in a controlled way before the limiter, sounding much more natural on drums and dense mixes.</p><p>It is enough to insert it in the drum bus or in the master before the final limiter to gain several decibels of perceived volume while keeping the hit and the clarity. It is light on CPU, easy to adjust and very effective to achieve a competitive sound.</p>",
+        "content_es": "<p><strong>Brainworx bx_clipper ayuda a ganar volumen sin aplastar la música.</strong> Mientras que forzar demasiado un limitador puede provocar bombeo o distorsión en los graves, un buen clipper recorta de forma controlada los picos más rápidos antes del limitador, sonando mucho más natural en baterías y mezclas densas.</p><p>Basta con insertarlo en el bus de batería o en el máster antes del limitador final para ganar varios decibelios de volumen percibido manteniendo el golpe y la claridad. Es ligero en CPU, fácil de ajustar y muy efectivo para lograr un sonido competitivo.</p>",
         "products": [
           474
         ],
@@ -81907,10 +81907,10 @@
         "specs": {}
       },
       {
-        "heading": "NUGEN Audio ISL 2st: The True-Peak Limiter for Broadcast and Streaming",
-        "heading_es": "NUGEN Audio ISL 2st: el limitador de picos verdaderos para Broadcast y Streaming",
-        "content": "<p><strong>The ISL 2st is a true-peak limiter designed for broadcast, streaming, and any application where inter-sample peaks matter.</strong> Unlike basic limiters that only look at sample peaks, ISL 2st detects and controls the peaks that occur between samples — the ones that cause distortion on consumer playback devices and streaming encoders.</p><p>The result is clean, transparent loudness without the distortion that plagues lesser limiters. For engineers who need to deliver masters that sound good on every device from earbuds to stadium speakers, ISL 2st is the surgical tool for the job.</p>",
-        "content_es": "<p><strong>El ISL 2st es un limitador de picos verdaderos diseñado para broadcast, streaming y cualquier aplicación donde los picos entre muestras importan.</strong> A diferencia de los limitadores básicos que solo miran los picos de muestra, ISL 2st detecta y controla los picos que ocurren entre muestras — los que causan distorsión en dispositivos de reproducción de consumo y codificadores de streaming.</p><p>El resultado es una loudness limpia y transparente sin la distorsión que plaga a los limitadores menores. Para ingenieros que necesitan entregar masters que suenen bien en cada dispositivo desde auriculares hasta altavoces de estadio, ISL 2st es la herramienta quirúrgica para el trabajo.</p>",
+        "heading": "Is Mastering The Mix REFERENCE 3 the most practical way to compare your mix?",
+        "heading_es": "¿Es Mastering The Mix REFERENCE 3 la forma más práctica de comparar tu mezcla?",
+        "content": "<p><strong>A mix improves a lot when you stop comparing it blindly with commercial songs that sound louder.</strong> Mastering The Mix REFERENCE 3 instantly matches the volume of your reference tracks with your project so you can hear the real differences in frequencies and stereo without fooling the ear.</p><p>In addition, its spectrum graphs show you exactly where you lack lows or have excess mids compared to a professional song. You only need to save a folder with three or four reference tracks you know well to review each mix with criterion.</p>",
+        "content_es": "<p><strong>Una mezcla mejora muchísimo cuando dejas de compararla a ciegas con canciones comerciales que suenan más fuerte.</strong> Mastering The Mix REFERENCE 3 iguala al instante el volumen de tus pistas de referencia con el de tu proyecto para que escuches las diferencias reales de frecuencias y estéreo sin engañar al oído.</p><p>Además, sus gráficos de espectro te muestran exactamente dónde te faltan graves o te sobran medios frente a una canción profesional. Solo necesitas guardar una carpeta con three o cuatro temas de referencia que conozcas bien para revisar cada mezcla con criterio.</p>",
         "pros": [
           "True-peak detection: controls inter-sample peaks",
           "Clean, transparent loudness without distortion",
@@ -81943,13 +81943,13 @@
         "specs": {}
       },
       {
-        "heading": "Pro-Q 4: The Surgical EQ Every Mix Needs",
-        "heading_es": "Pro-Q 4: el EQ quirúrgico que toda mezcla necesita",
+        "heading": "NUGEN Audio ISL 2st: the True Peak limiter for streaming and broadcast",
+        "heading_es": "NUGEN Audio ISL 2st: el limitador True Peak para streaming y broadcast",
         "products": [
           62
         ],
-        "content": "<p><strong>Pro-Q 4 is the EQ other EQs get measured against.</strong> Twenty-four bands, per-band dynamic mode, linear-phase operation and a spectrum analyzer that shows what you are cutting before you touch it. From high-passing mud to notching resonances to gentle mastering air, one instance replaces three plugins.</p><p>If the Total Bundle is more than you need, this single purchase covers EQ for mixing and mastering. It is the most-bought plugin in this guide for a reason: nobody outgrows it.</p>",
-        "content_es": "<p><strong>Pro-Q 4 es el EQ contra el que se miden los demás.</strong> Veinticuatro bandas, modo dinámico por banda, operación de fase lineal y un analizador que muestra lo que cortas antes de tocarlo. Desde limpiar graves con pasa-altos hasta recortar resonancias o dar aire en mastering, una instancia reemplaza tres plugins.</p><p>Si el Total Bundle es más de lo que necesitas, esta sola compra cubre el EQ de mezcla y mastering. Es el plugin más vendido de esta guía por algo: nadie lo supera con el tiempo.</p>",
+        "content": "<p><strong>NUGEN Audio ISL 2st is a True Peak limiter designed for streaming platforms, radio, cinema and television where controlling the real output ceiling is mandatory.</strong> Unlike basic limiters that only measure individual samples, ISL 2st detects and controls the peaks generated between samples when converting audio to compressed formats like MP3 or AAC.</p><p>The result is a totally transparent final control, avoiding hidden distortions when your song sounds on headphones, mobile phones or broadcast systems without altering the timbre of the mix.</p>",
+        "content_es": "<p><strong>NUGEN Audio ISL 2st es un limitador True Peak diseñado para plataformas de streaming, radio, cine y televisión donde controlar el techo real de salida es obligatorio.</strong> A diferencia de los limitadores básicos que solo miden muestras individuales, ISL 2st detecta y controla los picos que se generan entre muestras al convertir el audio a formatos comprimidos como MP3 o AAC.</p><p>El resultado es un control final totalmente transparente, evitando distorsiones ocultas cuando tu canción suena en auriculares, móviles o sistemas de emisión sin alterar el timbre de la mezcla.</p>",
         "pros": [
           "24 bands with per-band dynamic mode",
           "Linear-phase operation for mastering",
@@ -81979,10 +81979,10 @@
         "specs": {}
       }
     ],
-    "conclusion": "<p>That is why I would go with <span class=\"product-name\">FabFilter Total Bundle</span>. Pro-Q 4, Pro-C 3, Pro-L 2, Pro-R 2, Saturn 2, Timeless 3, Volcano 3, Twin 3, and more.</p>",
-    "conclusion_es": "<p>Por eso me quedo con <span class=\"product-name\">FabFilter Paquete Total</span>. Pro-Q 4, Pro-C 3, Pro-L 2, Pro-R 2, Saturn 2, Timeless 3, Volcano 3, Twin 3 y más.</p>",
-    "verdict": "<p><strong><span class=\"product-name\">FabFilter Pro-Q 4</span></strong> — The world's most advanced equalizer. New spectral dynamics processing turns problematic resonances into musical opportunities.</p><p><strong>The clearest bet is <span class=\"product-name\">FabFilter Total Bundle</span>.</strong> The ultimate mixing and mastering toolkit. Pro-Q 4, Pro-C 3, Pro-L 2, Pro-R 2, Saturn 2, Timeless 3, Volcano 3, Twin 3, and more.</p><p><strong><span class=\"product-name\">iZotope Ozone 12 Advanced</span></strong> — Next-gen AI-powered mastering suite. 20 pro modules including Stem EQ, Clarity, Stabilizer, and improved stem splitting with neural networks.</p><p><strong><span class=\"product-name\">Universal Audio 1176 Classic Limiter Collection</span></strong> — The definitive collection of the world's most famous compressor.</p><p><strong><span class=\"product-name\">Brainworx bx_clipper</span></strong> — Transparent software clipper that adds loudness by shaping the waveform instead of compressing it.</p><p><strong><span class=\"product-name\">Mastering The Mix REFERENCE 3</span></strong> — Reference and A/B checking plugin that loads your favorite commercial tracks and instantly balances gain and panning to compare them with your mix.</p><p><strong><span class=\"product-name\">NUGEN Audio ISL 2st</span></strong> — True-peak limiter for broadcast and streaming. Surgical transparency with inter-sample peak detection.</p>",
-    "verdict_es": "<p><strong><span class=\"product-name\">FabFilter Pro-Q 4</span></strong> — El ecualizador más avanzado del mundo. Nuevo procesamiento de dinámica espectral convierte resonancias problemáticas en oportunidades musicales.</p><p><strong>La apuesta más clara es <span class=\"product-name\">FabFilter Paquete Total</span>.</strong> El kit definitivo de mezcla y masterización. Pro-Q 4, Pro-C 3, Pro-L 2, Pro-R 2, Saturn 2, Timeless 3, Volcano 3, Twin 3 y más.</p><p><strong><span class=\"product-name\">iZotope Ozone 12 Advanced</span></strong> — Suite de masterización de nueva generación impulsada por IA.</p><p><strong><span class=\"product-name\">Colección UA 1176 Classic Limiter</span></strong> — La colección definitiva del compresor más famoso del mundo. Tres emulaciones auténticas del icónico 1176 — Rev A Bluestripe, Rev E Blackface y 1176AE Anniversary Edition.</p><p><strong><span class=\"product-name\">bx_clipper</span></strong> — Clipper de software transparente que añade sonoridad moldeando la forma de onda en lugar de comprimirla.</p><p><strong><span class=\"product-name\">REFERENCE 3</span></strong> — Plugin de referencia y comparación A/B que carga tus pistas comerciales favoritas y equilibra al instante ganancia y paneo para compararlas con tu mezcla.</p><p><strong><span class=\"product-name\">NUGEN Audio ISL 2st</span></strong> — Limitador de pico real para radio y streaming. Transparencia total gracias a la detección de picos entre muestras.</p>",
+    "conclusion": "<p>If you are looking for the most complete package for mixing and mastering with maximum precision and cleanliness, the best choice is <span class=\"product-name\">FabFilter Total Bundle</span>. Having tools like Pro-Q 4, Pro-C 3, Pro-L 2, Pro-R 2, Saturn 2, Timeless 3, Volcano 3 and Twin 3 solves almost any need in the studio. If you prefer more specific purchases, <span class=\"product-name\">FabFilter Pro-Q 4</span> separately is the best equalizer on the market, <span class=\"product-name\">iZotope Ozone 12 Advanced</span> speeds up mastering at home with AI, <span class=\"product-name\">UA 1176 Collection</span> gives classic punch, <span class=\"product-name\">bx_clipper</span> adds clean volume, <span class=\"product-name\">REFERENCE 3</span> avoids ear errors when comparing and <span class=\"product-name\">NUGEN Audio ISL 2st</span> ensures your deliveries for streaming.</p>",
+    "conclusion_es": "<p>Si buscas el paquete más completo para mezclar y masterizar con máxima precisión y limpieza, la mejor elección es <span class=\"product-name\">FabFilter Total Bundle</span>. Contar con herramientas como Pro-Q 4, Pro-C 3, Pro-L 2, Pro-R 2, Saturn 2, Timeless 3, Volcano 3 y Twin 3 te resuelve casi cualquier necesidad en el estudio. Si prefieres compras más concretas, <span class=\"product-name\">FabFilter Pro-Q 4</span> por separado es el mejor ecualizador del mercado, <span class=\"product-name\">iZotope Ozone 12 Advanced</span> agiliza el mastering en casa con IA, <span class=\"product-name\">UA 1176 Collection</span> da pegada clásica, <span class=\"product-name\">bx_clipper</span> suma volumen limpio, <span class=\"product-name\">REFERENCE 3</span> evita errores de oído al comparar y <span class=\"product-name\">NUGEN Audio ISL 2st</span> asegura tus entregas para streaming.</p>",
+    "verdict": "<p><strong>The best overall option is <span class=\"product-name\">FabFilter Total Bundle</span>.</strong> It is the most complete package for mixing and mastering with maximum precision. It brings together references like Pro-Q 4, Pro-C 3, Pro-L 2, Pro-R 2, Saturn 2, Timeless 3, Volcano 3 and Twin 3, covering practically any equalization, dynamics and effects need in the studio.</p><p><strong><span class=\"product-name\">FabFilter Pro-Q 4</span></strong>: The industry reference equalizer, fast, visual and with spectral dynamic bands to clean annoying frequencies without killing the natural sound.</p><p><strong><span class=\"product-name\">iZotope Ozone 12 Advanced</span></strong>: The most complete mastering suite to finish tracks fast, with 20 modules and an AI assistant that analyzes your mix to propose a solid initial chain.</p><p><strong><span class=\"product-name\">Universal Audio 1176 Classic Limiter Collection</span></strong>: Three very faithful recreations of the mythical FET 1176 compressor (Rev A Bluestripe, Rev E Blackface and 1176AE), ideal for giving punch and presence to vocals, drums and basses.</p><p><strong><span class=\"product-name\">Brainworx bx_clipper</span></strong>: A transparent clipper that lets you gain volume by cutting peaks cleanly before the limiter, preventing the master from sounding crushed.</p><p><strong><span class=\"product-name\">Mastering The Mix REFERENCE</span></strong>: A very practical tool to compare your mix against commercial songs, equalizing the volume instantly to judge frequencies and stereo without fooling the ear.</p><p><strong><span class=\"product-name\">NUGEN Audio ISL 2st</span></strong>: A True Peak limiter designed for streaming, cinema and broadcast that controls inter-sample peaks with total transparency.</p>",
+    "verdict_es": "<p><strong>La mejor opción general es <span class=\"product-name\">FabFilter Total Bundle</span>.</strong> Es el paquete más completo para mezclar y masterizar con máxima precisión. Reúne referentes como Pro-Q 4, Pro-C 3, Pro-L 2, Pro-R 2, Saturn 2, Timeless 3, Volcano 3 y Twin 3, cubriendo prácticamente cualquier necesidad de ecualización, dinámica y efectos en el estudio.</p><p><strong><span class=\"product-name\">FabFilter Pro-Q 4</span></strong>: El ecualizador de referencia del sector, rápido, visual y con bandas dinámicas espectrales para limpiar frecuencias molestas sin apagar el sonido natural.</p><p><strong><span class=\"product-name\">iZotope Ozone 12 Advanced</span></strong>: La suite de mastering más completa para terminar temas rápido, con 20 módulos y un asistente con IA que analiza tu mezcla para proponerte una cadena inicial sólida.</p><p><strong><span class=\"product-name\">Universal Audio 1176 Classic Limiter Collection</span></strong>: Tres recreaciones muy fieles del mítico compresor FET 1176 (Rev A Bluestripe, Rev E Blackface y 1176AE), ideales para dar pegada y presencia a voces, baterías y bajos.</p><p><strong><span class=\"product-name\">Brainworx bx_clipper</span></strong>: Un clipper transparente que permite ganar volumen recortando picos de forma limpia antes del limitador, evitando que el máster suene aplastado.</p><p><strong><span class=\"product-name\">Mastering The Mix REFERENCE</span></strong>: Una herramienta muy práctica para comparar tu mezcla frente a canciones comerciales, igualando el volumen al instante para juzgar frecuencias y estéreo sin engañar al oído.</p><p><strong><span class=\"product-name\">NUGEN Audio ISL 2st</span></strong>: Un limitador True Peak pensado para streaming, cine y broadcast que controla los picos entre muestras con total transparencia.</p>",
     "featuredProducts": [
       62,
       29,
@@ -82026,23 +82026,23 @@
       "best2_es": "",
       "key1_es": "",
       "key2_es": "",
-      "faq_q1_en": "What is the best mastering plugin bundle for beginners?",
-      "faq_a1_en": "For most home producers the answer is iZotope Ozone 12 Advanced. Its AI Master Assistant builds a full mastering chain — EQ, compression, stereo imaging, limiting — from one button, and the Stem EQ lets you fix vocals, drums or bass inside the master bus. You can use it as-is or dive into every module manually, which makes it both the easiest and one of the most powerful mastering suites available.",
-      "faq_q2_en": "Should you buy the FabFilter Total Bundle for mixing?",
-      "faq_a2_en": "Yes, if you mix regularly. Pro-Q 4 is widely considered the best EQ ever made — spectral display, dynamic bands and an interface nothing else matches. Pro-C 3 handles transparent leveling and aggressive punch alike, and Pro-L 2 is the cleanest limiter in the business. The bundle is expensive, but every plugin is best-in-class and you will likely never need another mixing toolkit. You can also start with Pro-Q 4 alone.",
-      "faq_q1_es": "¿Cuál es el mejor pack de plugins para masterizar para principiantes?",
-      "faq_a1_es": "Para la mayoría de productores en casa, la respuesta es iZotope Ozone 12 Advanced. Su Master Assistant con IA construye una cadena completa de masterización — EQ, compresión, imagen estéreo, limitación — con un solo clic, y el Stem EQ permite arreglar voces, batería o bajo dentro del bus maestro. Puedes usarlo tal cual o ajustar cada módulo manualmente: la suite de masterización más fácil y a la vez una de las más potentes.",
-      "faq_q2_es": "¿Deberías comprar el FabFilter Total Bundle para mezclar?",
-      "faq_a2_es": "Sí, si mezclas con regularidad. Pro-Q 4 está considerado el mejor EQ jamás creado — pantalla espectral, bandas dinámicas y una interfaz que nada iguala. Pro-C 3 maneja desde nivelación transparente hasta punch agresivo, y Pro-L 2 es el limitador más limpio del mercado. El pack es caro, pero cada plugin es de primera clase y probablemente no necesitarás otro kit de mezcla nunca. También puedes empezar solo con Pro-Q 4.",
+      "faq_q1_en": "What is the best package to learn and start mastering at home?",
+      "faq_a1_en": "For most producers who work at home, the best option is iZotope Ozone 12 Advanced. Its AI Master Assistant analyzes your track and builds a complete initial chain —equalization, compression, stereo image and limiting— in a few seconds, while Stem EQ lets you tweak the voice, drums or bass on the final mix. You can use it as a fast starting point and keep adjusting each module by hand.",
+      "faq_q2_en": "Is it worth buying the FabFilter Total Bundle for mixing?",
+      "faq_a2_en": "Yes, as long as you mix music frequently. It includes references like Pro-Q 4 (dynamic and spectral equalization), Pro-C 3 (clean and versatile compression) and Pro-L 2 (transparent limiting), plus top-level reverb, saturation and delays. It is a high investment, but it covers all your digital mixing tools for years. And if you do not want to spend that much at once, you can start by buying only Pro-Q 4.",
+      "faq_q1_es": "¿Cuál es el mejor paquete para aprender y empezar a masterizar en casa?",
+      "faq_a1_es": "Para la mayoría de productores que trabajan en casa, la mejor opción es iZotope Ozone 12 Advanced. Su Master Assistant con IA analiza tu tema y monta una cadena inicial completa —ecualización, compresión, imagen estéreo y limitación— en pocos segundos, mientras que Stem EQ te deja retocar la voz, la batería o el bajo sobre la mezcla final. Puedes usarlo como punto de partida rápido e ir ajustando cada módulo a mano.",
+      "faq_q2_es": "¿Conviene comprar el FabFilter Total Bundle para mezclar?",
+      "faq_a2_es": "Sí, siempre que mezcles música con frecuencia. Incluye referentes como Pro-Q 4 (ecualización dinámica y espectral), Pro-C 3 (compresión limpia y versátil) y Pro-L 2 (limitación transparente), además de reverb, saturación y delays de primer nivel. Es una inversión alta, pero te cubre todas las herramientas digitales de mezcla durante años. Y si no quieres gastar tanto de golpe, puedes empezar comprando solo Pro-Q 4.",
       "specs": [],
-      "faq_q3_en": "Smooth Operator Pro vs Soothe 2: which resonance suppressor should you buy?",
-      "faq_q3_es": "¿Smooth Operator Pro vs Soothe 2: cuál supresor de resonancias deberías comprar?",
-      "faq_a3_en": "Both tame harsh resonances automatically. Soothe 2 is the original pro reference with deep multi-band control; Smooth Operator Pro is simpler, built with Avedis Audio, and feels faster on the mix bus. For this guide we chose Smooth Operator Pro because it costs much less and its single control does the job on vocals and instruments with transparent results. If you mix heavily and want the deepest control, Soothe 2 remains the pro favorite.",
-      "faq_a3_es": "Ambos doman resonancias duras automáticamente. Soothe 2 es la referencia pro original con control multi-banda profundo; Smooth Operator Pro es más simple, está desarrollado con Avedis Audio y se siente más rápido en el bus de mezcla. Para esta guía elegimos Smooth Operator Pro porque cuesta mucho menos y su único control hace el trabajo en voces e instrumentos con resultados transparentes. Si mezclas mucho y quieres el control más profundo, Soothe 2 sigue siendo el favorito profesional.",
-      "faq_q4_en": "Are free mixing plugins good enough, or do I need to buy them?",
-      "faq_q4_es": "¿Los plugins de mezcla gratuitos son suficientes, o necesito comprarlos?",
-      "faq_a4_en": "Free plugins are genuinely good for the basics — EQs, compressors, and even some reverbs in stock DAW form are more than usable. What paid bundles like FabFilter or Waves add is workflow, visual feedback, and a more musical response that saves you time. The honest answer: a great engineer with stock plugins beats a beginner with a bundle. Buy paid plugins when a specific tool speeds up a workflow you actually use daily.",
-      "faq_a4_es": "Los plugins gratuitos son realmente buenos para lo básico — los EQs, compresores e incluso algunas reverbs nativas del DAW son más que utilizables. Lo que los bundles de pago como FabFilter o Waves añaden es flujo de trabajo, retroalimentación visual y una respuesta más musical que te ahorra tiempo. La respuesta honesta: un gran ingeniero con plugins nativos supera a un principiante con un pack caro. Compra plugins de pago cuando una herramienta específica acelere un flujo de trabajo que realmente usas a diario."
+      "faq_q3_en": "What is the difference between using a clipper like bx_clipper and a limiter like ISL 2st?",
+      "faq_q3_es": "¿Qué diferencia hay entre usar un clipper como bx_clipper y un limitador como ISL 2st?",
+      "faq_a3_en": "Although both serve to gain volume and control peaks, they work differently: a clipper like Brainworx bx_clipper cuts the fastest tips of the wave in a controlled way (very useful on drums and buses) to gain volume without causing pumping; instead, a True Peak limiter like NUGEN Audio ISL 2st reduces the level cleanly avoiding any inter-sample distortion to meet streaming standards. In many studios they are used together: first the clipper to tame peaks and then the limiter to set the final ceiling.",
+      "faq_a3_es": "Aunque los dos sirven para ganar volumen y controlar picos, trabajan de forma distinta: un clipper como Brainworx bx_clipper recorta de forma controlada las puntas más rápidas de la onda (muy útil en baterías y buses) para ganar volumen sin provocar bombeo; en cambio, un limitador True Peak como NUGEN Audio ISL 2st reduce el nivel de forma limpia evitando cualquier distorsión entre muestras para cumplir los estándares de streaming. En muchos estudios se usan juntos: primero el clipper para domar picos y después el limitador para fijar el techo final.",
+      "faq_q4_en": "Are free DAW plugins enough or do I need to buy paid plugins?",
+      "faq_q4_es": "¿Basta con los plugins gratuitos de mi DAW o necesito comprar plugins de pago?",
+      "faq_a4_en": "The equalizers and compressors that come standard in any modern DAW are perfectly valid for making good mixes. What paid packages like FabFilter or Universal Audio bring is work speed, much clearer visual displays and an analog character or a precision that saves you time in each session. The most sensible approach is to squeeze your DAW tools first and invest in paid plugins when you notice they hold you back on specific tasks.",
+      "faq_a4_es": "Los ecualizadores y compresores que vienen de serie en cualquier DAW moderno son perfectamente válidos para hacer buenas mezclas. Lo que aportan paquetes de pago como FabFilter o Universal Audio es rapidez de trabajo, pantallas visuales mucho más claras y un carácter analógico o una precisión que te ahorra tiempo en cada sesión. Lo más sensato es exprimir primero las herramientas de tu DAW e invertir en plugins de pago cuando notes que te frenan en tareas concretas."
     },
     "description_es": "Mi elección: FabFilter Total Bundle. Ficha técnica, precios y veredicto.",
     "author": {
@@ -82076,16 +82076,20 @@
       "title_es": "Comparativa de plugins de mezcla y masterización",
       "columns": [
         {
-          "title": "iZotope Ozone 12 Advanced",
-          "title_es": "iZotope Ozone 12 Advanced"
-        },
-        {
           "title": "FabFilter Total Bundle",
           "title_es": "FabFilter Total Bundle"
         },
         {
+          "title": "FabFilter Pro-Q 4",
+          "title_es": "FabFilter Pro-Q 4"
+        },
+        {
+          "title": "iZotope Ozone 12 Advanced",
+          "title_es": "iZotope Ozone 12 Advanced"
+        },
+        {
           "title": "Universal Audio 1176 Classic Limiter Collection",
-          "title_es": "Colección Universal Audio 1176 Classic Limiter"
+          "title_es": "Universal Audio 1176 Classic Limiter Collection"
         },
         {
           "title": "Brainworx bx_clipper",
@@ -82098,10 +82102,6 @@
         {
           "title": "NUGEN Audio ISL 2st",
           "title_es": "NUGEN Audio ISL 2st"
-        },
-        {
-          "title": "FabFilter Pro-Q 4",
-          "title_es": "FabFilter Pro-Q 4"
         }
       ],
       "rows": [
@@ -82110,32 +82110,32 @@
           "label_es": "Ideal para",
           "values": [
             {
-              "value": "Mastering with AI-assisted workflow",
-              "value_es": "Mastering con flujo asistido por IA"
+              "value": "Complete mixing and mastering with maximum cleanliness",
+              "value_es": "Mezcla y mastering completo con máxima limpieza"
             },
             {
-              "value": "One-stop mixing toolkit",
-              "value_es": "Set completo para mezclar"
+              "value": "Dynamic and clean equalization on any track",
+              "value_es": "Ecualización dinámica y limpia en cualquier pista"
             },
             {
-              "value": "Vocal and drum compression",
-              "value_es": "Compresión de voces y batería"
+              "value": "Fast mastering with AI help in one window",
+              "value_es": "Masterizar rápido con ayuda de IA en una ventana"
             },
             {
-              "value": "Removing resonances and harshness fast",
-              "value_es": "Eliminar resonancias y dureza rápido"
+              "value": "Give classic punch to vocals, drums and basses",
+              "value_es": "Dar pegada clásica a voces, baterías y bajos"
             },
             {
-              "value": "Transparent loudness on buses and masters",
-              "value_es": "Sonoridad transparente en buses y másters"
+              "value": "Gain volume by cutting peaks before the limiter",
+              "value_es": "Ganar volumen recortando picos antes del limitador"
             },
             {
-              "value": "Checking mixes against pro references",
-              "value_es": "Comparar mezclas con referencias profesionales"
+              "value": "Compare your mix against commercial references",
+              "value_es": "Comparar tu mezcla frente a referencias comerciales"
             },
             {
-              "value": "True-peak limiting for broadcast and streaming",
-              "value_es": "Limitación de picos verdaderos para broadcast y streaming"
+              "value": "Control real peaks (True Peak) for streaming and cinema",
+              "value_es": "Controlar picos reales (True Peak) para streaming y cine"
             }
           ]
         },
@@ -82144,32 +82144,32 @@
           "label_es": "Tipo",
           "values": [
             {
-              "value": "Mastering suite",
-              "value_es": "Suite de mastering"
+              "value": "Suite of 14 mixing plugins",
+              "value_es": "Suite de 14 plugins de mezcla"
             },
             {
-              "value": "14 plug-ins (EQ, comp, reverb, sat, limiter)",
-              "value_es": "14 plugins (EQ, comp, reverb, sat, limitador)"
+              "value": "Dynamic and spectral equalizer",
+              "value_es": "Ecualizador dinámico y espectral"
             },
             {
-              "value": "Compressor plug-in",
-              "value_es": "Plugin compresor"
+              "value": "AI mastering suite (20 modules)",
+              "value_es": "Suite de mastering con IA (20 módulos)"
             },
             {
-              "value": "Spectral compressor",
-              "value_es": "Compresor espectral"
+              "value": "Collection of 3 classic FET compressors",
+              "value_es": "Colección de 3 compresores FET clásicos"
             },
             {
-              "value": "Clipper / limiter",
-              "value_es": "Clipper / limitador"
+              "value": "Transparent bus and master clipper",
+              "value_es": "Clipper transparente de bus y máster"
             },
             {
-              "value": "Reference & metering tool",
-              "value_es": "Herramienta de referencia y medición"
+              "value": "A/B reference and measurement tool",
+              "value_es": "Herramienta de referencia A/B y medición"
             },
             {
-              "value": "True-peak limiter",
-              "value_es": "Limitador de picos verdaderos"
+              "value": "Transparent True Peak limiter",
+              "value_es": "Limitador True Peak transparente"
             }
           ]
         },
@@ -82178,32 +82178,32 @@
           "label_es": "Formato",
           "values": [
             {
-              "value": "VST2/VST3/AU/AAX",
-              "value_es": "VST2/VST3/AU/AAX"
+              "value": "VST2 / VST3 / AU / AAX / CLAP",
+              "value_es": "VST2 / VST3 / AU / AAX / CLAP"
             },
             {
-              "value": "VST2/VST3/AU/AAX",
-              "value_es": "VST2/VST3/AU/AAX"
+              "value": "VST2 / VST3 / AU / AAX / CLAP",
+              "value_es": "VST2 / VST3 / AU / AAX / CLAP"
             },
             {
-              "value": "VST2/VST3/AU/AAX",
-              "value_es": "VST2/VST3/AU/AAX"
+              "value": "VST3 / AU / AAX",
+              "value_es": "VST3 / AU / AAX"
             },
             {
-              "value": "VST2/VST3/AU/AAX",
-              "value_es": "VST2/VST3/AU/AAX"
+              "value": "VST2 / VST3 / AU / AAX",
+              "value_es": "VST2 / VST3 / AU / AAX"
             },
             {
-              "value": "VST2/VST3/AU/AAX",
-              "value_es": "VST2/VST3/AU/AAX"
+              "value": "VST2 / VST3 / AU / AAX",
+              "value_es": "VST2 / VST3 / AU / AAX"
             },
             {
-              "value": "VST2/VST3/AU/AAX",
-              "value_es": "VST2/VST3/AU/AAX"
+              "value": "VST2 / VST3 / AU / AAX",
+              "value_es": "VST2 / VST3 / AU / AAX"
             },
             {
-              "value": "VST2/VST3/AU/AAX",
-              "value_es": "VST2/VST3/AU/AAX"
+              "value": "VST3 / AU / AAX",
+              "value_es": "VST3 / AU / AAX"
             }
           ]
         },
@@ -82212,66 +82212,66 @@
           "label_es": "Plataformas",
           "values": [
             {
-              "value": "macOS & Windows",
+              "value": "macOS and Windows",
               "value_es": "macOS y Windows"
             },
             {
-              "value": "macOS & Windows",
+              "value": "macOS and Windows",
               "value_es": "macOS y Windows"
             },
             {
-              "value": "macOS & Windows",
+              "value": "macOS and Windows",
               "value_es": "macOS y Windows"
             },
             {
-              "value": "macOS & Windows",
+              "value": "macOS and Windows",
               "value_es": "macOS y Windows"
             },
             {
-              "value": "macOS & Windows",
+              "value": "macOS and Windows",
               "value_es": "macOS y Windows"
             },
             {
-              "value": "macOS & Windows",
+              "value": "macOS and Windows",
               "value_es": "macOS y Windows"
             },
             {
-              "value": "macOS & Windows",
+              "value": "macOS and Windows",
               "value_es": "macOS y Windows"
             }
           ]
         },
         {
-          "label": "Copy Protection",
-          "label_es": "Protección de copia",
+          "label": "Activation",
+          "label_es": "Activación",
           "values": [
             {
-              "value": "iLok",
-              "value_es": "iLok"
+              "value": "Account and license file",
+              "value_es": "Cuenta y archivo de licencia"
             },
             {
-              "value": "License key",
-              "value_es": "Clave de licencia"
+              "value": "Account and license file",
+              "value_es": "Cuenta y archivo de licencia"
             },
             {
-              "value": "iLok",
-              "value_es": "iLok"
+              "value": "iLok (physical or cloud)",
+              "value_es": "iLok (físico o nube)"
+            },
+            {
+              "value": "UA Connect / iLok (native or DSP)",
+              "value_es": "UA Connect / iLok (nativo o DSP)"
+            },
+            {
+              "value": "Plugin Alliance (account or USB)",
+              "value_es": "Plugin Alliance (cuenta o USB)"
             },
             {
               "value": "License file",
               "value_es": "Archivo de licencia"
             },
             {
-              "value": "License file",
-              "value_es": "Archivo de licencia"
-            },
-            {
-              "value": "License key",
-              "value_es": "Clave de licencia"
-            },
-            {
-              "value": "iLok",
-              "value_es": "iLok"
+              "value": "iLok (physical or cloud)",
+              "value_es": "iLok (físico o nube)"
             }
           ]
         },
@@ -82280,28 +82280,28 @@
           "label_es": "Latencia",
           "values": [
             {
-              "value": "High",
-              "value_es": "Alta"
+              "value": "Very low",
+              "value_es": "Muy baja"
             },
             {
-              "value": "Ultra-low",
-              "value_es": "Ultrabaja"
+              "value": "Very low (or linear phase)",
+              "value_es": "Muy baja (o fase lineal)"
             },
             {
-              "value": "Low",
-              "value_es": "Baja"
+              "value": "High (in mastering mode)",
+              "value_es": "Alta (en modo mastering)"
             },
             {
-              "value": "Low",
-              "value_es": "Baja"
+              "value": "Very low",
+              "value_es": "Muy baja"
             },
             {
-              "value": "Ultra-low",
-              "value_es": "Ultrabaja"
+              "value": "Very low (or zero latency)",
+              "value_es": "Muy baja (o sin latencia)"
             },
             {
-              "value": "N/A (analysis)",
-              "value_es": "N/A (análisis)"
+              "value": "Zero latency (analysis)",
+              "value_es": "Sin latencia (análisis)"
             },
             {
               "value": "Low",
@@ -82311,35 +82311,35 @@
         },
         {
           "label": "Standout Feature",
-          "label_es": "Característica destacada",
+          "label_es": "Punto fuerte",
           "values": [
             {
-              "value": "Ozone Assistant, Tonal Balance, 8 modules",
-              "value_es": "Ozone Assistant, Tonal Balance, 8 módulos"
+              "value": "Pro-Q 4, Pro-C 3, Pro-L 2, Pro-R 2 and Saturn 2",
+              "value_es": "Pro-Q 4, Pro-C 3, Pro-L 2, Pro-R 2 y Saturn 2"
             },
             {
-              "value": "Pro-Q 4 + Pro-C 3 + Pro-MB + Pro-R",
-              "value_es": "Pro-Q 4 + Pro-C 3 + Pro-MB + Pro-R"
+              "value": "Up to 24 dynamic bands and spectrum analyzer",
+              "value_es": "Hasta 24 bandas dinámicas y analizador espectral"
             },
             {
-              "value": "1176 LN + revision models",
-              "value_es": "Modelos 1176 LN + revisiones"
+              "value": "Master Assistant, Stem EQ, Clarity and Tonal Balance",
+              "value_es": "Master Assistant, Stem EQ, Clarity y Tonal Balance"
             },
             {
-              "value": "Single-control spectral suppression",
-              "value_es": "Supresión espectral con un solo control"
+              "value": "Official Rev A, Rev E and 1176AE emulations",
+              "value_es": "Emulaciones oficiales Rev A, Rev E y 1176AE"
             },
             {
-              "value": "Transparent clipping for loud masters",
-              "value_es": "Clipping transparente para másters fuertes"
+              "value": "Clean peak cutting without crushing the dynamics",
+              "value_es": "Recorte de picos limpio sin aplastar la dinámica"
             },
             {
-              "value": "Gain-match A/B + spectral overlays",
-              "value_es": "A/B con gain-match + superposición espectral"
+              "value": "Automatic volume matching and spectrum view",
+              "value_es": "Igualación automática de volumen y vista espectral"
             },
             {
-              "value": "Inter-sample peak detection",
-              "value_es": "Detección de picos entre muestras"
+              "value": "Exact inter-sample peak detection",
+              "value_es": "Detección exacta de picos entre muestras"
             }
           ]
         }
@@ -82350,197 +82350,204 @@
         "name": "iZotope Ozone 12 Advanced",
         "name_es": "iZotope Ozone 12 Advanced",
         "pros": [
-          "AI-powered Master Assistant builds a custom processing chain tailored to your genre",
-          "New Stem EQ lets you shape individual elements within the master bus",
-          "Clarity module removes muddiness with surgical precision",
-          "The most powerful mastering suite available to home producers"
+          "AI mastering assistant: It analyzes your song and builds an initial chain adapted to the musical style and target volume.",
+          "Built-in Stem EQ: It lets you tweak the voice, drums or bass separately directly on the final mix.",
+          "Clarity module: It cleans the lack of definition in low-mids without taking away brightness or naturalness.",
+          "The most complete mastering suite for home: It brings together 20 specialized modules in one window to finish tracks fast."
         ],
         "pros_es": [
-          "El Asistente de Masterización con IA construye una cadena de procesamiento personalizada para tu género",
-          "El nuevo Stem EQ permite dar forma a elementos individuales dentro del bus maestro",
-          "El módulo Clarity elimina el embarrado con precisión quirúrgica",
-          "La suite de masterización más potente disponible para productores en casa"
+          "Asistente de mastering con IA: Analiza tu canción y monta una cadena inicial adaptada al estilo musical y al volumen objetivo.",
+          "Stem EQ integrado: Permite retocar por separado la voz, la batería o el bajo directamente sobre la mezcla final.",
+          "Módulo Clarity: Limpia la falta de definición en medios graves sin quitar brillo ni naturalidad.",
+          "La suite de mastering más completa para casa: Reúne 20 módulos especializados en una misma ventana para terminar temas rápido."
         ],
         "cons": [
-          "Pricier than standalone EQ or compressor plugins",
-          "Built for mastering, so you still need mixing plugins for day-to-day tracks",
-          "CPU demand rises when you stack multiple Ozone modules",
-          "Assistant results still need manual fine-tuning"
+          "High price: It costs considerably more than buying an equalizer or a limiter separately.",
+          "Designed only for the master: You need other mixing plugins to work track by track day to day.",
+          "High CPU consumption: By chaining several heavy modules at once, it demands a powerful computer.",
+          "The AI still needs review: Its automatic settings are a good starting point, but it is always worth fine-tuning them by ear."
         ],
         "cons_es": [
-          "Más costosa que plugins de EQ o compresor individuales",
-          "Diseñada para masterización, así que necesitas plugins de mezcla para pistas diarias",
-          "El consumo de CPU aumenta cuando apilas múltiples módulos de Ozone",
-          "Los resultados del asistente aún piden ajuste manual"
-        ]
+          "Precio elevado: Cuesta bastante más que comprar un ecualizador o un limitador sueltos.",
+          "Pensado solo para el máster: Necesitas otros plugins de mezcla para trabajar pista por pista en el día a día.",
+          "Consumo alto de CPU: Al encadenar varios módulos pesados a la vez, exige un ordenador potente.",
+          "La IA sigue necesitando revisión: Sus ajustes automáticos son un buen punto de partida, pero siempre conviene afinarlos de oído."
+        ],
+        "score": 9.4
       },
       {
         "name": "FabFilter Total Bundle",
         "name_es": "FabFilter Total Bundle",
         "pros": [
-          "Pro-Q 4, Pro-C 3, Pro-L 2, Saturn 2, Timeless 3, Volcano 3 and more in one bundle",
-          "Every plugin is best-in-class for its category",
-          "Clean interfaces and rock-solid performance across the board",
-          "The last mixing bundle you will ever need"
+          "Includes the FabFilter references: It brings together Pro-Q 4, Pro-C 3, Pro-L 2, Pro-R 2, Saturn 2, Timeless 3 and Volcano 3 in one package.",
+          "Very high quality in each tool: There are no filler plugins; almost all are leaders in their category.",
+          "Clear visual displays and light consumption: They all share an intuitive design and work fluidly in large sessions.",
+          "Solves your mixing and mastering: It covers equalization, compression, limiting, reverb, saturation and creative effects without leaving the brand."
         ],
         "pros_es": [
-          "Pro-Q 4, Pro-C 3, Pro-L 2, Saturn 2, Timeless 3, Volcano 3 y más en un solo bundle",
-          "Cada plugin es el mejor en su categoría",
-          "Interfaces limpias y rendimiento sólido en todos los sentidos",
-          "El último bundle de mezcla que necesitarás"
+          "Incluye los referentes de FabFilter: Reúne Pro-Q 4, Pro-C 3, Pro-L 2, Pro-R 2, Saturn 2, Timeless 3 y Volcano 3 en un solo paquete.",
+          "Calidad altísima en cada herramienta: No hay plugins de relleno; casi todos son líderes en su categoría.",
+          "Pantallas visuales claras y consumo ligero: Todos comparten un diseño intuitivo y funcionan de forma fluida en sesiones grandes.",
+          "Te resuelve mezcla y mastering: Cubre ecualización, compresión, limitación, reverb, saturación y efectos creativos sin salir de la marca."
         ],
         "cons": [
-          "Very expensive upfront compared to buying individual plugins",
-          "Pro-Q 4 and Pro-C 3 are also sold separately if you only need the EQ or compressor",
-          "Not a substitute for analog hardware or specialized creative effects",
-          "Neutral look gives no analogue-style inspiration"
+          "Very high initial investment: Buying the complete package at once implies a considerable outlay.",
+          "Half is surplus if you only want to EQ: If you only want a good EQ or compressor, you can buy Pro-Q 4 or Pro-C 3 separately.",
+          "No vintage console emulations: It does not replace analog character packages like those from Universal Audio or Soundtoys.",
+          "Very technical and neutral aesthetics: Its modern interface is practical, but less inspiring than the look of classic analog equipment."
         ],
         "cons_es": [
-          "Muy costoso por adelantado frente a comprar plugins individuales",
-          "Pro-Q 4 y Pro-C 3 también se venden por separado si solo necesitas el EQ o el compresor",
-          "No sustituye hardware analógico o efectos creativos especializados",
-          "Aspecto neutro que no inspira como el equipo analógico"
-        ]
+          "Inversión inicial muy alta: Comprar el paquete completo de golpe supone un desembolso considerable.",
+          "Sobra la mitad si solo buscas ecualizar: Si únicamente quieres un buen EQ o compresor, puedes comprar Pro-Q 4 o Pro-C 3 por separado.",
+          "Sin emulaciones de consolas vintage: No sustituye a paquetes de carácter analógico como los de Universal Audio o Soundtoys.",
+          "Estética muy técnica y neutra: Su interfaz moderna es práctica, pero menos inspiradora que el aspecto de un equipo analógico clásico."
+        ],
+        "score": 9.6
       },
       {
         "name": "Universal Audio 1176 Classic Limiter Collection",
         "name_es": "Universal Audio 1176 Classic Limiter Collection",
         "pros": [
-          "Three authentic emulations of the iconic 1176 — Rev A Bluestripe, Rev E Blackface, and 1176AE",
-          "Lightning-fast FET compression with unmistakable punch and character",
-          "Shaped countless hit records across decades of recording",
-          "Modelled by Universal Audio, who designed the original 1176 hardware"
+          "Three historical versions of the 1176: It includes the Rev A Bluestripe, Rev E Blackface and 1176AE Anniversary Edition models.",
+          "Ultra-fast FET compression: It brings immediate punch, presence and unmistakable peak control on vocals, drums and basses.",
+          "A classic present on thousands of records: It is the standard sound of rock, pop and hip-hop for decades.",
+          "Developed by Universal Audio: Created by the same brand that manufactures the original analog equipment."
         ],
         "pros_es": [
-          "Tres emulaciones auténticas del icónico 1176 — Rev A Bluestripe, Rev E Blackface y 1176AE",
-          "Compresión FET ultrarrápida con punch y carácter inconfundibles",
-          "Ha formado parte de innumerables discos exitosos durante décadas de grabación",
-          "Modelado por Universal Audio, quien diseñó el hardware 1176 original"
+          "Tres versiones históricas del 1176: Incluye los modelos Rev A Bluestripe, Rev E Blackface y 1176AE Anniversary Edition.",
+          "Compresión FET ultrarrápida: Aporta pegada inmediata, presencia y control de picos inconfundible en voces, baterías y bajos.",
+          "Un clásico presente en miles de discos: Es el sonido estándar del rock, pop y hip-hop desde hace décadas.",
+          "Desarrollado por Universal Audio: Creado por la misma marca que fabrica el equipo analógico original."
         ],
         "cons": [
-          "Fixed-ratio design limits versatility versus modern multi-ratio compressors",
-          "Only covers one compressor type — you still need EQ, reverb, and other mixing tools",
-          "The three revisions sound similar enough that not everyone will hear a big difference",
-          "No mix knob for parallel compression inside"
+          "Fixed ratios (4:1, 8:1, 12:1, 20:1): It has less adjustment flexibility than a modern digital compressor like Pro-C 3.",
+          "It only covers one type of compression: You will still need an equalizer and other processors to complete the chain.",
+          "Subtle differences between the three revisions: Although each model has its nuance, at first they can sound very similar.",
+          "Very marked character: It is not the right tool if you are looking for invisible compression for classical or soft acoustic music."
         ],
         "cons_es": [
-          "El diseño de ratio fijo limita la versatilidad frente a compresores modernos de múltiples ratios",
-          "Solo cubre un tipo de compresor — aún necesitas EQ, reverberación y otras herramientas de mezcla",
-          "Las tres revisiones suenan lo suficientemente similares como para que no todos noten una gran diferencia",
-          "Sin mezcla interna para compresión en paralelo"
-        ]
+          "Ratios fijos (4:1, 8:1, 12:1, 20:1): Tiene menos flexibilidad de ajuste que un compresor digital moderno como Pro-C 3.",
+          "Solo cubre un tipo de compresión: Seguirá haciéndote falta un ecualizador y otros procesadores para completar la cadena.",
+          "Diferencias sutiles entre las tres revisiones: Aunque cada modelo tiene su matiz, al principio pueden sonar muy parecidos.",
+          "Carácter muy marcado: No es la herramienta adecuada si buscas compresión invisible para música clásica o acústica suave."
+        ],
+        "score": 9.3
       },
       {
         "name": "Brainworx bx_clipper",
         "name_es": "Brainworx bx_clipper",
         "pros": [
-          "Adds real loudness without pumping",
-          "Very transparent vs traditional limiter distortion",
-          "Exceptional on drums, buses and the master",
-          "Simple to set up and CPU-friendly"
+          "Increases volume without pumping: It cuts fast peaks cleanly before the limiter, preventing the master from sounding crushed.",
+          "More transparent than forcing a limiter: It lets you gain several decibels of perceived volume while keeping the punch.",
+          "Works great on drums, buses and master: It controls aggressive transients of snares and kick drums without losing power.",
+          "Easy to adjust and light on CPU: It has few controls and barely consumes computer resources."
         ],
         "pros_es": [
-          "Añade sonoridad real sin bombeo",
-          "Muy transparente frente a la distorsión de un limitador tradicional",
-          "Excelente en batería, buses y máster",
-          "Simple de configurar y ligero en CPU"
+          "Aumenta el volumen sin bombeo: Recorta picos rápidos de forma limpia antes del limitador, evitando que el máster suene aplastado.",
+          "Más transparente que forzar un limitador: Permite ganar varios decibelios de volumen percibido manteniendo la pegada.",
+          "Funciona genial en baterías, buses y máster: Controla transitorios agresivos de cajas y bombos sin perder fuerza.",
+          "Fácil de ajustar y ligero en CPU: Tiene pocos controles y apenas consume resources del ordenador."
         ],
         "cons": [
-          "Clipping changes the transient shape permanently (destructive)",
-          "Not a substitute for a good limiter after the clipper",
-          "Needs careful gain staging to avoid harshness on some sources",
-          "No built-in metering for LUFS loudness targets"
+          "It cuts the wave permanently: If you overdo it with the clipping ceiling, it introduces audible distortion that cannot be undone.",
+          "It does not replace a final limiter: It is used as a step before the limiter to relieve its work, not as the only output control.",
+          "It requires controlling the input level well: A bad gain setting can make the highs or voices harsh.",
+          "No built-in LUFS meter: You need another measurement plugin to check the final streaming volume."
         ],
         "cons_es": [
-          "El clipping altera la forma del transiente de forma permanente (destructivo)",
-          "No sustituye a un buen limitador después del clipper",
-          "Requiere un gain staging cuidadoso para evitar dureza en algunas fuentes",
-          "Sin medición integrada para objetivos de sonoridad LUFS"
-        ]
+          "Recorta la onda de forma permanente: Si te pasas con el techo de recorte, introduce distorsión audible que no se puede deshacer.",
+          "No sustituye a un limitador final: Se usa como paso previo al limitador para aliviarle trabajo, no como único control de salida.",
+          "Exige controlar bien el nivel de entrada: Un mal ajuste de ganancia puede volver ásperos los agudos o las voces.",
+          "Sin medidor LUFS integrado: Necesitas otro plugin de medición para comprobar el volumen final de streaming."
+        ],
+        "score": 9.2
       },
       {
         "name": "Mastering The Mix REFERENCE 3",
         "name_es": "Mastering The Mix REFERENCE 3",
         "pros": [
-          "Instant gain/pan matching makes A/B fair",
-          "Loudness matching reveals real differences",
-          "Spectral overlay shows where your mix differs",
-          "Built-in metering and easy reference library"
+          "Automatic volume matching: It instantly balances the level of your reference tracks with your mix to compare without fooling the ear.",
+          "Shows real sound differences: By eliminating the trap of \"whatever sounds louder seems better\", you detect faults instantly.",
+          "Visual comparison of spectrum and stereo: It shows you on screen where your track lacks lows or highs compared to a commercial song.",
+          "Fast reference management: It lets you load several tracks and jump between choruses or key parts in one click."
         ],
         "pros_es": [
-          "El emparejado instantáneo de ganancia/paneo hace justo el A/B",
-          "El emparejado de sonoridad revela diferencias reales",
-          "La superposición espectral muestra dónde difiere tu mezcla",
-          "Medición integrada y biblioteca de referencias fácil"
+          "Igualación automática de volumen: Equilibra al instante el nivel de tus pistas de referencia con tu mezcla para comparar sin engañar al oído.",
+          "Muestra diferencias reales de sonido: Al eliminar la trampa de \"lo que suena más fuerte parece mejor\", detectas fallos al momento.",
+          "Comparación visual de espectro y estéreo: Te enseña en pantalla dónde le faltan graves o agudos a tu tema frente a una canción comercial.",
+          "Gestión rápida de referencias: Permite cargar varios temas y saltar entre estribillos o partes clave en un clic."
         ],
         "cons": [
-          "Tells you where your mix differs, not how to fix it",
-          "Requires good reference tracks to be useful",
-          "A metering/analysis tool — not a processor",
-          "Playlist management gets slow with many tracks"
+          "It shows you the problem, but does not fix it: It is a diagnostic tool, so then you have to EQ or compress on your tracks.",
+          "Depends on the songs you choose: If you load badly mastered references or of another style, it will lead you astray.",
+          "Does not process the audio: It does not improve your mix by itself; it serves only to compare and measure.",
+          "Somewhat slow lists if you load many tracks: When you accumulate dozens of songs at once, it takes a bit longer to analyze them."
         ],
         "cons_es": [
-          "Te dice dónde difiere tu mezcla, no cómo arreglarla",
-          "Requiere buenas pistas de referencia para ser útil",
-          "Es una herramienta de medición/análisis — no un procesador",
-          "La gestión de listas se vuelve lenta con muchas pistas"
-        ]
+          "Te enseña el problema, pero no lo arregla: Es una herramienta de diagnóstico, así que luego tienes que ecualizar o comprimir en tus pistas.",
+          "Depende de las canciones que elijas: Si cargas referencias mal masterizadas o de otro estilo, te llevará por mal camino.",
+          "No procesa el audio: No mejora tu mezcla por sí solo; sirve únicamente para comparar y medir.",
+          "Listas algo lentas si cargas muchos temas: Cuando acumulas decenas de canciones a la vez, tarda un poco más en analizarlas."
+        ],
+        "score": 9.1
       },
       {
         "pros": [
-          "True-peak detection",
-          "Clean transparent loudness",
-          "Broadcast and streaming ready",
-          "Surgical precision"
+          "Exact detection of real peaks (True Peak): It avoids hidden distortions when converting your audio to MP3, AAC or streaming platforms.",
+          "Totally transparent limiting: It controls the output ceiling without altering the timbre or dynamics of the mix.",
+          "Meets broadcast and streaming standards: Ideal for delivering works for Spotify, Apple Music, television or cinema without scares.",
+          "Very reliable measurement: It shows in real time the output levels and inter-sample peaks with total clarity."
         ],
         "pros_es": [
-          "Detección de picos verdaderos",
-          "Loudness limpia y transparente",
-          "Listo para broadcast y streaming",
-          "Precisión quirúrgica"
+          "Detección exacta de picos reales (True Peak): Evita distorsiones ocultas al convertir tu audio a MP3, AAC o plataformas de streaming.",
+          "Limitación totalmente transparente: Controla el techo de salida sin alterar el timbre ni la dinámica de la mezcla.",
+          "Cumple los estándares de broadcast y streaming: Ideal para entregar trabajos para Spotify, Apple Music, televisión o cine sin sustos.",
+          "Medición muy fiable: Muestra en tiempo real los niveles de salida y picos entre muestras con total claridad."
         ],
         "cons": [
-          "Specialized: not creative",
-          "Less character than analog modelers",
-          "Requires true-peak knowledge",
-          "Overkill for simple projects"
+          "Very specialized: It serves only to control the final volume ceiling, without creative functions or color.",
+          "No analog character: It does not bring warmth or saturation like a vintage limiter or a clipper.",
+          "Requires understanding loudness standards: To take advantage of it well, it is worth knowing how LUFS and True Peak levels work.",
+          "Too technical for simple projects: If you only make demos or quick beats, your DAW limiter or Pro-L 2 is enough."
         ],
         "cons_es": [
-          "Especializado: no creativo",
-          "Menos carácter que modeladores analógicos",
-          "Requiere conocimiento de picos verdaderos",
-          "Excesivo para proyectos simples"
+          "Muy especializado: Sirve únicamente para controlar el techo final de volumen, sin funciones creativas ni color.",
+          "Sin carácter analógico: No aporta calidez ni saturación como un limitador vintage o un clipper.",
+          "Requiere entender los estándares de sonoridad: Para aprovecharlo bien conviene saber cómo funcionan los LUFS y los niveles True Peak.",
+          "Demasiado técnico para proyectos sencillos: Si solo haces maquetas o beats rápidos, el limitador de tu DAW o Pro-L 2 te sobra."
         ],
         "name": "NUGEN Audio ISL 2st",
-        "name_es": "NUGEN Audio ISL 2st"
+        "name_es": "NUGEN Audio ISL 2st",
+        "score": 9
       },
       {
         "name": "FabFilter Pro-Q 4",
         "name_es": "FabFilter Pro-Q 4",
         "pros": [
-          "Surgical 24-band EQ",
-          "Dynamic mode per band",
-          "Linear phase + analyzer",
-          "One EQ for mix and master"
+          "Up to 24 equalization bands: It covers from very narrow cuts to wide and musical adjustments in one window.",
+          "Dynamic equalization per band: It controls annoying frequencies only when they stand out, without killing the track constantly.",
+          "Linear phase mode and real-time analyzer: It lets you work with maximum cleanliness on buses or mastering seeing the spectrum instantly.",
+          "Serves both for mixing and for mastering: It is an all-around tool that fits any track in the project."
         ],
         "pros_es": [
-          "EQ quirúrgico de 24 bandas",
-          "Modo dinámico por banda",
-          "Fase lineal + analizador",
-          "Un EQ para mezcla y master"
+          "Hasta 24 bandas de ecualización: Cubre desde cortes muy estrechos hasta ajustes amplios y musicales en una misma ventana.",
+          "Ecualización dinámica por banda: Controla frecuencias molestas solo cuando sobresalen, sin apagar la pista de forma constante.",
+          "Modo de fase lineal y analizador en tiempo real: Permite trabajar con máxima limpieza en buses o mastering viendo el espectro al instante.",
+          "Sirve tanto para mezclar como para masterizar: Es una herramienta todoterreno que encaja en cualquier pista del proyecto."
         ],
         "cons": [
-          "No analog color",
-          "Deep for beginners",
-          "No bundle discount",
-          "Precision over speed"
+          "No analog color: Being totally transparent by design, it does not add warmth or saturation of classic equipment.",
+          "Many functions to start: Its spectral dynamic mode and advanced settings take practice if you are a beginner.",
+          "Expensive if you buy it separately: It costs considerably more than other individual equalizers on the market.",
+          "No automatic assistants: It requires knowing which frequencies you want to clean or boost using your own ear."
         ],
         "cons_es": [
-          "Sin color analógico",
-          "Profundo para principiantes",
-          "Sin descuento bundle",
-          "Precisión sobre velocidad"
-        ]
+          "Sin color analógico: Al ser totalmente transparente por diseño, no añade calidez ni saturación de equipo clásico.",
+          "Muchas funciones para empezar: Su modo dinámico espectral y los ajustes avanzados llevan práctica si eres principiante.",
+          "Caro si lo compras suelto: Cuesta bastante más que otros ecualizadores individuales del mercado.",
+          "No tiene asistentes automáticos: Exige saber qué frecuencias quieres limpiar o realzar usando tu propio oído."
+        ],
+        "score": 9.5
       }
     ],
     "datePublished": "2026-03-01"
