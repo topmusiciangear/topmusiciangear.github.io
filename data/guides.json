@@ -104341,33 +104341,255 @@
         "q_es": "¿Qué subwoofer de estudio es mejor para Dolby Atmos?",
         "a_es": "El Neumann KH 810 II está diseñado específicamente para formatos inmersivos: su gestor de graves multicanal cubre configuraciones hasta 7.1.4, la calibración automática MA 1 alinea nivel, retardo y fase en todos los canales, y su extensión hasta 16 Hz —con casi el doble de salida que el KH 750 DSP— ofrece el margen dinámico que exige la mezcla en Atmos.",
         "q_en": "Which studio subwoofer is best for Dolby Atmos?",
-        "a_en": "The Neumann KH 810 II is designed specifically for immersive formats: its multichannel bass manager covers configurations up to 7.1.4, the automatic MA 1 calibration aligns level, delay and phase across all channels, and its extension down to 16 Hz —with almost twice the output of the KH 750 DSP— offers the dynamic headroom that Atmos mixing demands."
+        "a_en": "The Neumann KH 810 II is designed specifically for immersive formats: its multichannel bass manager covers configurations up to 7.1.4, the automatic MA 1 calibration aligns level, delay and phase across all channels, and its extension down to 16 Hz —with almost twice the output of the KH 750 DSP— offers the dynamic headroom that Atmos mixing demands.",
+        "q": "Which studio subwoofer is best for Dolby Atmos?",
+        "a": "The Neumann KH 810 II is built for immersive formats: multichannel bass management handles setups up to 7.1.4, MA 1 automatic alignment corrects level, delay and phase across every channel, and its 16 Hz extension with roughly twice the output of the KH 750 DSP gives the headroom immersive mixing demands."
       },
       {
         "q_es": "¿Necesito corrección digital de sala en un subwoofer de gama alta?",
         "a_es": "No necesariamente. Modelos como el Neumann KH 750 DSP, el KH 810 II o el Genelec 7370A SAM integran calibración automática en red (MA 1 y GLM AutoCal) para corregir la acústica del cuarto. En cambio, propuestas como el ATC SCS120 Pro o el Barefoot MicroSub45 apuestan por una ruta puramente analógica donde todo se ajusta mediante ubicación, cruce y fase, algo ideal para ingenieros que prefieren medir la sala y calibrar a mano.",
         "q_en": "Do I need digital room correction in a high-end subwoofer?",
-        "a_en": "Not necessarily. Models like the Neumann KH 750 DSP, the KH 810 II or the Genelec 7370A SAM integrate automatic network calibration (MA 1 and GLM AutoCal) to correct the room's acoustics. On the other hand, propositions like the ATC SCS120 Pro or the Barefoot MicroSub45 bet on a purely analogue route where everything is adjusted via placement, crossover and phase, something ideal for engineers who prefer to measure the room and calibrate by hand."
+        "a_en": "Not necessarily. Models like the Neumann KH 750 DSP, the KH 810 II or the Genelec 7370A SAM integrate automatic network calibration (MA 1 and GLM AutoCal) to correct the room's acoustics. On the other hand, propositions like the ATC SCS120 Pro or the Barefoot MicroSub45 bet on a purely analogue route where everything is adjusted via placement, crossover and phase, something ideal for engineers who prefer to measure the room and calibrate by hand.",
+        "q": "Do I need room correction on a high-end subwoofer?",
+        "a": "Not always. The Neumann KH 750 DSP and KH 810 II calibrate with MA 1, and the Genelec 7370A SAM applies GLM AutoCal across the whole network. The ATC SCS120 Pro and Barefoot MicroSub45 take the analog path — placement, crossover and phase do all the work, which suits engineers who prefer measured rooms and manual control."
       },
       {
         "q_es": "¿Puedo combinar un subwoofer y monitores de distintas marcas?",
         "a_es": "Sí, sin problema. Cualquier subwoofer acepta señal de línea balanceada: modelos analógicos como el Focal Sub12, el ATC SCS120 Pro o el Barefoot MicroSub45 funcionan con monitores de cualquier fabricante usando sus filtros de cruce y ajustes de fase. Los modelos con DSP de Neumann y Genelec solo despliegan su calibración automática completa dentro de sus propios ecosistemas, pero también pueden integrarse manualmente con otras marcas.",
         "q_en": "Can I combine a subwoofer and monitors from different brands?",
-        "a_en": "Yes, no problem. Any subwoofer accepts balanced line signal: analogue models like the Focal Sub12, the ATC SCS120 Pro or the Barefoot MicroSub45 work with monitors from any manufacturer using their crossover filters and phase adjustments. Neumann and Genelec DSP models only deploy their full automatic calibration within their own ecosystems, but they can also be integrated manually with other brands."
+        "a_en": "Yes, no problem. Any subwoofer accepts balanced line signal: analogue models like the Focal Sub12, the ATC SCS120 Pro or the Barefoot MicroSub45 work with monitors from any manufacturer using their crossover filters and phase adjustments. Neumann and Genelec DSP models only deploy their full automatic calibration within their own ecosystems, but they can also be integrated manually with other brands.",
+        "q": "Can I mix subwoofer and monitor brands?",
+        "a": "Yes. Any sub accepts a line-level signal: the Focal Sub12, ATC SCS120 Pro and Barefoot MicroSub45 work with any brand's monitors using their crossovers and phase switches. The Neumann and Genelec smart subs give full system calibration only when paired with their own monitor ecosystems, but they still integrate with other brands."
       },
       {
         "q_es": "¿Cómo alineo la fase entre el subwoofer y mis monitores?",
         "a_es": "Reproduce un barrido de frecuencias entre 30 Hz y 200 Hz, identifica en qué punto ambos sistemas se suman en lugar de cancelarse y ajusta el retardo o el control de fase hasta lograr la máxima solidez. Un método aún más rápido consiste en emitir un tono continuo de 60 Hz a volumen moderado, activar tus monitores principales y comprobar desde tu silla en qué posición del selector de fase los graves suenan más llenos y definidos. Hacer esta comprobación a oído antes de usar sistemas automáticos como MA 1 te ayuda a verificar que la calibración trabaja en la dirección correcta.",
         "q_en": "How do I align the phase between the subwoofer and my monitors?",
-        "a_en": "Play a frequency sweep between 30 Hz and 200 Hz, identify at which point both systems add up instead of cancelling, and adjust the delay or phase control until you achieve maximum solidity. An even faster method is to emit a continuous 60 Hz tone at moderate volume, turn on your main monitors and check from your seat at which position of the phase selector the bass sounds fullest and most defined. Doing this by ear before using automatic systems like MA 1 helps you verify that the calibration is working in the right direction."
+        "a_en": "Play a frequency sweep between 30 Hz and 200 Hz, identify at which point both systems add up instead of cancelling, and adjust the delay or phase control until you achieve maximum solidity. An even faster method is to emit a continuous 60 Hz tone at moderate volume, turn on your main monitors and check from your seat at which position of the phase selector the bass sounds fullest and most defined. Doing this by ear before using automatic systems like MA 1 helps you verify that the calibration is working in the right direction.",
+        "q": "How do I phase-align a subwoofer with my monitors?",
+        "a": "Sweep a sine from about 30 Hz to 200 Hz, listen for the frequency where the subwoofer and the monitor reinforce rather than cancel, and delay whichever signal arrives later by that fraction of a millisecond. Faster still: play a 60 Hz tone from the sub alone at low level, then bring in the main mix, and walk back and forth in front of the monitors until you find the spot where the low end is strongest. That null-cancellation trick finds the seat in seconds and needs no measurement microphone. Digital correction systems like MA 1 do this automatically, but doing it by ear first means you understand what the automatic pass just did."
       },
       {
         "q_es": "¿Merece la pena añadir un subwoofer en una habitación pequeña tratada?",
         "a_es": "Por lo general no, y conviene decirlo con claridad. Un par de monitores de dos vías con conos de 6,5 pulgadas en una sala pequeña bien acondicionada ya ofrece suficiente extensión en graves, por lo que añadir un subwoofer suele introducir más complicaciones acústicas (resonancias, ajuste de nivel y alineación de fase) que beneficios. Solo tiene sentido si tus monitores dejan un vacío evidente por debajo de los 50 Hz; si ya bajan con limpieza hasta unos 45 Hz, invertirás mucho mejor tu dinero en unos buenos auriculares de referencia o en mejorar el tratamiento acústico.",
         "q_en": "Is it worth adding a subwoofer in a small treated room?",
-        "a_en": "Generally not, and it's worth saying clearly. A pair of two-way monitors with 6.5-inch cones in a small, well-treated room already offers enough bass extension, so adding a subwoofer usually introduces more acoustic complications (resonances, level adjustment and phase alignment) than benefits. It only makes sense if your monitors leave an obvious gap below 50 Hz; if they already go down cleanly to about 45 Hz, you'll invest your money much better in good reference headphones or in improving the acoustic treatment."
+        "a_en": "Generally not, and it's worth saying clearly. A pair of two-way monitors with 6.5-inch cones in a small, well-treated room already offers enough bass extension, so adding a subwoofer usually introduces more acoustic complications (resonances, level adjustment and phase alignment) than benefits. It only makes sense if your monitors leave an obvious gap below 50 Hz; if they already go down cleanly to about 45 Hz, you'll invest your money much better in good reference headphones or in improving the acoustic treatment.",
+        "q": "Is a subwoofer worth it in a small treated room?",
+        "a": "Usually not, and the reason is worth stating plainly. A 6.5-inch two-way monitor in a correctly sized treated room already reaches low enough that a sub mainly adds a second source of low-frequency problems to manage: alignment, level and room interaction. The exception is a room larger than the monitors can physically fill, or a monitoring chain with a documented gap below 50 Hz. If your monitors reach cleanly to 45 Hz in a small room, spend the money on a second reference pair or better headphone correction instead. If they do not, the sub is fixing a real problem rather than creating a fashionable one."
       }
-    ]
+    ],
+    "productTable": {
+      "title": "Comparison of studio subwoofers",
+      "title_es": "Comparativa de subwoofers de estudio",
+      "columns": [
+        {
+          "title": "Neumann KH 810 II",
+          "title_es": "Neumann KH 810 II"
+        },
+        {
+          "title": "Neumann KH 750 DSP",
+          "title_es": "Neumann KH 750 DSP"
+        },
+        {
+          "title": "ATC SCS120 Pro",
+          "title_es": "ATC SCS120 Pro"
+        },
+        {
+          "title": "Genelec 7370A SAM",
+          "title_es": "Genelec 7370A SAM"
+        },
+        {
+          "title": "Focal Sub12",
+          "title_es": "Focal Sub12"
+        },
+        {
+          "title": "Barefoot MicroSub45",
+          "title_es": "Barefoot MicroSub45"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Best For",
+          "label_es": "Ideal para",
+          "values": [
+            {
+              "value": "Dolby Atmos and immersive formats",
+              "value_es": "Dolby Atmos y formatos inmersivos"
+            },
+            {
+              "value": "Room correction with MA 1 and DSP",
+              "value_es": "Corrección de sala con MA 1 y DSP"
+            },
+            {
+              "value": "Natural bass for mixing",
+              "value_es": "Graves naturales para mezclar"
+            },
+            {
+              "value": "Smart calibration with GLM",
+              "value_es": "Calibración inteligente con GLM"
+            },
+            {
+              "value": "Deep extension at a sane price",
+              "value_es": "Extensión profunda a precio sensato"
+            },
+            {
+              "value": "Dual-force motion and extreme depth",
+              "value_es": "Movimiento de doble fuerza y profundidad extrema"
+            }
+          ]
+        },
+        {
+          "label": "Driver Size",
+          "label_es": "Tamaño del driver",
+          "values": [
+            {
+              "value": "10\"",
+              "value_es": "10\""
+            },
+            {
+              "value": "10\"",
+              "value_es": "10\""
+            },
+            {
+              "value": "12\"",
+              "value_es": "12\""
+            },
+            {
+              "value": "12\"",
+              "value_es": "12\""
+            },
+            {
+              "value": "13\"",
+              "value_es": "13\""
+            },
+            {
+              "value": "8\" dual-force (pair)",
+              "value_es": "8\" de doble fuerza (par)"
+            }
+          ]
+        },
+        {
+          "label": "Frequency Response",
+          "label_es": "Respuesta en frecuencia",
+          "values": [
+            {
+              "value": "30 Hz – 200 Hz",
+              "value_es": "30 Hz – 200 Hz"
+            },
+            {
+              "value": "30 Hz – 200 Hz",
+              "value_es": "30 Hz – 200 Hz"
+            },
+            {
+              "value": "30 Hz – 200 Hz",
+              "value_es": "30 Hz – 200 Hz"
+            },
+            {
+              "value": "33 Hz – 150 Hz",
+              "value_es": "33 Hz – 150 Hz"
+            },
+            {
+              "value": "27 Hz – 170 Hz",
+              "value_es": "27 Hz – 170 Hz"
+            },
+            {
+              "value": "20 Hz – 160 Hz",
+              "value_es": "20 Hz – 160 Hz"
+            }
+          ]
+        },
+        {
+          "label": "Room Correction",
+          "label_es": "Corrección de sala",
+          "values": [
+            {
+              "value": "MA 1 + DSP",
+              "value_es": "MA 1 + DSP"
+            },
+            {
+              "value": "MA 1 + DSP",
+              "value_es": "MA 1 + DSP"
+            },
+            {
+              "value": "Analog (no DSP)",
+              "value_es": "Analógica (sin DSP)"
+            },
+            {
+              "value": "GLM (Genelec Loudspeaker Manager)",
+              "value_es": "GLM (Genelec Loudspeaker Manager)"
+            },
+            {
+              "value": "Analog (no DSP)",
+              "value_es": "Analógica (sin DSP)"
+            },
+            {
+              "value": "Analog (no DSP)",
+              "value_es": "Analógica (sin DSP)"
+            }
+          ]
+        },
+        {
+          "label": "Connectivity",
+          "label_es": "Conectividad",
+          "values": [
+            {
+              "value": "Analog + AES/EBU + Dante option",
+              "value_es": "Analógica + AES/EBU + Dante opcional"
+            },
+            {
+              "value": "Analog + AES/EBU + Dante option",
+              "value_es": "Analógica + AES/EBU + Dante opcional"
+            },
+            {
+              "value": "Analog balanced XLR/TRS",
+              "value_es": "Analógica balanceada XLR/TRS"
+            },
+            {
+              "value": "Analog + AES/EBU (GLM via network)",
+              "value_es": "Analógica + AES/EBU (GLM por red)"
+            },
+            {
+              "value": "Analog balanced XLR",
+              "value_es": "Analógica balanceada XLR"
+            },
+            {
+              "value": "Analog balanced XLR",
+              "value_es": "Analógica balanceada XLR"
+            }
+          ]
+        },
+        {
+          "label": "Standout Feature",
+          "label_es": "Punto fuerte",
+          "values": [
+            {
+              "value": "Built for immersive formats with multichannel bass management",
+              "value_es": "Hecho para formatos inmersivos con gestión multicanal de graves"
+            },
+            {
+              "value": "Auto-calibration with MA 1 microphone and onboard DSP",
+              "value_es": "Autocalibración con micrófono MA 1 y DSP interno"
+            },
+            {
+              "value": "ATC natural bass transmission line, very musical",
+              "value_es": "Línea de transmisión de graves natural ATC, muy musical"
+            },
+            {
+              "value": "SAM smart calibration and room compensation via GLM",
+              "value_es": "Calibración inteligente SAM y compensación de sala vía GLM"
+            },
+            {
+              "value": "13-inch driver reaching 27 Hz at a sane price",
+              "value_es": "Driver de 13 pulgadas que llega a 27 Hz a precio sensato"
+            },
+            {
+              "value": "Dual-force exciters move the cabinet itself for tactile low end",
+              "value_es": "Excitadores de doble fuerza que mueven el propio mueble para graves táctiles"
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "tracking-headphones",
