@@ -104395,16 +104395,16 @@
           "title_es": "ATC SCS120 Pro"
         },
         {
+          "title": "Barefoot MicroSub45",
+          "title_es": "Barefoot MicroSub45"
+        },
+        {
           "title": "Genelec 7370A SAM",
           "title_es": "Genelec 7370A SAM"
         },
         {
           "title": "Focal Sub12",
           "title_es": "Focal Sub12"
-        },
-        {
-          "title": "Barefoot MicroSub45",
-          "title_es": "Barefoot MicroSub45"
         }
       ],
       "rows": [
@@ -104413,28 +104413,28 @@
           "label_es": "Ideal para",
           "values": [
             {
-              "value": "Dolby Atmos and immersive formats",
-              "value_es": "Dolby Atmos y formatos inmersivos"
+              "value": "Dolby Atmos and multichannel rooms",
+              "value_es": "Dolby Atmos y salas multicanal"
             },
             {
-              "value": "Room correction with MA 1 and DSP",
-              "value_es": "Corrección de sala con MA 1 y DSP"
+              "value": "Small rooms with MA 1 correction",
+              "value_es": "Salas pequeñas con corrección MA 1"
             },
             {
-              "value": "Natural bass for mixing",
-              "value_es": "Graves naturales para mezclar"
+              "value": "Mixing and mastering with natural punch",
+              "value_es": "Mezcla y masterización con pegada natural"
             },
             {
-              "value": "Smart calibration with GLM",
-              "value_es": "Calibración inteligente con GLM"
+              "value": "Expanding MicroMain45 monitors without vibrations",
+              "value_es": "Ampliar monitores MicroMain45 sin vibraciones"
             },
             {
-              "value": "Deep extension at a sane price",
-              "value_es": "Extensión profunda a precio sensato"
+              "value": "Studios with the Genelec GLM ecosystem",
+              "value_es": "Estudios con ecosistema Genelec GLM"
             },
             {
-              "value": "Dual-force motion and extreme depth",
-              "value_es": "Movimiento de doble fuerza y profundidad extrema"
+              "value": "Deep lows and high SPL without overspending",
+              "value_es": "Graves profundos y alto SPL sin gastar de más"
             }
           ]
         },
@@ -104451,8 +104451,12 @@
               "value_es": "10\""
             },
             {
-              "value": "12\"",
-              "value_es": "12\""
+              "value": "15\"",
+              "value_es": "15\""
+            },
+            {
+              "value": "Dual 8\" opposed (Dual-Force)",
+              "value_es": "Doble 8\" opuesto (Dual-Force)"
             },
             {
               "value": "12\"",
@@ -104461,10 +104465,6 @@
             {
               "value": "13\"",
               "value_es": "13\""
-            },
-            {
-              "value": "8\" dual-force (pair)",
-              "value_es": "8\" de doble fuerza (par)"
             }
           ]
         },
@@ -104473,28 +104473,28 @@
           "label_es": "Respuesta en frecuencia",
           "values": [
             {
-              "value": "30 Hz – 200 Hz",
-              "value_es": "30 Hz – 200 Hz"
+              "value": "18 Hz - 310 Hz (±3 dB)",
+              "value_es": "18 Hz – 310 Hz (±3 dB)"
             },
             {
-              "value": "30 Hz – 200 Hz",
-              "value_es": "30 Hz – 200 Hz"
+              "value": "18 Hz - 750 Hz (±3 dB)",
+              "value_es": "18 Hz – 750 Hz (±3 dB)"
             },
             {
-              "value": "30 Hz – 200 Hz",
-              "value_es": "30 Hz – 200 Hz"
+              "value": "20 Hz - 320 Hz (-6 dB)",
+              "value_es": "20 Hz – 320 Hz (-6 dB)"
             },
             {
-              "value": "33 Hz – 150 Hz",
-              "value_es": "33 Hz – 150 Hz"
+              "value": "25 Hz - 80 Hz (±1 dB)",
+              "value_es": "25 Hz – 80 Hz (±1 dB)"
             },
             {
-              "value": "27 Hz – 170 Hz",
-              "value_es": "27 Hz – 170 Hz"
+              "value": "19 Hz - 150 Hz (-6 dB)",
+              "value_es": "19 Hz – 150 Hz (-6 dB)"
             },
             {
-              "value": "20 Hz – 160 Hz",
-              "value_es": "20 Hz – 160 Hz"
+              "value": "28 Hz - 400 Hz (±3 dB)",
+              "value_es": "28 Hz – 400 Hz (±3 dB)"
             }
           ]
         },
@@ -104503,24 +104503,24 @@
           "label_es": "Corrección de sala",
           "values": [
             {
-              "value": "MA 1 + DSP",
-              "value_es": "MA 1 + DSP"
+              "value": "Internal DSP + MA 1 calibration",
+              "value_es": "DSP interno + calibración MA 1"
             },
             {
-              "value": "MA 1 + DSP",
-              "value_es": "MA 1 + DSP"
+              "value": "Internal DSP + MA 1 calibration",
+              "value_es": "DSP interno + calibración MA 1"
+            },
+            {
+              "value": "Analog (no DSP)",
+              "value_es": "Analógica (sin DSP)"
             },
             {
               "value": "Analog (no DSP)",
               "value_es": "Analógica (sin DSP)"
             },
             {
-              "value": "GLM (Genelec Loudspeaker Manager)",
-              "value_es": "GLM (Genelec Loudspeaker Manager)"
-            },
-            {
-              "value": "Analog (no DSP)",
-              "value_es": "Analógica (sin DSP)"
+              "value": "Internal DSP + GLM calibration",
+              "value_es": "DSP interno + calibración GLM"
             },
             {
               "value": "Analog (no DSP)",
@@ -104533,28 +104533,28 @@
           "label_es": "Conectividad",
           "values": [
             {
-              "value": "Analog + AES/EBU + Dante option",
-              "value_es": "Analógica + AES/EBU + Dante opcional"
+              "value": "Analog XLR/D-Sub + AES3 (AES67/Dante version)",
+              "value_es": "Analógica XLR/D-Sub + AES3 (versión AES67/Dante)"
             },
             {
-              "value": "Analog + AES/EBU + Dante option",
-              "value_es": "Analógica + AES/EBU + Dante opcional"
+              "value": "Analog XLR + AES3/S/PDIF (AES67/Dante version)",
+              "value_es": "Analógica XLR + AES3/S/PDIF (versión AES67/Dante)"
             },
             {
-              "value": "Analog balanced XLR/TRS",
-              "value_es": "Analógica balanceada XLR/TRS"
-            },
-            {
-              "value": "Analog + AES/EBU (GLM via network)",
-              "value_es": "Analógica + AES/EBU (GLM por red)"
-            },
-            {
-              "value": "Analog balanced XLR",
+              "value": "Balanced analog XLR",
               "value_es": "Analógica balanceada XLR"
             },
             {
-              "value": "Analog balanced XLR",
+              "value": "Balanced analog XLR",
               "value_es": "Analógica balanceada XLR"
+            },
+            {
+              "value": "Analog 7.1 XLR + AES/EBU + GLM network",
+              "value_es": "Analógica 7.1 XLR + AES/EBU + red GLM"
+            },
+            {
+              "value": "Balanced analog XLR (L/R/LFE)",
+              "value_es": "Analógica balanceada XLR (L/R/LFE)"
             }
           ]
         },
@@ -104563,28 +104563,28 @@
           "label_es": "Punto fuerte",
           "values": [
             {
-              "value": "Built for immersive formats with multichannel bass management",
-              "value_es": "Hecho para formatos inmersivos con gestión multicanal de graves"
+              "value": "Bass management up to 7.1.4 for immersive audio",
+              "value_es": "Gestión de graves hasta 7.1.4 para audio inmersivo"
             },
             {
-              "value": "Auto-calibration with MA 1 microphone and onboard DSP",
-              "value_es": "Autocalibración con micrófono MA 1 y DSP interno"
+              "value": "Compact sealed enclosure with automatic MA 1 calibration",
+              "value_es": "Recinto cerrado compacto con calibración automática MA 1"
             },
             {
-              "value": "ATC natural bass transmission line, very musical",
-              "value_es": "Línea de transmisión de graves natural ATC, muy musical"
+              "value": "15-inch woofer in sealed box with very clean response",
+              "value_es": "Woofer de 15\" en caja cerrada con respuesta muy limpia"
             },
             {
-              "value": "SAM smart calibration and room compensation via GLM",
-              "value_es": "Calibración inteligente SAM y compensación de sala vía GLM"
+              "value": "Opposed woofers that cancel cabinet vibrations",
+              "value_es": "Woofers opuestos que cancelan las vibraciones del recinto"
             },
             {
-              "value": "13-inch driver reaching 27 Hz at a sane price",
-              "value_es": "Driver de 13 pulgadas que llega a 27 Hz a precio sensato"
+              "value": "Smart GLM calibration and high sound pressure",
+              "value_es": "Calibración inteligente GLM y gran presión sonora"
             },
             {
-              "value": "Dual-force exciters move the cabinet itself for tactile low end",
-              "value_es": "Excitadores de doble fuerza que mueven el propio mueble para graves táctiles"
+              "value": "13-inch W cone with up to 125 dB peak at a contained price",
+              "value_es": "Cono W de 13\" con hasta 125 dB de pico a precio contenido"
             }
           ]
         }
