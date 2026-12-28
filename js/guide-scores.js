@@ -1543,17 +1543,21 @@ var GUIDE_SCORES = {
  },
 
   "tuners-bass-guitar": {
-   "Boss TU-3 Chromatic Tuner": 9.7,
-   "Boss TU-3 Afinador Cromático": 9.7,
    "Peterson StroboStomp HD": 9.8,
+   "Boss TU-3": 9.7,
+   "Boss TU-3 Afinador Cromático": 9.7,
+   "Boss TU-3 Chromatic Tuner": 9.7,
    "TC Electronic PolyTune 3": 9.5,
-   "Walrus Audio Canvas Tuner": 9.2,
-   "Korg Pitchblack X": 9.0,
-   "TC Electronic Polytune Clip": 9.6,
-   "Peterson StroboClip HD Clip-On Tuner": 9.4,
-   "Korg AW-LT100B Clip-On Bass Tuner": 9.1,
-   "Korg AW-LT100B Afinador Clip-On para Bajo": 9.1,
-   "Snark ST-8 Super Tight Rechargable Tuner, Titanium": 9.3,
-   "Snark ST-8 Super Tight Afinador Recargable, Titanio": 9.3
-  }
+   "TC Electronic PolyTune Clip": 9.4,
+   "TC Electronic Polytune Clip": 9.4,
+   "Walrus Audio Canvas Tuner": 9.3,
+   "Korg Pitchblack X": 9.2,
+   "Korg AW-LT100B": 9.0,
+   "Korg AW-LT100B Clip-On Bass Tuner": 9.0,
+   "Korg AW-LT100B Afinador Clip-On para Bajo": 9.0,
+   "Snark ST-8 Titanium": 8.8,
+   "Snark ST-8 Super Tight Rechargable Tuner, Titanium": 8.8,
+   "Snark ST-8 Super Tight Afinador Recargable, Titanio": 8.8,
+   "Peterson StroboClip HD Clip-On Tuner": 9.4
+ }
 };

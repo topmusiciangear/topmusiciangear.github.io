@@ -3369,16 +3369,16 @@
   },
   {
     "id": 98,
-    "title": "Boss TU-3 Chromatic Tuner",
-    "title_es": "Boss TU-3 Afinador Cromático",
+    "title": "Boss TU-3",
+    "title_es": "Boss TU-3",
     "brand": "Boss",
     "category": "pedals",
     "price": 99,
     "rating": 4.8,
     "reviews": 34560,
     "badge": "legend",
-    "desc": "The industry standard pedal tuner. Precise chromatic tuning with bright screen. True bypass, power output and built to withstand the road. Its robust construction and clear screen keep tuning reliable on dark stages and long tours.",
-    "desc_es": "El afinador de pedal estándar de la industria. Afinación cromática precisa con pantalla brillante. True bypass, salida de corriente y construido para aguantar la carretera. Su construcción robusta y su pantalla clara mantienen la afinación fiable en escenarios oscuros y giras largas.",
+    "desc": "The standard stage tuning pedal. Practically indestructible metal chassis, LED bar visible under any light, quality buffer circuit and power output to feed other pedals on long tours.",
+    "desc_es": "El pedal afinador estándar de los escenarios. Chasis metálico prácticamente indestructible, barra LED visible bajo cualquier luz, circuito buffer de calidad y salida de corriente para alimentar otros pedales en giras largas.",
     "img": "img/products/f77aef3406.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FBoss-TU-3-Pedal-Chromatic-Tuner%2FC7M",
@@ -3390,7 +3390,7 @@
     "oos": [
       "zzounds"
     ],
-    "score": 9.8,
+    "score": 9.7,
     "bestFor": {
       "en": "Stage-standard tuning",
       "es": "Afinación de escenario"
@@ -3448,16 +3448,16 @@
   },
   {
     "id": 9001,
-    "title": "TC Electronic Polytune Clip",
-    "title_es": "Afinador de clip TC Electronic Polytune Clip",
+    "title": "TC Electronic PolyTune Clip",
+    "title_es": "TC Electronic PolyTune Clip",
     "brand": "TC Electronic",
     "category": "accessories",
     "price": 29.99,
     "rating": 4.6,
     "reviews": 1200,
     "badge": "bestSell",
-    "desc": "The definitive premium clip tuner in miniature format. Offers the same speed and polyphonic algorithms of its bigger brothers in an elegant stainless steel clip. Its screen rotates automatically according to position. Its ultrasensitive sensor detects low string vibration instantly.",
-    "desc_es": "El afinador de clip premium definitivo en formato miniatura. Ofrece la misma velocidad y algoritmos polifónicos de sus hermanos mayores en una elegante pinza de acero inoxidable. Su pantalla gira de manera automática según la posición. Su sensor ultrasensible detecta la vibración de cuerdas graves de forma instantánea.",
+    "desc": "It transfers the speed of the polyphonic mode and the ±0.02 cents strobe precision to a robust stainless steel clip. Its adaptive screen rotates automatically and responds instantly on guitars and basses.",
+    "desc_es": "Traslada la rapidez del modo polifónico y la precisión estroboscópica de ±0,02 cents a una robusta pinza de acero inoxidable. Su pantalla adaptativa gira automáticamente y responde al instante en guitarras y bajos.",
     "img": "img/products/tc-electronic-polytune-clip-1f66af5813.webp",
     "stores": {
       "amazon": "https://www.amazon.com/dp/B00ZU4G0ZK",
@@ -3520,7 +3520,8 @@
         },
         "tone": "good"
       }
-    ]
+    ],
+    "score": 9.4
   },
   {
     "id": 9002,
@@ -34904,8 +34905,8 @@
     "rating": 4.9,
     "reviews": 1200,
     "badge": "premium",
-    "desc": "The definitive strobe tuner for pedalboards. Unsurpassed surgical precision with a high-definition color LCD screen. Features exclusive optimized tunings and customizable modes. Its extreme accuracy and fast response guarantee perfect tuning live or in recording studios.",
-    "desc_es": "El afinador estroboscópico definitivo para pedalera. Precisión quirúrgica insuperable con una pantalla LCD a color de alta definición. Cuenta con afinaciones optimizadas exclusivas y modos personalizables. Su precisión extrema y respuesta veloz garantizan un ajuste perfecto en vivo o en estudios de grabación.",
+    "desc": "Pedal strobe tuner with extreme precision of ±0.1 cents and high-contrast LCD screen. It includes customizable modes and optimized tunings for calibrating and playing with exactness in studio or stage.",
+    "desc_es": "Afinador estroboscópico de pedal con una precisión extrema de ±0,1 cents y pantalla LCD de alto contraste. Incluye modos personalizables y afinaciones optimizadas para calibrar y tocar con exactitud en estudio o escenario.",
     "img": "img/products/peterson-strobostomp-hd-2431defb6b.webp",
     "stores": {
       "gear4music": "https://www.gear4music.com/Guitar-and-Bass/Peterson-StroboStomp-HD-Compact-Strobe-Pedal-Tuner/2VSD",
@@ -34967,7 +34968,8 @@
         },
         "tone": "good"
       }
-    ]
+    ],
+    "score": 9.8
   },
   {
     "id": 9004,
@@ -34979,8 +34981,8 @@
     "rating": 4.8,
     "reviews": 2100,
     "badge": "bestSell",
-    "desc": "The fastest polyphonic pedal tuner on the market. Allows you to check all your strings simultaneously with a single strum. Includes premium integrated buffer circuit to maintain your tone fidelity. Its immediate response and ultra-precise modes speed up workflow on stage.",
-    "desc_es": "El afinador de pedal polifónico más rápido del mercado. Permite comprobar todas tus cuerdas simultáneamente con un solo rasgueo. Incluye circuito de buffer premium integrado para mantener la fidelidad de tu tono. Su respuesta inmediata y modos ultra-precisos agilizan el flujo de trabajo sobre el escenario.",
+    "desc": "It lets you check the tuning of all strings at once or tune one by one with ±0.02 cents strobe precision. It integrates the BonaFide Buffer circuit to keep your tone intact with long cable runs.",
+    "desc_es": "Permite comprobar la afinación de todas las cuerdas a la vez o afinar una a una con precisión estroboscópica de ±0,02 cents. Integra el circuito BonaFide Buffer para mantener intacto tu tono con tiradas largas de cable.",
     "img": "img/products/tc-electronic-polytune-3-1cdd23594d.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2Fus%2Fen%2FGuitar-and-Bass%2FTC-Electronic-PolyTune-3-Tuner-Pedal%2F1YEL",
@@ -35042,7 +35044,8 @@
         },
         "tone": "good"
       }
-    ]
+    ],
+    "score": 9.5
   },
   {
     "id": 9005,
@@ -35054,8 +35057,8 @@
     "rating": 4.7,
     "reviews": 1500,
     "badge": "",
-    "desc": "The high-visibility tuner pedal with advanced buffer technology. Its huge LED screen takes up the entire front for perfect control under any outdoor lighting. Compact chassis that optimizes your available space. Its silent switching and great resistance ensure impeccable performance on intense tours.",
-    "desc_es": "El pedal afinador de alta visibilidad con tecnología de buffer avanzada. Su enorme pantalla LED ocupa todo el frente para un control perfecto bajo cualquier iluminación exterior. Chasis compacto que optimiza tu espacio disponible. Su conmutación silenciosa y gran resistencia aseguran un rendimiento impecable en giras intensas.",
+    "desc": "Compact pedal with a large high-contrast LED screen that takes up almost the entire front. It combines ±0.1 cents precision, four display modes and the Ultra Buffer circuit switchable to true bypass to take care of your signal.",
+    "desc_es": "Pedal compacto con una gran pantalla LED de alto contraste que ocupa casi todo el frontal. Combina precisión de ±0,1 cents, cuatro modos de visualización y el circuito Ultra Buffer conmutable a true bypass para cuidar tu señal.",
     "img": "img/products/korg-pitchblack-x-a406ec1588.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2Fus%2Fen%2FGuitar-and-Bass%2FKorg-Pitchblack-X-Chromatic-Pedal-Tuner%2F57UD",
@@ -35117,7 +35120,8 @@
         },
         "tone": "good"
       }
-    ]
+    ],
+    "score": 9.2
   },
   {
     "id": 9006,
@@ -35129,8 +35133,8 @@
     "rating": 4.6,
     "reviews": 800,
     "badge": "",
-    "desc": "The modern tuner with customizable high-resolution display. Offers flat frequency response and adjustable image orientation to save space on your pedalboard. Studio true bypass that respects your pure signal. Its avant-garde aesthetic and intuitive reading revolutionize visual control live.",
-    "desc_es": "El afinador moderno con pantalla personalizable de alta resolución. Ofrece una respuesta de frecuencia plana y orientación de imagen ajustable para ahorrar espacio en tu pedalera. True bypass de estudio que respeta tu señal pura. Su estética vanguardista y lectura intuitiva revolucionan el control visual en directo.",
+    "desc": "Modern tuner with color TFT screen and image rotation to place it at any angle of the pedalboard. It offers ±0.1 cents precision, visual customization and selectable true bypass or buffer mode.",
+    "desc_es": "Afinador moderno con pantalla TFT a color y rotación de imagen para colocarlo en cualquier ángulo de la pedalera. Ofrece precisión de ±0,1 cents, personalización visual y modo true bypass o buffer seleccionable.",
     "img": "img/products/walrus-audio-canvas-tuner-0f0e1601b2.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2Fus%2Fen%2FGuitar-and-Bass%2FWalrus-Audio-Canvas-Tuner%2F1ABC",
@@ -35192,20 +35196,21 @@
         },
         "tone": "good"
       }
-    ]
+    ],
+    "score": 9.3
   },
   {
     "id": 9007,
-    "title": "Korg AW-LT100B Clip-On Bass Tuner",
-    "title_es": "Korg AW-LT100B Afinador Clip-On para Bajo",
+    "title": "Korg AW-LT100B",
+    "title_es": "Korg AW-LT100B",
     "brand": "Korg",
     "category": "accessories",
     "price": 39,
     "rating": 4.5,
     "reviews": 600,
     "badge": "",
-    "desc": "The clip tuner designed specifically for bass low frequencies. Its modified piezoelectric circuit ignores stray noise and responds natively to the low register. Incredible battery life for 100 hours continuous use. Its high-sensitivity needle facilitates quick tunings in chaotic environments.",
-    "desc_es": "El afinador de pinza diseñado específicamente para bajas frecuencias de bajo. Su circuito piezoeléctrico modificado ignora ruidos extraños y responde de manera nativa al registro grave. Increíble duración de batería para cien horas continuas de uso. Su aguja de alta sensibilidad facilita afinaciones rápidas en entornos caóticos.",
+    "desc": "Clip-on tuner calibrated specifically to quickly capture the low frequencies of the electric bass. It has a very clear LCD screen, firm clip for thick headstocks and up to 100 hours of use with one AAA battery.",
+    "desc_es": "Afinador de pinza calibrado específicamente para captar con rapidez las frecuencias graves del bajo eléctrico. Cuenta con pantalla LCD muy clara, pinza firme para palas gruesas y hasta 100 horas de uso con una pila AAA.",
     "img": "img/products/korg-aw-lt100b-clip-on-bass-tuner-6020246515.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2Fus%2Fen%2FGuitar-and-Bass%2FKorg-AW-LT100B-Clip-on-Bass-Tuner%2F1YYP",
@@ -35267,20 +35272,21 @@
         },
         "tone": "good"
       }
-    ]
+    ],
+    "score": 9
   },
   {
     "id": 9008,
-    "title": "Snark ST-8 Super Tight Rechargable Tuner, Titanium",
-    "title_es": "Snark ST-8 Super Tight Afinador Recargable, Titanio",
+    "title": "Snark ST-8 Titanium",
+    "title_es": "Snark ST-8 Titanium",
     "brand": "Snark",
     "category": "accessories",
     "price": 19,
     "rating": 4.3,
     "reviews": 900,
     "badge": "",
-    "desc": "The rechargeable king with next-generation noise shield. Its titanium-armored clip grips the wood firmly to isolate vibrations without errors. High-definition color screen that facilitates the perfect angle under any light.",
-    "desc_es": "El rey recargable con escudo anti-ruido de última generación. Su pinza blindada de titanio se agarra firmemente a la madera para aislar las vibraciones sin errores. Pantalla de alta definición a color que facilita el ángulo perfecto bajo cualquier luz.",
+    "desc": "Economical and very practical clip-on tuner with bright color screen and 360-degree rotating head. Its reinforced housing isolates the headstock vibrations well and reads quickly both guitar and electric bass.",
+    "desc_es": "Afinador de pinza económico y muy práctico con pantalla a color brillante y cabezal giratorio de 360 grados. Su carcasa reforzada aísla bien las vibraciones de la pala y lee con rapidez tanto guitarra como bajo eléctrico.",
     "img": "img/products/snark-st-8-titanium.jpg",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2Fus%2Fen%2FGuitar-and-Bass%2FSnark-ST-2-Super-Tight-Clip-On-Tuner%2F1DEF",
@@ -35342,7 +35348,8 @@
         },
         "tone": "good"
       }
-    ]
+    ],
+    "score": 8.8
   },
   {
     "id": 2001,
