@@ -113297,16 +113297,16 @@
     "category": "accessories",
     "image": "img/products/eca781001a.webp",
     "badge": "topQuality",
-    "intro": "<p>Plug a pair of headphones straight into an interface and the signal sounds thin, quiet, and uncontrolled. A dedicated headphone amplifier solves all three problems at once: it splits one mix across several listeners, delivers the power high-impedance headphones demand, and gives every musician their own volume control. In this guide, we compare six selected models — from a  compact splitter to a rack system with talkback — based on real store prices and official specifications.</p>",
-    "intro_es": "<p>Si conectas unos auriculares directamente a la interfaz, la señal suena pobre, baja y sin control. Un amplificador de auriculares dedicado soluciona los tres problemas de golpe: reparte una misma mezcla entre varios oyentes, entrega la potencia que exigen los auriculares de alta impedancia y da a cada músico su propio control de volumen. En esta guía comparamos seis modelos seleccionados —desde un divisor compacto de  hasta un sistema en rack con talkback— basándonos en precios reales de tienda y especificaciones oficiales.</p>",
+    "intro": "Plugging headphones directly into your audio interface usually results in weak sound, low volume and no control headroom. A dedicated headphone amplifier solves all three problems at once: it splits the signal between multiple listeners, delivers the power high-impedance models demand, and offers independent volume control for each musician. In this guide we compare six units —from a compact desktop distributor to a rack system with talkback— analyzing their real specs and current store prices.",
+    "intro_es": "Conectar unos auriculares directamente a la interfaz de audio suele dar un sonido débil, con poco volumen y sin margen de control. Un amplificador de auriculares dedicado resuelve estos tres problemas de golpe: reparte la señal entre varios oyentes, entrega la potencia que exigen los modelos de alta impedancia y ofrece un control de volumen independiente para cada músico. En esta guía comparamos seis equipos —desde un distribuidor compacto de escritorio hasta un sistema en rack con talkback— analizando sus especificaciones reales y precios actuales en tienda.",
     "description": "PreSonus HP60 is the studio pick, the Mackie HM-4 the budget hero. I compare six verified headphone amplifiers — specs, prices and verdict.",
     "description_es": "El PreSonus HP60 es la elección de estudio y el Mackie HM-4 el héroe económico. Comparo seis amplificadores — especificaciones, precios y veredicto.",
     "sections": [
       {
         "heading": "What a Headphone Amplifier Actually Does",
         "heading_es": "Qué hace realmente un amplificador de auriculares",
-        "content": "<p><strong>An interface output is designed for one person; a headphone amp is designed for a session.</strong> The amplifier takes one stereo signal and splits it into several independent outputs, each with its own level control — so the drummer gets it loud while the singer keeps it comfortable. It also adds the current that high-impedance headphones demand: a 250-ohm pair sounds thin and quiet straight from an interface output that was never designed to drive it.</p><p>The six amplifiers in this guide split into three groups. Pocket and desktop units (Mackie HM-4, PreSonus HP4) feed a small room from one stereo input. Rack systems (Behringer HA8000 V2, Mackie HM-800, ART HeadAmp 6 Pro) serve full bands with eight or more outputs. And the PreSonus HP60 sits at the top: a mixing system with two selectable main mixes and a talkback microphone for studios with a separate live room.</p>",
-        "content_es": "<p><strong>La salida de una interfaz está pensada para una persona; un amplificador de auriculares está pensado para una sesión.</strong> El amplificador toma una señal estéreo y la divide en varias salidas independientes, cada una con su control de nivel —así el baterista la oye fuerte mientras el cantante la mantiene a un volumen cómodo—. También añade la corriente que piden los auriculares de alta impedancia: un par de 250 ohmios suena sin cuerpo y bajo conectado directo a una salida que nunca se diseñó para moverlo.</p><p>Los seis amplificadores de esta guía se dividen en tres grupos. Las unidades compactas y de escritorio (Mackie HM-4, PreSonus HP4) alimentan una sala pequeña desde una entrada estéreo. Los sistemas de rack (Behringer HA8000 V2, Mackie HM-800, ART HeadAmp 6 Pro) sirven a bandas completas con ocho salidas o más. Y el PreSonus HP60 se coloca en la cima: un sistema de mezcla con dos mezclas principales seleccionables y micrófono de talkback para estudios con sala de grabación separada.</p>",
+        "content": "<strong>The output of an interface is designed for a single person; a headphone amplifier is designed for an entire session.</strong> The unit takes a stereo signal and splits it into several independent outputs, each with its own volume control —so the drummer can hear the mix loud while the singer keeps it at a comfortable level—. It also provides the power needed to drive high-impedance headphones: a 250-ohm model often sounds thin and quiet when connected directly to an output that doesn't have enough voltage delivery.\n\nThe six amplifiers in this guide fall into three categories. Compact desktop units (Mackie HM-4 and PreSonus HP4) cover small studios from a stereo input. Rack-format models (Behringer HA8000 V2, Mackie HM-800 and ART HeadAmp 6 Pro) are designed for full bands with eight outputs or more. Finally, the PreSonus HP60 plays in a different league: a distribution system with two selectable main buses, individual inputs and talkback microphone for studios with a separate live room.",
+        "content_es": "<strong>La salida de una interfaz está pensada para una sola persona; un amplificador de auriculares está diseñado para toda una sesión.</strong> El equipo toma una señal estéreo y la reparte en varias salidas independientes, cada una con su propio control de volumen —así el batería puede escuchar la mezcla bien alta mientras el cantante la mantiene a un nivel cómodo—. Además, aporta la potencia necesaria para mover auriculares de alta impedancia: un modelo de 250 ohmios suele sonar falto de cuerpo y con poco volumen si lo conectas directamente a una salida que no tiene suficiente entrega de voltaje.\n\nLos seis amplificadores de esta guía se dividen en tres categorías. Las unidades compactas de escritorio (Mackie HM-4 y PreSonus HP4) cubren estudios pequeños a partir de una entrada estéreo. Los modelos en formato rack (Behringer HA8000 V2, Mackie HM-800 y ART HeadAmp 6 Pro) están pensados para bandas completas con ocho salidas o más. Por último, el PreSonus HP60 juega en otra liga: un sistema de distribución con dos buses principales seleccionables, entradas individuales y micrófono de talkback para estudios con sala de grabación separada.",
         "products": [],
         "verdict": "",
         "verdict_es": "",
@@ -113319,8 +113319,8 @@
       {
         "heading": "How to Choose: Channels, Power and Control",
         "heading_es": "Cómo elegir: canales, potencia y control",
-        "content": "<p><strong>Count the listeners first, the features second.</strong> Two to four people tracking together are served by the Mackie HM-4 or the PreSonus HP4; five to sixteen listeners need a rack — the Behringer HA8000 V2 for pure economy, the Mackie HM-800 for aux flexibility, or the ART HeadAmp 6 Pro when each musician wants EQ and a more-me balance. If a separate live room is part of the picture, only the PreSonus HP60 brings the talkback and A/B mixes that setup requires.</p><p>Then check the power against the headphones. Low-impedance pairs run loud from any of the six; 250 to 600-ohm headphones want the HP4's or HP60's higher-current outputs. Finally, decide what control each listener needs: shared mix (HM-4), per-channel level (HP4, HA8000), aux balancing (HM-800), EQ plus more-me (HeadAmp 6 Pro) or a full mixing system with talkback (HP60).</p>",
-        "content_es": "<p><strong>Cuenta primero a los oyentes y después las funciones.</strong> Dos a cuatro personas grabando juntas quedan cubiertas con el Mackie HM-4 o el PreSonus HP4; de cinco a dieciséis oyentes requieren un rack —el Behringer HA8000 V2 por pura economía, el Mackie HM-800 por flexibilidad auxiliar, o el ART HeadAmp 6 Pro cuando cada músico quiere EQ y balance more-me. Si hay una sala de grabación separada, solo el PreSonus HP60 ofrece el talkback y las mezclas A/B que esa configuración necesita.</p><p>Después comprueba la potencia frente a los auriculares. Los modelos de baja impedancia suenan altos con cualquiera de los seis; los de 250 a 600 ohmios agradecen salidas con mayor entrega de corriente y voltaje como las del HP4, el HP60 o el Mackie HM-800. Por último, decide qué control necesita cada oyente: mezcla compartida (HM-4), volumen por canal (HP4, HA8000), balance auxiliar (HM-800), EQ más more-me (HeadAmp 6 Pro) o un sistema completo de mezcla con talkback (HP60).</p>",
+        "content": "<strong>Start by counting how many musicians will record at once and what features you need.</strong> If you're between two and four people, the Mackie HM-4 or PreSonus HP4 are more than enough. From five to sixteen listeners you'll need to jump to a rack: the Behringer HA8000 V2 if you're after the lowest cost per channel, the Mackie HM-800 if you prioritize power and ruggedness, or the ART HeadAmp 6 Pro if each musician wants to equalize their listening and adjust their own auxiliary mix (More Me). If you work with an isolated live room, only the PreSonus HP60 includes the talkback and the two A/B mixes that workflow demands.\n\nNext, check the power according to the headphones you use. Low-impedance models (32 to 80 ohms) will play loud on any of the six units; 250 to 600 ohm models appreciate outputs with higher voltage delivery and power like the HP4, HP60 or Mackie HM-800. Finally, decide the level of control each musician needs: individual volume on a shared mix (HM-4, HP4 and HA8000), selection between main or auxiliary mix (HM-800), independent mix plus equalization (HeadAmp 6 Pro) or a complete system with two buses and talkback (HP60).",
+        "content_es": "<strong>Empieza contando cuántos músicos van a grabar a la vez y qué funciones necesitas.</strong> Si sois entre dos y cuatro personas, el Mackie HM-4 o el PreSonus HP4 son más que suficientes. De cinco a dieciséis oyentes necesitarás dar el salto a un rack: el Behringer HA8000 V2 si buscas el menor coste por canal, el Mackie HM-800 si priorizas la potencia y la robustez, o el ART HeadAmp 6 Pro si cada músico quiere ecualizar su escucha y regular su propia mezcla auxiliar (More Me). Si trabajas con una sala de grabación aislada, solo el PreSonus HP60 incluye el talkback y las dos mezclas A/B que exige ese flujo de trabajo.\n\nDespués, revisa la potencia según los auriculares que uses. Los modelos de baja impedancia (32 a 80 ohmios) sonarán altos en cualquiera de los seis equipos; los de 250 a 600 ohmios agradecen salidas con mayor entrega de voltaje y potencia como las del HP4, el HP60 o el Mackie HM-800. Por último, decide el nivel de control que necesita cada músico: volumen individual sobre una mezcla compartida (HM-4, HP4 y HA8000), selección entre mezcla principal o auxiliar (HM-800), mezcla independiente más ecualización (HeadAmp 6 Pro) o un sistema completo con dos buses y talkback (HP60).",
         "products": [
           9019,
           9020,
@@ -113338,10 +113338,10 @@
         "specs": {}
       },
       {
-        "heading": "PreSonus HP60: The Studio Hub With Talkback",
-        "heading_es": "PreSonus HP60: el hub de estudio con talkback",
-        "content": "<p><strong>The HP60 is not just an amplifier — it is the communication center of a studio with a live room.</strong> Six channels at 150 mW per channel each carry a stereo line output to daisy-chain additional headphone amps, a selectable main mix (A or B), and an external input for a personal source. The front panel adds a balanced XLR talkback microphone input with a footswitch connector, so the engineer speaks to the musicians without leaving the chair.</p><p>That talkback is the reason studios outgrow five-channel splitters: someone has to say \"again from the top\" without running cables between rooms. With the HP60, the headphone system, the monitor feeds and the session communication live in one 1U unit — which is why it sits at the top of this guide despite costing nearly twice as much as the other rack units.</p>",
-        "content_es": "<p><strong>El HP60 no es solo un amplificador —es el centro de comunicación de un estudio con sala de grabación—.</strong> Cada uno de sus seis canales (a 150 mW por canal) incluye una salida de línea estéreo para encadenar amplificadores de auriculares adicionales, una mezcla principal seleccionable (A o B) y una entrada externa para una fuente personal. El panel frontal añade una entrada XLR balanceada para micro de talkback con conector para pedal, así el ingeniero habla con los músicos sin levantarse de la silla.</p><p>Ese talkback es la razón por la que los estudios superan los divisores básicos de cuatro o cinco canales: alguien tiene que decir \"otra vez desde el principio\" sin tirar cables entre salas. Con el HP60, el sistema de auriculares, el envío a monitores y la comunicación de la sesión están en una unidad de 1U —por eso ocupa la cima de esta guía pese a costar casi el doble que las demás unidades de rack—.</p>",
+        "heading": "PreSonus HP60: the control center with talkback",
+        "heading_es": "PreSonus HP60: el centro de control con talkback",
+        "content": "<strong>The HP60 is not a simple headphone distributor, but the communication hub of a studio with a separate live room.</strong> Each of its six channels (at 150 mW per channel) offers a stereo line output to chain more amplifiers, a selector between two main mixes (A or B) and an independent external input to add a personal signal. The front panel also incorporates a balanced XLR input for talkback microphone with footswitch, allowing the engineer to talk to musicians without getting out of the chair.\n\nThat integrated talkback system is precisely what sets it apart from basic distributors: in a real session, someone has to give directions without running cables between rooms. With the HP60 you have headphone distribution, independent mixes and communication with the musicians all in a single 1U rack unit —which is why it tops this guide despite costing almost twice as much as the other rack models—.",
+        "content_es": "<strong>El HP60 no es un simple distribuidor de auriculares, sino el eje de comunicación de un estudio con sala de grabación separada.</strong> Cada uno de sus seis canales (a 150 mW por canal) ofrece una salida de línea estéreo para encadenar más amplificadores, selector entre dos mezclas principales (A o B) y una entrada externa independiente para añadir una señal personal. El panel frontal incorpora además una entrada XLR balanceada para micrófono de talkback con toma para pedal (footswitch), permitiendo al técnico hablar con los músicos sin levantarse de la silla.\n\nEse sistema de talkback integrado es precisamente lo que marca la diferencia frente a los distribuidores básicos: en una sesión real, alguien tiene que dar indicaciones sin andar tirando cables entre salas. Con el HP60 tienes la distribución de auriculares, las mezclas independientes y la comunicación con los músicos reunidas en una sola unidad de rack de 1U —de ahí que encabece esta guía a pesar de costar casi el doble que el resto de modelos en rack—.",
         "products": [
           9024
         ],
@@ -113354,10 +113354,10 @@
         "specs": {}
       },
       {
-        "heading": "Mackie HM-800: Sixteen Outputs and a Steel Spine",
-        "heading_es": "Mackie HM-800: dieciséis salidas y columna de acero",
-        "content": "<p><strong>Where the HA8000 counts channels, the HM-800 counts connections.</strong> Eight channels each carry two headphone outputs — sixteen pairs in one 19\" rack unit — and behind them sit eight independent aux inputs plus two main inputs, so a drummer's click, a singer's backing track and a guitarist's amp feed can all coexist without a submixer. Each musician balances their own more-me level against the main mix.</p><p>Per-channel output is 550 mW into 7-segment LED metering, and the whole thing carries the heaviest steel chassis in the guide — Mackie's Built-Like-A-Tank construction at rack scale. For commercial studios, churches and rehearsal spaces that run big sessions every week, it is the heavy-duty alternative to the Behringer.</p>",
-        "content_es": "<p><strong>Donde el HA8000 cuenta canales, el HM-800 cuenta conexiones.</strong> Ocho canales con dos salidas de auriculares cada uno —dieciséis pares en una unidad de rack de 19\"— y, detrás de ellos, ocho entradas auxiliares independientes más dos entradas principales, para que la claqueta del baterista, la pista del cantante y la señal de la guitarra convivan sin submezclador. Cada músico balancea su propio more-me contra la mezcla principal.</p><p>Cada canal entrega 550 mW con medición LED de 7 segmentos, y todo el conjunto lleva el chasis de acero más pesado de la guía —la construcción Built-Like-A-Tank de Mackie a escala de rack—. Para estudios comerciales, iglesias y salas de ensayo que montan sesiones grandes cada semana, es la alternativa más robusta al Behringer.</p>",
+        "heading": "Mackie HM-800: sixteen outputs and steel chassis",
+        "heading_es": "Mackie HM-800: dieciséis salidas y chasis de acero",
+        "content": "<strong>Where the Behringer HA8000 stands out for price, the HM-800 stands out for power and connectivity.</strong> It offers eight channels with two headphone outputs each —sixteen total inside a 19\" rack unit— accompanied on the rear panel by eight independent auxiliary inputs and two main inputs. That way, the drummer's click, the singer's track and the guitars are distributed without needing external auxiliary desks, allowing each channel to switch between the main mix and its auxiliary input.\n\nEach channel delivers up to 550 mW (at 47 ohms) with 7-segment LED meters, all protected by the most solid and heavy steel chassis in the comparison. For commercial studios, churches and rehearsal spaces with intensive weekly use, it's the most robust alternative to the Behringer.",
+        "content_es": "<strong>Donde el Behringer HA8000 destaca por precio, el HM-800 destaca por potencia y conectividad.</strong> Ofrece ocho canales con dos salidas de auriculares cada uno —dieciséis en total dentro de una unidad de rack de 19\"— acompañados en el panel trasero por ocho entradas auxiliares independientes y dos entradas principales. Así, la claqueta del batería, la pista del cantante y las guitarras se reparten sin necesidad de mesas auxiliares externas, permitiendo a cada canal conmutar entre la mezcla principal y su entrada auxiliar.\n\nCada canal entrega hasta 550 mW (a 47 ohmios) con medidores LED de 7 segmentos, todo ello protegido por el chasis de acero más sólido y pesado de la comparativa. Para estudios comerciales, iglesias y locales de ensayo con uso intensivo semanal, es la alternativa más robusta al Behringer.",
         "products": [
           9022
         ],
@@ -113370,10 +113370,10 @@
         "specs": {}
       },
       {
-        "heading": "ART HeadAmp 6 Pro: Every Musician Gets a Mix",
-        "heading_es": "ART HeadAmp 6 Pro: cada músico tiene su mezcla",
-        "content": "<p><strong>The HeadAmp 6 Pro is the one that ends the arguments in the live room.</strong> Each of its six channels carries an independent aux input with a Main/Aux balance control, so a singer pushes their own voice and a guitarist pushes the amp feed — no engineer patching separate mixes. Mono L/R switches, 2-band EQ per channel and LED metering on both the main bus (8-segment) and every channel (4-segment) give each listener exact control.</p><p>The I/O is studio-grade: balanced XLR and 1/4\" inputs with Thru jacks to chain a second unit, and a Direct input on the front panel that overrides the rear signal without reaching behind the rack. Six channels with two outputs each feed up to twelve headphones, all in 1U. It costs more per channel than the Behringer and buys the most per-channel control in the guide.</p><p>If you want to see more options, take a look at <a class=\"guide-link-btn\" href=\"/guides/midi-controllers.html\">Best DAW Control Surfaces, Fader Banks & Mixing Controllers</a></p>",
-        "content_es": "<p><strong>El HeadAmp 6 Pro es el que acaba con las discusiones en la sala de grabación.</strong> Cada uno de sus seis canales lleva una entrada auxiliar independiente con control de balance Main/Aux, así que el cantante sube su voz y el guitarrista sube su amplificador —sin que el técnico tenga que montar mezclas separadas—. Conmutadores Mono L/R, EQ de 2 bandas por canal y medición LED en el bus principal (8 segmentos) y en cada canal (4 segmentos) dan a cada oyente un control exacto.</p><p>Las conexiones son de nivel de estudio: entradas balanceadas XLR y 1/4\" con salidas Thru para encadenar una segunda unidad, y una entrada Direct en el panel frontal que anula la señal trasera sin tener que buscar detrás del rack. Seis canales con dos salidas cada uno alimentan hasta doce auriculares, todo en 1U. Cuesta más por canal que el Behringer, pero ofrece el mayor control individual de toda la guía.</p><p>Si quieres ver más opciones, echa un vistazo a <a class=\"guide-link-btn\" href=\"/guides/midi-controllers_es.html\">Mejores superficies de control DAW y bancos de faders</a></p>",
+        "heading": "ART HeadAmp 6 Pro: every musician adjusts their own mix",
+        "heading_es": "ART HeadAmp 6 Pro: cada músico regula su propia mezcla",
+        "content": "<strong>The HeadAmp 6 Pro ends the typical volume arguments in the studio.</strong> Each of its six channels incorporates an independent auxiliary input with Main/Aux balance potentiometer (More Me), so the singer can bring up their voice or the guitarist their amp without asking the engineer to redo the entire mix. It also includes Mono L/R switches, 2-band equalizer per channel and LED meters on both the main bus (8 segments) and each channel (4 segments).\n\nIts connections are designed for serious work: balanced XLR and 6.35 mm TRS inputs with Thru outputs to chain a second unit, plus a direct input on the front panel that replaces the main bus without having to bend down behind the rack. Its six channels with dual output allow connecting up to twelve headphones in 1U. It costs more per channel than the Behringer, but offers the greatest individual control in the entire guide.",
+        "content_es": "<strong>El HeadAmp 6 Pro acaba con las típicas discusiones de volumen en el estudio.</strong> Cada uno de sus seis canales incorpora una entrada auxiliar independiente con potenciómetro de balance Main/Aux (More Me), de modo que el cantante puede subirse su voz o el guitarrista su ampli sin pedirle al técnico que rehaga toda la mezcla. Además, incluye conmutadores Mono L/R, ecualizador de 2 bandas por canal y medidores LED tanto en el bus principal (8 segmentos) como en cada canal (4 segmentos).\n\nSus conexiones están pensadas para trabajar en serio: entradas balanceadas XLR y TRS de 6,35 mm con salidas Thru para encadenar una segunda unidad, además de una entrada directa en el panel frontal que sustituye al bus principal sin tener que agacharse detrás del rack. Sus seis canales con doble salida permiten conectar hasta doce auriculares en 1U. Cuesta más por canal que el Behringer, pero ofrece el mayor control individual de toda la guía.",
         "products": [
           9023
         ],
@@ -113386,10 +113386,10 @@
         "specs": {}
       },
       {
-        "heading": "PreSonus HP4: The Desktop Studio Standard",
-        "heading_es": "PreSonus HP4: el estándar del escritorio",
-        "content": "<p><strong>The HP4 is what a headphone amp looks like when a studio company builds one.</strong> Four channels at 130 mW per channel drive demanding headphones across a 32 to 600 ohm working range, and the front panel adds a Mono switch that keeps dual-mono mixes honest. Where it pulls ahead of the budget boxes is the back panel: balanced monitor outputs with their own level control and mute, so the engineer's speakers and the artists' headphones are managed from one box.</p><p>The steel chassis fits a 1/3U shelf or a desktop corner and weighs enough to stay put when cables get pulled. For a home studio that records more than one person at a time — or anyone running monitors and headphones from a single interface output — it is the quiet workhorse this guide keeps coming back to.</p>",
-        "content_es": "<p><strong>El HP4 es el aspecto que tiene un amplificador de auriculares cuando lo diseña una marca de estudio.</strong> Cuatro canales a 130 mW por canal mueven auriculares exigentes en un rango de 32 a 600 ohmios, y el panel frontal añade un botón Mono que permite comprobar mezclas dual-mono con precisión. Donde se adelanta a las cajas económicas es en el panel trasero: salidas de monitoreo balanceadas con control de nivel y mute propio, así que los altavoces del técnico y los auriculares de los artistas se gestionan desde una sola caja.</p><p>El chasis de acero cabe en una bandeja de 1/3U o en una esquina del escritorio y pesa lo suficiente para no moverse cuando tiran de los cables. Para un home studio que graba a más de una persona a la vez —o para quien alimenta monitores y auriculares desde una sola salida de interfaz— es la herramienta de trabajo infalible a la que esta guía siempre vuelve.</p>",
+        "heading": "PreSonus HP4: the desktop standard",
+        "heading_es": "PreSonus HP4: el estándar de escritorio",
+        "content": "<strong>The HP4 shows how a headphone amplifier is designed when made by a studio-focused brand.</strong> Its four channels at 130 mW drive headphones from 32 to 600 ohms without problem, and the front panel adds a Mono button that sums both channels to check phase compatibility in your mixes. Where it really sets itself apart from cheap boxes is on the rear: it includes balanced monitor outputs with their own volume control and mute button, allowing you to manage control speakers and headphones from a single unit.\n\nIts compact steel chassis (1/3 rack) fits in any corner of the desk and weighs enough not to move when pulling cables. For a home studio recording several people at once —or to control monitors and headphones from a single interface output— it's a completely reliable tool.",
+        "content_es": "<strong>El HP4 demuestra cómo se diseña un amplificador de auriculares cuando lo fabrica una marca enfocada al estudio.</strong> Sus cuatro canales a 130 mW mueven sin problemas auriculares de entre 32 y 600 ohmios, y el panel frontal añade un botón Mono que suma ambos canales para comprobar la compatibilidad de fase en tus mezclas. Donde realmente se desmarca de las cajas económicas es en la parte trasera: incluye salidas balanceadas para monitores con control de volumen y botón de silencio (mute) propios, permitiendo gestionar los altavoces de control y los auriculares desde un mismo equipo.\n\nSu chasis compacto de acero (1/3 de rack) encaja en cualquier rincón de la mesa y pesa lo suficiente para no desplazarse al tirar de los cables. Para un estudio doméstico que graba a varias personas a la vez —o para controlar monitores y auriculares desde una sola salida de interfaz— es una herramienta totalmente fiable.",
         "products": [
           9020
         ],
@@ -113402,10 +113402,10 @@
         "specs": {}
       },
       {
-        "heading": "Behringer HA8000 V2: Eight Channels for the Whole Band",
+        "heading": "Behringer HA8000 V2: eight channels for the whole band",
         "heading_es": "Behringer HA8000 V2: ocho canales para toda la banda",
-        "content": "<p><strong>A rehearsal room needs outputs before it needs luxury, and the HA8000 V2 delivers eight of them in 1U.</strong> Each channel carries its own amplifier, level control with 8-segment LED metering, a stereo/mono switch and a selectable main input — and with front and rear headphone outputs the rack feeds up to 16 pairs at once. Direct inputs per channel let one musician monitor an isolated external source (overriding the main mix on that channel) without repatching the desk.</p><p>The trade-off is features per channel: there is no EQ and no aux balancing here, just clean level control at a price that undercuts every competitor per output. For rehearsal spaces, schools and studios that track full bands, it is the most cost-effective rack in the guide.</p><p>If you want to see more options, take a look at <a class=\"guide-link-btn\" href=\"/guides/j48-vs-rndi.html\">Radial J48 vs Rupert Neve RNDI: Best Active DI Box?</a></p>",
-        "content_es": "<p><strong>Una sala de ensayo necesita salidas antes que lujos, y el HA8000 V2 entrega ocho en 1U.</strong> Cada canal lleva su propio amplificador, control de nivel con medidor LED de 8 segmentos, conmutador estéreo/mono y una entrada principal seleccionable —y, con las salidas de auriculares frontales y traseras, el rack alimenta hasta 16 pares a la vez—. Las entradas directas por canal permiten que un músico monitoree una fuente externa aislada (anulando la mezcla principal en ese canal) sin recablear la mesa.</p><p>El sacrificio está en las funciones por canal: aquí no hay EQ ni balance auxiliar, solo control de nivel limpio a un precio por salida por debajo de cualquier competidor. Para salas de ensayo, escuelas y estudios que graban bandas completas, es el rack más rentable de la guía.</p><p>Si quieres ver más opciones, echa un vistazo a <a class=\"guide-link-btn\" href=\"/guides/j48-vs-rndi_es.html\">Radial J48 vs Rupert Neve RNDI: ¿mejor caja DI activa?</a></p>",
+        "content": "<strong>In a rehearsal space, having enough outputs comes before sophisticated extras, and the HA8000 V2 offers eight channels in 1U.</strong> Each channel has its own amplification stage, volume control with 8-segment LED meter, stereo/mono selector and switch between two main mixes —and, thanks to its front and rear jacks, allows connecting up to 16 pairs of headphones at once—. The direct inputs per channel serve so a musician can hear an isolated source (replacing the main mix on that channel) without having to rewire the desk.\n\nThe cut is in the per-channel features: no equalization or auxiliary mix, just clean amplification with the lowest cost per output on the market. For rehearsal rooms, music schools and studios recording full bands on a tight budget, it's the most cost-effective rack on this list.",
+        "content_es": "<strong>En un local de ensayo prima tener salidas suficientes antes que extras sofisticados, y el HA8000 V2 ofrece ocho canales en 1U.</strong> Cada canal dispone de su propia etapa de amplificación, control de volumen con medidor LED de 8 segmentos, selector estéreo/mono y conmutador entre dos mezclas principales —y, gracias a sus tomas frontales y traseras, permite conectar hasta 16 pares de auriculares a la vez—. Las entradas directas por canal sirven para que un músico escuche una fuente aislada (sustituyendo la mezcla principal en ese canal) sin tener que recablear la mesa.\n\nEl recorte está en las prestaciones por canal: no tiene ecualización ni mezcla auxiliar, solo amplificación limpia con el coste por salida más bajo del mercado. Para salas de ensayo, escuelas de música y estudios que graban bandas completas con presupuesto ajustado, es el rack más rentable de esta lista.",
         "products": [
           9021
         ],
@@ -113418,10 +113418,10 @@
         "specs": {}
       },
       {
-        "heading": "Mackie HM-4: The $50 Tank That Just Works",
-        "heading_es": "Mackie HM-4: el tanque de $50 que funciona siempre",
-        "content": "<p><strong>For the price of a decent cable, the HM-4 turns one stereo output into four.</strong> The steel Mackie chassis shrugs off life at the bottom of a gig bag, the analog circuit has zero background hiss, and each of the four listeners sets their own level. It runs from the included 12V adapter and does exactly one job: everyone hears the same mix at their own volume.</p><p>There is no EQ, no aux input and no frills — a single 1/4\" stereo input feeds four independent headphone outputs, each with its own knob. For tracking sessions, podcast guests or a quick rehearsal, that simplicity is the feature: plug in, set levels, play. Just remember it is a splitter, not a mixer — everyone shares the same balance.</p><p>If you want to see more options, take a look at <a class=\"guide-link-btn\" href=\"/guides/di-box.html\">Best DI Boxes for Bass, Guitar & Keyboards</a></p>",
-        "content_es": "<p><strong>Por el precio de un cable decente, el HM-4 convierte una salida estéreo en cuatro.</strong> El chasis de acero de Mackie aguanta el trote en el fondo de cualquier mochila o maleta de directo, el circuito analógico no tiene ruido de fondo y cada uno de los cuatro oyentes ajusta su propio nivel. Funciona con el adaptador de 12 V incluido y hace exactamente una cosa: todos oyen la misma mezcla a su propio volumen.</p><p>No hay EQ, ni entrada auxiliar, ni adornos —una entrada estéreo de 1/4\" alimenta cuatro salidas independientes de auriculares, cada una con su mando—. Para sesiones de grabación, invitados de pódcast o un ensayo rápido, esa simplicidad es su mayor ventaja: enchufar, ajustar niveles y tocar. Solo recuerda que es un divisor, no un mezclador —todos comparten el mismo balance—.</p><p>Si quieres ver más opciones, echa un vistazo a <a class=\"guide-link-btn\" href=\"/guides/di-box_es.html\">Mejores cajas DI para cada instrumento</a></p>",
+        "heading": "Mackie HM-4: the ~$45 compact that never fails",
+        "heading_es": "Mackie HM-4: el compacto de unos 45 $ que nunca falla",
+        "content": "<strong>For a very small investment, the HM-4 turns a stereo output into four individual jacks.</strong> Its steel chassis handles the rigors inside any gig bag or case without problem, its analog circuit works without background noise and each of the four listeners adjusts their own volume. It runs on the included 12 V power adapter and performs a very specific function: everyone hears the same mix, but each at the volume they prefer.\n\nIt has no equalizer, auxiliary inputs or frills: a 6.35 mm (1/4\") stereo input feeds four independent headphone outputs. For quick recordings, podcast guests or small-format rehearsals, that simplicity is its greatest virtue: connect, adjust levels and play. Keep in mind, however, that it's a distributor and not a mixer, so everyone shares exactly the same instrument balance.",
+        "content_es": "<strong>Por una inversión muy reducida, el HM-4 convierte una salida estéreo en cuatro tomas individuales.</strong> Su chasis de acero aguanta sin problemas el trote dentro de cualquier mochila o maleta de directo, su circuito analógico trabaja sin ruido de fondo y cada uno de los cuatro oyentes regula su propio volumen. Funciona con el adaptador de corriente de 12 V incluido y cumple una función muy concreta: todos escuchan la misma mezcla, pero cada uno al volumen que prefiere.\n\nNo tiene ecualizador, entradas auxiliares ni adornos: una entrada estéreo de 6,35 mm (1/4\") alimenta cuatro salidas independientes de auriculares. Para grabaciones rápidas, invitados en un pódcast o ensayos de formato reducido, esa sencillez es su mayor virtud: conectar, ajustar niveles y tocar. Eso sí, ten presente que es un distribuidor y no un mezclador, por lo que todos comparten exactamente el mismo balance de instrumentos.",
         "products": [
           9019
         ],
@@ -113434,177 +113434,183 @@
         "specs": {}
       }
     ],
-    "conclusion": "<p><strong>The PreSonus HP60 takes this guide if your studio has a live room</strong> — 150 mW per channel across six mixing channels, two selectable main mixes, and the talkback microphone that five-channel splitters cannot offer. <strong>For everyone tracking at a desk, the PreSonus HP4 is the smart buy:</strong> 130 mW per channel, balanced monitor outputs with mute, and a price that leaves room for the headphones themselves.</p><p><strong>Running full bands, the choice is between the two racks:</strong> the Behringer HA8000 V2 wins on price per channel, while the Mackie HM-800 answers with sixteen outputs, eight aux inputs and the heaviest chassis here. And if the argument in the live room never ends, the ART HeadAmp 6 Pro hands every musician their own mix — EQ, more-me balance and all.</p>",
-    "conclusion_es": "<p><strong>El <span class=\"product-name\">PreSonus HP60</span> gana esta guía si tu estudio tiene sala de grabación</strong> — 150 mW por canal en seis canales de mezcla, dos mezclas principales seleccionables y el micrófono de talkback que los divisores de cinco canales no pueden ofrecer. <strong>Para quien graba en el escritorio, el PreSonus HP4 es la compra inteligente:</strong> 130 mW por canal, salidas de monitoreo balanceadas con mute y un precio que deja margen para los propios auriculares.</p><p><strong>Para bandas completas, la elección está entre los dos racks:</strong> el Behringer HA8000 V2 gana en precio por canal, mientras el Mackie HM-800 responde con dieciséis salidas, ocho entradas auxiliares y el chasis más pesado de la guía. Y si la discusión en la sala de grabación no termina nunca, el ART HeadAmp 6 Pro entrega a cada músico su propia mezcla — EQ, balance more-me y todo.</p>",
-    "verdict": "<p><strong><span class=\"product-name\">PreSonus HP60</span></strong> — Six channels at 150 mW with two selectable main mixes (A/B), an external input per channel and a balanced XLR talkback input with footswitch connector: the complete hub for studios with a separate live room.</p><p><strong><span class=\"product-name\">Mackie HM-800</span></strong> — Sixteen headphone outputs, eight independent aux inputs and two main inputs in one 19\" steel rack unit, at 550 mW per channel. The heavy-duty answer for weekly full-band sessions.</p><p><strong><span class=\"product-name\">ART HeadAmp 6 Pro</span></strong> — Six channels with two outputs each (up to 12 headphones), per-channel More Me aux balance, 2-band EQ and LED metering, in 1U with XLR/Thru to chain units.</p><p><strong><span class=\"product-name\">PreSonus HP4</span></strong> — Four channels at 130 mW (32-600 ohm range), a Mono switch, and balanced monitor outputs with their own level control and mute: the desktop studio standard.</p><p><strong><span class=\"product-name\">Behringer Powerplay HA8000 V2</span></strong> — Eight channels with selectable main inputs, direct inputs and up to 16 headphone pairs across front and rear outputs, at the lowest price per channel in the guide.</p><p><strong><span class=\"product-name\">Mackie HM-4</span></strong> — One 1/4\" stereo input split into four independent outputs in a Built-Like-A-Tank steel chassis: the cleanest $50 you will spend on a session.</p>",
-    "verdict_es": "<p><strong><span class=\"product-name\">PreSonus HP60</span></strong> — Seis canales a 150 mW con dos mezclas principales seleccionables (A/B), una entrada externa por canal y entrada XLR balanceada de talkback con conector para pedal: el centro de control completo para estudios con sala de grabación separada.</p><p><strong><span class=\"product-name\">Mackie HM-800</span></strong> — Dieciséis salidas de auriculares, ocho entradas auxiliares independientes y dos principales en una unidad de rack de 19\" de acero, a 550 mW por canal. La opción más robusta para sesiones semanales con banda completa.</p><p><strong><span class=\"product-name\">ART HeadAmp 6 Pro</span></strong> — Seis canales con dos salidas cada uno (hasta 12 auriculares), balance More Me auxiliar por canal, EQ de 2 bandas y medición LED, en 1U con XLR/Thru para encadenar unidades.</p><p><strong><span class=\"product-name\">PreSonus HP4</span></strong> — Cuatro canales a 130 mW (rango de 32 a 600 ohmios), botón Mono y salidas de monitoreo balanceadas con control de nivel y mute propios: el estándar de escritorio.</p><p><strong><span class=\"product-name\">Behringer Powerplay HA8000 V2</span></strong> — Ocho canales con entradas principales seleccionables, entradas directas y hasta 16 pares de auriculares entre salidas frontales y traseras, al precio por canal más bajo de la guía.</p><p><strong><span class=\"product-name\">Mackie HM-4</span></strong> — Una entrada estéreo de 1/4\" dividida en cuatro salidas independientes en un chasis de acero Built-Like-A-Tank: los 50 dólares mejor invertidos de una sesión.</p>",
+    "conclusion": "The PreSonus HP60 is the winner of this guide if you work in a studio with a separate live room: it offers 150 mW on each of its six channels, two selectable main mixes and an integrated talkback system you won't find in conventional distributors. If you record from the desktop, the PreSonus HP4 is the most balanced option thanks to its 130 mW per channel and balanced monitor outputs with mute button, while the Mackie HM-4 solves any basic session on the tightest budget.\n\nFor full bands, the decision is between the eight-channel models: the Behringer HA8000 V2 unbeaten on price per output, and the Mackie HM-800 with its sixteen front jacks, eight auxiliary inputs and tour-proof steel construction. Finally, if each musician needs to fine-tune their own listening, the ART HeadAmp 6 Pro ends studio arguments thanks to its two-band equalization and per-channel More Me mix control.",
+    "conclusion_es": "El PreSonus HP60 es el ganador de esta guía si trabajas en un estudio con sala de grabación separada: ofrece 150 mW en cada uno de sus seis canales, dos mezclas principales seleccionables y un sistema de talkback integrado que no encontrarás en los distribuidores convencionales. Si grabas desde el escritorio, el PreSonus HP4 es la opción más equilibrada gracias a sus 130 mW por canal y sus salidas balanceadas para monitores con botón mute, mientras que el Mackie HM-4 resuelve cualquier sesión básica con el presupuesto más ajustado.\n\nPara bandas completas, la decisión está entre los modelos de ocho canales: el Behringer HA8000 V2 imbatible en precio por salida, y el Mackie HM-800 con sus dieciséis tomas frontales, ocho entradas auxiliares y una construcción en acero a prueba de giras. Por último, si cada músico necesita ajustar su propia escucha al detalle, el ART HeadAmp 6 Pro pone fin a las discusiones en el estudio gracias a su ecualización de dos bandas y su control de mezcla More Me por canal.",
+    "verdict": "<p><strong><span class=\"product-name\">PreSonus HP60</span></strong> — Si buscas el amplificador de auriculares más completo de esta comparativa, el HP60 es nuestro ganador. Ofrece seis canales a 150 mW con dos mezclas principales seleccionables (A/B), una entrada externa independiente por canal y entrada XLR balanceada de talkback con toma para pedal: es el único de la lista que funciona como un verdadero centro de control para estudios con sala de grabación separada.</p>\n<p><strong>Otras opciones destacadas según tu necesidad:</strong></p>\n<ul>\n<li><strong><span class=\"product-name\">Mackie HM-800</span></strong> — Dieciséis salidas de auriculares, ocho entradas auxiliares independientes y dos principales en un chasis de acero de 1U (19\"), entregando hasta 550 mW por canal. La opción más robusta para ensayos semanales o sesiones con banda completa.</li>\n<li><strong><span class=\"product-name\">ART HeadAmp 6 Pro</span></strong> — Seis canales con doble salida cada uno (hasta 12 auriculares simultáneos), control de mezcla auxiliar por canal (More Me), ecualizador de 2 bandas y medidores LED, todo en 1U con conexiones XLR/Thru para encadenar varias unidades.</li>\n<li><strong><span class=\"product-name\">PreSonus HP4</span></strong> — Cuatro canales a 130 mW (para auriculares de 32 a 600 ohmios), botón de suma a mono y salidas balanceadas para monitores con control de volumen y silencio (mute) propios: el estándar de escritorio.</li>\n<li><strong><span class=\"product-name\">Behringer Powerplay HA8000 V2</span></strong> — Ocho canales con selector entre dos mezclas principales, entradas directas individuales y hasta 16 pares de auriculares (8 frontales y 8 traseros), ofreciendo el coste por canal más bajo de esta comparativa.</li>\n<li><strong><span class=\"product-name\">Mackie HM-4</span></strong> — Una entrada estéreo de 6,35 mm (1/4\") repartida en cuatro salidas con control de volumen individual, alojada en un chasis de acero ultrarresistente: unos 40-50 dólares muy bien invertidos para salir del paso en cualquier sesión.</li>\n</ul>",
+    "verdict_es": "<p><strong><span class=\"product-name\">PreSonus HP60</span></strong> — If you're looking for the most complete headphone amplifier in this comparison, the HP60 is our winner. It offers six channels at 150 mW with two selectable main mixes (A/B), an independent external input per channel and a balanced XLR talkback microphone input with footswitch: it's the only unit on the list that works as a true control center for studios with a separate live room.</p>\n<p><strong>Other standout options depending on your needs:</strong></p>\n<ul>\n<li><strong><span class=\"product-name\">Mackie HM-800</span></strong> — Sixteen headphone outputs, eight independent auxiliary inputs and two mains in a 1U (19\") steel chassis, delivering up to 550 mW per channel. The most robust option for weekly rehearsals or full-band sessions.</li>\n<li><strong><span class=\"product-name\">ART HeadAmp 6 Pro</span></strong> — Six channels with dual output each (up to 12 headphones simultaneously), per-channel auxiliary mix control (More Me), 2-band equalizer and LED meters, all in 1U with XLR/Thru connections to chain multiple units.</li>\n<li><strong><span class=\"product-name\">PreSonus HP4</span></strong> — Four channels at 130 mW (for 32 to 600 ohm headphones), mono sum button and balanced monitor outputs with their own volume control and mute: the desktop standard.</li>\n<li><strong><span class=\"product-name\">Behringer Powerplay HA8000 V2</span></strong> — Eight channels with selector between two main mixes, individual direct inputs and up to 16 pairs of headphones (8 front and 8 rear), offering the lowest cost per channel in this comparison.</li>\n<li><strong><span class=\"product-name\">Mackie HM-4</span></strong> — A 6.35 mm (1/4\") stereo input split into four outputs with individual volume control, housed in an ultra-rugged steel chassis: about $40-50 well invested to get by in any session.</li>\n</ul>",
     "verdictProsCons": [
       {
         "name": "PreSonus HP60",
         "name_es": "PreSonus HP60",
+        "score": 9.6,
         "pros": [
-          "Six channels at 150 mW each drive any studio headphone to full volume",
-          "Two selectable main mixes (A/B) plus an external input on every channel",
-          "Balanced XLR talkback input with a footswitch connector",
-          "1U rack design that replaces both a headphone splitter and a talkback box"
+          "Six channels at 150 mW each, with plenty of power to drive any studio headphone.",
+          "Two selectable main mixes (A/B) plus an independent external input per channel.",
+          "Balanced XLR input for talkback microphone with footswitch.",
+          "1U rack format that combines a headphone distributor and talkback system in one unit."
         ],
         "pros_es": [
-          "Seis canales a 150 mW por canal mueven cualquier auricular de estudio a todo volumen",
-          "Dos mezclas principales seleccionables (A/B) más una entrada externa por canal",
-          "Entrada XLR balanceada para micro de talkback con conector para pedal",
-          "Diseño de 1U para rack que sustituye un divisor y una caja de talkback"
+          "Seis canales a 150 mW cada uno, con potencia de sobra para mover cualquier auricular de estudio.",
+          "Dos mezclas principales seleccionables (A/B) más una entrada externa independiente por canal.",
+          "Entrada XLR balanceada para micrófono de talkback con toma para pedal (footswitch).",
+          "Formato de rack 1U que reúne un distribuidor de auriculares y un sistema de talkback en un solo equipo."
         ],
         "cons": [
-          "The most expensive unit in the guide by a wide margin",
-          "No digital routing or preset recall — mixes are set by hand",
-          "Overkill for a two-person desktop setup",
-          "Caps out at six headphone channels — bigger sessions need a second unit chained through the rear line outputs"
+          "By far the most expensive unit in the comparison.",
+          "It's 100% analog: no digital routing or memories, so all mixes are adjusted by hand.",
+          "Excessive for a home studio or two-person desktop setup.",
+          "Limited to six headphone outputs; for larger sessions you'll need to chain a second unit via its rear line outputs."
         ],
         "cons_es": [
-          "La unidad más cara de la guía con diferencia",
-          "Sin enrutamiento digital ni memorización de presets — las mezclas se ajustan a mano",
-          "Excesivo para una configuración de escritorio de dos personas",
-          "Seis canales de auriculares como máximo — sesiones más grandes necesitan una segunda unidad encadenada mediante las salidas de línea traseras"
+          "Es, con diferencia, el equipo más caro de la comparativa.",
+          "Es 100 % analógico: no tiene enrutamiento digital ni memorias, por lo que todas las mezclas se ajustan a mano.",
+          "Excesivo para un estudio doméstico o una configuración de escritorio para dos personas.",
+          "Limitado a seis salidas de auriculares; para sesiones más grandes necesitarás encadenar una segunda unidad mediante sus salidas de línea traseras."
         ]
       },
       {
         "name": "Mackie HM-800",
         "name_es": "Mackie HM-800",
+        "score": 9.4,
         "pros": [
-          "Sixteen headphone outputs across eight channels feed a full band from one box",
-          "Eight independent aux inputs plus two mains give every player a real more-me mix",
-          "Up to 550 mW per channel at 47 ohms — the most power in this guide",
-          "The heaviest steel chassis here — Built-Like-A-Tank at rack scale"
+          "Sixteen headphone outputs split across eight channels to cover a full band from a single unit.",
+          "Eight independent auxiliary inputs plus two main mixes to customize each musician's listening.",
+          "Up to 550 mW per channel (at 47 ohms): the most powerful amplifier in the entire guide.",
+          "Ultra-rugged steel construction and very solid in 1U rack format."
         ],
         "pros_es": [
-          "Dieciséis salidas de auriculares en ocho canales alimentan a una banda completa desde una sola unidad",
-          "Ocho entradas auxiliares independientes más dos principales para un more-me real por músico",
-          "Hasta 550 mW por canal (a 47 ohmios) — más potente que cualquier otro amplificador de esta guía",
-          "El chasis de acero más pesado de la guía — Built-Like-A-Tank a escala de rack"
+          "Dieciséis salidas de auriculares repartidas en ocho canales para cubrir a una banda completa desde una sola unidad.",
+          "Ocho entradas auxiliares independientes más dos mezclas principales para personalizar la escucha de cada músico.",
+          "Hasta 550 mW por canal (a 47 ohmios): es el amplificador más potente de toda la guía.",
+          "Construcción en acero ultrarresistente y muy sólida en formato rack de 1U."
         ],
         "cons": [
-          "Costs more than the HA8000 V2 for the same channel count",
-          "No per-channel EQ or mute — balance is level-only",
-          "No dedicated Main/Aux balance pot like the ART",
-          "Takes 1U of rack space and has a fixed power cable"
+          "More expensive than the Behringer HA8000 V2 offering the same number of channels.",
+          "No equalizer or per-channel mute button; balance is controlled only via volume.",
+          "Doesn't include a dedicated Main/Aux balance potentiometer like the ART HeadAmp 6 Pro.",
+          "Takes up 1U of rack and has an integrated power cable (not removable)."
         ],
         "cons_es": [
-          "Cuesta más que el HA8000 V2 con el mismo número de canales",
-          "Sin EQ ni mute por canal — el balance se controla solo por nivel",
-          "No tiene un potenciómetro dedicado de balance Main/Aux como el ART",
-          "Ocupa 1U de rack y lleva cable de alimentación fijo"
+          "Más caro que el Behringer HA8000 V2 ofreciendo el mismo número de canales.",
+          "Sin ecualizador ni botón de mute por canal; el balance se controla únicamente mediante volumen.",
+          "No incluye un potenciómetro dedicado de balance Main/Aux como el ART HeadAmp 6 Pro.",
+          "Ocupa 1U de rack y lleva el cable de alimentación integrado (no es extraíble)."
         ]
       },
       {
         "name": "ART HeadAmp 6 Pro",
         "name_es": "ART HeadAmp 6 Pro",
+        "score": 9.2,
         "pros": [
-          "Independent aux input with Main/Aux balance on every channel, so each player dials their own more-me",
-          "2-band EQ per channel plus Mono L/R switches",
-          "Two outputs per channel run up to twelve headphones",
-          "Balanced XLR and 1/4\" inputs with Thru and a front Direct In, metered on the main bus (8 segments) and per channel (4 segments)"
+          "Independent auxiliary input with Main/Aux balance potentiometer per channel so each musician can adjust their own track (More Me).",
+          "2-band equalizer and independent Mono L/R switches on each channel.",
+          "Two outputs per channel (front and rear) allowing up to twelve headphones to be connected at once.",
+          "Balanced XLR and 6.35 mm TRS inputs with Thru outputs to chain units, front direct input and LED meters on both the main bus (8 segments) and each channel (4 segments)."
         ],
         "pros_es": [
-          "Entrada auxiliar independiente con balance Main/Aux por canal — cada músico ajusta su more-me",
-          "EQ de 2 bandas por canal más conmutadores Mono L/R",
-          "Dos salidas por canal alimentan hasta doce auriculares",
-          "Entradas balanceadas XLR y 1/4\" con Thru y Direct In frontal, con medición LED en el bus principal (8 segmentos) y en cada canal (4 segmentos)"
+          "Entrada auxiliar independiente con potenciómetro de balance Main/Aux por canal para que cada músico regule su propia pista (More Me).",
+          "Ecualizador de 2 bandas y conmutadores Mono L/R independientes en cada canal.",
+          "Dos salidas por canal (frontal y trasera) que permiten conectar hasta doce auriculares a la vez.",
+          "Entradas balanceadas XLR y TRS de 6,35 mm con salidas Thru para encadenar unidades, entrada directa frontal y medidores LED tanto en el bus principal (8 segmentos) como en cada canal (4 segmentos)."
         ],
         "cons": [
-          "Costs more per channel than the HA8000 V2",
-          "The LED meters work fine, but they are smaller than Mackie's",
-          "No talkback input to reach the live room",
-          "Its 3.1 kg (6.8 lb) steel chassis needs rack mounting — no rubber feet for desktop use"
+          "Higher cost per channel than the Behringer HA8000 V2.",
+          "The LED meters do their job, but are smaller than those on the Mackie HM-800.",
+          "Doesn't include talkback input to communicate with the live room.",
+          "Its 2.7 kg (6 lb) metal chassis is designed for rack mounting and doesn't come with rubber feet for desktop use."
         ],
         "cons_es": [
-          "Cuesta más por canal que el HA8000 V2",
-          "Los medidores LED son funcionales, pero más pequeños que los de Mackie",
-          "Sin entrada de talkback para comunicarse con la sala de grabación",
-          "Su chasis de acero de 3,1 kg (6,8 lb) requiere montaje en rack — no incluye patas de goma para escritorio"
+          "Mayor coste por canal que el Behringer HA8000 V2.",
+          "Los medidores LED cumplen su función, pero son más pequeños que los del Mackie HM-800.",
+          "No incluye entrada de talkback para comunicarse con la sala de grabación.",
+          "Su chasis metálico de 2,7 kg (6 lb) está pensado para montaje en rack y no trae patas de goma para usar sobre la mesa."
         ]
       },
       {
         "name": "PreSonus HP4",
         "name_es": "PreSonus HP4",
+        "score": 9,
         "pros": [
-          "130 mW per channel drives headphones from 32 to 600 ohms",
-          "Balanced monitor outputs with their own level control and mute",
-          "Mono switch for checking dual-mono mixes accurately",
-          "Compact 1/3U steel chassis that survives desktop duty"
+          "Its 130 mW per channel drive headphones from 32 to 600 ohms without problem.",
+          "Balanced monitor outputs with their own volume control and mute button.",
+          "Mono button that sums left and right channels to check phase compatibility in your mixes.",
+          "Compact steel chassis (1/3 rack) very resistant for daily desktop use."
         ],
         "pros_es": [
-          "130 mW por canal mueven auriculares en un rango de 32 a 600 ohmios",
-          "Salidas de monitoreo balanceadas con control de nivel y mute propios",
-          "Botón Mono que permite comprobar mezclas dual-mono con precisión",
-          "Chasis de acero compacto de 1/3U que aguanta el ritmo del escritorio"
+          "Sus 130 mW por canal mueven sin problemas auriculares de entre 32 y 600 ohmios.",
+          "Salidas balanceadas para monitores de estudio con control de volumen y botón de silencio (mute) propios.",
+          "Botón Mono que suma los canales izquierdo y derecho para comprobar la compatibilidad de fase en tus mezclas.",
+          "Chasis compacto de acero (1/3 de rack) muy resistente para el uso diario sobre el escritorio."
         ],
         "cons": [
-          "Only four channels — no way to scale up to twelve listeners",
-          "No aux inputs and no per-channel EQ",
-          "Less power per channel than the HP60 and the Mackie HM-800",
-          "Runs off an external wall-wart power supply"
+          "Only four channels, without expansion possibility.",
+          "No auxiliary inputs or per-channel equalization.",
+          "Less output power than the PreSonus HP60 or Mackie HM-800.",
+          "Runs on an external power supply (wall transformer)."
         ],
         "cons_es": [
-          "Solo cuatro canales — sin posibilidad de ampliación hasta doce oyentes",
-          "Sin entradas auxiliares ni EQ por canal",
-          "Menos potencia por canal que el HP60 y el Mackie HM-800",
-          "Usa una fuente de alimentación externa tipo transformador de pared"
+          "Solo cuatro canales, sin posibilidad de ampliación.",
+          "Sin entradas auxiliares ni ecualización por canal.",
+          "Menos potencia de salida que el PreSonus HP60 o el Mackie HM-800.",
+          "Funciona con una fuente de alimentación externa (transformador de pared)."
         ]
       },
       {
         "name": "Behringer Powerplay HA8000 V2",
         "name_es": "Behringer Powerplay HA8000 V2",
+        "score": 8.9,
         "pros": [
-          "Eight channels and up to 16 headphone pairs across front and rear outputs",
-          "Two selectable main inputs plus a direct input per channel that overrides the main mix on that channel",
-          "8-segment LED metering and a stereo/mono switch on every channel",
-          "The lowest price per channel in the guide"
+          "Eight channels with up to 16 pairs of headphones connected simultaneously between front and rear outputs.",
+          "Two selectable main inputs plus one direct input per channel (which replaces the main mix on that channel).",
+          "8-segment LED metering and independent stereo/mono selector on each channel.",
+          "The most economical price per channel in the entire guide."
         ],
         "pros_es": [
-          "Ocho canales con hasta 16 pares de auriculares entre salidas frontales y traseras",
-          "Dos entradas principales seleccionables más una entrada directa por canal (que anula la mezcla principal en ese canal)",
-          "Medición LED de 8 segmentos y conmutador estéreo/mono por canal",
-          "El precio por canal más bajo de la guía"
+          "Ocho canales con hasta 16 pares de auriculares conectados simultáneamente entre las salidas frontales y traseras.",
+          "Dos entradas principales seleccionables más una entrada directa por canal (que sustituye la mezcla principal en ese canal).",
+          "Medición LED de 8 segmentos y selector estéreo/mono independiente en cada canal.",
+          "El precio por canal más económico de toda la guía."
         ],
         "cons": [
-          "No EQ, aux balance or talkback anywhere on the unit",
-          "The direct input replaces the main mix on that channel — no More Me balance like the ART or the Mackie HM-800",
-          "The stereo/mono switch is per channel, not per listener",
-          "Plastic side panels around the steel rack frame"
+          "Lacks equalizer, auxiliary balance and talkback.",
+          "The direct input completely cancels the main mix on that channel, so it doesn't allow mixing your track with the general one like the ART or Mackie HM-800 do.",
+          "The stereo/mono selector affects the entire channel (both outputs), not each listener separately.",
+          "Has plastic side trim around the metal rack chassis."
         ],
         "cons_es": [
-          "Sin EQ, balance auxiliar ni talkback en toda la unidad",
-          "La entrada directa sustituye la mezcla principal en ese canal — sin balance More Me como ofrecen el ART o el Mackie HM-800",
-          "El conmutador estéreo/mono es por canal, no por oyente",
-          "Paneles laterales de plástico alrededor del marco de acero del rack"
+          "Carece de ecualizador, balance auxiliar y talkback.",
+          "La entrada directa anula por completo la mezcla principal en ese canal, por lo que no permite mezclar tu pista con la general como hacen el ART o el Mackie HM-800.",
+          "El selector estéreo/mono afecta a todo el canal (ambas salidas), no a cada oyente por separado.",
+          "Lleva embellecedores laterales de plástico alrededor del chasis metálico de rack."
         ]
       },
       {
         "name": "Mackie HM-4",
         "name_es": "Mackie HM-4",
+        "score": 8.7,
         "pros": [
-          "Four independent outputs, each with its own level knob",
-          "Built-Like-A-Tank steel chassis that shrugs off a backpack or a gig bag",
-          "Clean analog circuit with no background noise",
-          "Runs from the included 12 V adapter"
+          "Four independent headphone outputs, each with its own volume control.",
+          "Ultra-rugged steel chassis that handles knocks in a backpack or gig case without problem.",
+          "Clean and silent analog circuit, without appreciable background noise.",
+          "Includes the 12 V power adapter in the box."
         ],
         "pros_es": [
-          "Cuatro salidas independientes, cada una con su propio mando de nivel",
-          "Chasis de acero Built-Like-A-Tank que aguanta el trote en cualquier mochila o maleta de directo",
-          "Circuito analógico limpio sin ruido de fondo",
-          "Funciona con el adaptador de 12 V incluido"
+          "Cuatro salidas de auriculares independientes, cada una con su propio control de volumen.",
+          "Chasis de acero ultrarresistente que aguanta sin problemas los golpes en una mochila o maleta de directo.",
+          "Circuito analógico limpio y silencioso, sin ruido de fondo apreciable.",
+          "Incluye el adaptador de corriente de 12 V en la caja."
         ],
         "cons": [
-          "One shared mix — no aux inputs, EQ or mute",
-          "Four channels limit it to quartet sessions",
-          "No rack-mount option",
-          "The 12 V wall adapter adds another cable to the desk"
+          "Only allows listening to a single shared mix; no auxiliary inputs, equalization or mute.",
+          "Limited to four outputs, designed for small groups or quartets.",
+          "Cannot be rack-mounted.",
+          "The external 12 V transformer adds one more cable to the desk."
         ],
         "cons_es": [
-          "Solo mezcla compartida — sin entradas auxiliares, EQ ni mute",
-          "Cuatro canales lo limitan a sesiones de cuarteto",
-          "Sin opción de montaje en rack",
-          "El adaptador de pared de 12 V añade un cable más al escritorio"
+          "Solo permite escuchar una misma mezcla compartida; no tiene entradas auxiliares, ecualización ni mute.",
+          "Limitado a cuatro salidas, pensado para grupos pequeños o cuartetos.",
+          "No se puede montar en rack.",
+          "El transformador externo de 12 V añade un cable más al escritorio."
         ]
       }
     ],
@@ -113627,19 +113633,29 @@
       "faq_q1_en": "Do I need a headphone amplifier if my interface already has a headphone output?",
       "faq_a1_en": "If only one person listens, maybe not. A headphone amplifier earns its place when two or more people need the same mix at their own volume, when your headphones are high-impedance (250 to 600 ohm pairs sound thin straight from an interface), or when you want monitor outputs and talkback that interfaces rarely include. The six units in this guide cover every one of those scenarios from $50.",
       "faq_q1_es": "¿Necesito un amplificador de auriculares si mi interfaz ya tiene salida de auriculares?",
-      "faq_a1_es": "Si solo escucha una persona, quizá no. Un amplificador de auriculares se gana su sitio cuando dos o más personas necesitan la misma mezcla a su propio volumen, cuando tus auriculares son de alta impedancia (los modelos de 250 a 600 ohmios suenan sin cuerpo conectados directo a la interfaz) o cuando buscas salidas de monitoreo y talkback que las interfaces rara vez incluyen. Las seis unidades de esta guía cubren todos esos escenarios desde $50.",
+      "faq_a1_es": "Si grabas o mezclas tú solo con auriculares estándar, probablemente no. Un amplificador dedicado empieza a tener sentido cuando dos o más personas necesitan escuchar la sesión a la vez con su propio control de volumen, cuando usas auriculares de alta impedancia (los modelos de 250 a 600 ohmios suelen quedarse cortos de volumen y pegada en interfaces básicas) o cuando necesitas funciones de estudio como control de monitores o talkback integrado. Los seis modelos de esta guía cubren todos estos escenarios desde unos 45-50 $.",
       "faq_q2_en": "How many headphones can one amplifier power?",
       "faq_a2_en": "It depends on the unit. The Mackie HM-4 feeds four; the PreSonus HP4 drives four demanding pairs across a 32-600 ohm range; the Behringer HA8000 V2 (front and rear) and the Mackie HM-800 (all on the front panel) both reach sixteen pairs; and the ART HeadAmp 6 Pro feeds twelve, with Thru jacks to chain a second unit for more.",
       "faq_q2_es": "¿Cuántos auriculares puede alimentar un amplificador?",
-      "faq_a2_es": "Depende del modelo. El Mackie HM-4 alimenta cuatro; el PreSonus HP4 mueve cuatro pares exigentes en un rango de 32 a 600 ohmios; tanto el Behringer HA8000 V2 (salidas frontales y traseras) como el Mackie HM-800 (todas en el panel frontal) llegan a dieciséis pares; y el ART HeadAmp 6 Pro alimenta doce, con salidas Thru para encadenar una segunda unidad si necesitas más.",
+      "faq_a2_es": "Depende de la capacidad de cada equipo. Los modelos compactos como el Mackie HM-4 y el PreSonus HP4 permiten conectar cuatro auriculares simultáneos; el ART HeadAmp 6 Pro alimenta hasta doce (dos por canal) y ofrece salidas Thru para encadenar una segunda unidad si necesitas ampliar; y tanto el Behringer HA8000 V2 (repartidos entre panel frontal y trasero) como el Mackie HM-800 (todos en el frontal) llegan hasta dieciséis auriculares a la vez.",
       "faq_q3_en": "What is a more-me mix and which amplifier offers it?",
       "faq_a3_en": "A more-me mix lets each musician raise their own instrument above the main mix. The ART HeadAmp 6 Pro does it per channel with an independent aux input and balance control, the Mackie HM-800 does it with eight aux inputs across sixteen outputs, and the PreSonus HP60 combines selectable main mixes (A or B) with a dedicated external input and level control per channel for true more-me blending. The HM-4 and HP4 share one mix with per-listener volume only.",
-      "faq_q3_es": "¿Qué es una mezcla more-me y qué amplificador la ofrece?",
-      "faq_a3_es": "Una mezcla more-me permite que cada músico suba el volumen de su propio instrumento por encima de la mezcla general. El ART HeadAmp 6 Pro lo hace por canal mediante una entrada auxiliar independiente y control de balance; el Mackie HM-800 lo logra con ocho entradas auxiliares repartidas entre sus dieciséis salidas; y el PreSonus HP60 combina mezclas principales seleccionables (A o B) con una entrada externa dedicada y control de nivel por canal para un more-me real. Por su parte, el HM-4 y el HP4 comparten una única mezcla con control de volumen individual por oyente."
+      "faq_q3_es": "¿Qué es una mezcla More Me y qué amplificador la ofrece?",
+      "faq_a3_es": "Una mezcla More Me («más de mí») permite que cada músico regule el volumen de su propio instrumento o voz respecto al resto de la banda sin depender del técnico. En esta guía, el ART HeadAmp 6 Pro y el PreSonus HP60 ofrecen un More Me real: cada canal cuenta con una entrada auxiliar independiente y un potenciómetro dedicado para mezclar esa señal individual con el bus principal (o los buses A/B en el caso del HP60). Por su parte, el Mackie HM-800 y el Behringer HA8000 V2 disponen de ocho entradas auxiliares/directas, pero funcionan mediante un selector que sustituye la mezcla principal por la auxiliar en ese canal (no las mezclan), mientras que el HM-4 y el HP4 reparten una única señal compartida con volumen individual.",
+      "faq_q1": "Do I need a headphone amplifier if my interface already has a headphone output?",
+      "faq_a1": "If you record or mix alone with standard headphones, probably not. A dedicated amplifier starts to make sense when two or more people need to listen to the session at once with their own volume control, when you use high-impedance headphones (250 to 600 ohm models often fall short on volume and punch with basic interfaces) or when you need studio features like monitor control or integrated talkback. The six models in this guide cover all these scenarios from around $45-50.",
+      "faq_q2": "How many headphones can an amplifier power?",
+      "faq_a2": "It depends on each unit's capacity. Compact models like the Mackie HM-4 and PreSonus HP4 allow connecting four headphones simultaneously; the ART HeadAmp 6 Pro powers up to twelve (two per channel) and offers Thru outputs to chain a second unit if you need to expand; and both the Behringer HA8000 V2 (split between front and rear panel) and the Mackie HM-800 (all on the front) reach up to sixteen headphones at once.",
+      "faq_q3": "What is a More Me mix and which amplifier offers it?",
+      "faq_a3": "A More Me mix (\"more of me\") allows each musician to adjust the volume of their own instrument or voice relative to the rest of the band without depending on the engineer. In this guide, the ART HeadAmp 6 Pro and PreSonus HP60 offer a real More Me: each channel has an independent auxiliary input and a dedicated potentiometer to mix that individual signal with the main bus (or the A/B buses in the case of the HP60). Meanwhile, the Mackie HM-800 and Behringer HA8000 V2 have eight auxiliary/direct inputs, but work via a selector that replaces the main mix with the auxiliary on that channel (they don't mix them), while the HM-4 and HP4 distribute a single shared signal with individual volume.",
+      "faq_q4_es": "¿Qué impedancia de auriculares soportan estos amplificadores?",
+      "faq_a4_es": "La mayoría de los amplificadores de estudio actuales trabajan sin problemas con auriculares de entre 16 y 600 ohmios. Los modelos de baja impedancia (de 32 a 80 ohmios, habituales en grabación) alcanzan un volumen alto en cualquiera de los seis equipos de esta lista. Sin embargo, si utilizas auriculares abiertos de mezcla o referencia de alta impedancia (como los clásicos modelos de 250 o 600 ohmios), conviene elegir unidades con mayor entrega de voltaje y potencia como el PreSonus HP4, el PreSonus HP60 o el Mackie HM-800 para mantener una buena respuesta en graves y margen dinámico sin distorsión.",
+      "faq_q4": "What headphone impedance do these amplifiers support?",
+      "faq_a4": "Most current studio amplifiers work without problem with headphones between 16 and 600 ohms. Low-impedance models (32 to 80 ohms, common in recording) reach high volume on any of the six units in this list. However, if you use high-impedance open-back mixing or reference headphones (like the classic 250 or 600 ohm models), it's advisable to choose units with higher voltage delivery and power like the PreSonus HP4, PreSonus HP60 or Mackie HM-800 to maintain good bass response and dynamic margin without distortion."
     },
     "datePublished": "2026-12-03",
     "productTable": {
-      "title": "6 Headphone Amplifiers Compared",
+      "title": "6 headphone amplifiers compared",
       "title_es": "6 amplificadores de auriculares comparados",
       "columns": [
         {
@@ -113669,243 +113685,163 @@
       ],
       "rows": [
         {
-          "label": "Best For",
+          "label": "Ideal for",
           "label_es": "Ideal para",
           "values": [
-            {
-              "value": "Studios with a live room",
-              "value_es": "Estudios con sala de grabación"
-            },
-            {
-              "value": "Heavy-duty studio racks",
-              "value_es": "Racks de uso intensivo"
-            },
-            {
-              "value": "Per-musician mix control",
-              "value_es": "Control de mezcla por músico"
-            },
-            {
-              "value": "The desktop home studio",
-              "value_es": "El home studio de escritorio"
-            },
-            {
-              "value": "Full bands and rehearsal rooms",
-              "value_es": "Bandas y salas de ensayo"
-            },
-            {
-              "value": "Tight budgets and small sessions",
-              "value_es": "Presupuestos ajustados"
-            }
+            "Studios with live room",
+            "Heavy-use racks",
+            "Per-musician mix control",
+            "Desktop studios",
+            "Bands and rehearsal spaces",
+            "Tight budgets"
+          ],
+          "values_es": [
+            "Estudios con sala de grabación",
+            "Racks de uso intensivo",
+            "Control de mezcla por músico",
+            "Estudios de escritorio",
+            "Bandas y salas de ensayo",
+            "Presupuestos ajustados"
           ]
         },
         {
           "label": "Channels",
           "label_es": "Canales",
           "values": [
-            {
-              "value": "6",
-              "value_es": "6"
-            },
-            {
-              "value": "8 (16 outputs)",
-              "value_es": "8 (16 salidas)"
-            },
-            {
-              "value": "6 (12 outputs)",
-              "value_es": "6 (12 salidas)"
-            },
-            {
-              "value": "4",
-              "value_es": "4"
-            },
-            {
-              "value": "8 (16 outputs)",
-              "value_es": "8 (16 salidas)"
-            },
-            {
-              "value": "4",
-              "value_es": "4"
-            }
+            "6",
+            "8 (16 outputs)",
+            "6 (12 outputs)",
+            "4",
+            "8 (16 outputs)",
+            "4 (1 shared mix)"
+          ],
+          "values_es": [
+            "6",
+            "8 (16 salidas)",
+            "6 (12 salidas)",
+            "4",
+            "8 (16 salidas)",
+            "4 (1 mezcla compartida)"
           ]
         },
         {
-          "label": "Output Power",
+          "label": "Output power",
           "label_es": "Potencia de salida",
           "values": [
-            {
-              "value": "150 mW/channel",
-              "value_es": "150 mW por canal"
-            },
-            {
-              "value": "550 mW/channel",
-              "value_es": "550 mW por canal"
-            },
-            {
-              "value": "500 mW/channel (32 Ω)",
-              "value_es": "500 mW por canal (32 Ω)"
-            },
-            {
-              "value": "130 mW/channel",
-              "value_es": "130 mW por canal"
-            },
-            {
-              "value": "+24 dBm (~250 mW)",
-              "value_es": "+24 dBm (~250 mW)"
-            },
-            {
-              "value": "Clean analog (unrated)",
-              "value_es": "Analógico limpio (sin dato)"
-            }
+            "150 mW per channel",
+            "550 mW per channel (at 47 Ω)",
+            "500 mW per channel (at 32 Ω)",
+            "130 mW per channel",
+            "+24 dBm (~250 mW at 100 Ω)",
+            "Not specified by Mackie"
+          ],
+          "values_es": [
+            "150 mW por canal",
+            "550 mW por canal (a 47 Ω)",
+            "500 mW por canal (a 32 Ω)",
+            "130 mW por canal",
+            "+24 dBm (~250 mW a 100 Ω)",
+            "No especificada por Mackie"
           ]
         },
         {
           "label": "Inputs",
           "label_es": "Entradas",
           "values": [
-            {
-              "value": "2 main mixes + ext. per channel",
-              "value_es": "2 mezclas principales + ext. por canal"
-            },
-            {
-              "value": "8 aux + 2 main",
-              "value_es": "8 aux + 2 principales"
-            },
-            {
-              "value": "XLR, 1/4\", Direct In",
-              "value_es": "XLR, 1/4\", Direct In"
-            },
-            {
-              "value": "2 balanced line",
-              "value_es": "2 línea balanceadas"
-            },
-            {
-              "value": "2 selectable + direct per ch.",
-              "value_es": "2 seleccionables + directa por canal"
-            },
-            {
-              "value": "1 stereo 1/4\"",
-              "value_es": "1 estéreo 1/4\""
-            }
+            "2 main mixes + ext. per channel",
+            "8 aux + 2 main",
+            "XLR, TRS 6.35 mm, Direct In",
+            "2 balanced line",
+            "2 selectable + direct per channel",
+            "1 stereo 6.35 mm (1/4\")"
+          ],
+          "values_es": [
+            "2 mezclas principales + ext. por canal",
+            "8 aux + 2 principales",
+            "XLR, TRS 6,35 mm, Direct In",
+            "2 de línea balanceadas",
+            "2 seleccionables + directa por canal",
+            "1 estéreo de 6,35 mm (1/4\")"
           ]
         },
         {
-          "label": "Headphone Outputs",
+          "label": "Headphone outputs",
           "label_es": "Salidas de auriculares",
           "values": [
-            {
-              "value": "6 (front panel)",
-              "value_es": "6 (panel frontal)"
-            },
-            {
-              "value": "16 (2 per channel)",
-              "value_es": "16 (2 por canal)"
-            },
-            {
-              "value": "12 (2 per channel)",
-              "value_es": "12 (2 por canal)"
-            },
-            {
-              "value": "4 (front panel)",
-              "value_es": "4 (panel frontal)"
-            },
-            {
-              "value": "16 (front + rear)",
-              "value_es": "16 (frontal + trasera)"
-            },
-            {
-              "value": "4 (front panel)",
-              "value_es": "4 (panel frontal)"
-            }
+            "6 (front panel)",
+            "16 (2 per channel)",
+            "12 (2 per channel)",
+            "4 (front panel)",
+            "16 (front and rear)",
+            "4 (front panel)"
+          ],
+          "values_es": [
+            "6 (panel frontal)",
+            "16 (2 por canal)",
+            "12 (2 por canal)",
+            "4 (panel frontal)",
+            "16 (frontal y trasera)",
+            "4 (panel frontal)"
           ]
         },
         {
-          "label": "Per-Channel Control",
+          "label": "Per-channel control",
           "label_es": "Control por canal",
           "values": [
-            {
-              "value": "Level, A/B mix, ext. input",
-              "value_es": "Nivel, mezcla A/B, entrada ext."
-            },
-            {
-              "value": "Level, aux balance",
-              "value_es": "Nivel, balance auxiliar"
-            },
-            {
-              "value": "Level, More Me, 2-band EQ, mono",
-              "value_es": "Nivel, More Me, EQ 2 bandas, mono"
-            },
-            {
-              "value": "Level only (global mono)",
-              "value_es": "Solo nivel (mono global)"
-            },
-            {
-              "value": "Level, LED meter, stereo/mono",
-              "value_es": "Nivel, medidor LED, estéreo/mono"
-            },
-            {
-              "value": "Level",
-              "value_es": "Nivel"
-            }
+            "Level, A/B mix, ext. input",
+            "Level, aux balance",
+            "Level, aux mix (More Me), 2-band EQ, mono",
+            "Volume only (global mono)",
+            "Level, LED meter, stereo/mono",
+            "Volume only"
+          ],
+          "values_es": [
+            "Nivel, mezcla A/B, entrada ext.",
+            "Nivel, balance auxiliar",
+            "Nivel, mezcla aux (More Me), EQ 2 bandas, mono",
+            "Solo volumen (mono global)",
+            "Nivel, medidor LED, estéreo/mono",
+            "Solo volumen"
           ]
         },
         {
           "label": "Talkback",
           "label_es": "Talkback",
           "values": [
-            {
-              "value": "XLR mic + footswitch",
-              "value_es": "Micro XLR + pedal"
-            },
-            {
-              "value": "No",
-              "value_es": "No"
-            },
-            {
-              "value": "No",
-              "value_es": "No"
-            },
-            {
-              "value": "No",
-              "value_es": "No"
-            },
-            {
-              "value": "No",
-              "value_es": "No"
-            },
-            {
-              "value": "No",
-              "value_es": "No"
-            }
+            "XLR mic + pedal",
+            "No",
+            "No",
+            "No",
+            "No",
+            "No"
+          ],
+          "values_es": [
+            "Micro XLR + pedal",
+            "No",
+            "No",
+            "No",
+            "No",
+            "No"
           ]
         },
         {
           "label": "Format",
           "label_es": "Formato",
           "values": [
-            {
-              "value": "1U rack",
-              "value_es": "Rack 1U"
-            },
-            {
-              "value": "1U rack",
-              "value_es": "Rack 1U"
-            },
-            {
-              "value": "1U rack",
-              "value_es": "Rack 1U"
-            },
-            {
-              "value": "Desktop / 1/3U",
-              "value_es": "Escritorio / 1/3U"
-            },
-            {
-              "value": "1U rack",
-              "value_es": "Rack 1U"
-            },
-            {
-              "value": "Desktop",
-              "value_es": "Escritorio"
-            }
+            "Rack 1U",
+            "Rack 1U",
+            "Rack 1U",
+            "Desktop / 1/3U",
+            "Rack 1U",
+            "Desktop"
+          ],
+          "values_es": [
+            "Rack 1U",
+            "Rack 1U",
+            "Rack 1U",
+            "Escritorio / 1/3U",
+            "Rack 1U",
+            "Escritorio"
           ]
         }
       ]
