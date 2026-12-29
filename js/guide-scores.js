@@ -181,15 +181,15 @@ var GUIDE_SCORES = {
   "Zynaptiq Unveil": 9.2
  },
  "best-bass-amps": {
-  "Fender Rumble 500 V3": 9.5,
-  "Markbass Mini CMD 121P V": 9.8,
-  "Ampeg Rocket Bass RB-210": 9.7,
-  "Boss Katana-110 Bass": 9.1,
+  "Fender Rumble 500 V3": 9.6,
+  "Markbass Mini CMD 121P V": 9.4,
+  "Ampeg Rocket Bass RB-210": 9.3,
+  "Boss Katana-110 Bass": 8.9,
   "Orange Crush Bass 50 Combo de Bajo 1x12": 8.9,
   "Orange Crush Bass 50 1x12 Bass Combo": 8.9,
   "Darkglass DG210A Microtubes 500 Combo de Bajo 2x10": 9.5,
   "Darkglass DG210A Microtubes 500 2x10 Bass Combo": 9.5,
-  "Fender Rumble 40 V3": 9.8
+  "Fender Rumble 40 V3": 9.1
  },
  "best-bass-home-office": {
   "Ibanez EHB1000 Headless Bass": 9.8,
@@ -204,7 +204,7 @@ var GUIDE_SCORES = {
   "Ibanez GSRM20 Mikro Bass": 8.7
  },
  "best-bass-practice-amps": {
-  "Fender Rumble 40 V3": 9.8,
+  "Fender Rumble 40 V3": 9.1,
   "Amplificador Inteligente para Bajo y Guitarra Positive Grid Spark MINI": 9.5,
   "Positive Grid Spark MINI": 9.5,
   "Amplificador de Escritorio Inalámbrico Yamaha THR30II": 9.3,
@@ -1003,7 +1003,7 @@ var GUIDE_SCORES = {
   "Boss Katana-50 EX Gen 3": 9.8,
   "Vox AC30": 9.9,
   "Marshall DSL40CR": 9.4,
-  "Fender Rumble 500 V3": 9.5,
+  "Fender Rumble 500 V3": 9.6,
   "Ampeg Rocket Bass RB-115": 9.2,
   "Amplificador de Escritorio Inalámbrico Yamaha THR30II": 9.3,
   "Yamaha THR30II Wireless Desktop Amp": 9.3,
