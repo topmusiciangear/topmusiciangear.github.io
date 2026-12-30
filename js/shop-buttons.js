@@ -947,6 +947,13 @@ const TEST_SHOP_BTN = {
       zzounds: "$99.99",
       andertons: "£95.00",
       musicstore: "€99.00"
+    },
+    urls: {
+      gear4music: "https://www.gear4music.com/Guitar-and-Bass/Vox-Pathfinder-10-Guitar-Combo-Amp-with-Free-3m-Cable/N2N",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/VOX-Pathfinder-10-Combo/art-GIT0001104-000",
+      amazon: "https://www.amazon.com/dp/B0000WS0RI",
+      andertons: "https://www.andertons.co.uk/vox-pathfinder-10-guitar-combo-amp/",
+      zzounds: "https://www.zzounds.com/item--VOXP10"
     }
   },
   131: {
@@ -6000,6 +6007,14 @@ const TEST_SHOP_BTN = {
       andertons: "£419.00",
       musicstore: "€429.00"
     }
+  ,
+    urls: {
+      gear4music: "https://www.gear4music.com/Guitar-and-Bass/Blackstar-HT-1R-MkIII-1W-Combo/6D75",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/Blackstar-HT-1R-MkIII-1W-Combo/art-GIT0062594-000",
+      amazon: "https://www.amazon.com/dp/B0D5VH8P5T",
+      andertons: "https://www.andertons.co.uk/Blackstar-HT-1R-MkIII-Valve-Combo-Reverb",
+      zzounds: "https://www.zzounds.com/item--BLCHT1RMK3"
+    }
   },
   9057: {
     prices: {
@@ -6009,6 +6024,14 @@ const TEST_SHOP_BTN = {
       andertons: "£239.00",
       musicstore: "€249.00"
     }
+  ,
+    urls: {
+      gear4music: "https://www.gear4music.com/Guitar-and-Bass/Marshall-DSL1CR-1W-1x8-Valve-Combo-with-Reverb/26GQ",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/Marshall-DSL1CR-2-Channel-Valve-Combo-1W-Black/art-GIT0043109-000",
+      amazon: "https://www.amazon.com/dp/B079BZZYW2",
+      andertons: "https://www.andertons.co.uk/marshall-amps/marshall-dsl1r-1w-combo",
+      zzounds: "https://www.zzounds.com/item--MSHDSL1CR"
+    }
   },
   9058: {
     prices: {
@@ -6017,6 +6040,14 @@ const TEST_SHOP_BTN = {
       zzounds: "$179.99",
       andertons: "£175.00",
       musicstore: "€179.00"
+    }
+  ,
+    urls: {
+      gear4music: "https://www.gear4music.com/Guitar-and-Bass/Fender-Mustang-LT25-Combo/2RA7",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/Fender-Mustang-LT25-Combo/art-GIT0048376-000",
+      amazon: "https://www.amazon.com/dp/B07N29M92M",
+      andertons: "https://www.andertons.co.uk/fender-mustang-lt25-230v-eu",
+      zzounds: "https://www.zzounds.com/item--FEN2311100"
     }
   }};function hollyDefaultRegion() {
   var isUsa = false;
