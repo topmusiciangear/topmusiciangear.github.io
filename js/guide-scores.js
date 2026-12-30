@@ -181,9 +181,9 @@ var GUIDE_SCORES = {
   "Zynaptiq Unveil": 9.2
  },
  "best-bass-amps": {
-  "Fender Rumble 500 V3": 9.6,
-  "Markbass Mini CMD 121P V": 9.4,
-  "Ampeg Rocket Bass RB-210": 9.3,
+  "Fender Rumble 500 V3": 9.4,
+  "Markbass Mini CMD 121P V": 9.5,
+  "Ampeg Rocket Bass RB-210": 9.2,
   "Boss Katana-110 Bass": 8.9,
   "Orange Crush Bass 50 Combo de Bajo 1x12": 8.9,
   "Orange Crush Bass 50 1x12 Bass Combo": 8.9,
@@ -1003,7 +1003,7 @@ var GUIDE_SCORES = {
   "Boss Katana-50 EX Gen 3": 9.8,
   "Vox AC30": 9.9,
   "Marshall DSL40CR": 9.4,
-  "Fender Rumble 500 V3": 9.6,
+  "Fender Rumble 500 V3": 9.4,
   "Ampeg Rocket Bass RB-115": 9.2,
   "Amplificador de Escritorio Inalámbrico Yamaha THR30II": 9.3,
   "Yamaha THR30II Wireless Desktop Amp": 9.3,
