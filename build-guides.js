@@ -7354,6 +7354,7 @@ const TEST_SHOP_BTN = {
       gear4music: 'https://www.gear4music.com/Guitar-and-Bass/Blackstar-Fly3-Bass-Mini-Amplifier/1JD3',
       zzounds: 'https://www.zzounds.com/item--BLCFLY3BASS',
       musicstore: 'https://www.musicstore.com/en_OE/EUR/Blackstar-Fly-3-Bass-Mini-Amp/art-BAS0008501-000',
+      andertons: 'https://www.andertons.co.uk/blackstar-fly-bass-mini-bass-guitar-amp/?search_query=Blackstar%20Fly%203%20Bass',
       reverb: 'https://reverb.com/p/blackstar-fly-3-bass'
     }
   },
