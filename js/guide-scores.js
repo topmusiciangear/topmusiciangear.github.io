@@ -626,7 +626,7 @@ var GUIDE_SCORES = {
   "Tokyo Dawn Labs TDR Kotelnikov GE": 9.1,
   "Universal Audio UAD Ultimate 14": 9.5
  },
- "best-practice-amps": {
+ "best-guitar-practice-amps": {
   "Boss Katana 50 Gen 3": 9.8,
   "Fender Champion II 25": 9.6,
   "Orange Crush 35RT": 9.4,
