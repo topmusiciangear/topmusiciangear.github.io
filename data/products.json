@@ -5084,36 +5084,36 @@
   },
   {
     "id": 130,
-    "title": "Fender Champion II 25",
-    "title_es": "Fender Champion II 25",
-    "brand": "Fender",
+    "title": "Vox Pathfinder 10 Guitar",
+    "title_es": "Vox Pathfinder 10 Guitar",
+    "brand": "Vox",
     "category": "amps",
-    "price": 129,
+    "price": 99,
     "rating": 4.5,
-    "reviews": 789,
+    "reviews": 620,
     "badge": "bestSeller",
-    "desc": "A simple, great-sounding practice amp with 25 watts, 12 amp voices across Classic, Modern, British and Hi Gain categories, built-in effects with tap tempo, USB for firmware updates, aux input, and headphone output. Lightweight at just 12 lbs.",
-    "desc_es": "Un amplificador de práctica sencillo y con gran sonido. 25 vatios, 12 voces en categorías Classic, Modern, British y Hi Gain, efectos incorporados con tap tempo, USB para actualizaciones, entrada auxiliar y salida de auriculares. Solo 5,4 kg.",
-    "img": "img/products/21cc1b4174.webp",
+    "desc": "The classic Vox sound in an ultracompact analog combo: 10 W RMS through a single 6.5\" Vox Bulldog speaker, with Gain, High, Bass and Volume controls, a Bright switch and headphone/line output. Pure British tone at a tight budget.",
+    "desc_es": "El clásico sonido Vox en un combo analógico ultracompacto: 10 W RMS a través de un único altavoz Vox Bulldog de 6,5\", con controles Gain, High, Bass y Volume, conmutador Bright y salida de auriculares/línea. Tono británico puro a un precio muy ajustado.",
+    "img": "img/products/f50e3481bd.webp",
     "stores": {
-      "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FFender-Champion-II-25-Guitar-Amplifier-Combo-with-Effects%2F6I1K",
-      "musicstore": "https://www.awin1.com/cread.php?awinmid=63816&awinaffid=2891111&ued=https%3A%2F%2Fwww.musicstore.com%2Fen_OE%2FEUR%2FFender-Champion-II-25%2Fart-GIT0061978-000",
-      "amazon": "https://www.amazon.com/dp/B0D73Z9Z4K",
-      "andertons": "https://www.andertons.co.uk/fender-champion-ii-25-230v-uk/",
-      "zzounds": "https://www.zzounds.com/a--925521/item--FEN2330700"
+      "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FVox-Pathfinder-10-Guitar-Combo-Amp-with-Free-3m-Cable%2FN2N",
+      "musicstore": "https://www.awin1.com/cread.php?awinmid=63816&awinaffid=2891111&ued=https%3A%2F%2Fwww.musicstore.com%2Fen_OE%2FEUR%2FVOX-Pathfinder-10-Combo%2Fart-GIT0001104-000",
+      "amazon": "https://www.amazon.com/dp/B0000WS0RI",
+      "andertons": "https://www.andertons.co.uk/vox-pathfinder-10-guitar-combo-amp/",
+      "zzounds": "https://www.zzounds.com/item--VOXP10"
     },
     "oos": [
       "zzounds"
     ],
-    "score": 9.6,
+    "score": 8.6,
     "bestFor": {
-      "en": "Simple beginner practice",
-      "es": "Práctica sencilla para empezar"
+      "en": "Tightest budget classic tone",
+      "es": "Tono clásico al presupuesto más ajustado"
     },
     "facts": [
       {
         "icon": "chip",
-        "value": "Solid-state modeling",
+        "value": "Solid-state combo",
         "label": {
           "en": "Type",
           "es": "Tipo"
@@ -5122,7 +5122,7 @@
       },
       {
         "icon": "gauge",
-        "value": "25W",
+        "value": "10W RMS",
         "label": {
           "en": "Power",
           "es": "Potencia"
@@ -5131,7 +5131,7 @@
       },
       {
         "icon": "speaker",
-        "value": "1x8\"",
+        "value": "1 x 6.5\" Bulldog",
         "label": {
           "en": "Speaker",
           "es": "Altavoz"
@@ -5163,7 +5163,7 @@
     "oos": [
       "zzounds"
     ],
-    "score": 9.4,
+    "score": 9.2,
     "bestFor": {
       "en": "Warm home tones with reverb",
       "es": "Sonido cálido en casa con reverb"
@@ -13240,7 +13240,7 @@
   {
     "id": 293,
     "title": "Yamaha THR10II Desktop Modeling Amp",
-    "title_es": "Amplificador de Modelado de Escritorio Yamaha THR10II",
+    "title_es": "Yamaha THR10II",
     "brand": "Yamaha",
     "category": "amps",
     "price": 299,
@@ -13261,7 +13261,7 @@
     "oos": [
       "zzounds"
     ],
-    "score": 9.2,
+    "score": 9.6,
     "bestFor": {
       "en": "Desktop tone with Bluetooth",
       "es": "Sonido de escritorio con Bluetooth"
@@ -13299,7 +13299,7 @@
   {
     "id": 294,
     "title": "Positive Grid Spark 2",
-    "title_es": "Amplificador Inteligente de Guitarra Positive Grid Spark 2",
+    "title_es": "Positive Grid Spark 2",
     "brand": "Positive Grid",
     "category": "amps",
     "price": 300,
@@ -13322,7 +13322,7 @@
     "oos": [
       "zzounds"
     ],
-    "score": 9.1,
+    "score": 9.4,
     "bestFor": {
       "en": "Fun practice for beginners",
       "es": "Práctica divertida para empezar"
@@ -38077,6 +38077,168 @@
       {
         "icon": "speaker",
         "value": "1 x 8\" Markbass",
+        "label": {
+          "en": "Speaker",
+          "es": "Altavoz"
+        },
+        "tone": "good"
+      }
+    ]
+  },
+  {
+    "id": 9056,
+    "title": "Blackstar HT-1R MKIII",
+    "title_es": "Blackstar HT-1R MKIII",
+    "brand": "Blackstar",
+    "category": "amps",
+    "price": 429,
+    "rating": 4.7,
+    "reviews": 210,
+    "desc": "A 1-watt all-tube combo that delivers real valve tone at bedroom volumes, with a push-pull power attenuator, two channels, ISF contour, reverb and a CabRig USB-C output for silent direct recording.",
+    "desc_es": "Un combo de válvulas de 1 vatio que ofrece tono valvular real a volumen de habitación, con atenuador de potencia push-pull, dos canales, contorno ISF, reverb y salida USB-C CabRig para grabar directo en silencio.",
+    "img": "img/products/1866d081ec.webp",
+    "stores": {
+      "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FBlackstar-HT-1R-MkIII-1W-Combo%2F6D75",
+      "musicstore": "https://www.awin1.com/cread.php?awinmid=63816&awinaffid=2891111&ued=https%3A%2F%2Fwww.musicstore.com%2Fen_OE%2FEUR%2FBlackstar-HT-1R-MkIII-1W-Combo%2Fart-GIT0062594-000",
+      "amazon": "https://www.amazon.com/dp/B0D5VH8P5T",
+      "andertons": "https://www.andertons.co.uk/Blackstar-HT-1R-MkIII-Valve-Combo-Reverb",
+      "zzounds": "https://www.zzounds.com/item--BLCHT1RMK3"
+    },
+    "score": 9.5,
+    "bestFor": {
+      "en": "Modern valve tone",
+      "es": "Tono valvular moderno"
+    },
+    "facts": [
+      {
+        "icon": "chip",
+        "value": "Tube combo",
+        "label": {
+          "en": "Type",
+          "es": "Tipo"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "gauge",
+        "value": "1W (attenuator)",
+        "label": {
+          "en": "Power",
+          "es": "Potencia"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "speaker",
+        "value": "1 x 8\"",
+        "label": {
+          "en": "Speaker",
+          "es": "Altavoz"
+        },
+        "tone": "good"
+      }
+    ]
+  },
+  {
+    "id": 9057,
+    "title": "Marshall DSL1CR",
+    "title_es": "Marshall DSL1CR",
+    "brand": "Marshall",
+    "category": "amps",
+    "price": 239,
+    "rating": 4.6,
+    "reviews": 180,
+    "desc": "A 1-watt all-tube combo with classic Marshall tone: two channels (Classic Gain and Ultra Gain), a shared 3-band EQ with Tone Shift, reverb, an adjustable power attenuator down to 0.1 W and a Celestion speaker.",
+    "desc_es": "Un combo de válvulas de 1 vatio con el tono Marshall clásico: dos canales (Classic Gain y Ultra Gain), EQ de 3 bandas compartido con Tone Shift, reverb, atenuador de potencia ajustable hasta 0,1 W y altavoz Celestion.",
+    "img": "img/products/ab6ecf939a.webp",
+    "stores": {
+      "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FMarshall-DSL1CR-1W-1x8-Valve-Combo-with-Reverb%2F26GQ",
+      "musicstore": "https://www.awin1.com/cread.php?awinmid=63816&awinaffid=2891111&ued=https%3A%2F%2Fwww.musicstore.com%2Fen_OE%2FEUR%2FMarshall-DSL1CR-2-Channel-Valve-Combo-1W-Black%2Fart-GIT0043109-000",
+      "amazon": "https://www.amazon.com/dp/B079BZZYW2",
+      "andertons": "https://www.andertons.co.uk/marshall-amps/marshall-dsl1r-1w-combo",
+      "zzounds": "https://www.zzounds.com/item--MSHDSL1CR"
+    },
+    "score": 9.4,
+    "bestFor": {
+      "en": "Classic valve tone",
+      "es": "Tono valvular clásico"
+    },
+    "facts": [
+      {
+        "icon": "chip",
+        "value": "Tube combo",
+        "label": {
+          "en": "Type",
+          "es": "Tipo"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "gauge",
+        "value": "1W (attenuator)",
+        "label": {
+          "en": "Power",
+          "es": "Potencia"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "speaker",
+        "value": "1 x 8\" Celestion",
+        "label": {
+          "en": "Speaker",
+          "es": "Altavoz"
+        },
+        "tone": "good"
+      }
+    ]
+  },
+  {
+    "id": 9058,
+    "title": "Fender Mustang LT25",
+    "title_es": "Fender Mustang LT25",
+    "brand": "Fender",
+    "category": "amps",
+    "price": 179,
+    "rating": 4.6,
+    "reviews": 950,
+    "desc": "A 25-watt digital modeling combo with a single 8\" Fender Special Design speaker, a 1.8\" color display, 30 presets (20 amp models and 25 effects), USB recording and a headphone/aux output. Simple, affordable and versatile.",
+    "desc_es": "Un combo de modelado digital de 25 vatios con un único altavoz Fender Special Design de 8\", pantalla a color de 1,8\", 30 presets (20 modelos de ampli y 25 efectos), grabación USB y salida de auriculares/aux. Sencillo, asequible y versátil.",
+    "img": "img/products/7d377ec583.webp",
+    "stores": {
+      "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FFender-Mustang-LT25-Combo%2F2RA7",
+      "musicstore": "https://www.awin1.com/cread.php?awinmid=63816&awinaffid=2891111&ued=https%3A%2F%2Fwww.musicstore.com%2Fen_OE%2FEUR%2FFender-Mustang-LT25-Combo%2Fart-GIT0048376-000",
+      "amazon": "https://www.amazon.com/dp/B07N29M92M",
+      "andertons": "https://www.andertons.co.uk/fender-mustang-lt25-230v-eu",
+      "zzounds": "https://www.zzounds.com/item--FEN2311100"
+    },
+    "score": 8.9,
+    "bestFor": {
+      "en": "Affordable digital practice",
+      "es": "Práctica digital económica"
+    },
+    "facts": [
+      {
+        "icon": "chip",
+        "value": "Digital modeling",
+        "label": {
+          "en": "Type",
+          "es": "Tipo"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "gauge",
+        "value": "25W",
+        "label": {
+          "en": "Power",
+          "es": "Potencia"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "speaker",
+        "value": "1 x 8\" Special Design",
         "label": {
           "en": "Speaker",
           "es": "Altavoz"

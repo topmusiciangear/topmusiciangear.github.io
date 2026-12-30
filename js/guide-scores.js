@@ -628,14 +628,15 @@ var GUIDE_SCORES = {
  },
  "best-guitar-practice-amps": {
   "Boss Katana 50 Gen 3": 9.8,
-  "Fender Champion II 25": 9.6,
-  "Orange Crush 35RT": 9.4,
-  "Amplificador de Modelado de Escritorio Yamaha THR10II": 9.2,
-  "Yamaha THR10II Desktop Modeling Amp": 9.2,
-  "Amplificador Inteligente de Guitarra Positive Grid Spark 2": 9.1,
-  "Positive Grid Spark 2": 9.1,
-  "Boss Waza-Air": 9
- },
+  "Yamaha THR10II": 9.6,
+  "Blackstar HT-1R MKIII": 9.5,
+  "Marshall DSL1CR": 9.4,
+  "Positive Grid Spark 2": 9.4,
+  "Orange Crush 35RT": 9.2,
+  "Boss Waza-Air": 9,
+  "Fender Mustang LT25": 8.9,
+  "Vox Pathfinder 10 Guitar": 8.6
+},
  "best-reverb-delay": {
   "Boss DD-8 Delay Digital": 9.8,
   "Boss DD-8 Digital Delay": 9.8,

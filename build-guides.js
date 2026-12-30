@@ -21,6 +21,17 @@ var QF_ES_MAP = {
   'Acoustic panels': 'Paneles acústicos',
   'Active': 'Activo',
   'Class D combo': 'Combo Clase D',
+  'Tube combo': 'Combo de válvulas',
+  '1W (attenuator)': '1 W (atenuador)',
+  '1 x 8" Celestion': '1 x 8" Celestion',
+  'Digital modeling': 'Modelado digital',
+  '1 x 6.5" Bulldog': '1 x 6,5" Bulldog',
+  'Wireless headphone amp': 'Ampli de auriculares inalámbrico',
+  'Desktop modeling': 'Modelado de escritorio',
+  'Smart modeling combo': 'Combo de modelado inteligente',
+  'Solid-state': 'Estado sólido',
+  '50mm headphone drivers': 'Drivers de auriculares de 50 mm',
+  '1 x 8" Special Design': '1 x 8" Special Design',
   '45W RMS (60W @ 4Ω)': '45 W RMS (60 W a 4 Ω)',
   '60W RMS (110W peak)': '60 W RMS (110 W pico)',
   '16.8 kg': '16,8 kg',
@@ -2326,11 +2337,11 @@ const TEST_SHOP_BTN = {
   },
   130: {
     prices: {
-      gear4music: "£125.00",
-      amazon: "$149.99",
-      zzounds: "$149.99",
-      andertons: "£129.00",
-      musicstore: "€150.42"
+      gear4music: "£99.00",
+      amazon: "$99.99",
+      zzounds: "$99.99",
+      andertons: "£95.00",
+      musicstore: "€99.00"
     }
   },
   131: {
@@ -7374,6 +7385,33 @@ const TEST_SHOP_BTN = {
       musicstore: 'https://www.musicstore.com/en_OE/EUR/Markbass-Micromark-801-Combo/art-BAS0005748-000',
       amazon: 'https://www.amazon.com/dp/B08HXQZ5XY',
       reverb: 'https://reverb.com/p/markbass-micromark-801'
+    }
+  },
+  9056: {
+    prices: {
+      gear4music: "£419.00",
+      amazon: "$449.99",
+      zzounds: "$429.99",
+      andertons: "£419.00",
+      musicstore: "€429.00"
+    }
+  },
+  9057: {
+    prices: {
+      gear4music: "£239.00",
+      amazon: "$269.99",
+      zzounds: "$259.99",
+      andertons: "£239.00",
+      musicstore: "€249.00"
+    }
+  },
+  9058: {
+    prices: {
+      gear4music: "£179.00",
+      amazon: "$179.99",
+      zzounds: "$179.99",
+      andertons: "£175.00",
+      musicstore: "€179.00"
     }
   }};function hollyDefaultRegion() {
   var isUsa = false;
