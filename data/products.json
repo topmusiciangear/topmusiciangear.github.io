@@ -38018,5 +38018,60 @@
         "tone": "good"
       }
     ]
+  },
+  {
+    "id": 9055,
+    "title": "Markbass Micromark 801",
+    "title_es": "Markbass Micromark 801",
+    "brand": "Markbass",
+    "category": "amps",
+    "price": 499,
+    "rating": 4.7,
+    "reviews": 120,
+    "desc": "The most portable Markbass sound: 60W RMS at 4 ohms through a single 8\" Markbass speaker in just 6.6 kg, with a compact cube design that fits anywhere and delivers that warm, defined Italian tone.",
+    "desc_es": "El sonido Markbass más portátil: 60 W RMS a 4 ohmios a través de un único altavoz de 8\" Markbass en solo 6,6 kg, con un diseño compacto en cubo que cabe en cualquier sitio y entrega ese tono italiano cálido y definido.",
+    "img": "img/products/7c30013108.webp",
+    "stores": {
+      "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FMarkbass-Micromark-801-Bass-Combo-Amp%2F1AJ8",
+      "zzounds": "https://www.zzounds.com/item--MBAMICROMARK801",
+      "andertons": "https://www.andertons.co.uk/markbass-micromark-801-bass-combo-amp",
+      "musicstore": "https://www.awin1.com/cread.php?awinmid=63816&awinaffid=2891111&ued=https%3A%2F%2Fwww.musicstore.com%2Fen_OE%2FEUR%2FMarkbass-Micromark-801%2Fart-BAS0006936-000",
+      "amazon": "https://www.amazon.com/dp/B08HXQZ5XY",
+      "reverb": "https://reverb.com/p/markbass-micromark-801"
+    },
+    "score": 9.4,
+    "bestFor": {
+      "en": "Portable Markbass tone",
+      "es": "Sonido Markbass portátil"
+    },
+    "facts": [
+      {
+        "icon": "chip",
+        "value": "Solid-state combo",
+        "label": {
+          "en": "Type",
+          "es": "Tipo"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "gauge",
+        "value": "60W @ 4Ω",
+        "label": {
+          "en": "Power",
+          "es": "Potencia"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "speaker",
+        "value": "1 x 8\" Markbass",
+        "label": {
+          "en": "Speaker",
+          "es": "Altavoz"
+        },
+        "tone": "good"
+      }
+    ]
   }
 ]

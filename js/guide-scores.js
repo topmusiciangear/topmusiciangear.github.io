@@ -204,13 +204,14 @@ var GUIDE_SCORES = {
  "best-bass-practice-amps": {
   "Fender Rumble 40 V3": 9.8,
   "Ampeg Rocket Bass RB-110 II": 9.5,
-  "Positive Grid Spark MINI": 9.4,
+  "Markbass Micromark 801": 9.4,
+  "Boss Katana-110 Bass": 9.3,
   "Orange Crush Bass 25": 9.1,
-  "Yamaha THR30II Wireless": 9,
   "Boss WAZA-AIR Bass": 9,
   "Fender Rumble 25 V3": 8.8,
   "Vox Pathfinder 10 Bass": 8.6,
-  "Blackstar Fly 3 Bass": 8.5},
+  "Blackstar Fly 3 Bass": 8.5
+},
  "best-bass-under-700": {
   "Bajo Schecter Stiletto Stealth 4": 9.3,
   "Schecter Stiletto Stealth 4 Bass": 9.3,

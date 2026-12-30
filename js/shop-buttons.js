@@ -5979,6 +5979,17 @@ const TEST_SHOP_BTN = {
       musicstore: 'https://www.musicstore.com/en_OE/EUR/Blackstar-Fly-3-Bass-Mini-Amp/art-BAS0008501-000',
       reverb: 'https://reverb.com/p/blackstar-fly-3-bass'
     }
+  },
+  9055: {
+    prices: { gear4music: '£499.00', zzounds: '$499.99', andertons: '£449.00', musicstore: '€479.00', amazon: '$499.99', reverb: '$499.00' },
+    urls: {
+      gear4music: 'https://www.gear4music.com/Guitar-and-Bass/Markbass-Micromark-801-Bass-Combo-Amp/1AJ8',
+      zzounds: 'https://www.zzounds.com/item--MBAMICROMARK801',
+      andertons: 'https://www.andertons.co.uk/markbass-micromark-801-bass-combo-amp',
+      musicstore: 'https://www.musicstore.com/en_OE/EUR/Markbass-Micromark-801/art-BAS0006936-000',
+      amazon: 'https://www.amazon.com/dp/B08HXQZ5XY',
+      reverb: 'https://reverb.com/p/markbass-micromark-801'
+    }
   }};function hollyDefaultRegion() {
   var isUsa = false;
   try { var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; isUsa = tz.indexOf('America/') === 0 && (tz.indexOf('New_York') > -1 || tz.indexOf('Chicago') > -1 || tz.indexOf('Denver') > -1 || tz.indexOf('Los_Angeles') > -1 || tz.indexOf('Anchorage') > -1 || tz.indexOf('Honolulu') > -1 || tz.indexOf('Phoenix') > -1 || tz.indexOf('Detroit') > -1 || tz.indexOf('Indiana') > -1); } catch(e) {}
