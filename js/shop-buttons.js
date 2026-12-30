@@ -5986,7 +5986,7 @@ const TEST_SHOP_BTN = {
     urls: {
       gear4music: 'https://www.gear4music.com/Guitar-and-Bass/Markbass-Micromark-801-Bass-Combo-Amp/1AJ8',
       zzounds: 'https://www.zzounds.com/item--MBAMICROMARK801',
-      andertons: 'https://www.andertons.co.uk/markbass-micromark-801-bass-combo-amp',
+      andertons: 'https://www.andertons.co.uk/markbass-mm801-micromark-801-combo/?search_query=Markbass%20Micromark%20801',
       musicstore: 'https://www.musicstore.com/en_OE/EUR/Markbass-Micromark-801-Combo/art-BAS0005748-000',
       amazon: 'https://www.amazon.com/dp/B08HXQZ5XY',
       reverb: 'https://reverb.com/p/markbass-micromark-801'
