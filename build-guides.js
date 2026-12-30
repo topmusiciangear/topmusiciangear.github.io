@@ -8458,7 +8458,7 @@ function buildGuidePage(guide, lang, idx) {
     const bodyHtml = boldedC + mediaBuy;
     const _secPid = (sectionProducts.length === 1) ? (' data-pid="' + sectionProducts[0].id + '"') : '';
     return `<div class="guide-section${splitSide ? ' guide-section-wide' : ''}"${_secPid ? ' data-pid="' + sectionProducts[0].id + '"' : ''}>
-      <h2 class="guide-section-heading" id="sec-${si + 1}"${_secPid}>${h}</h2>
+      ${h ? '<h2 class="guide-section-heading" id="sec-' + (si + 1) + '"' + _secPid + '>' + h + '</h2>' : ''}
       <div class="guide-section-content">${bodyHtml}</div>
     </div>`;
   }).join('');
