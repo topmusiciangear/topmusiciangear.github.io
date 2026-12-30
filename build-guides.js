@@ -7363,7 +7363,7 @@ const TEST_SHOP_BTN = {
       gear4music: 'https://www.gear4music.com/Guitar-and-Bass/Markbass-Micromark-801-Bass-Combo-Amp/1AJ8',
       zzounds: 'https://www.zzounds.com/item--MBAMICROMARK801',
       andertons: 'https://www.andertons.co.uk/markbass-micromark-801-bass-combo-amp',
-      musicstore: 'https://www.musicstore.com/en_OE/EUR/Markbass-Micromark-801/art-BAS0006936-000',
+      musicstore: 'https://www.musicstore.com/en_OE/EUR/Markbass-Micromark-801-Combo/art-BAS0005748-000',
       amazon: 'https://www.amazon.com/dp/B08HXQZ5XY',
       reverb: 'https://reverb.com/p/markbass-micromark-801'
     }
