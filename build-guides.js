@@ -21,6 +21,8 @@ var QF_ES_MAP = {
   'Acoustic panels': 'Paneles acústicos',
   'Active': 'Activo',
   'Class D combo': 'Combo Clase D',
+  'Tube (2 x EL84)': 'Válvulas (2 x EL84)',
+  'Tube (4 x EL84)': 'Válvulas (4 x EL84)',
   '1W': '1 W',
   'Modelado inteligente': 'Modelado inteligente',
   'Estado sólido (analógico)': 'Estado sólido (analógico)',
@@ -8763,7 +8765,7 @@ header{position:sticky!important;top:0!important;transform:none!important}
     throw new Error('COMPARISON GUARD - filas con valores cruzados en '+guide.id+':\n'+badRows.join('\n'));
   }
 })();
-return '<div class="guide-comp-wrap"><h2 class="guide-comp-title">'+(isEs?'¿Cómo se comparan?':'How Do They Compare?')+'</h2>'+guideCompControls(isEs,'guide-comp-controls-top')+'<div class="guide-comp-scroll-wrap"><div class="guide-comp-scroll"><table class="guide-comp-table" style="--guide-col-min:'+colMin+'ch"><thead><tr><th></th>'+thHtml+'</tr></thead><tbody>'+trs+'</tbody></table></div>'+guideCompControls(isEs)+'</div></div>'; })() : ''}
+return '<div class="guide-comp-wrap"><h2 class="guide-comp-title">'+(isEs?(comp.title_es||'¿Cómo se comparan?'):(comp.title||'How Do They Compare?'))+'</h2>'+guideCompControls(isEs,'guide-comp-controls-top')+'<div class="guide-comp-scroll-wrap"><div class="guide-comp-scroll"><table class="guide-comp-table" style="--guide-col-min:'+colMin+'ch"><thead><tr><th></th>'+thHtml+'</tr></thead><tbody>'+trs+'</tbody></table></div>'+guideCompControls(isEs)+'</div></div>'; })() : ''}
       ${guide.productTable && guide.productTable.columns && guide.productTable.columns.length > 0 && guide.productTable.rows && guide.productTable.rows.length > 0 ? (function(){
         var rows = guide.productTable.rows || [];
         if (!rows.length) return '';
@@ -9143,6 +9145,26 @@ var onlyIds = process.env.ONLY_GUIDES ? process.env.ONLY_GUIDES.split(',') : nul
 // OVERRIDES POR GUIA: textos de tarjeta/facts especificos de UNA guia para productos que
 // aparecen en varias (REGLA: cada guia tiene su texto unico; products.json NUNCA cambia por esto).
 var GUIDE_PRODUCT_OVERRIDES = {
+  'blues-junior-vs-ac30': {
+    71: {
+      desc: "The quintessential compact tube combo. Its 15 watts through a 12\" Celestion A-Type speaker, three-band EQ, spring reverb and Fat button make it a studio and stage classic. From blues to jazz, it offers a warm, dynamic sound that responds instantly to your playing.",
+      desc_es: "El combo compacto de válvulas por excelencia. Sus 15 vatios a través de un altavoz Celestion A-Type de 12 pulgadas, ecualización de tres bandas, reverb de muelles y botón Fat lo convierten en un clásico del estudio y el directo. Desde blues hasta jazz, ofrece un sonido cálido y dinámico que responde al instante a tu forma de tocar.",
+      facts: [
+        { icon: 'chip', value: 'Tube (2 x EL84)', label: { en: 'Type', es: 'Tipo' }, tone: 'good' },
+        { icon: 'gauge', value: '15 W', label: { en: 'Power', es: 'Potencia' }, tone: 'good' },
+        { icon: 'speaker', value: '1 x 12" Celestion A-Type', label: { en: 'Speaker', es: 'Altavoz' }, tone: 'good' }
+      ]
+    },
+    73: {
+      desc: "The classic sound of British rock. It delivers 30 watts of tube power through two 12\" Celestion speakers, with the unmistakable chime that defined The Beatles and Queen. Its Top Boost channel brings a unique presence in any mix, ideal for guitarists chasing the sound that shaped rock history.",
+      desc_es: "El sonido clásico del rock británico. Entrega 30 vatios de válvulas a través de dos altavoces Celestion de 12 pulgadas, con ese brillo inconfundible que definió a The Beatles y Queen. Su canal Top Boost aporta una presencia única en cualquier mezcla, ideal para guitarristas que buscan el sonido que marcó la historia del rock.",
+      facts: [
+        { icon: 'chip', value: 'Tube (4 x EL84)', label: { en: 'Type', es: 'Tipo' }, tone: 'good' },
+        { icon: 'gauge', value: '30 W', label: { en: 'Power', es: 'Potencia' }, tone: 'good' },
+        { icon: 'speaker', value: '2 x 12" Celestion G12M Greenback', label: { en: 'Speaker', es: 'Altavoz' }, tone: 'good' }
+      ]
+    }
+  },
   'ew-iem-g4-twin-vs-psm300': {
     266: {
       desc: "Half-rack wireless stereo monitoring double pack made up of one SR IEM G4 transmitter, two EK IEM G4 bodypacks and two pairs of IE 4 earphones. It operates in the E band (823–865 MHz) with 42 MHz of tuning bandwidth, 1680 selectable frequencies, HDX compression and a range of up to 90 m (300 ft).",
