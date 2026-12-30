@@ -204,7 +204,7 @@ var GUIDE_SCORES = {
   "Ibanez GSRM20 Mikro Bass": 8.7
  },
  "best-bass-practice-amps": {
-  "Fender Rumble 40 V3": 9.1,
+  "Fender Rumble 40 V3": 9.8,
   "Amplificador Inteligente para Bajo y Guitarra Positive Grid Spark MINI": 9.5,
   "Positive Grid Spark MINI": 9.5,
   "Amplificador de Escritorio Inalámbrico Yamaha THR30II": 9.3,
@@ -1003,7 +1003,7 @@ var GUIDE_SCORES = {
   "Boss Katana-50 EX Gen 3": 9.8,
   "Vox AC30": 9.9,
   "Marshall DSL40CR": 9.4,
-  "Fender Rumble 500 V3": 9.4,
+  "Fender Rumble 500 V3": 9.5,
   "Ampeg Rocket Bass RB-115": 9.2,
   "Amplificador de Escritorio Inalámbrico Yamaha THR30II": 9.3,
   "Yamaha THR30II Wireless Desktop Amp": 9.3,
