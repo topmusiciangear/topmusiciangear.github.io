@@ -7456,6 +7456,50 @@ const TEST_SHOP_BTN = {
       andertons: "https://www.andertons.co.uk/fender-mustang-lt25-230v-eu",
       zzounds: "https://www.zzounds.com/item--FEN2311100"
     }
+  },
+  9059: {
+    prices: {
+      gear4music: "£1,199.00",
+      zzounds: "$1,199.99",
+      andertons: "£1,099.00",
+      musicstore: "€1,099.00",
+      amazon: "$1,199.99"
+    },
+    urls: {
+      gear4music: "https://www.gear4music.com/Guitar-and-Bass/Fender-Hot-Rod-Deluxe-IV/28KU",
+      zzounds: "https://www.zzounds.com/item--FEN223120",
+      andertons: "https://www.andertons.co.uk/fender-hot-rod-deluxe-iv-blk-2231204000",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/Fender-Hot-Rod-Deluxe-IV/art-GIT0044442-000",
+      amazon: "https://www.amazon.com/dp/B0798463RD"
+    }
+  },
+  9060: {
+    prices: {
+      gear4music: "£261.00",
+      zzounds: "$249.99",
+      andertons: "£259.99",
+      musicstore: "€259.00",
+      amazon: "$269.99"
+    },
+    urls: {
+      gear4music: "https://www.gear4music.com/Guitar-and-Bass/Blackstar-Debut-50R-50w-1x12-Combo-Amp-Black/5GXJ",
+      zzounds: "https://www.zzounds.com/item--BLCDEBUT50R",
+      andertons: "https://www.andertons.co.uk/blackstar-debut-50r-50w-1-x-12-combo-in-black",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/Blackstar-Debut-50R-Combo-Black/art-GIT0062598-000",
+      amazon: "https://www.amazon.com/dp/B0BVRS6GMJ"
+    }
+  },
+  9061: {
+    prices: {
+      gear4music: "£562.00",
+      musicstore: "€539.00",
+      andertons: "£562.00"
+    },
+    urls: {
+      gear4music: "https://www.gear4music.com/Guitar-and-Bass/Roland-CUBE-Street-EX-Battery-Powered-Stereo-Amplifier/ZKA",
+      andertons: "https://www.andertons.co.uk/roland-cube-street-ex-battery-powered-stereo-amplifier",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/Roland-Cube-Street-EX-Black/art-GIT0031342-000"
+    }
   }};function hollyDefaultRegion() {
   var isUsa = false;
   try { var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; isUsa = tz.indexOf('America/') === 0 && (tz.indexOf('New_York') > -1 || tz.indexOf('Chicago') > -1 || tz.indexOf('Denver') > -1 || tz.indexOf('Los_Angeles') > -1 || tz.indexOf('Anchorage') > -1 || tz.indexOf('Honolulu') > -1 || tz.indexOf('Phoenix') > -1 || tz.indexOf('Detroit') > -1 || tz.indexOf('Indiana') > -1); } catch(e) {}
@@ -9145,6 +9189,68 @@ var onlyIds = process.env.ONLY_GUIDES ? process.env.ONLY_GUIDES.split(',') : nul
 // OVERRIDES POR GUIA: textos de tarjeta/facts especificos de UNA guia para productos que
 // aparecen en varias (REGLA: cada guia tiene su texto unico; products.json NUNCA cambia por esto).
 var GUIDE_PRODUCT_OVERRIDES = {
+  'best-guitar-amps': {
+    73: {
+      desc: "The sound of British rock. 30 watts of tube power through two 12\" Celestion speakers. The iconic chime that defined The Beatles, Queen and countless British rock bands. The Top Boost channel delivers that unmistakable presence. For guitarists who want the sound that made rock history.",
+      desc_es: "El sonido del rock británico. 30 vatios de válvulas a través de dos altavoces Celestion de 12 pulgadas. El icónico brillo que definió a The Beatles, Queen e innumerables bandas de rock británico. El canal Top Boost aporta esa presencia inconfundible. Para guitarristas que quieren el sonido que hizo historia en el rock.",
+      facts: [
+        { icon: 'chip', value: 'Tube (4 x EL84)', label: { en: 'Type', es: 'Tipo' }, tone: 'good' },
+        { icon: 'gauge', value: '30 W', label: { en: 'Power', es: 'Potencia' }, tone: 'good' },
+        { icon: 'speaker', value: '2 x 12" Celestion', label: { en: 'Speaker', es: 'Altavoces' }, tone: 'good' },
+        { icon: 'weight', value: '32.2 kg', label: { en: 'Weight', es: 'Peso' }, tone: 'good' }
+      ]
+    },
+    557: {
+      desc: "The Katana 50 ready for the stage. The EX Gen 3 keeps 50 watts with a custom 12\" stage-voiced speaker and adds what gigging guitarists were missing: full GA-FC and GA-FC EX footcontroller support, a dedicated line out for the desk, Stereo Expand to link a second Katana and Power Amp In for modelers. Six characters with the new pushed-to-the-edge Pushed (each with a variation for 12 tones), five simultaneous effect sections, four Tone Setting memories, power scaling down to 0.5 W and USB-C recording in 11.7 kg.",
+      desc_es: "El Katana 50 listo para escenario. El EX Gen 3 mantiene 50 vatios con un altavoz de 12 pulgadas a medida con voz de escenario y añade lo que los guitarristas de directo echaban en falta: soporte completo de pedaleras GA-FC y GA-FC EX, salida de línea dedicada para la mesa, Stereo Expand para enlazar un segundo Katana y Power Amp In para modeladores. Seis caracteres de ampli con el nuevo Pushed al borde de la rotura (cada uno con variación para 12 tonos), cinco secciones de efectos simultáneos, cuatro memorias Tone Setting, escalado de potencia hasta 0,5 W y grabación USB-C en 11,7 kg.",
+      facts: [
+        { icon: 'chip', value: 'Digital modeling', label: { en: 'Type', es: 'Tipo' }, tone: 'good' },
+        { icon: 'gauge', value: '50 W (0,5 W mín.)', label: { en: 'Power', es: 'Potencia' }, tone: 'good' },
+        { icon: 'speaker', value: '1 x 12"', label: { en: 'Speaker', es: 'Altavoz' }, tone: 'good' },
+        { icon: 'weight', value: '11.7 kg', label: { en: 'Weight', es: 'Peso' }, tone: 'good' }
+      ]
+    },
+    71: {
+      desc: "The quintessential compact tube combo. 15 watts through a 12\" Celestion A-Type speaker. Three-band EQ, spring reverb and the Fat button make it the most-recorded little amp in history. From blues clubs to jazz cafes, the Blues Junior delivers a warm, dynamic tone that makes any guitarist sound better.",
+      desc_es: "El combo compacto de válvulas por excelencia. 15 vatios a través de un altavoz Celestion A-Type de 12 pulgadas. La ecualización de tres bandas, la reverb de muelles y el botón Fat lo convierten en el pequeño ampli más grabado de la historia. Desde clubes de blues hasta cafés de jazz, el Blues Junior ofrece un tono cálido y dinámico que hace sonar mejor a cualquier guitarrista.",
+      facts: [
+        { icon: 'chip', value: 'Tube (2 x EL84)', label: { en: 'Type', es: 'Tipo' }, tone: 'good' },
+        { icon: 'gauge', value: '15 W', label: { en: 'Power', es: 'Potencia' }, tone: 'good' },
+        { icon: 'speaker', value: '1 x 12" Celestion A-Type', label: { en: 'Speaker', es: 'Altavoz' }, tone: 'good' },
+        { icon: 'weight', value: '14.3 kg', label: { en: 'Weight', es: 'Peso' }, tone: 'good' }
+      ]
+    },
+    74: {
+      desc: "The classic rock amp reinvented. 40 watts of tube power through a 12\" Celestion V-type speaker. Two channels with Classic and Ultra gain cover everything from clean blues to heavy rock. The DSL40CR is the quintessential Marshall sound: punchy mids, crunch and that unmistakable British roar.",
+      desc_es: "El ampli de rock clásico reinventado. 40 vatios de válvulas a través de un altavoz Celestion V-type de 12 pulgadas. Dos canales con ganancia clásica y ultraganancia para todo, desde blues limpio hasta rock pesado. El DSL40CR es el sonido Marshall por excelencia: medios contundentes, crunch y ese rugido británico inconfundible.",
+      facts: [
+        { icon: 'chip', value: 'Tube (4 x EL84)', label: { en: 'Type', es: 'Tipo' }, tone: 'good' },
+        { icon: 'gauge', value: '40 W (20 W)', label: { en: 'Power', es: 'Potencia' }, tone: 'good' },
+        { icon: 'speaker', value: '1 x 12" Celestion V-type', label: { en: 'Speaker', es: 'Altavoz' }, tone: 'good' },
+        { icon: 'weight', value: '22.9 kg', label: { en: 'Weight', es: 'Peso' }, tone: 'good' }
+      ]
+    },
+    503: {
+      desc: "The most powerful wireless desktop amp: 30 W of true stereo through two 3.5\" full-range speakers with enhanced lows, a built-in wireless receiver, effects, Bluetooth and a rechargeable battery for practicing with pro sound.",
+      desc_es: "El amplificador de escritorio inalámbrico más potente: 30 W de estéreo real a través de dos altavoces de 3,5\" con graves reforzados, receptor inalámbrico integrado, efectos, Bluetooth y batería recargable para practicar con sonido profesional.",
+      facts: [
+        { icon: 'chip', value: 'Desktop modeling', label: { en: 'Type', es: 'Tipo' }, tone: 'good' },
+        { icon: 'gauge', value: '30 W estéreo', label: { en: 'Power', es: 'Potencia' }, tone: 'good' },
+        { icon: 'speaker', value: '2 x 3,5"', label: { en: 'Speaker', es: 'Altavoces' }, tone: 'good' },
+        { icon: 'battery', value: '~5 h', label: { en: 'Battery', es: 'Batería' }, tone: 'good' }
+      ]
+    },
+    294: {
+      desc: "A 50-watt stereo smart amp designed to make home practice fun. It includes automatic accompaniment, thousands of cloud tones, a Bluetooth speaker, USB-C recording and a mic input in a desk-friendly format.",
+      desc_es: "Un amplificador inteligente de 50 vatios estéreo pensado para disfrutar practicando en casa. Incluye acompañamiento automático, miles de tonos en la nube, altavoz Bluetooth, grabación por USB-C y entrada para micrófono en un formato cómodo para el escritorio.",
+      facts: [
+        { icon: 'chip', value: 'Smart modeling', label: { en: 'Type', es: 'Tipo' }, tone: 'good' },
+        { icon: 'gauge', value: '50 W estéreo', label: { en: 'Power', es: 'Potencia' }, tone: 'good' },
+        { icon: 'speaker', value: '2 x 4"', label: { en: 'Speaker', es: 'Altavoces' }, tone: 'good' },
+        { icon: 'weight', value: '5.5 kg', label: { en: 'Weight', es: 'Peso' }, tone: 'good' }
+      ]
+    }
+  },
   'blues-junior-vs-ac30': {
     71: {
       desc: "The quintessential compact tube combo. Its 15 watts through a 12\" Celestion A-Type speaker, three-band EQ, spring reverb and Fat button make it a studio and stage classic. From blues to jazz, it offers a warm, dynamic sound that responds instantly to your playing.",

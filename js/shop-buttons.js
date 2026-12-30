@@ -6049,6 +6049,50 @@ const TEST_SHOP_BTN = {
       andertons: "https://www.andertons.co.uk/fender-mustang-lt25-230v-eu",
       zzounds: "https://www.zzounds.com/item--FEN2311100"
     }
+  },
+  9059: {
+    prices: {
+      gear4music: "£1,199.00",
+      zzounds: "$1,199.99",
+      andertons: "£1,099.00",
+      musicstore: "€1,099.00",
+      amazon: "$1,199.99"
+    },
+    urls: {
+      gear4music: "https://www.gear4music.com/Guitar-and-Bass/Fender-Hot-Rod-Deluxe-IV/28KU",
+      zzounds: "https://www.zzounds.com/item--FEN223120",
+      andertons: "https://www.andertons.co.uk/fender-hot-rod-deluxe-iv-blk-2231204000",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/Fender-Hot-Rod-Deluxe-IV/art-GIT0044442-000",
+      amazon: "https://www.amazon.com/dp/B0798463RD"
+    }
+  },
+  9060: {
+    prices: {
+      gear4music: "£261.00",
+      zzounds: "$249.99",
+      andertons: "£259.99",
+      musicstore: "€259.00",
+      amazon: "$269.99"
+    },
+    urls: {
+      gear4music: "https://www.gear4music.com/Guitar-and-Bass/Blackstar-Debut-50R-50w-1x12-Combo-Amp-Black/5GXJ",
+      zzounds: "https://www.zzounds.com/item--BLCDEBUT50R",
+      andertons: "https://www.andertons.co.uk/blackstar-debut-50r-50w-1-x-12-combo-in-black",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/Blackstar-Debut-50R-Combo-Black/art-GIT0062598-000",
+      amazon: "https://www.amazon.com/dp/B0BVRS6GMJ"
+    }
+  },
+  9061: {
+    prices: {
+      gear4music: "£562.00",
+      musicstore: "€539.00",
+      andertons: "£562.00"
+    },
+    urls: {
+      gear4music: "https://www.gear4music.com/Guitar-and-Bass/Roland-CUBE-Street-EX-Battery-Powered-Stereo-Amplifier/ZKA",
+      andertons: "https://www.andertons.co.uk/roland-cube-street-ex-battery-powered-stereo-amplifier",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/Roland-Cube-Street-EX-Black/art-GIT0031342-000"
+    }
   }};function hollyDefaultRegion() {
   var isUsa = false;
   try { var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; isUsa = tz.indexOf('America/') === 0 && (tz.indexOf('New_York') > -1 || tz.indexOf('Chicago') > -1 || tz.indexOf('Denver') > -1 || tz.indexOf('Los_Angeles') > -1 || tz.indexOf('Anchorage') > -1 || tz.indexOf('Honolulu') > -1 || tz.indexOf('Phoenix') > -1 || tz.indexOf('Detroit') > -1 || tz.indexOf('Indiana') > -1); } catch(e) {}

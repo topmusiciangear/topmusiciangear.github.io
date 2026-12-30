@@ -996,21 +996,18 @@ var GUIDE_SCORES = {
   "D16 Group Repeater Delay": 8.8,
   "Baby Audio Spaced Out": 8.7
  },
- "guitar-bass-amps": {
-  "Fender Blues Junior IV": 9.6,
-  "Boss Katana-50 EX Gen 3": 9.8,
-  "Vox AC30": 9.9,
-  "Marshall DSL40CR": 9.4,
-  "Fender Rumble 500 V3": 9.5,
-  "Ampeg Rocket Bass RB-115": 9.2,
-  "Amplificador de Escritorio Inalámbrico Yamaha THR30II": 9.3,
-  "Yamaha THR30II Wireless Desktop Amp": 9.3,
-  "Amplificador Inteligente de Guitarra Positive Grid Spark 2": 9.1,
-  "Positive Grid Spark 2": 9.1,
-  "Fender Mustang GTX100": 8.9,
-  "Markbass CMD 102 P V": 9.4,
-  "Fender Tone Master Deluxe Reverb": 9.3
- },
+ "best-guitar-amps": {
+  "Vox AC30": 9.7,
+  "Boss Katana-50 EX Gen 3": 9.6,
+  "Fender Hot Rod Deluxe IV": 9.6,
+  "Fender Blues Junior IV": 9.5,
+  "Marshall DSL40CR": 9.5,
+  "Yamaha THR30II Wireless": 9.4,
+  "Yamaha THR30II Wireless Desktop Amp": 9.4,
+  "Positive Grid Spark 2": 9.2,
+  "Blackstar Debut 50R": 8.9,
+  "Roland Cube Street EX": 8.7
+},
  "guitar-pedals": {
   "Ibanez TS9 Tube Screamer": 9.3,
   "Boss DD-8 Delay Digital": 9.8,
