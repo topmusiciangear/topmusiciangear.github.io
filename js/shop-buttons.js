@@ -949,11 +949,11 @@ const TEST_SHOP_BTN = {
       musicstore: "€99.00"
     },
     urls: {
-      gear4music: "https://www.gear4music.com/Guitar-and-Bass/Vox-Pathfinder-10-Guitar-Combo-Amp-with-Free-3m-Cable/N2N",
+      gear4music: "https://www.gear4music.com/Guitar-and-Bass/Vox-Pathfinder-10-Guitar-Combo-Amp/AKV",
       musicstore: "https://www.musicstore.com/en_OE/EUR/VOX-Pathfinder-10-Combo/art-GIT0001104-000",
       amazon: "https://www.amazon.com/dp/B0000WS0RI",
-      andertons: "https://www.andertons.co.uk/vox-pathfinder-10-guitar-combo-amp/",
-      zzounds: "https://www.zzounds.com/item--VOXP10"
+      andertons: "https://www.andertons.co.uk/vox-pathfinder-10w-combo/",
+      zzounds: "https://www.zzounds.com/item--VOXV9160"
     }
   },
   131: {
@@ -6010,10 +6010,10 @@ const TEST_SHOP_BTN = {
   ,
     urls: {
       gear4music: "https://www.gear4music.com/Guitar-and-Bass/Blackstar-HT-1R-MkIII-1W-Combo/6D75",
-      musicstore: "https://www.musicstore.com/en_OE/EUR/Blackstar-HT-1R-MkIII-1W-Combo/art-GIT0062594-000",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/Blackstar-HT-1RH-MKIII-1x8-Combo/art-GIT0061717-000",
       amazon: "https://www.amazon.com/dp/B0D5VH8P5T",
       andertons: "https://www.andertons.co.uk/Blackstar-HT-1R-MkIII-Valve-Combo-Reverb",
-      zzounds: "https://www.zzounds.com/item--BLCHT1RMK3"
+      zzounds: "https://www.zzounds.com/item--BLCHT1RHMK3?siid=363403"
     }
   },
   9057: {

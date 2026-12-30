@@ -209,7 +209,7 @@ var GUIDE_SCORES = {
   "Orange Crush Bass 25": 9.1,
   "Boss WAZA-AIR": 9,
   "Fender Rumble 25 V3": 8.8,
-  "Vox Pathfinder 10": 8.6,
+  "Vox Pathfinder 10 Guitar Combo": 8.6,
   "Blackstar Fly 3": 8.5
 },
  "best-bass-under-700": {
@@ -635,7 +635,7 @@ var GUIDE_SCORES = {
   "Orange Crush 35RT": 9.2,
   "Boss Waza-Air": 9,
   "Fender Mustang LT25": 8.9,
-  "Vox Pathfinder 10 Guitar": 8.6
+  "Vox Pathfinder 10 Guitar Combo": 8.6
 },
  "best-reverb-delay": {
   "Boss DD-8 Delay Digital": 9.8,
