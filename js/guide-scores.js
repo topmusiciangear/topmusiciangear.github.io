@@ -210,10 +210,7 @@ var GUIDE_SCORES = {
   "Boss WAZA-AIR Bass": 9,
   "Fender Rumble 25 V3": 8.8,
   "Vox Pathfinder 10 Bass": 8.6,
-  "Blackstar Fly 3 Bass": 8.5,
-  "Amplificador Inteligente para Bajo y Guitarra Positive Grid Spark MINI": 9.4,
-  "Amplificador de Escritorio Inalámbrico Yamaha THR30II": 9
-},
+  "Blackstar Fly 3 Bass": 8.5},
  "best-bass-under-700": {
   "Bajo Schecter Stiletto Stealth 4": 9.3,
   "Schecter Stiletto Stealth 4 Bass": 9.3,
@@ -447,8 +444,7 @@ var GUIDE_SCORES = {
   "Roland GO:KEYS 3": 9.1,
   "M-Audio Hammer 88": 9.1,
   "Akai MPK Mini MK4": 9,
-  "Novation Launchkey Mini 25 MK4": 9,
- },
+  "Novation Launchkey Mini 25 MK4": 9},
  "best-live-sound-mixers": {
   "Yamaha MG16XU": 9.1,
   "Tascam Model 12": 9.3,
