@@ -205,16 +205,14 @@ var GUIDE_SCORES = {
   "Fender Rumble 40 V3": 9.8,
   "Ampeg Rocket Bass RB-110 II": 9.5,
   "Positive Grid Spark MINI": 9.4,
-  "Yamaha THR30II Wireless Desktop Amp": 9.3,
   "Orange Crush Bass 25": 9.1,
+  "Yamaha THR30II Wireless": 9,
   "Boss WAZA-AIR Bass": 9,
   "Fender Rumble 25 V3": 8.8,
+  "Vox Pathfinder 10 Bass": 8.6,
   "Blackstar Fly 3 Bass": 8.5,
   "Amplificador Inteligente para Bajo y Guitarra Positive Grid Spark MINI": 9.4,
-  "Amplificador de Escritorio Inalámbrico Yamaha THR30II": 9.3,
-  "Yamaha THR30II Wireless Desktop Amp": 9.3,
-  "Darkglass DG210A Microtubes 500 Combo de Bajo 2x10": 9.5,
-  "Darkglass DG210A Microtubes 500 2x10 Bass Combo": 9.5
+  "Amplificador de Escritorio Inalámbrico Yamaha THR30II": 9
 },
  "best-bass-under-700": {
   "Bajo Schecter Stiletto Stealth 4": 9.3,

@@ -37953,5 +37953,57 @@
         "tone": "good"
       }
     ]
+  },
+  {
+    "id": 9054,
+    "title": "Vox Pathfinder 10 Bass",
+    "title_es": "Vox Pathfinder 10 Bass",
+    "brand": "Vox",
+    "category": "amps",
+    "price": 99,
+    "rating": 4.5,
+    "reviews": 320,
+    "desc": "The classic Vox sound in a practice format: 10W RMS through dual 5\" Vox Bulldog speakers, Drive/Treble/Bass/Volume controls with Bright switch, phones/line-out output and just 5.6 kg of weight.",
+    "desc_es": "El clásico sonido Vox en formato de práctica: 10 W RMS a través de dos altavoces Vox Bulldog de 5\", controles Drive/Treble/Bass/Volume con conmutador Bright, salida phones/línea y solo 5,6 kg de peso.",
+    "img": "img/products/VOX_PATHFINDER.webp",
+    "stores": {
+      "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FVox-Pathfinder-10-Bass-Combo%2FCFJ",
+      "andertons": "https://www.andertons.co.uk/vox-pathfinder-10w-bass-combo-pfb10",
+      "reverb": "https://reverb.com/p/vox-pathfinder-10-bass"
+    },
+    "score": 8.6,
+    "bestFor": {
+      "en": "Classic Vox tone on a budget",
+      "es": "Sonido Vox clásico con presupuesto"
+    },
+    "facts": [
+      {
+        "icon": "chip",
+        "value": "Solid-state combo",
+        "label": {
+          "en": "Type",
+          "es": "Tipo"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "gauge",
+        "value": "10W RMS",
+        "label": {
+          "en": "Power",
+          "es": "Potencia"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "speaker",
+        "value": "2 x 5\" Bulldog",
+        "label": {
+          "en": "Speaker",
+          "es": "Altavoz"
+        },
+        "tone": "good"
+      }
+    ]
   }
 ]
