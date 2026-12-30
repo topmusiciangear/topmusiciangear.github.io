@@ -181,16 +181,14 @@ var GUIDE_SCORES = {
   "Zynaptiq Unveil": 9.2
  },
  "best-bass-amps": {
-  "Fender Rumble 500 V3": 9.4,
+  "Darkglass DG210A Microtubes 500": 9.7,
   "Markbass Mini CMD 121P V": 9.5,
+  "Fender Rumble 500 V3": 9.4,
   "Ampeg Rocket Bass RB-210": 9.2,
+  "Fender Rumble 40 V3": 9.1,
   "Boss Katana-110 Bass": 8.9,
-  "Orange Crush Bass 50 Combo de Bajo 1x12": 8.9,
-  "Orange Crush Bass 50 1x12 Bass Combo": 8.9,
-  "Darkglass DG210A Microtubes 500 Combo de Bajo 2x10": 9.5,
-  "Darkglass DG210A Microtubes 500 2x10 Bass Combo": 9.5,
-  "Fender Rumble 40 V3": 9.1
- },
+  "Orange Crush Bass 50": 8.8
+},
  "best-bass-home-office": {
   "Ibanez EHB1000 Headless Bass": 9.8,
   "Sire Marcus Miller M6 Headless Bass": 9.3,
@@ -205,15 +203,19 @@ var GUIDE_SCORES = {
  },
  "best-bass-practice-amps": {
   "Fender Rumble 40 V3": 9.8,
-  "Amplificador Inteligente para Bajo y Guitarra Positive Grid Spark MINI": 9.5,
-  "Positive Grid Spark MINI": 9.5,
+  "Ampeg Rocket Bass RB-110 II": 9.5,
+  "Positive Grid Spark MINI": 9.4,
+  "Yamaha THR30II Wireless Desktop Amp": 9.3,
+  "Orange Crush Bass 25": 9.1,
+  "Boss WAZA-AIR Bass": 9,
+  "Fender Rumble 25 V3": 8.8,
+  "Blackstar Fly 3 Bass": 8.5,
+  "Amplificador Inteligente para Bajo y Guitarra Positive Grid Spark MINI": 9.4,
   "Amplificador de Escritorio Inalámbrico Yamaha THR30II": 9.3,
   "Yamaha THR30II Wireless Desktop Amp": 9.3,
-  "Orange Crush Bass 25": 9.2,
-  "Boss WAZA-AIR Bass": 9.1,
   "Darkglass DG210A Microtubes 500 Combo de Bajo 2x10": 9.5,
   "Darkglass DG210A Microtubes 500 2x10 Bass Combo": 9.5
- },
+},
  "best-bass-under-700": {
   "Bajo Schecter Stiletto Stealth 4": 9.3,
   "Schecter Stiletto Stealth 4 Bass": 9.3,

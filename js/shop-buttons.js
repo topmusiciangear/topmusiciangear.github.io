@@ -5954,7 +5954,32 @@ const TEST_SHOP_BTN = {
   9007: { prices: { musicstore: "€25.00", gear4music: "£24.00", amazon: "$29.99" }, urls: { gear4music: "https://www.gear4music.com/Guitar-and-Bass/Korg-AW-LT100B-Clip-on-Bass-Tuner/1YYP", amazon: "https://www.amazon.com/dp/B071X4VP15?plpRedirect=mhFallback&ref=clp_hp_h_pc&th=1&tag=topmusicg-20", musicstore: "https://www.musicstore.com/en_OE/EUR/Korg-AW-LT100B/art-ACC0007551-000" }, oos: ["gear4music"] },
 
   9008: { prices: { zzounds: "$20.00", gear4music: "£18.00", amazon: "$24.99" }, urls: { zzounds: "https://www.zzounds.com/item--SNAST8T", amazon: "https://www.amazon.com/dp/B0CJRXHK6H?tag=topmusicg-20", gear4music: "https://www.gear4music.com/Guitar-and-Bass/Snark-ST-8-Super-Tight-Rechargable-Tuner-Titanium/6NCL" }, oos: ["gear4music"] },
-  };function hollyDefaultRegion() {
+  9051: {
+    prices: { gear4music: '£248.00', zzounds: '$299.99', andertons: '£249.00', reverb: '$279.00' },
+    urls: {
+      gear4music: 'https://www.gear4music.com/Guitar-and-Bass/Ampeg-Rocket-Bass-110/3T6Q',
+      zzounds: 'https://www.zzounds.com/item--AMPRB110',
+      andertons: 'https://www.andertons.co.uk/ampeg-rocket-rb-110-50w-bass-combo',
+      reverb: 'https://reverb.com/p/ampeg-rocket-bass-rb-110'
+    }
+  },
+  9052: {
+    prices: { zzounds: '$149.99', andertons: '£159.00', reverb: '$149.99' },
+    urls: {
+      zzounds: 'https://www.zzounds.com/item--FEN2370200',
+      andertons: 'https://www.andertons.co.uk/Fender-Rumble-25-V3-Bass-Amp-230v-UK',
+      reverb: 'https://reverb.com/p/fender-rumble-25'
+    }
+  },
+  9053: {
+    prices: { gear4music: '£79.00', zzounds: '$84.99', musicstore: '€75.00', reverb: '$79.00' },
+    urls: {
+      gear4music: 'https://www.gear4music.com/Guitar-and-Bass/Blackstar-Fly3-Bass-Mini-Amplifier/1JD3',
+      zzounds: 'https://www.zzounds.com/item--BLCFLY3BASS',
+      musicstore: 'https://www.musicstore.com/en_OE/EUR/Blackstar-Fly-3-Bass-Mini-Amp/art-BAS0008501-000',
+      reverb: 'https://reverb.com/p/blackstar-fly-3-bass'
+    }
+  }};function hollyDefaultRegion() {
   var isUsa = false;
   try { var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; isUsa = tz.indexOf('America/') === 0 && (tz.indexOf('New_York') > -1 || tz.indexOf('Chicago') > -1 || tz.indexOf('Denver') > -1 || tz.indexOf('Los_Angeles') > -1 || tz.indexOf('Anchorage') > -1 || tz.indexOf('Honolulu') > -1 || tz.indexOf('Phoenix') > -1 || tz.indexOf('Detroit') > -1 || tz.indexOf('Indiana') > -1); } catch(e) {}
   return isUsa ? 'us' : 'eu';
