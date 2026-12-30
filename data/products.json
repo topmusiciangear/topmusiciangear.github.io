@@ -23267,8 +23267,8 @@
     "rating": 4.9,
     "reviews": 29,
     "badge": "editorPick",
-    "desc": "The most complete 8\" analog combo: 25W through an 8\" bass-reflex speaker in 8.3 kg, with 3-band active EQ, semi-parametric mids, active pad, built-in tuner, aux input and headphone output with cabinet simulation.",
-    "desc_es": "El combo analógico más completo de 8\": 25 W a través de un altavoz bass-reflex de 8\" en 8,3 kg, con EQ activo de 3 bandas, medios semi-paramétricos, pad activo, afinador integrado, entrada auxiliar y salida de auriculares con simulación de pantalla.",
+    "desc": "The most complete 8\" analog combo: 25 W through an 8\" bass-reflex speaker, with a 3-band active EQ, semi-parametric mids, pad, built-in tuner, aux input and headphone output with cabinet simulation.",
+    "desc_es": "El combo analógico más completo de 8\": 25 W a través de un altavoz bass-reflex de 8\", con EQ activo de 3 bandas, medios semiparamétricos, pad, afinador integrado, entrada auxiliar y salida de auriculares con simulación de pantalla.",
     "img": "img/products/95b80a571c.webp",
     "stores": {
       "zzounds": "https://www.zzounds.com/a--925521/item--ORACRUSHBA25",
@@ -23315,16 +23315,16 @@
   },
   {
     "id": 492,
-    "title": "Boss WAZA-AIR Bass",
-    "title_es": "Boss WAZA-AIR Bass",
+    "title": "Boss WAZA-AIR",
+    "title_es": "Boss WAZA-AIR",
     "brand": "Boss",
     "category": "amps",
     "price": 450,
     "rating": 4.6,
     "reviews": 29,
     "badge": "editorPick",
-    "desc": "The wireless personal amplification system: over-ear headphones with WL-B transmitter, five bass amplifiers, over 30 effects, 3D spatial sound with gyroscope, Bluetooth streaming, ten drum rhythms, metronome and full editing via BOSS Tone Studio.",
-    "desc_es": "El sistema de amplificación personal inalámbrico: auriculares over-ear con transmisor WL-B, cinco amplificadores de bajo, más de 30 efectos, sonido espacial 3D con giroscopio, streaming Bluetooth, diez ritmos de batería, metrónomo y edición completa vía BOSS Tone Studio.",
+    "desc": "The wireless personal amplification system: over-ear headphones with a WL-T transmitter, five bass amps, over 30 effects, 3D spatial sound with gyroscope, Bluetooth streaming, ten drum rhythms, metronome and full editing via BOSS Tone Studio.",
+    "desc_es": "El sistema de amplificación personal inalámbrico: auriculares over-ear con transmisor WL-T, cinco amplificadores de bajo, más de 30 efectos, sonido espacial 3D con giroscopio, streaming Bluetooth, diez ritmos de batería, metrónomo y edición completa vía BOSS Tone Studio.",
     "img": "img/products/1bf3fdd0ab.webp",
     "stores": {
       "zzounds": "https://www.zzounds.com/a--925521/item--BOSWAZAAIRB",
@@ -25459,15 +25459,15 @@
   },
   {
     "id": 552,
-    "title": "Boss Katana-110 Bass",
-    "title_es": "Boss Katana-110 Bass",
+    "title": "Boss Katana-110",
+    "title_es": "Boss Katana-110",
     "brand": "Boss",
     "category": "amps",
     "price": 449.99,
     "rating": 4.8,
     "reviews": 5,
-    "desc": "Class AB modeling combo of 60W RMS with 10\" speaker and tweeter, three amp voices, 4-band EQ, more than 60 integrated Boss effects, XLR output with cabinet, USB recording and 1W control.",
-    "desc_es": "Combo de modelado Clase AB de 60W RMS con altavoz de 10\" y tweeter, tres voces de ampli, EQ de 4 bandas, más de 60 efectos Boss integrados, salida XLR con cabina, grabación USB y control de 1W.",
+    "desc": "Class AB modeling combo with a 10\" speaker and tweeter, three preamp types, 4-band EQ, over 60 built-in Boss effects, XLR out with cab simulation, USB recording, 1 W power attenuator and 16.8 kg of weight.",
+    "desc_es": "Combo de modelado Clase AB de 60 W RMS con altavoz de 10\" y tweeter, tres tipos de previo, EQ de 4 bandas, más de 60 efectos Boss integrados, salida XLR con emulación de pantalla, grabación USB, atenuador de potencia a 1 W y 16,8 kg de peso.",
     "img": "img/products/cf1e3ad594.webp",
     "stores": {
       "andertons": "https://andertonsmusiccompany.pxf.io/c/7292297/3326127/43829?u=https%3A%2F%2Fwww.andertons.co.uk%2Fboss-katana-110b-1x10-60w-bass-amp-combo%2F",
@@ -25507,6 +25507,15 @@
         "label": {
           "en": "Speaker",
           "es": "Altavoz"
+        },
+        "tone": "good"
+      },
+      {
+        "icon": "weight",
+        "value": "16.8 kg",
+        "label": {
+          "en": "Weight",
+          "es": "Peso"
         },
         "tone": "good"
       }
@@ -37803,15 +37812,15 @@
   },
   {
     "id": 9051,
-    "title": "Ampeg Rocket Bass RB-110 II",
-    "title_es": "Ampeg Rocket Bass RB-110 II",
+    "title": "Ampeg Rocket Bass RB-110",
+    "title_es": "Ampeg Rocket Bass RB-110",
     "brand": "Ampeg",
     "category": "amps",
     "price": 299,
     "rating": 4.7,
     "reviews": 89,
-    "desc": "The alternative with more rock punch: 50W Class D through a 10\" speaker with the Ampeg Legacy preamp, Super Grit Technology overdrive circuit, 3-band EQ, aux input, headphone output, XLR DI output and 10.2 kg of weight.",
-    "desc_es": "La alternativa con más pegada rock: 50 W Clase D a través de un altavoz de 10\" con el previo Ampeg Legacy, circuito overdrive Super Grit Technology, EQ de 3 bandas, entrada auxiliar, salida de auriculares, salida DI XLR y 10,2 kg de peso.",
+    "desc": "The alternative with more rock punch: 50 W Class D through a 10\" speaker with the Ampeg Legacy preamp, Super Grit Technology overdrive circuit, 3-band EQ, aux input, headphone output, XLR DI out and 10.2 kg of weight.",
+    "desc_es": "La alternativa con más pegada rockera: 50 W Clase D a través de un altavoz de 10\" con el previo Ampeg Legacy, circuito overdrive Super Grit Technology, EQ de 3 bandas, entrada auxiliar, salida de auriculares, salida DI XLR y 10,2 kg de peso.",
     "img": "img/products/46e6b4f940.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FAmpeg-Rocket-Bass-110%2F3T6Q",
@@ -37824,7 +37833,7 @@
     "score": 9.5,
     "bestFor": {
       "en": "More rock punch for practice",
-      "es": "Más pegada rock para practicar"
+      "es": "Más pegada rockera para practicar"
     },
     "facts": [
       {
@@ -37865,8 +37874,8 @@
     "price": 149,
     "rating": 4.6,
     "reviews": 3200,
-    "desc": "The best budget first amp in a standard size: 25W Class D through an 8\" Fender Special Design speaker, switchable overdrive circuit, Contour mid switch, aux input and headphone output in a portable 9.5 kg package.",
-    "desc_es": "El mejor primer ampli económico de tamaño estándar: 25 W Clase D a través de un altavoz de 8\" Fender Special Design, circuito overdrive conmutable, conmutador Contour de medios, entrada auxiliar y salida de auriculares en un paquete portátil de 9,5 kg.",
+    "desc": "The best budget first amp of standard size: 25 W Class D through an 8\" Fender Special Design speaker, switchable overdrive circuit, Contour mid switch, aux input and headphone output in a compact 9.5 kg format.",
+    "desc_es": "El mejor primer ampli económico de tamaño estándar: 25 W Clase D a través de un altavoz de 8\" Fender Special Design, circuito overdrive conmutable, conmutador Contour de medios, entrada auxiliar y salida de auriculares en un formato compacto de 9,5 kg.",
     "img": "img/products/70cdadd2a2.webp",
     "stores": {
       "zzounds": "https://www.zzounds.com/item--FEN2370200",
@@ -37913,15 +37922,15 @@
   },
   {
     "id": 9053,
-    "title": "Blackstar Fly 3 Bass",
-    "title_es": "Blackstar Fly 3 Bass",
+    "title": "Blackstar Fly 3",
+    "title_es": "Blackstar Fly 3",
     "brand": "Blackstar",
     "category": "amps",
     "price": 79,
     "rating": 4.5,
     "reviews": 450,
-    "desc": "The best ultra-cheap pocket option: 3W through a 3\" speaker with clean and overdrive channels, sub-harmonic generator, compression, MP3/line input, headphone output and battery power (6x AA) to practice anywhere.",
-    "desc_es": "La mejor opción ultrabarata y de bolsillo: 3 W a través de un altavoz de 3\" con canales clean y overdrive, generador de subarmónicos, compresión, entrada MP3/línea, salida de auriculares y alimentación por pilas (6x AA) para practicar en cualquier sitio.",
+    "desc": "The best ultra-cheap pocket option: 3 W through a 3\" speaker with clean and overdrive channels, sub-harmonic generator, compression, MP3/line input, headphone output and battery power (6x AA) to practice anywhere.",
+    "desc_es": "La mejor opción ultrabarata y de bolsillo: 3 W a través de un altavoz de 3\" con canales limpio y overdrive, generador de subarmónicos, compresión, entrada MP3/línea, salida de auriculares y alimentación por pilas (6x AA) para practicar en cualquier sitio.",
     "img": "img/products/bed4bef963.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FBlackstar-Fly3-Bass-Mini-Amplifier%2F1JD3",
@@ -37968,8 +37977,8 @@
   },
   {
     "id": 9054,
-    "title": "Vox Pathfinder 10 Bass",
-    "title_es": "Vox Pathfinder 10 Bass",
+    "title": "Vox Pathfinder 10",
+    "title_es": "Vox Pathfinder 10",
     "brand": "Vox",
     "category": "amps",
     "price": 99,
@@ -37989,7 +37998,7 @@
     "score": 8.6,
     "bestFor": {
       "en": "Classic Vox tone on a budget",
-      "es": "Sonido Vox clásico con presupuesto"
+      "es": "Sonido Vox clásico a bajo precio"
     },
     "facts": [
       {
@@ -38030,8 +38039,8 @@
     "price": 499,
     "rating": 4.7,
     "reviews": 120,
-    "desc": "The most portable Markbass sound: 60W RMS at 4 ohms through a single 8\" Markbass speaker in just 6.6 kg, with a compact cube design that fits anywhere and delivers that warm, defined Italian tone.",
-    "desc_es": "El sonido Markbass más portátil: 60 W RMS a 4 ohmios a través de un único altavoz de 8\" Markbass en solo 6,6 kg, con un diseño compacto en cubo que cabe en cualquier sitio y entrega ese tono italiano cálido y definido.",
+    "desc": "The most portable Markbass sound: 45 W RMS (60 W at 4 ohms with an external cab) through a single 8\" Markbass speaker in just 6.6 kg, with a compact cube format that fits anywhere and delivers the warm, defined sound characteristic of the brand.",
+    "desc_es": "El sonido Markbass más portátil: 45 W RMS (60 W a 4 ohmios con pantalla externa) a través de un único altavoz de 8\" Markbass en solo 6,6 kg, con un formato compacto en cubo que cabe en cualquier sitio y entrega el sonido cálido y definido característico de la marca.",
     "img": "img/products/7c30013108.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FMarkbass-Micromark-801-Bass-Combo-Amp%2F1AJ8",
@@ -38058,7 +38067,7 @@
       },
       {
         "icon": "gauge",
-        "value": "60W @ 4Ω",
+        "value": "45W RMS (60W @ 4Ω)",
         "label": {
           "en": "Power",
           "es": "Potencia"

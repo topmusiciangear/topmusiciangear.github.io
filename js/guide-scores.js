@@ -186,7 +186,7 @@ var GUIDE_SCORES = {
   "Fender Rumble 500 V3": 9.4,
   "Ampeg Rocket Bass RB-210": 9.2,
   "Fender Rumble 40 V3": 9.1,
-  "Boss Katana-110 Bass": 8.9,
+  "Boss Katana-110": 8.9,
   "Orange Crush Bass 50": 8.8
 },
  "best-bass-home-office": {
@@ -203,14 +203,14 @@ var GUIDE_SCORES = {
  },
  "best-bass-practice-amps": {
   "Fender Rumble 40 V3": 9.8,
-  "Ampeg Rocket Bass RB-110 II": 9.5,
+  "Ampeg Rocket Bass RB-110": 9.5,
   "Markbass Micromark 801": 9.4,
-  "Boss Katana-110 Bass": 9.3,
+  "Boss Katana-110": 9.3,
   "Orange Crush Bass 25": 9.1,
-  "Boss WAZA-AIR Bass": 9,
+  "Boss WAZA-AIR": 9,
   "Fender Rumble 25 V3": 8.8,
-  "Vox Pathfinder 10 Bass": 8.6,
-  "Blackstar Fly 3 Bass": 8.5
+  "Vox Pathfinder 10": 8.6,
+  "Blackstar Fly 3": 8.5
 },
  "best-bass-under-700": {
   "Bajo Schecter Stiletto Stealth 4": 9.3,
