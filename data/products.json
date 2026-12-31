@@ -2818,13 +2818,13 @@
     ],
     "score": 9.4,
     "bestFor": {
-      "en": "Live pop and rock gigging",
-      "es": "Directos de pop y rock"
+      "en": "Rock británico",
+      "es": "Rock británico"
     },
     "facts": [
       {
         "icon": "chip",
-        "value": "Tube (4x EL84)",
+        "value": "Válvulas (4x EL84)",
         "label": {
           "en": "Type",
           "es": "Tipo"
@@ -2833,7 +2833,7 @@
       },
       {
         "icon": "gauge",
-        "value": "30W",
+        "value": "30 W",
         "label": {
           "en": "Power",
           "es": "Potencia"
@@ -2842,7 +2842,7 @@
       },
       {
         "icon": "speaker",
-        "value": "2x12\" Celestion G12M Greenback",
+        "value": "2 x 12\" Celestion",
         "label": {
           "en": "Speaker",
           "es": "Altavoz"
@@ -2876,13 +2876,13 @@
     ],
     "score": 9.4,
     "bestFor": {
-      "en": "Live rock and hard rock",
-      "es": "Rock y hard rock en directo"
+      "en": "Rock y hard rock",
+      "es": "Rock y hard rock"
     },
     "facts": [
       {
         "icon": "chip",
-        "value": "Tube (2x EL34)",
+        "value": "Válvulas (2x EL34)",
         "label": {
           "en": "Type",
           "es": "Tipo"
@@ -2891,7 +2891,7 @@
       },
       {
         "icon": "gauge",
-        "value": "40W",
+        "value": "40 W (20 W mín.)",
         "label": {
           "en": "Power",
           "es": "Potencia"
@@ -2900,7 +2900,7 @@
       },
       {
         "icon": "speaker",
-        "value": "1x12\" Celestion V-Type",
+        "value": "1 x 12\" Celestion",
         "label": {
           "en": "Speaker",
           "es": "Altavoz"
@@ -13324,13 +13324,13 @@
     ],
     "score": 9.4,
     "bestFor": {
-      "en": "Fun practice for beginners",
-      "es": "Práctica divertida para empezar"
+      "en": "Estudiar con apps",
+      "es": "Estudiar con apps"
     },
     "facts": [
       {
         "icon": "chip",
-        "value": "Smart modeling combo",
+        "value": "Modelado digital",
         "label": {
           "en": "Type",
           "es": "Tipo"
@@ -13339,7 +13339,7 @@
       },
       {
         "icon": "gauge",
-        "value": "50W RMS",
+        "value": "50 W estéreo",
         "label": {
           "en": "Power",
           "es": "Potencia"
@@ -13348,7 +13348,7 @@
       },
       {
         "icon": "speaker",
-        "value": "2x4\"",
+        "value": "2 x 4\"",
         "label": {
           "en": "Speaker",
           "es": "Altavoz"
@@ -23895,13 +23895,13 @@
     },
     "score": 9.3,
     "bestFor": {
-      "en": "Desktop hi-fi practice",
-      "es": "Práctica de escritorio con sonido hi-fi"
+      "en": "Casa sin cables",
+      "es": "Casa sin cables"
     },
     "facts": [
       {
         "icon": "chip",
-        "value": "Desktop modeling",
+        "value": "Modelado digital",
         "label": {
           "en": "Type",
           "es": "Tipo"
@@ -23910,7 +23910,7 @@
       },
       {
         "icon": "gauge",
-        "value": "30W stereo",
+        "value": "30 W estéreo",
         "label": {
           "en": "Power",
           "es": "Potencia"
@@ -23919,7 +23919,7 @@
       },
       {
         "icon": "speaker",
-        "value": "2x3.5\" full-range stereo",
+        "value": "2 x 3,5\"",
         "label": {
           "en": "Speaker",
           "es": "Altavoz"
@@ -25705,13 +25705,13 @@
     },
     "score": 9.8,
     "bestFor": {
-      "en": "Gig-ready modeling, home + stage",
-      "es": "Modeling para casa y escenario"
+      "en": "Casa y directo",
+      "es": "Casa y directo"
     },
     "facts": [
       {
         "icon": "chip",
-        "value": "Solid-state modeling",
+        "value": "Modelado digital",
         "label": {
           "en": "Type",
           "es": "Tipo"
@@ -25720,7 +25720,7 @@
       },
       {
         "icon": "gauge",
-        "value": "50W",
+        "value": "50 W (0,5 W mín.)",
         "label": {
           "en": "Power",
           "es": "Potencia"
@@ -25729,7 +25729,7 @@
       },
       {
         "icon": "speaker",
-        "value": "1x12\"",
+        "value": "1 x 12\" Custom",
         "label": {
           "en": "Speaker",
           "es": "Altavoz"
@@ -38268,13 +38268,13 @@
     },
     "score": 9.6,
     "bestFor": {
-      "en": "Stage valve tone and pedals",
-      "es": "Tono valvular de escenario y pedales"
+      "en": "Directo y pedales",
+      "es": "Directo y pedales"
     },
     "facts": [
       {
         "icon": "chip",
-        "value": "Tube (2 x 6L6)",
+        "value": "Válvulas (2x 6L6)",
         "label": {
           "en": "Type",
           "es": "Tipo"
@@ -38292,19 +38292,10 @@
       },
       {
         "icon": "speaker",
-        "value": "1 x 12\" Celestion A-Type",
+        "value": "1 x 12\" Celestion",
         "label": {
           "en": "Speaker",
           "es": "Altavoz"
-        },
-        "tone": "good"
-      },
-      {
-        "icon": "weight",
-        "value": "18.6 kg",
-        "label": {
-          "en": "Weight",
-          "es": "Peso"
         },
         "tone": "good"
       }
@@ -38383,13 +38374,13 @@
     },
     "score": 8.7,
     "bestFor": {
-      "en": "Busking and travel",
+      "en": "Calle y viajes",
       "es": "Calle y viajes"
     },
     "facts": [
       {
         "icon": "chip",
-        "value": "Modeling, battery",
+        "value": "Modelado (a pilas)",
         "label": {
           "en": "Type",
           "es": "Tipo"
@@ -38398,7 +38389,7 @@
       },
       {
         "icon": "gauge",
-        "value": "50 W (25 + 25)",
+        "value": "50 W estéreo",
         "label": {
           "en": "Power",
           "es": "Potencia"
@@ -38426,7 +38417,7 @@
     "rating": 4.8,
     "reviews": 90,
     "desc": "All-tube high gain with the 5150 stamp. 40 watts (reducible to 10 W for playing at home) with two JJ 6L6 power tubes and two ECC83S in the preamp. It houses a 12\" Celestion EVH Custom speaker, a footswitchable 10 dB boost, a built-in noise gate on the saturated channel, an effects loop, an XLR output and the footswitch included.",
-    "desc_es": "Alta ganancia a válvulas con el sello 5150. 40 vatios (reducibles a 10 W para tocar en casa) con dos válvulas de potencia JJ 6L6 y dos ECC83S en el previo. Monta un altavoz Celestion EVH Custom de 12\", realce de 10 dB activable por pedal, puerta de ruido integrada en el canal saturado, bucle de efectos, salida XLR y pedal conmutador incluido.",
+    "desc_es": "Alta ganancia a válvulas con el sello 5150. Ofrece 40 vatios reducibles a 10 W para casa, dos válvulas JJ 6L6 de potencia y un altavoz Celestion EVH Custom de 12 pulgadas. Incluye realce de 10 dB para solos, puerta de ruido integrada, bucle de efectos, salida XLR y pedal.",
     "img": "img/products/8a69cc6f47.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FEVH-5150-Iconic-40w-112-Combo-Black%2F3ZM0",
@@ -38437,13 +38428,13 @@
     },
     "score": 9.4,
     "bestFor": {
-      "en": "Metal and high gain",
+      "en": "Metal y alta ganancia",
       "es": "Metal y alta ganancia"
     },
     "facts": [
       {
         "icon": "chip",
-        "value": "Tube (2 x 6L6)",
+        "value": "Válvulas (2x 6L6)",
         "label": {
           "en": "Type",
           "es": "Tipo"
@@ -38452,7 +38443,7 @@
       },
       {
         "icon": "gauge",
-        "value": "40 W (10 W)",
+        "value": "40 W (10 W mín.)",
         "label": {
           "en": "Power",
           "es": "Potencia"
@@ -38461,19 +38452,10 @@
       },
       {
         "icon": "speaker",
-        "value": "1 x 12\" EVH Celestion Custom",
+        "value": "1 x 12\" Celestion",
         "label": {
           "en": "Speaker",
           "es": "Altavoz"
-        },
-        "tone": "good"
-      },
-      {
-        "icon": "weight",
-        "value": "24 kg",
-        "label": {
-          "en": "Weight",
-          "es": "Peso"
         },
         "tone": "good"
       }
@@ -38489,7 +38471,7 @@
     "rating": 4.4,
     "reviews": 56,
     "desc": "The digital version of the mythical Twin Reverb. It delivers 85 watts equivalent to tubes (with a 200 W Class-D stage so the clean never breaks up), two 12\" Jensen N-12K neodymium speakers, Normal and Vibrato channels, a balanced XLR output with cabinet simulation and a pine cabinet weighing just 15 kg. The two-button footswitch is included.",
-    "desc_es": "La versión digital del mítico Twin Reverb. Ofrece 85 vatios equivalentes a válvulas (con una etapa Class-D de 200 W para que el limpio nunca rompa), dos altavoces Jensen N-12K de neodimio de 12\", canales Normal y Vibrato, salida XLR balanceada con simulación de pantalla y mueble de pino de solo 15 kg. Incluye pedal conmutador de dos botones.",
+    "desc_es": "La versión digital del clásico Twin Reverb. Entrega 85 vatios equivalentes a válvulas mediante una etapa Class-D de 200 W para mantener un sonido limpio siempre firme. Monta dos altavoces Jensen de neodimio de 12 pulgadas, canales Normal y Vibrato, salida XLR con simulación de caja y pedal conmutador incluido.",
     "img": "img/products/d32b0c5e35.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FFender-Tone-Master-Twin-Reverb%2F2ZWA",
@@ -38500,13 +38482,13 @@
     },
     "score": 9.5,
     "bestFor": {
-      "en": "Clean power for big stages",
-      "es": "Potencia limpia para grandes escenarios"
+      "en": "Grandes escenarios",
+      "es": "Grandes escenarios"
     },
     "facts": [
       {
         "icon": "chip",
-        "value": "Digital modeling",
+        "value": "Modelado digital",
         "label": {
           "en": "Type",
           "es": "Tipo"
@@ -38515,7 +38497,7 @@
       },
       {
         "icon": "gauge",
-        "value": "85 W (sim.)",
+        "value": "85 W (equiv.)",
         "label": {
           "en": "Power",
           "es": "Potencia"
@@ -38524,19 +38506,10 @@
       },
       {
         "icon": "speaker",
-        "value": "2 x 12\" Jensen N-12K",
+        "value": "2 x 12\" Jensen",
         "label": {
           "en": "Speaker",
-          "es": "Altavoces"
-        },
-        "tone": "good"
-      },
-      {
-        "icon": "weight",
-        "value": "15 kg",
-        "label": {
-          "en": "Weight",
-          "es": "Peso"
+          "es": "Altavoz"
         },
         "tone": "good"
       }
@@ -38552,7 +38525,7 @@
     "rating": 4.9,
     "reviews": 35,
     "desc": "An analog 20-watt combo with classic Orange character to get off to a good start. It has two footswitchable channels (clean and saturated), an 8\" Voice of the World speaker, 3-band EQ, spring-type digital reverb and a built-in chromatic tuner. It rounds out with an aux input and a headphone output with cabinet simulation.",
-    "desc_es": "Un combo analógico de 20 vatios con el carácter clásico de Orange para empezar con buen pie. Tiene dos canales conmutables por pedal (limpio y saturado), un altavoz de 8\" Voice of the World, ecualización de 3 bandas, reverb digital tipo muelles y afinador cromático integrado. Completa el conjunto con entrada auxiliar y salida de auriculares con simulación de pantalla.",
+    "desc_es": "Un combo analógico de 20 vatios con el carácter clásico de Orange para empezar con buen pie. Tiene dos canales seleccionables por pedal, un altavoz de 8 pulgadas Voice of the World, ecualización de tres bandas, reverb digital tipo muelles, afinador integrado, entrada auxiliar y salida de auriculares con simulación.",
     "img": "img/products/066e008d8b.webp",
     "stores": {
       "gear4music": "https://www.awin1.com/cread.php?awinmid=1117&awinaffid=2891111&ued=https%3A%2F%2Fwww.gear4music.com%2FGuitar-and-Bass%2FOrange-Crush-20RT-Combo%2F168J",
@@ -38563,13 +38536,13 @@
     },
     "score": 8.9,
     "bestFor": {
-      "en": "Beginner and budget",
-      "es": "Principiante y presupuesto"
+      "en": "Principiantes",
+      "es": "Principiantes"
     },
     "facts": [
       {
         "icon": "chip",
-        "value": "Solid-state combo",
+        "value": "Analógico",
         "label": {
           "en": "Type",
           "es": "Tipo"
@@ -38587,19 +38560,10 @@
       },
       {
         "icon": "speaker",
-        "value": "1 x 8\" Voice of the World",
+        "value": "1 x 8\" Orange",
         "label": {
           "en": "Speaker",
           "es": "Altavoz"
-        },
-        "tone": "good"
-      },
-      {
-        "icon": "weight",
-        "value": "7.2 kg",
-        "label": {
-          "en": "Weight",
-          "es": "Peso"
         },
         "tone": "good"
       }
