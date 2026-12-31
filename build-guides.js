@@ -9239,67 +9239,32 @@ var onlyIds = process.env.ONLY_GUIDES ? process.env.ONLY_GUIDES.split(',') : nul
 var GUIDE_PRODUCT_OVERRIDES = {
   'best-guitar-amps': {
     73: {
-      desc: "The sound of British rock. 30 tube watts with two 12\" Celestion speakers and that characterful chime that defined The Beatles and Queen. Its Top Boost channel brings a clear presence that cuts through any mix. Ideal for guitarists chasing the sound that made history.",
-      desc_es: "El sonido del rock británico. 30 vatios a válvulas con dos altavoces Celestion de 12 pulgadas y ese brillo con carácter que definió a The Beatles y Queen. Su canal Top Boost aporta una presencia clara que corta cualquier mezcla. Ideal para guitarristas que buscan el sonido que hizo historia.",
-      facts: [
-        { icon: 'chip', value: 'Tube (4x EL84)', label: { en: 'Type', es: 'Tipo' }, tone: 'good' },
-        { icon: 'gauge', value: '30 W', label: { en: 'Power', es: 'Potencia' }, tone: 'good' },
-        { icon: 'speaker', value: '2 x 12" Celestion', label: { en: 'Speaker', es: 'Altavoz' }, tone: 'good' }
-      ]
+      desc_es: "El sonido del rock británico. 30 vatios a válvulas con dos altavoces Celestion de 12 pulgadas y ese brillo con carácter que definió a The Beatles y Queen. Su canal Top Boost aporta una presencia clara que corta la mezcla. Ideal para guitarristas que buscan el sonido clásico.",
+      desc: "The sound of British rock. 30 tube watts with two 12\" Celestion speakers and that characterful chime that defined The Beatles and Queen. Its Top Boost channel brings a clear presence that cuts through the mix. Ideal for guitarists chasing the classic sound.",
     },
     557: {
-      desc: "The Katana 50 built for live playing. It keeps the 50 watts and its custom 12\" speaker, but adds compatibility with GA-FC and GA-FC EX footcontrollers, a direct output to the console, a Stereo Expand function to link a second Katana and a Power Amp In input for multi-effects boards.",
-      desc_es: "El Katana 50 pensado para tocar en vivo. Mantiene los 50 vatios y su altavoz de 12 pulgadas hecho a medida, pero añade compatibilidad con pedaleras GA-FC y GA-FC EX, salida directa a consola, función Stereo Expand para enlazar un segundo Katana y entrada Power Amp In para pedaleras multiefectos.",
-      facts: [
-        { icon: 'chip', value: 'Modelado digital', label: { en: 'Type', es: 'Tipo' }, tone: 'good' },
-        { icon: 'gauge', value: '50 W (0,5 W mín.)', label: { en: 'Power', es: 'Potencia' }, tone: 'good' },
-        { icon: 'speaker', value: '1 x 12" Custom', label: { en: 'Speaker', es: 'Altavoz' }, tone: 'good' }
-      ]
+      desc_es: "El Katana 50 pensado para tocar en vivo. Mantiene los 50 vatios y su altavoz de 12 pulgadas a medida, pero añade compatibilidad con pedaleras GA-FC y GA-FC EX, salida directa a consola, Stereo Expand para enlazar un segundo Katana y entrada Power Amp In para multiefectos.",
+      desc: "The Katana 50 built for live playing. It keeps the 50 watts and its custom 12\" speaker, but adds compatibility with GA-FC and GA-FC EX footcontrollers, a direct output to the console, Stereo Expand to link a second Katana and a Power Amp In input for multi-effects.",
     },
     9059: {
-      desc: "The world's best-selling tube combo. It offers 40 watts with a 12\" Celestion A-Type speaker, three footswitchable channels, an improved spring reverb, an effects loop and the two-button footswitch included. A stage standard that responds very well to pedals.",
-      desc_es: "El combo a válvulas más vendido del mundo. Ofrece 40 vatios con un altavoz Celestion A-Type de 12 pulgadas, tres canales seleccionables por pedal, reverb de muelles mejorada, bucle de efectos y pedal conmutador de dos botones incluido. Un estándar en cualquier escenario que responde muy bien a los pedales.",
-      facts: [
-        { icon: 'chip', value: 'Válvulas (2x 6L6)', label: { en: 'Type', es: 'Tipo' }, tone: 'good' },
-        { icon: 'gauge', value: '40 W', label: { en: 'Power', es: 'Potencia' }, tone: 'good' },
-        { icon: 'speaker', value: '1 x 12" Celestion', label: { en: 'Speaker', es: 'Altavoz' }, tone: 'good' }
-      ]
+      desc_es: "El combo a válvulas más vendido del mundo. Ofrece 40 vatios con un altavoz Celestion A-Type de 12 pulgadas, tres canales conmutables por pedal, reverb de muelles, bucle de efectos y pedal de dos botones incluido. Un estándar en escenarios que responde muy bien a pedales.",
+      desc: "The world's best-selling tube combo. It offers 40 watts with a 12\" Celestion A-Type speaker, three footswitchable channels, a spring reverb, an effects loop and the two-button footswitch included. A stage standard that responds very well to pedals.",
     },
     74: {
-      desc: "The rock classic brought up to date. It features 40 tube watts, a 12\" Celestion V-Type speaker and two channels covering everything from clean blues to the heaviest rock. This is the Marshall sound you know: punchy mids, good crunch and an unmistakable British roar.",
-      desc_es: "El clásico del rock puesto al día. Cuenta con 40 vatios a válvulas, un altavoz Celestion V-Type de 12 pulgadas y dos canales que cubren desde un blues limpio hasta el rock pesado. Es el sonido Marshall de siempre: medios con pegada, buen crujido y un rugido británico inconfundible.",
-      facts: [
-        { icon: 'chip', value: 'Válvulas (2x EL34)', label: { en: 'Type', es: 'Tipo' }, tone: 'good' },
-        { icon: 'gauge', value: '40 W (20 W mín.)', label: { en: 'Power', es: 'Potencia' }, tone: 'good' },
-        { icon: 'speaker', value: '1 x 12" Celestion', label: { en: 'Speaker', es: 'Altavoz' }, tone: 'good' }
-      ]
+      desc_es: "El clásico del rock puesto al día. Cuenta con 40 vatios a válvulas, un altavoz Celestion V-Type de 12 pulgadas y dos canales que cubren desde un blues limpio hasta el rock pesado. Es el sonido Marshall de siempre: medios con pegada, buen crujido y un rugido británico único.",
+      desc: "The rock classic brought up to date. It features 40 tube watts, a 12\" Celestion V-Type speaker and two channels covering everything from clean blues to heavy rock. This is the Marshall sound you know: punchy mids, good crunch and a unique British roar.",
     },
     503: {
-      desc: "The most complete wireless desktop amp. It delivers 30 W of true stereo with two 3.5-inch speakers and good low-end response. It incorporates a built-in wireless receiver, effects, Bluetooth connection and a rechargeable battery so you can practice anywhere in the house with studio sound and zero cables in between.",
-      desc_es: "El amplificador de escritorio inalámbrico más completo. Entrega 30 W en estéreo real con dos altavoces de 3,5 pulgadas y buena respuesta en graves. Incorpora receptor inalámbrico, efectos, conexión Bluetooth y batería recargable para practicar en cualquier rincón de casa con sonido de estudio y cero cables por medio.",
-      facts: [
-        { icon: 'chip', value: 'Modelado digital', label: { en: 'Type', es: 'Tipo' }, tone: 'good' },
-        { icon: 'gauge', value: '30 W estéreo', label: { en: 'Power', es: 'Potencia' }, tone: 'good' },
-        { icon: 'speaker', value: '2 x 3,5"', label: { en: 'Speaker', es: 'Altavoz' }, tone: 'good' }
-      ]
+      desc_es: "El amplificador de escritorio inalámbrico más completo. Entrega 30 W en estéreo real con dos altavoces de 3,5 pulgadas y buena respuesta en graves. Incorpora receptor inalámbrico, efectos, Bluetooth y batería recargable para practicar en casa con sonido pro y cero cables.",
+      desc: "The most complete wireless desktop amp. It delivers 30 W of true stereo with two 3.5-inch speakers and good low-end response. It incorporates a wireless receiver, effects, Bluetooth and a rechargeable battery so you can practice at home with pro sound and zero cables.",
     },
     294: {
-      desc: "A 50 W stereo smart amp designed to enjoy practicing at home. It creates automatic accompaniments while you play, downloads thousands of sounds from the cloud, works as a Bluetooth speaker and records directly over USB-C. It includes a mic input in a very compact format ideal for placing on a desk.",
-      desc_es: "Un amplificador inteligente de 50 W en estéreo pensado para disfrutar practicando en casa. Crea acompañamientos automáticos mientras tocas, descarga miles de sonidos desde la nube, funciona como altavoz Bluetooth y graba directo por USB-C. Incluye entrada de micrófono en un formato compacto ideal para poner sobre la mesa.",
-      facts: [
-        { icon: 'chip', value: 'Modelado digital', label: { en: 'Type', es: 'Tipo' }, tone: 'good' },
-        { icon: 'gauge', value: '50 W estéreo', label: { en: 'Power', es: 'Potencia' }, tone: 'good' },
-        { icon: 'speaker', value: '2 x 4"', label: { en: 'Speaker', es: 'Altavoz' }, tone: 'good' }
-      ]
+      desc_es: "Un amplificador inteligente de 50 W en estéreo pensado para disfrutar practicando en casa. Crea acompañamientos automáticos al tocar, descarga miles de sonidos desde la nube, sirve como altavoz Bluetooth y graba por USB-C. Incluye entrada de micrófono en un formato compacto.",
+      desc: "A 50 W stereo smart amp designed to enjoy practicing at home. It creates automatic accompaniments while you play, downloads thousands of sounds from the cloud, works as a Bluetooth speaker and records over USB-C. It includes a mic input in a compact format.",
     },
     9061: {
-      desc: "The undisputed king for playing on the street and traveling. It is a 50-watt stereo battery-powered amp with two 8-inch speakers and two tweeters. It offers four channels for guitar, voice and tracks, a connection to play along to songs from your phone, effects and up to 20 hours of battery life.",
-      desc_es: "El rey indiscutible para tocar en la calle y viajar. Es un amplificador estéreo a pilas de 50 vatios con dos altavoces de 8 pulgadas y dos tweeters. Ofrece cuatro canales para guitarra, voz y pistas, conexión para tocar sobre canciones del teléfono, efectos y hasta 20 horas de autonomía.",
-      facts: [
-        { icon: 'chip', value: 'Modelado (a pilas)', label: { en: 'Type', es: 'Tipo' }, tone: 'good' },
-        { icon: 'gauge', value: '50 W estéreo', label: { en: 'Power', es: 'Potencia' }, tone: 'good' },
-        { icon: 'speaker', value: '2 x 8" + tweeters', label: { en: 'Speaker', es: 'Altavoz' }, tone: 'good' }
-      ]
+      desc_es: "El rey indiscutible para tocar en la calle y viajar. Es un amplificador estéreo a pilas de 50 vatios con dos altavoces de 8 pulgadas y dos tweeters. Ofrece cuatro canales para guitarra, voz y pistas, conexión para tocar sobre música del teléfono y 20 horas de autonomía.",
+      desc: "The undisputed king for playing on the street and traveling. It is a 50-watt stereo battery-powered amp with two 8-inch speakers and two tweeters. It offers four channels for guitar, voice and tracks, a connection to play along to music from your phone and 20 hours of battery life.",
     },
   },
   'blues-junior-vs-ac30': {
