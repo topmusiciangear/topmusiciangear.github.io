@@ -997,15 +997,16 @@ var GUIDE_SCORES = {
   "Baby Audio Spaced Out": 8.7
  },
  "best-guitar-amps": {
-  "Vox AC30": 9.7,
+  "Vox AC30": 9.8,
   "Boss Katana-50 EX Gen 3": 9.6,
   "Fender Hot Rod Deluxe IV": 9.6,
-  "Fender Blues Junior IV": 9.5,
+  "Fender Tone Master Twin Reverb": 9.5,
   "Marshall DSL40CR": 9.5,
+  "EVH 5150 Iconic Series 40W": 9.4,
   "Yamaha THR30II Wireless": 9.4,
   "Yamaha THR30II Wireless Desktop Amp": 9.4,
   "Positive Grid Spark 2": 9.2,
-  "Blackstar Debut 50R": 8.9,
+  "Orange Crush 20RT": 8.9,
   "Roland Cube Street EX": 8.7
 },
  "guitar-pedals": {

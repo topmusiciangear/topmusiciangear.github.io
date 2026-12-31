@@ -7500,6 +7500,54 @@ const TEST_SHOP_BTN = {
       andertons: "https://www.andertons.co.uk/roland-cube-street-ex-battery-powered-stereo-amplifier",
       musicstore: "https://www.musicstore.com/en_OE/EUR/Roland-Cube-Street-EX-Black/art-GIT0031342-000"
     }
+  },
+  9062: {
+    prices: {
+      gear4music: "£728.00",
+      zzounds: "$749.99",
+      andertons: "£729.00",
+      musicstore: "€729.00",
+      amazon: "$729.99"
+    },
+    urls: {
+      gear4music: "https://www.gear4music.com/Guitar-and-Bass/EVH-5150-Iconic-40w-112-Combo-Black/3ZM0",
+      zzounds: "https://www.zzounds.com/item--EVH5150IC4012",
+      andertons: "https://www.andertons.co.uk/evh-5150-iconic-series-40w-1x12-combo-black",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/EVH-5150-Iconic-Series-40-Watt-Combo-Black/art-GIT0057175-000",
+      amazon: "https://www.amazon.com/dp/B0866YQ2R3"
+    }
+  },
+  9063: {
+    prices: {
+      gear4music: "£1,199.00",
+      zzounds: "$1,399.99",
+      andertons: "£1,199.00",
+      musicstore: "€1,199.00",
+      amazon: "$1,399.99"
+    },
+    urls: {
+      gear4music: "https://www.gear4music.com/Guitar-and-Bass/Fender-Tone-Master-Twin-Reverb/2ZWA",
+      zzounds: "https://www.zzounds.com/item--FEN2274200",
+      andertons: "https://www.andertons.co.uk/fender-tonemaster-twin-reverb-black-combo-amp",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/Fender-Tone-Master-Twin-Reverb/art-GIT0050564-000",
+      amazon: "https://www.amazon.com/dp/B07TXW2WHQ"
+    }
+  },
+  9064: {
+    prices: {
+      gear4music: "£159.00",
+      zzounds: "$215.88",
+      andertons: "£159.00",
+      musicstore: "€169.00",
+      amazon: "$229.00"
+    },
+    urls: {
+      gear4music: "https://www.gear4music.com/Guitar-and-Bass/Orange-Crush-20RT-Combo/168J",
+      zzounds: "https://www.zzounds.com/item--ORACRUSH20RT",
+      andertons: "https://www.andertons.co.uk/orange-crush-20rt-guitar-amplifier-combo",
+      musicstore: "https://www.musicstore.com/en_OE/EUR/Orange-Crush-20RT-/art-GIT0034363-000",
+      amazon: "https://www.amazon.com/dp/B00XAMKPFK"
+    }
   }};function hollyDefaultRegion() {
   var isUsa = false;
   try { var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; isUsa = tz.indexOf('America/') === 0 && (tz.indexOf('New_York') > -1 || tz.indexOf('Chicago') > -1 || tz.indexOf('Denver') > -1 || tz.indexOf('Los_Angeles') > -1 || tz.indexOf('Anchorage') > -1 || tz.indexOf('Honolulu') > -1 || tz.indexOf('Phoenix') > -1 || tz.indexOf('Detroit') > -1 || tz.indexOf('Indiana') > -1); } catch(e) {}
