@@ -3421,18 +3421,6 @@
         "tone": "good"
       },
       {
-        "icon": "battery",
-        "value": {
-          "en": "9V adapter / 9V battery",
-          "es": "Adaptador 9V / pila 9V"
-        },
-        "label": {
-          "en": "Power",
-          "es": "Alimentación"
-        },
-        "tone": "good"
-      },
-      {
         "icon": "gauge",
         "value": {
           "en": "±1 cent (Classic chromatic)",
@@ -3493,18 +3481,6 @@
         "label": {
           "en": "Format",
           "es": "Formato"
-        },
-        "tone": "good"
-      },
-      {
-        "icon": "battery",
-        "value": {
-          "en": "CR2032 button cell",
-          "es": "Pila botón CR2032"
-        },
-        "label": {
-          "en": "Power",
-          "es": "Alimentación"
         },
         "tone": "good"
       },
@@ -25509,15 +25485,6 @@
           "es": "Altavoz"
         },
         "tone": "good"
-      },
-      {
-        "icon": "weight",
-        "value": "16.8 kg",
-        "label": {
-          "en": "Weight",
-          "es": "Peso"
-        },
-        "tone": "good"
       }
     ]
   },
@@ -33989,14 +33956,6 @@
           "en": "Max SPL",
           "es": "SPL máx."
         }
-      },
-      {
-        "icon": "freq",
-        "value": "20 Hz – 20 kHz",
-        "label": {
-          "en": "Frequency response",
-          "es": "Respuesta de frecuencia"
-        }
       }
     ]
   },
@@ -34960,18 +34919,6 @@
         "tone": "good"
       },
       {
-        "icon": "battery",
-        "value": {
-          "en": "9V adapter / 9V battery",
-          "es": "Adaptador 9V / pila 9V"
-        },
-        "label": {
-          "en": "Power",
-          "es": "Alimentación"
-        },
-        "tone": "good"
-      },
-      {
         "icon": "gauge",
         "value": {
           "en": "±0.1 cents (True strobe)",
@@ -35032,18 +34979,6 @@
         "label": {
           "en": "Format",
           "es": "Formato"
-        },
-        "tone": "good"
-      },
-      {
-        "icon": "battery",
-        "value": {
-          "en": "9V adapter / 9V battery",
-          "es": "Adaptador 9V / pila 9V"
-        },
-        "label": {
-          "en": "Power",
-          "es": "Alimentación"
         },
         "tone": "good"
       },
@@ -35112,18 +35047,6 @@
         "tone": "good"
       },
       {
-        "icon": "battery",
-        "value": {
-          "en": "9V adapter / 9V battery",
-          "es": "Adaptador 9V / pila 9V"
-        },
-        "label": {
-          "en": "Power",
-          "es": "Alimentación"
-        },
-        "tone": "good"
-      },
-      {
         "icon": "gauge",
         "value": {
           "en": "±0.1 cents (Strobe mode)",
@@ -35184,18 +35107,6 @@
         "label": {
           "en": "Format",
           "es": "Formato"
-        },
-        "tone": "good"
-      },
-      {
-        "icon": "battery",
-        "value": {
-          "en": "Standard 9V adapter",
-          "es": "Adaptador estándar 9V"
-        },
-        "label": {
-          "en": "Power",
-          "es": "Alimentación"
         },
         "tone": "good"
       },
@@ -35264,18 +35175,6 @@
         "tone": "good"
       },
       {
-        "icon": "battery",
-        "value": {
-          "en": "1 AAA battery (100 hours)",
-          "es": "1 pila AAA (100 horas)"
-        },
-        "label": {
-          "en": "Power",
-          "es": "Alimentación"
-        },
-        "tone": "good"
-      },
-      {
         "icon": "gauge",
         "value": {
           "en": "±0.1 cents (High-def chromatic)",
@@ -35336,18 +35235,6 @@
         "label": {
           "en": "Format",
           "es": "Formato"
-        },
-        "tone": "good"
-      },
-      {
-        "icon": "battery",
-        "value": {
-          "en": "USB rechargeable battery",
-          "es": "Batería recargable USB"
-        },
-        "label": {
-          "en": "Power",
-          "es": "Alimentación"
         },
         "tone": "good"
       },
@@ -37791,14 +37678,6 @@
         "label": {
           "en": "Connectivity",
           "es": "Conectividad"
-        }
-      },
-      {
-        "icon": "weight",
-        "value": "3,0 kg",
-        "label": {
-          "en": "Weight",
-          "es": "Peso"
         }
       }
     ],
