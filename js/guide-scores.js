@@ -998,15 +998,15 @@ var GUIDE_SCORES = {
  },
  "best-guitar-amps": {
   "Vox AC30": 9.8,
-  "Boss Katana-50 EX Gen 3": 9.6,
-  "Fender Hot Rod Deluxe IV": 9.6,
-  "Fender Tone Master Twin Reverb": 9.5,
+  "Fender Hot Rod Deluxe IV": 9.7,
+  "Fender Tone Master Twin Reverb": 9.6,
   "Marshall DSL40CR": 9.5,
   "EVH 5150 Iconic Series 40W": 9.4,
-  "Yamaha THR30II Wireless": 9.4,
-  "Yamaha THR30II Wireless Desktop Amp": 9.4,
-  "Positive Grid Spark 2": 9.2,
-  "Orange Crush 20RT": 8.9,
+  "Boss Katana-50 EX Gen 3": 9.3,
+  "Yamaha THR30II Wireless": 9.1,
+  "Yamaha THR30II Wireless Desktop Amp": 9.1,
+  "Positive Grid Spark 2": 9,
+  "Orange Crush 20RT": 8.8,
   "Roland Cube Street EX": 8.7
 },
  "guitar-pedals": {
