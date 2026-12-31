@@ -9267,7 +9267,7 @@ var GUIDE_PRODUCT_OVERRIDES = {
     },
     74: {
       desc: "The rock classic brought up to date. It features 40 tube watts, a 12\" Celestion V-Type speaker and two channels covering everything from clean blues to the heaviest rock. This is the Marshall sound you know: punchy mids, good crunch and an unmistakable British roar.",
-      desc_es: "El clásico del rock puesto al día. Cuenta con 40 vatios a válvulas, un altavoz Celestion V-Type de 12 pulgadas y dos canales que cubren desde un blues limpio hasta el rock más pesado. Es el sonido Marshall de siempre: medios con pegada, buen crujido y un rugido británico inconfundible.",
+      desc_es: "El clásico del rock puesto al día. Cuenta con 40 vatios a válvulas, un altavoz Celestion V-Type de 12 pulgadas y dos canales que cubren desde un blues limpio hasta el rock pesado. Es el sonido Marshall de siempre: medios con pegada, buen crujido y un rugido británico inconfundible.",
       facts: [
         { icon: 'chip', value: 'Válvulas (2x EL34)', label: { en: 'Type', es: 'Tipo' }, tone: 'good' },
         { icon: 'gauge', value: '40 W (20 W mín.)', label: { en: 'Power', es: 'Potencia' }, tone: 'good' },
@@ -9276,7 +9276,7 @@ var GUIDE_PRODUCT_OVERRIDES = {
     },
     503: {
       desc: "The most complete wireless desktop amp. It delivers 30 W of true stereo with two 3.5-inch speakers and good low-end response. It incorporates a built-in wireless receiver, effects, Bluetooth connection and a rechargeable battery so you can practice anywhere in the house with studio sound and zero cables in between.",
-      desc_es: "El amplificador de escritorio inalámbrico más completo. Entrega 30 W en estéreo real con dos altavoces de 3,5 pulgadas y buena respuesta en graves. Incorpora receptor inalámbrico integrado, efectos, conexión Bluetooth y batería recargable para practicar en cualquier rincón de casa con sonido de estudio y cero cables por medio.",
+      desc_es: "El amplificador de escritorio inalámbrico más completo. Entrega 30 W en estéreo real con dos altavoces de 3,5 pulgadas y buena respuesta en graves. Incorpora receptor inalámbrico, efectos, conexión Bluetooth y batería recargable para practicar en cualquier rincón de casa con sonido de estudio y cero cables por medio.",
       facts: [
         { icon: 'chip', value: 'Modelado digital', label: { en: 'Type', es: 'Tipo' }, tone: 'good' },
         { icon: 'gauge', value: '30 W estéreo', label: { en: 'Power', es: 'Potencia' }, tone: 'good' },
@@ -9285,7 +9285,7 @@ var GUIDE_PRODUCT_OVERRIDES = {
     },
     294: {
       desc: "A 50 W stereo smart amp designed to enjoy practicing at home. It creates automatic accompaniments while you play, downloads thousands of sounds from the cloud, works as a Bluetooth speaker and records directly over USB-C. It includes a mic input in a very compact format ideal for placing on a desk.",
-      desc_es: "Un amplificador inteligente de 50 W en estéreo pensado para disfrutar practicando en casa. Crea acompañamientos automáticos mientras tocas, descarga miles de sonidos desde la nube, funciona como altavoz Bluetooth y graba directo por USB-C. Incluye entrada de micrófono en un formato muy compacto ideal para poner sobre la mesa.",
+      desc_es: "Un amplificador inteligente de 50 W en estéreo pensado para disfrutar practicando en casa. Crea acompañamientos automáticos mientras tocas, descarga miles de sonidos desde la nube, funciona como altavoz Bluetooth y graba directo por USB-C. Incluye entrada de micrófono en un formato compacto ideal para poner sobre la mesa.",
       facts: [
         { icon: 'chip', value: 'Modelado digital', label: { en: 'Type', es: 'Tipo' }, tone: 'good' },
         { icon: 'gauge', value: '50 W estéreo', label: { en: 'Power', es: 'Potencia' }, tone: 'good' },
